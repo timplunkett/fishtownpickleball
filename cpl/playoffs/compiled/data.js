@@ -26,7 +26,7 @@ window.CPL_PLAYOFFS = {
    "slug": "1e12eb3f",
    "division": "3.0 (50+)",
    "teams": 26,
-   "asOf": "2026-11-28T02:42:21.084Z",
+   "asOf": "2026-11-28T20:42:15.009Z",
    "stage": "playoffs",
    "current": "Quarterfinals",
    "regular": {"played":156,"total":156},
