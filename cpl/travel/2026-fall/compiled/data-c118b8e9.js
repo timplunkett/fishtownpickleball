@@ -9099,7 +9099,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 341,
+   "leagueRank": 342,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -78620,6 +78620,7 @@
   "Steve Peck": "17c1d95a-2f52-4329-a52a-a991d1fc3335",
   "Chris Shung": "2253df3c-7a50-4a9a-b197-2f80d64b089f",
   "Justin Umana": "5eba9352-3bf9-4927-831e-52eaa3fb65a7",
+  "Krunal Modi": "6981b9f3-602e-46f8-b6d7-d50870bafb61",
   "Dileep Kumar Konduru": "7ef2aedb-09c0-4ed5-8f76-347f926777c5",
   "Craig Wu": "8667ff30-fa9e-4078-a6a0-63fcb68c8425",
   "Namit Jain": "8a49c394-945c-410d-8b79-b20b55437436",
@@ -78865,6 +78866,14 @@
    "playerId": "665c8622-ccbc-4273-9af7-fd9d8840581a",
    "gender": "Male",
    "team": "Montville",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Krunal Modi",
+   "playerId": "6981b9f3-602e-46f8-b6d7-d50870bafb61",
+   "gender": "Male",
+   "team": "Dill Dinkers Newport",
    "isCaptain": false,
    "outsideSub": true
   },
@@ -79500,7 +79509,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-11-28T02:44:08.878Z";
+  DATA.meta.asOf = "2026-11-28T20:24:04.082Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c118b8e9"] = DATA;
