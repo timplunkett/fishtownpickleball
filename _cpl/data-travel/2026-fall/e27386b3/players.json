@@ -4276,7 +4276,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 448
+      "ranking": 449
     },
     {
       "playerId": "6e5d2bb6-bf2e-4f06-a2f8-24af7eca9cf8",
@@ -5039,7 +5039,7 @@
     },
     {
       "playerId": "80fbbb8f-8f4d-4a6f-bc08-925f29df32ea",
-      "firstName": "sarah",
+      "firstName": "Sarah",
       "lastName": "stangota",
       "gender": "Female",
       "dupr": "6Z20ZQ",
@@ -5266,6 +5266,29 @@
       "genderWins": 13,
       "genderLosses": 8,
       "ranking": 92
+    },
+    {
+      "playerId": "85be9d97-bc90-4108-8d5d-dea6a31ef6f3",
+      "firstName": "Guillermo",
+      "lastName": "Wong",
+      "gender": "Male",
+      "dupr": "RW2QVE",
+      "isCaptain": false,
+      "isSub": true,
+      "teamId": "18572eac-af06-4d02-bcce-d41735f743dd",
+      "teamName": "Pickleball Kingdom Hamilton",
+      "wins": 0,
+      "losses": 0,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
+      "clutchWins": 0,
+      "clutchLosses": 0,
+      "mixedWins": 0,
+      "mixedLosses": 0,
+      "genderWins": 0,
+      "genderLosses": 0,
+      "ranking": 448
     },
     {
       "playerId": "8621d525-134a-4647-a7bd-98c3a357cdc3",

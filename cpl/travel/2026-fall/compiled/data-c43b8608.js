@@ -87809,8 +87809,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Marguerite Greener",
+      "Andrew Mclean"
      ],
      "a": [
       "Jen Carara",
@@ -87820,8 +87820,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Qiuwei Feng",
+      "Michael Johnson"
      ],
      "a": [
       "Jocelyn Carney",
@@ -87831,8 +87831,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sherri Falsetti",
+      "Stephane Sabathier"
      ],
      "a": [
       "Terri Pflueger",
@@ -87842,8 +87842,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Krystal Johnson",
+      "Larry Minsky"
      ],
      "a": [
       "Catherine Malabanan",
@@ -87853,8 +87853,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sherri Falsetti",
+      "Krystal Johnson"
      ],
      "a": [
       "Jen Carara",
@@ -87864,8 +87864,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marguerite Greener",
+      "Qiuwei Feng"
      ],
      "a": [
       "Liane Feyas",
@@ -87875,8 +87875,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Johnson",
+      "Stephane Sabathier"
      ],
      "a": [
       "Vilmantas Latvys",
@@ -87886,8 +87886,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Andrew Mclean",
+      "Leonard Procaccino"
      ],
      "a": [
       "Fabricio Pazmino",
@@ -87897,8 +87897,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Marguerite Greener",
+      "Larry Minsky"
      ],
      "a": [
       "Jen Carara",
@@ -87908,8 +87908,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Qiuwei Feng",
+      "Andrew Mclean"
      ],
      "a": [
       "Jocelyn Carney",
@@ -87919,8 +87919,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Carolyn Coonan",
+      "Stephane Sabathier"
      ],
      "a": [
       "Catherine Malabanan",
@@ -87930,8 +87930,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sherri Falsetti",
+      "Michael Johnson"
      ],
      "a": [
       "Terri Pflueger",
@@ -87941,8 +87941,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marguerite Greener",
+      "Krystal Johnson"
      ],
      "a": [
       "Jen Carara",
@@ -87952,8 +87952,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sherri Falsetti",
+      "Carolyn Coonan"
      ],
      "a": [
       "Catherine Malabanan",
@@ -87963,8 +87963,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Johnson",
+      "Larry Minsky"
      ],
      "a": [
       "Fabricio Pazmino",
@@ -87974,8 +87974,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Leonard Procaccino",
+      "Stephane Sabathier"
      ],
      "a": [
       "Vilmantas Latvys",
@@ -87985,8 +87985,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Marguerite Greener",
+      "Andrew Mclean"
      ],
      "a": [
       "Jen Carara",
@@ -87996,8 +87996,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Krystal Johnson",
+      "Larry Minsky"
      ],
      "a": [
       "Liane Feyas",
@@ -88007,8 +88007,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Qiuwei Feng",
+      "Michael Johnson"
      ],
      "a": [
       "Terri Pflueger",
@@ -88018,8 +88018,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sherri Falsetti",
+      "Stephane Sabathier"
      ],
      "a": [
       "Jocelyn Carney",
@@ -88029,8 +88029,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marguerite Greener",
+      "Qiuwei Feng"
      ],
      "a": [
       "Jen Carara",
@@ -88040,8 +88040,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Krystal Johnson",
+      "Carolyn Coonan"
      ],
      "a": [
       "Catherine Malabanan",
@@ -88051,8 +88051,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Johnson",
+      "Leonard Procaccino"
      ],
      "a": [
       "Fabricio Pazmino",
@@ -88062,8 +88062,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Andrew Mclean",
+      "Larry Minsky"
      ],
      "a": [
       "Vilmantas Latvys",
@@ -88073,8 +88073,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Qiuwei Feng",
+      "Larry Minsky"
      ],
      "a": [
       "Jen Carara",
@@ -88084,8 +88084,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Marguerite Greener",
+      "Michael Johnson"
      ],
      "a": [
       "Terri Pflueger",
@@ -88095,8 +88095,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sherri Falsetti",
+      "Andrew Mclean"
      ],
      "a": [
       "Liane Feyas",
@@ -88106,8 +88106,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Krystal Johnson",
+      "Stephane Sabathier"
      ],
      "a": [
       "Catherine Malabanan",
@@ -88117,8 +88117,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sherri Falsetti",
+      "Carolyn Coonan"
      ],
      "a": [
       "Liane Feyas",
@@ -88128,8 +88128,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Qiuwei Feng",
+      "Krystal Johnson"
      ],
      "a": [
       "Jen Carara",
@@ -88139,8 +88139,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Andrew Mclean",
+      "Stephane Sabathier"
      ],
      "a": [
       "Fabricio Pazmino",
@@ -88150,13 +88150,49 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Leonard Procaccino",
+      "Larry Minsky"
      ],
      "a": [
       "Mike Hardy",
       "Vilmantas Latvys"
      ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Marguerite Greener",
+      "Andrew Mclean"
+     ],
+     "a": [
+      "",
+      ""
+     ],
+     "tb": 1
+    },
+    {
+     "t": "female",
+     "h": [
+      "Qiuwei Feng",
+      "Krystal Johnson"
+     ],
+     "a": [
+      "",
+      ""
+     ],
+     "tb": 1
+    },
+    {
+     "t": "male",
+     "h": [
+      "Michael Johnson",
+      "Larry Minsky"
+     ],
+     "a": [
+      "",
+      ""
+     ],
+     "tb": 1
     }
    ]
   },
@@ -88208,7 +88244,7 @@
      "t": "mixed",
      "h": [
       "Sharon Streit",
-      "Keith Bloom"
+      "Michael Gilbert"
      ],
      "a": [
       "Susan Colicchio",
@@ -88230,7 +88266,7 @@
      "t": "female",
      "h": [
       "Andrea Smith",
-      "Sandy Hartman"
+      "Sue Agneli"
      ],
      "a": [
       "Kristen Silvestri",
@@ -88273,7 +88309,7 @@
     {
      "t": "mixed",
      "h": [
-      "Janine Kietrys",
+      "Sue Agneli",
       "Michael Saggese"
      ],
      "a": [
@@ -88383,7 +88419,7 @@
     {
      "t": "mixed",
      "h": [
-      "Sandy Hartman",
+      "Sue Agneli",
       "Gustavo Ramos"
      ],
      "a": [
@@ -88395,7 +88431,7 @@
      "t": "female",
      "h": [
       "Susan M Fett",
-      "Sandy Hartman"
+      "Sharon Streit"
      ],
      "a": [
       "Kristen Silvestri",
@@ -88405,7 +88441,7 @@
     {
      "t": "female",
      "h": [
-      "Janine Kietrys",
+      "Sue Agneli",
       "Cindi Goldstein"
      ],
      "a": [
@@ -88460,7 +88496,7 @@
     {
      "t": "mixed",
      "h": [
-      "Janine Kietrys",
+      "Sue Agneli",
       "Gustavo Ramos"
      ],
      "a": [
@@ -88471,7 +88507,7 @@
     {
      "t": "mixed",
      "h": [
-      "Sandy Hartman",
+      "Cindi Goldstein",
       "Peter Kuehne"
      ],
      "a": [
@@ -88493,7 +88529,7 @@
     {
      "t": "female",
      "h": [
-      "Janine Kietrys",
+      "Sue Agneli",
       "Sharon Streit"
      ],
      "a": [
@@ -88505,7 +88541,7 @@
      "t": "male",
      "h": [
       "Robert Huntley",
-      "Michael Saggese"
+      "Peter Kuehne"
      ],
      "a": [
       "Alam Mohammad",
@@ -88575,8 +88611,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Vilayvanh Sysounthone",
+      "Jim Hu"
      ],
      "a": [
       "Debbie Tovitz",
@@ -88586,8 +88622,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Bing Leng",
+      "Yan Wang"
      ],
      "a": [
       "Amanda Gardiner",
@@ -88597,8 +88633,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Shuming Zhu",
+      "Jhon Cifuentes"
      ],
      "a": [
       "Ana Bautista",
@@ -88608,8 +88644,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ronnie Kostak",
+      "Wallace Lee"
      ],
      "a": [
       "Cindy Walters",
@@ -88619,8 +88655,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Vilayvanh Sysounthone",
+      "Joanne Rim"
      ],
      "a": [
       "Amanda Gardiner",
@@ -88630,8 +88666,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shuming Zhu",
+      "Bing Leng"
      ],
      "a": [
       "Ana Bautista",
@@ -88641,8 +88677,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jim Hu",
+      "Wallace Lee"
      ],
      "a": [
       "Ashish Malhotra",
@@ -88652,8 +88688,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Yan Wang",
+      "Jhon Cifuentes"
      ],
      "a": [
       "Mark Lederman",
@@ -88663,8 +88699,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Joanne Rim",
+      "Jim Hu"
      ],
      "a": [
       "Debbie Tovitz",
@@ -88674,8 +88710,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Shuming Zhu",
+      "Hongjie Liu"
      ],
      "a": [
       "Allison Harmony",
@@ -88685,8 +88721,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ronnie Kostak",
+      "Wallace Lee"
      ],
      "a": [
       "Amanda Gardiner",
@@ -88696,8 +88732,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Bing Leng",
+      "Jhon Cifuentes"
      ],
      "a": [
       "Cindy Walters",
@@ -88707,8 +88743,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shuming Zhu",
+      "Bing Leng"
      ],
      "a": [
       "Ana Bautista",
@@ -88718,8 +88754,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ronnie Kostak",
+      "Vilayvanh Sysounthone"
      ],
      "a": [
       "Amanda Gardiner",
@@ -88729,8 +88765,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Wallace Lee",
+      "Yan Wang"
      ],
      "a": [
       "Roberto Marcillo",
@@ -88740,8 +88776,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jhon Cifuentes",
+      "Hongjie Liu"
      ],
      "a": [
       "Mark Lederman",
@@ -88751,8 +88787,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Joanne Rim",
+      "Jim Hu"
      ],
      "a": [
       "Ana Bautista",
@@ -88762,8 +88798,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Shuming Zhu",
+      "Yan Wang"
      ],
      "a": [
       "Cindy Walters",
@@ -88773,8 +88809,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Vilayvanh Sysounthone",
+      "Jhon Cifuentes"
      ],
      "a": [
       "Amanda Gardiner",
@@ -88784,8 +88820,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Bing Leng",
+      "Hongjie Liu"
      ],
      "a": [
       "Debbie Tovitz",
@@ -88795,8 +88831,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shuming Zhu",
+      "Vilayvanh Sysounthone"
      ],
      "a": [
       "Cindy Walters",
@@ -88806,8 +88842,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Bing Leng",
+      "Ronnie Kostak"
      ],
      "a": [
       "Debbie Tovitz",
@@ -88817,8 +88853,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Wallace Lee",
+      "Hongjie Liu"
      ],
      "a": [
       "Ashish Malhotra",
@@ -88828,8 +88864,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jim Hu",
+      "Yan Wang"
      ],
      "a": [
       "Robert Goldenberg",
@@ -88839,8 +88875,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Shuming Zhu",
+      "Jim Hu"
      ],
      "a": [
       "Debbie Tovitz",
@@ -88850,8 +88886,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ronnie Kostak",
+      "Yan Wang"
      ],
      "a": [
       "Amanda Gardiner",
@@ -88861,8 +88897,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Bing Leng",
+      "Jhon Cifuentes"
      ],
      "a": [
       "Ana Bautista",
@@ -88872,8 +88908,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Joanne Rim",
+      "Wallace Lee"
      ],
      "a": [
       "Allison Harmony",
@@ -88883,8 +88919,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shuming Zhu",
+      "Ronnie Kostak"
      ],
      "a": [
       "Amanda Gardiner",
@@ -88894,8 +88930,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Joanne Rim",
+      "Bing Leng"
      ],
      "a": [
       "Debbie Tovitz",
@@ -88905,8 +88941,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Wallace Lee",
+      "Jhon Cifuentes"
      ],
      "a": [
       "Roberto Marcillo",
@@ -88916,8 +88952,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jim Hu",
+      "Hongjie Liu"
      ],
      "a": [
       "Mark Lederman",
@@ -88951,7 +88987,7 @@
     {
      "t": "mixed",
      "h": [
-      "Christine Clark",
+      "Doreen Arleth",
       "Nate Brochin"
      ],
      "a": [
@@ -88984,8 +89020,8 @@
     {
      "t": "female",
      "h": [
-      "Christine Clark",
-      "Cindy Darcy"
+      "Cindy Darcy",
+      "Janet Bellaran"
      ],
      "a": [
       "Ann Betterton",
@@ -88995,7 +89031,7 @@
     {
      "t": "female",
      "h": [
-      "Janet Bellaran",
+      "Sarah Flynn",
       "Doreen Arleth"
      ],
      "a": [
@@ -89084,7 +89120,7 @@
      "t": "female",
      "h": [
       "Doreen Arleth",
-      "Christine Clark"
+      "Janet Bellaran"
      ],
      "a": [
       "Geordielyn Alviola",
@@ -89116,7 +89152,7 @@
     {
      "t": "mixed",
      "h": [
-      "Christine Clark",
+      "Doreen Arleth",
       "Nate Brochin"
      ],
      "a": [
@@ -89160,7 +89196,7 @@
     {
      "t": "female",
      "h": [
-      "Christine Clark",
+      "Sarah Flynn",
       "Janet Bellaran"
      ],
      "a": [
@@ -89215,7 +89251,7 @@
     {
      "t": "mixed",
      "h": [
-      "Christine Clark",
+      "Doreen Arleth",
       "Luis Perez"
      ],
      "a": [
@@ -89248,7 +89284,7 @@
     {
      "t": "female",
      "h": [
-      "Christine Clark",
+      "Sarah Flynn",
       "Cindy Darcy"
      ],
      "a": [
@@ -90883,7 +90919,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-11-28T20:23:03.996Z";
+  DATA.meta.asOf = "2026-11-29T02:43:59.565Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c43b8608"] = DATA;

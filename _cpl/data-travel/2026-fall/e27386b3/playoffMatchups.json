@@ -121,31 +121,16 @@
       "awayPodRanking": 2
     },
     {
-      "matchupId": "cbadede3-8628-43bf-a456-725d2b0009ad",
-      "weekNumber": 2,
-      "homeTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
-      "awayTeamId": "0706bca6-9793-4140-99cd-f48c22e847ce",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2026-11-30T19:00:00",
-      "homeName": "Flemington",
-      "awayName": "PickleRage Union County Net Ninjas",
-      "playoffGame": 2,
-      "homePodRanking": 1,
-      "awayPodRanking": 1
-    },
-    {
       "matchupId": "33f1f342-52d6-4406-a758-791545603cf7",
       "weekNumber": 2,
-      "homeTeamId": "590bf1c2-ff12-4521-9241-5a23a4261b71",
-      "awayTeamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+      "homeTeamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+      "awayTeamId": "590bf1c2-ff12-4521-9241-5a23a4261b71",
       "homePoints": 0,
       "awayPoints": 0,
       "endResult": null,
       "scheduledTime": "2026-11-30T19:30:00",
-      "homeName": "Pickleball Palace",
-      "awayName": "Pickleball Kingdom Tinton Falls",
+      "homeName": "Pickleball Kingdom Tinton Falls",
+      "awayName": "Pickleball Palace",
       "playoffGame": 1,
       "homePodRanking": 1,
       "awayPodRanking": 1
@@ -164,6 +149,21 @@
       "playoffGame": 4,
       "homePodRanking": 1,
       "awayPodRanking": 3
+    },
+    {
+      "matchupId": "cbadede3-8628-43bf-a456-725d2b0009ad",
+      "weekNumber": 2,
+      "homeTeamId": "0706bca6-9793-4140-99cd-f48c22e847ce",
+      "awayTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2026-11-30T19:30:00",
+      "homeName": "PickleRage Union County Net Ninjas",
+      "awayName": "Flemington",
+      "playoffGame": 2,
+      "homePodRanking": 1,
+      "awayPodRanking": 1
     },
     {
       "matchupId": "e4166493-d7e5-481d-b4c0-b7082364a221",
