@@ -50539,7 +50539,9 @@
     "firstName": "Ann",
     "lastName": "Clancy",
     "dupr": "355VJP",
-    "duprRating": null,
+    "duprRating": "3.450",
+    "duprNumericId": 6440474110,
+    "duprProvisional": false,
     "lastSeen": "2026-11"
   },
   {
