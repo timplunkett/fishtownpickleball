@@ -53404,8 +53404,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Boris Tserlin",
+      "Chris Frangipane"
      ],
      "a": [
       "Yoon Choi",
@@ -53415,8 +53415,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacob Yandoli",
+      "Gary White"
      ],
      "a": [
       "Nicholas Lagrua",
@@ -53426,8 +53426,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Neil Ottrando",
+      "Michael Rapaglia"
      ],
      "a": [
       "Samuel Levinson",
@@ -53437,8 +53437,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nicholas Como",
+      "Rob Pandolfi"
      ],
      "a": [
       "Adam Weinstock",
@@ -53448,8 +53448,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacob Yandoli",
+      "Gary White"
      ],
      "a": [
       "Yoon Choi",
@@ -53459,8 +53459,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Boris Tserlin",
+      "Chris Frangipane"
      ],
      "a": [
       "Eugene Zaslavsky",
@@ -53470,8 +53470,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Neil Ottrando",
+      "Michael Rapaglia"
      ],
      "a": [
       "Samuel Levinson",
@@ -53481,8 +53481,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Rob Pandolfi",
+      "Nicholas Como"
      ],
      "a": [
       "Adam Weinstock",
@@ -53492,8 +53492,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacob Yandoli",
+      "Chris Frangipane"
      ],
      "a": [
       "Yoon Choi",
@@ -53503,8 +53503,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Boris Tserlin",
+      "Gary White"
      ],
      "a": [
       "Eugene Zaslavsky",
@@ -53514,8 +53514,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nicholas Como",
+      "Neil Ottrando"
      ],
      "a": [
       "Tom Laiso",
@@ -53525,8 +53525,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Rob Pandolfi",
+      "Michael Rapaglia"
      ],
      "a": [
       "Adam Weinstock",
@@ -53536,8 +53536,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Boris Tserlin",
+      "Gary White"
      ],
      "a": [
       "Yoon Choi",
@@ -53547,8 +53547,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Frangipane",
+      "Jacob Yandoli"
      ],
      "a": [
       "Tom Laiso",
@@ -53558,8 +53558,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Neil Ottrando",
+      "Nicholas Como"
      ],
      "a": [
       "Marcin Glowacki",
@@ -53569,8 +53569,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Rob Pandolfi",
+      "Michael Rapaglia"
      ],
      "a": [
       "Harrison Mui",
@@ -53580,8 +53580,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Boris Tserlin",
+      "Nicholas Como"
      ],
      "a": [
       "Yoon Choi",
@@ -53591,8 +53591,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Neil Ottrando",
+      "Jacob Yandoli"
      ],
      "a": [
       "Adam Weinstock",
@@ -53602,8 +53602,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Frangipane",
+      "Rob Pandolfi"
      ],
      "a": [
       "Chenfei Gao",
@@ -53613,8 +53613,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Gary White",
+      "Michael Rapaglia"
      ],
      "a": [
       "Tom Laiso",
@@ -53624,8 +53624,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Neil Ottrando",
+      "Jacob Yandoli"
      ],
      "a": [
       "Yoon Choi",
@@ -53635,8 +53635,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Boris Tserlin",
+      "Nicholas Como"
      ],
      "a": [
       "Eugene Zaslavsky",
@@ -53646,8 +53646,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Gary White",
+      "Michael Rapaglia"
      ],
      "a": [
       "Adam Weinstock",
@@ -53657,8 +53657,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Rob Pandolfi",
+      "Chris Frangipane"
      ],
      "a": [
       "Nicholas Lagrua",
@@ -53668,8 +53668,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nicholas Como",
+      "Jacob Yandoli"
      ],
      "a": [
       "Yoon Choi",
@@ -53679,8 +53679,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Boris Tserlin",
+      "Rob Pandolfi"
      ],
      "a": [
       "Adam Weinstock",
@@ -53690,8 +53690,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Neil Ottrando",
+      "Gary White"
      ],
      "a": [
       "Samuel Levinson",
@@ -53701,8 +53701,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Rapaglia",
+      "Chris Frangipane"
      ],
      "a": [
       "Harrison Mui",
@@ -53712,8 +53712,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Boris Tserlin",
+      "Rob Pandolfi"
      ],
      "a": [
       "Yoon Choi",
@@ -53723,8 +53723,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Neil Ottrando",
+      "Gary White"
      ],
      "a": [
       "Samuel Levinson",
@@ -53734,8 +53734,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nicholas Como",
+      "Jacob Yandoli"
      ],
      "a": [
       "Harrison Mui",
@@ -53745,8 +53745,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Frangipane",
+      "Michael Rapaglia"
      ],
      "a": [
       "Marcin Glowacki",
@@ -53769,8 +53769,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Mark Kilimnik"
      ],
      "a": [
       "Dipen Bhatt",
@@ -53780,8 +53780,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Ryan Rosen"
      ],
      "a": [
       "Zach Hollmann",
@@ -53791,8 +53791,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shawn Ganow",
+      "Jeff Zamorski"
      ],
      "a": [
       "Chris Damato",
@@ -53802,8 +53802,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Jordan Long"
      ],
      "a": [
       "Matthew Eldridge",
@@ -53813,8 +53813,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Anushk Gupta"
      ],
      "a": [
       "Michael Li",
@@ -53824,8 +53824,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mark Kilimnik",
+      "Austin Gow"
      ],
      "a": [
       "Chris Damato",
@@ -53835,8 +53835,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Jeff Zamorski"
      ],
      "a": [
       "Craig Frame",
@@ -53846,8 +53846,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Lou Frignito"
      ],
      "a": [
       "Zach Hollmann",
@@ -53857,8 +53857,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Austin Gow"
      ],
      "a": [
       "Matthew Eldridge",
@@ -53868,8 +53868,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Jordan Long"
      ],
      "a": [
       "Craig Frame",
@@ -53879,8 +53879,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Shawn Ganow"
      ],
      "a": [
       "Michael Li",
@@ -53890,8 +53890,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Jeff Zamorski"
      ],
      "a": [
       "Gopi Narayanan",
@@ -53901,8 +53901,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Gow",
+      "Anushk Gupta"
      ],
      "a": [
       "Al Mancini",
@@ -53912,8 +53912,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Shawn Ganow"
      ],
      "a": [
       "Michael Li",
@@ -53923,8 +53923,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Ryan Rosen"
      ],
      "a": [
       "Chris Damato",
@@ -53934,8 +53934,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Mark Kilimnik"
      ],
      "a": [
       "Craig Frame",
@@ -53945,8 +53945,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anushk Gupta",
+      "Shawn Ganow"
      ],
      "a": [
       "Michael Li",
@@ -53956,8 +53956,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Long",
+      "Mark Kilimnik"
      ],
      "a": [
       "Chris Damato",
@@ -53967,8 +53967,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Dustin Rabinowitz"
      ],
      "a": [
       "Ali Husain",
@@ -53978,8 +53978,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Jeff Zamorski"
      ],
      "a": [
       "Gopi Narayanan",
@@ -53989,8 +53989,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Ryan Rosen"
      ],
      "a": [
       "Al Mancini",
@@ -54000,8 +54000,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mark Kilimnik",
+      "Austin Gow"
      ],
      "a": [
       "Chris Damato",
@@ -54011,8 +54011,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Shashank Kamdar"
      ],
      "a": [
       "Michael Li",
@@ -54022,8 +54022,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Long",
+      "Jeff Zamorski"
      ],
      "a": [
       "Craig Frame",
@@ -54033,8 +54033,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Anushk Gupta"
      ],
      "a": [
       "Dipen Bhatt",
@@ -54044,8 +54044,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Long",
+      "Mark Kilimnik"
      ],
      "a": [
       "Zach Hollmann",
@@ -54055,8 +54055,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Shawn Ganow"
      ],
      "a": [
       "Michael Li",
@@ -54066,8 +54066,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Jeff Zamorski"
      ],
      "a": [
       "Chris Damato",
@@ -54077,8 +54077,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Long",
+      "Ryan Rosen"
      ],
      "a": [
       "Michael Li",
@@ -54088,8 +54088,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Shawn Ganow"
      ],
      "a": [
       "Chris Damato",
@@ -54099,8 +54099,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Mark Kilimnik"
      ],
      "a": [
       "Ali Husain",
@@ -54110,8 +54110,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Austin Gow"
      ],
      "a": [
       "Gopi Narayanan",
@@ -54980,7 +54980,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-11-29T02:44:17.922Z";
+  DATA.meta.asOf = "2026-11-29T18:00:37.923Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["cca69ab9"] = DATA;

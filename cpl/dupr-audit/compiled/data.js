@@ -2617,7 +2617,7 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
-   "name": "Brianna Burns",
+   "name": "Brianna B",
    "playerId": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
    "team": "PKLD",
    "slug": "b7ca04e4",

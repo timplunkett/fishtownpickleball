@@ -1916,7 +1916,7 @@
    "playerId": "f9a4c12b-d9e3-40ae-a0c4-203c465508ce"
   },
   {
-   "name": "Brianna Burns",
+   "name": "Brianna B",
    "gender": "Female",
    "team": "PKLD",
    "matches": 9,
@@ -22655,7 +22655,7 @@
   },
   {
    "a": "Beth Osipowitz",
-   "b": "Brianna Burns",
+   "b": "Brianna B",
    "team": "PKLD",
    "n": 3,
    "w": 2,
@@ -23084,7 +23084,7 @@
   },
   {
    "a": "Xavier Yandoli",
-   "b": "Brianna Burns",
+   "b": "Brianna B",
    "team": "PKLD",
    "n": 6,
    "w": 5,
@@ -23409,7 +23409,7 @@
   },
   {
    "a": "Tracy Wong",
-   "b": "Brianna Burns",
+   "b": "Brianna B",
    "team": "PKLD",
    "n": 7,
    "w": 6,
@@ -24605,7 +24605,7 @@
   },
   {
    "a": "Ahmed Aziz",
-   "b": "Brianna Burns",
+   "b": "Brianna B",
    "team": "PKLD",
    "n": 7,
    "w": 5,
@@ -24734,7 +24734,7 @@
    "bId": "c51fb84c-4210-4884-84e0-a6854852c31a"
   },
   {
-   "a": "Brianna Burns",
+   "a": "Brianna B",
    "b": "Olivia Jung-Moss",
    "team": "PKLD",
    "n": 6,
@@ -32574,7 +32574,7 @@
   },
   {
    "a": "Sam Forin",
-   "b": "Brianna Burns",
+   "b": "Brianna B",
    "team": "PKLD",
    "n": 5,
    "w": 4,
@@ -36447,7 +36447,7 @@
    "bId": "5a372fd3-5bab-4d8a-b578-8c07491bf13e"
   },
   {
-   "a": "Brianna Burns",
+   "a": "Brianna B",
    "b": "Tracey Collins",
    "team": "PKLD",
    "n": 5,
@@ -36968,7 +36968,7 @@
   },
   {
    "a": "Kelsey Miller",
-   "b": "Brianna Burns",
+   "b": "Brianna B",
    "team": "PKLD",
    "n": 4,
    "w": 3,
@@ -37098,7 +37098,7 @@
   },
   {
    "a": "Jeff Burke",
-   "b": "Brianna Burns",
+   "b": "Brianna B",
    "team": "PKLD",
    "n": 6,
    "w": 4,
@@ -42452,7 +42452,7 @@
       "Joseph Zorbo"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Xavier Yandoli"
      ]
     },
@@ -42508,7 +42508,7 @@
       "Lindsay Mcnally"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Tracey Collins"
      ]
     },
@@ -42620,7 +42620,7 @@
       "Carolyn Antuna"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Tracey Collins"
      ]
     },
@@ -42676,7 +42676,7 @@
       "Joseph Zorbo"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Jeff Burke"
      ]
     },
@@ -42816,7 +42816,7 @@
       "Joseph Zorbo"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Jeff Burke"
      ]
     },
@@ -42858,7 +42858,7 @@
       "Rachel Levkov"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Esther Yoon"
      ]
     },
@@ -48017,7 +48017,7 @@
       "Michael Fidelino"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Jadiel Rodriguez"
      ]
     },
@@ -48087,7 +48087,7 @@
       "Jennifer Kline"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Beth Osipowitz"
      ]
     },
@@ -48129,7 +48129,7 @@
       "Kenneth Kline"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Xavier Yandoli"
      ]
     },
@@ -48199,7 +48199,7 @@
       "Jennifer Kline"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Beth Osipowitz"
      ]
     },
@@ -48311,7 +48311,7 @@
       "Nicki Ray"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Paula Cushing"
      ]
     },
@@ -48367,7 +48367,7 @@
       "Michael Fidelino"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Xavier Yandoli"
      ]
     },
@@ -48424,7 +48424,7 @@
      ],
      "a": [
       "Esther Yoon",
-      "Brianna Burns"
+      "Brianna B"
      ]
     },
     {
@@ -54513,7 +54513,7 @@
      "hs": 21,
      "as": 15,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Ahmed Aziz"
      ],
      "a": [
@@ -54569,7 +54569,7 @@
      "hs": 24,
      "as": 26,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Tracy Wong"
      ],
      "a": [
@@ -54653,7 +54653,7 @@
      "hs": 21,
      "as": 16,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Ahmed Aziz"
      ],
      "a": [
@@ -54681,7 +54681,7 @@
      "hs": 21,
      "as": 12,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Tracy Wong"
      ],
      "a": [
@@ -54779,7 +54779,7 @@
      "hs": 21,
      "as": 14,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Sam Forin"
      ],
      "a": [
@@ -54891,7 +54891,7 @@
      "hs": 21,
      "as": 13,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Sam Forin"
      ],
      "a": [
@@ -54919,7 +54919,7 @@
      "hs": 21,
      "as": 15,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Tracey Collins"
      ],
      "a": [
@@ -62413,7 +62413,7 @@
      "hs": 23,
      "as": 21,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Jeff Burke"
      ],
      "a": [
@@ -62469,7 +62469,7 @@
      "hs": 29,
      "as": 27,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Olivia Jung-Moss"
      ],
      "a": [
@@ -62525,7 +62525,7 @@
      "hs": 21,
      "as": 19,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Jeff Burke"
      ],
      "a": [
@@ -62595,7 +62595,7 @@
      "hs": 21,
      "as": 14,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Olivia Jung-Moss"
      ],
      "a": [
@@ -62637,7 +62637,7 @@
      "hs": 21,
      "as": 18,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Sam Forin"
      ],
      "a": [
@@ -62707,7 +62707,7 @@
      "hs": 21,
      "as": 14,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Paula Cushing"
      ],
      "a": [
@@ -62749,7 +62749,7 @@
      "hs": 21,
      "as": 19,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Sam Forin"
      ],
      "a": [
@@ -62805,7 +62805,7 @@
      "hs": 22,
      "as": 24,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Tracey Collins"
      ],
      "a": [
@@ -67991,7 +67991,7 @@
      "hs": 22,
      "as": 20,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Ahmed Aziz"
      ],
      "a": [
@@ -68048,7 +68048,7 @@
      "as": 19,
      "h": [
       "Tracy Wong",
-      "Brianna Burns"
+      "Brianna B"
      ],
      "a": [
       "Allyssa Perez",
@@ -68173,7 +68173,7 @@
      "hs": 21,
      "as": 11,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Tracy Wong"
      ],
      "a": [
@@ -68229,7 +68229,7 @@
      "hs": 22,
      "as": 24,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Jeff Burke"
      ],
      "a": [
@@ -68272,7 +68272,7 @@
      "as": 9,
      "h": [
       "Olivia Jung-Moss",
-      "Brianna Burns"
+      "Brianna B"
      ],
      "a": [
       "Allyssa Perez",
@@ -68383,7 +68383,7 @@
      "hs": 17,
      "as": 21,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Stephanie Ho"
      ],
      "a": [
@@ -80565,7 +80565,7 @@
       "Eden Ksendzovsky"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Ahmed Aziz"
      ]
     },
@@ -80621,7 +80621,7 @@
       "Tiffany Kaleikini"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Tracy Wong"
      ]
     },
@@ -80691,7 +80691,7 @@
       "Eden Ksendzovsky"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Ahmed Aziz"
      ]
     },
@@ -80748,7 +80748,7 @@
      ],
      "a": [
       "Tracey Collins",
-      "Brianna Burns"
+      "Brianna B"
      ]
     },
     {
@@ -80860,7 +80860,7 @@
      ],
      "a": [
       "Tracy Wong",
-      "Brianna Burns"
+      "Brianna B"
      ]
     },
     {
@@ -80943,7 +80943,7 @@
       "Jason Ilkowitz"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Jeff Burke"
      ]
     },
@@ -80957,7 +80957,7 @@
       "Yuyi Lin"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Beth Osipowitz"
      ]
     },
@@ -87059,7 +87059,7 @@
       "Danny Ruiz"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Sam Forin"
      ]
     },
@@ -87130,7 +87130,7 @@
      ],
      "a": [
       "Olivia Jung-Moss",
-      "Brianna Burns"
+      "Brianna B"
      ]
     },
     {
@@ -87227,7 +87227,7 @@
       "Taryn Seidner"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Kelsey Miller"
      ]
     },
@@ -87325,7 +87325,7 @@
       "Matthew Peletier"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Xavier Yandoli"
      ]
     },
@@ -87409,7 +87409,7 @@
       "Alan Liang"
      ],
      "a": [
-      "Brianna Burns",
+      "Brianna B",
       "Kyle Korman"
      ]
     },
@@ -110310,7 +110310,7 @@
      "hs": 21,
      "as": 12,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Ahmed Aziz"
      ],
      "a": [
@@ -110380,7 +110380,7 @@
      "hs": 1,
      "as": 0,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Beth Osipowitz"
      ],
      "a": [
@@ -110464,7 +110464,7 @@
      "hs": 21,
      "as": 2,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Ahmed Aziz"
      ],
      "a": [
@@ -110534,7 +110534,7 @@
      "hs": 21,
      "as": 7,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Juan Millan"
      ],
      "a": [
@@ -110591,7 +110591,7 @@
      "as": 0,
      "h": [
       "Kelsey Miller",
-      "Brianna Burns"
+      "Brianna B"
      ],
      "a": [
       "Abeer Massoud",
@@ -110717,7 +110717,7 @@
      "as": 0,
      "h": [
       "Stephanie Ho",
-      "Brianna Burns"
+      "Brianna B"
      ],
      "a": [
       "Abeer Massoud",
@@ -119643,7 +119643,7 @@
      "hs": 21,
      "as": 19,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Tyler Raboy"
      ],
      "a": [
@@ -119671,7 +119671,7 @@
      "hs": 21,
      "as": 14,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Kelsey Miller"
      ],
      "a": [
@@ -119783,7 +119783,7 @@
      "hs": 28,
      "as": 26,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Stephanie Ho"
      ],
      "a": [
@@ -119853,7 +119853,7 @@
      "hs": 21,
      "as": 19,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Xavier Yandoli"
      ],
      "a": [
@@ -119910,7 +119910,7 @@
      "as": 12,
      "h": [
       "Olivia Jung-Moss",
-      "Brianna Burns"
+      "Brianna B"
      ],
      "a": [
       "Lisa Weinthal",
@@ -120008,7 +120008,7 @@
      "as": 19,
      "h": [
       "Kelsey Miller",
-      "Brianna Burns"
+      "Brianna B"
      ],
      "a": [
       "Perri Goldstein",
@@ -131320,7 +131320,7 @@
      "hs": 12,
      "as": 21,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Kelsey Miller"
      ],
      "a": [
@@ -131376,7 +131376,7 @@
      "hs": 15,
      "as": 21,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Xavier Yandoli"
      ],
      "a": [
@@ -131502,7 +131502,7 @@
      "hs": 18,
      "as": 21,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Juan Millan"
      ],
      "a": [
@@ -131530,7 +131530,7 @@
      "hs": 22,
      "as": 20,
      "h": [
-      "Brianna Burns",
+      "Brianna B",
       "Tracy Wong"
      ],
      "a": [
@@ -131643,7 +131643,7 @@
      "as": 20,
      "h": [
       "Olivia Jung-Moss",
-      "Brianna Burns"
+      "Brianna B"
      ],
      "a": [
       "Paige Rebeccah Smith",
@@ -136815,7 +136815,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-11-24T13:31:42.847Z";
+  DATA.meta.asOf = "2026-11-29T17:59:28.516Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["b7ca04e4"] = DATA;

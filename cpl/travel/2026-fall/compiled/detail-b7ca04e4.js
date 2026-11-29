@@ -681,7 +681,7 @@
    },
    {
     "pid": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
-    "name": "Brianna Burns",
+    "name": "Brianna B",
     "n": 6,
     "synergy": 0.8
    },
@@ -1205,7 +1205,7 @@
    },
    {
     "pid": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
-    "name": "Brianna Burns",
+    "name": "Brianna B",
     "n": 6,
     "synergy": 1
    },
@@ -1762,7 +1762,7 @@
    },
    {
     "pid": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
-    "name": "Brianna Burns",
+    "name": "Brianna B",
     "n": 5,
     "synergy": -0.2
    },
@@ -2108,7 +2108,7 @@
    },
    {
     "pid": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
-    "name": "Brianna Burns",
+    "name": "Brianna B",
     "n": 4,
     "synergy": -0.8
    }
@@ -5166,7 +5166,7 @@
   "partners": [
    {
     "pid": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
-    "name": "Brianna Burns",
+    "name": "Brianna B",
     "n": 7,
     "synergy": 1
    },
@@ -6370,7 +6370,7 @@
    },
    {
     "pid": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
-    "name": "Brianna Burns",
+    "name": "Brianna B",
     "n": 6,
     "synergy": -0.9
    }
@@ -6734,7 +6734,7 @@
    },
    {
     "pid": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
-    "name": "Brianna Burns",
+    "name": "Brianna B",
     "n": 5,
     "synergy": -0.8
    },
@@ -10213,7 +10213,7 @@
    },
    {
     "pid": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
-    "name": "Brianna Burns",
+    "name": "Brianna B",
     "n": 3,
     "synergy": 1.1
    },
@@ -13486,7 +13486,7 @@
    },
    {
     "pid": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
-    "name": "Brianna Burns",
+    "name": "Brianna B",
     "n": 7,
     "synergy": 0.8
    },
