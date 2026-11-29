@@ -55,6 +55,16 @@ jobs:
     steps:
       - name: Checkout Repo
         uses: actions/checkout@v5
+        # Check out the branch tip, not the triggering commit. A scheduled or
+        # dispatched run otherwise checks out the SHA that was current when it
+        # was *triggered*, so a run that queued behind another in the
+        # cpl-repo-writes group starts from a commit missing that run's push,
+        # regenerates the same files, and its `git pull --rebase` conflicts
+        # (Nov 2026: a late GitHub-cron run queued behind the 20:41 cron-job.org
+        # run and failed this way). The concurrency group stops overlapping
+        # pushes; this stops a queued run working from a stale base.
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v5

@@ -35,6 +35,11 @@ jobs:
     steps:
       - name: Checkout Repo
         uses: actions/checkout@v5
+        # Branch tip, not the triggering commit — see update-data.yml's
+        # checkout step: a run that queued behind the other workflow in
+        # cpl-repo-writes would otherwise start from a base missing its push.
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v5
