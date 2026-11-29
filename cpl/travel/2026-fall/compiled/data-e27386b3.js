@@ -100111,8 +100111,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meggie Hodgson",
+      "William Waggenspack"
      ],
      "a": [
       "Brittany Riccitiello",
@@ -100126,8 +100126,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Minjel Shah",
+      "Grady Craig"
      ],
      "a": [
       "Hailee Kurlander",
@@ -100141,8 +100141,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Thuy Le",
+      "Joseph Gronczewski"
      ],
      "a": [
       "Radhika Sud",
@@ -100152,8 +100152,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meg Kelly",
+      "Derek Lombardi"
      ],
      "a": [
       "Robynn Reeder",
@@ -100163,8 +100163,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jennifer Lynch",
+      "Thuy Le"
      ],
      "a": [
       "Radhika Sud",
@@ -100174,8 +100174,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Minjel Shah",
+      "Meggie Hodgson"
      ],
      "a": [
       "Robynn Reeder",
@@ -100185,8 +100185,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "William Waggenspack",
+      "Grady Craig"
      ],
      "a": [
       "Froilan Sunga",
@@ -100200,8 +100200,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joseph Gronczewski",
+      "Brad De Jesus"
      ],
      "a": [
       "Guillermo Wong",
@@ -100215,8 +100215,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meggie Hodgson",
+      "Grady Craig"
      ],
      "a": [
       "Brittany Riccitiello",
@@ -100226,8 +100226,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meg Kelly",
+      "Derek Lombardi"
      ],
      "a": [
       "Robynn Reeder",
@@ -100241,8 +100241,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jennifer Lynch",
+      "William Waggenspack"
      ],
      "a": [
       "Rachel Searby",
@@ -100252,8 +100252,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Minjel Shah",
+      "Brad De Jesus"
      ],
      "a": [
       "Hailee Kurlander",
@@ -100263,8 +100263,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Minjel Shah",
+      "Jennifer Lynch"
      ],
      "a": [
       "Robynn Reeder",
@@ -100274,8 +100274,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Meg Kelly",
+      "Thuy Le"
      ],
      "a": [
       "Rachel Searby",
@@ -100285,8 +100285,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Grady Craig",
+      "Joseph Gronczewski"
      ],
      "a": [
       "Raul Real",
@@ -100300,8 +100300,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brad De Jesus",
+      "Derek Lombardi"
      ],
      "a": [
       "Froilan Sunga",
@@ -100311,8 +100311,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meg Kelly",
+      "Joseph Gronczewski"
      ],
      "a": [
       "Hailee Kurlander",
@@ -100326,8 +100326,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meggie Hodgson",
+      "William Waggenspack"
      ],
      "a": [
       "Brittany Riccitiello",
@@ -100341,8 +100341,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Minjel Shah",
+      "Grady Craig"
      ],
      "a": [
       "Rachel Searby",
@@ -100352,8 +100352,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Thuy Le",
+      "Derek Lombardi"
      ],
      "a": [
       "Robynn Reeder",
@@ -100363,8 +100363,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jennifer Lynch",
+      "Thuy Le"
      ],
      "a": [
       "Hailee Kurlander",
@@ -100374,8 +100374,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Meggie Hodgson",
+      "Minjel Shah"
      ],
      "a": [
       "Brittany Riccitiello",
@@ -100385,8 +100385,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joseph Gronczewski",
+      "Brad De Jesus"
      ],
      "a": [
       "Raul Real",
@@ -100400,8 +100400,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "William Waggenspack",
+      "Grady Craig"
      ],
      "a": [
       "Miles Townsend",
@@ -100415,8 +100415,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meggie Hodgson",
+      "Grady Craig"
      ],
      "a": [
       "Robynn Reeder",
@@ -100430,8 +100430,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jennifer Lynch",
+      "William Waggenspack"
      ],
      "a": [
       "Rachel Searby",
@@ -100445,8 +100445,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meg Kelly",
+      "Brad De Jesus"
      ],
      "a": [
       "Brittany Riccitiello",
@@ -100456,8 +100456,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Minjel Shah",
+      "Derek Lombardi"
      ],
      "a": [
       "Radhika Sud",
@@ -100467,8 +100467,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Meg Kelly",
+      "Jennifer Lynch"
      ],
      "a": [
       "Hailee Kurlander",
@@ -100478,8 +100478,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Meggie Hodgson",
+      "Thuy Le"
      ],
      "a": [
       "Robynn Reeder",
@@ -100489,8 +100489,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joseph Gronczewski",
+      "William Waggenspack"
      ],
      "a": [
       "Prasad Mittapalli",
@@ -100504,8 +100504,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brad De Jesus",
+      "Derek Lombardi"
      ],
      "a": [
       "Froilan Sunga",
@@ -102285,7 +102285,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-11-29T02:42:14.816Z";
+  DATA.meta.asOf = "2026-11-29T20:42:06.905Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["e27386b3"] = DATA;
