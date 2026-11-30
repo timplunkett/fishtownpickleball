@@ -78606,8 +78606,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matt Enz",
+      "Harvey Mitchell"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -78617,8 +78617,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matheus Korndoerfer",
+      "Jordan Demcher"
      ],
      "a": [
       "Anthony Simonetti",
@@ -78628,8 +78628,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jr Burrs",
+      "Andrew Neave"
      ],
      "a": [
       "Luca Hendrickson",
@@ -78639,8 +78639,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Graham Heavenrich",
+      "Lincoln Jensen"
      ],
      "a": [
       "David Wheeler",
@@ -78650,8 +78650,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Graham Heavenrich"
      ],
      "a": [
       "Jimmy Ramja",
@@ -78661,8 +78661,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Demcher",
+      "Jr Burrs"
      ],
      "a": [
       "Anthony Simonetti",
@@ -78672,8 +78672,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harrison Bohrer",
+      "Lincoln Jensen"
      ],
      "a": [
       "Luca Hendrickson",
@@ -78683,8 +78683,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matheus Korndoerfer",
+      "Andrew Neave"
      ],
      "a": [
       "David Wheeler",
@@ -78694,8 +78694,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Graham Heavenrich",
+      "Matt Enz"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -78705,8 +78705,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jr Burrs",
+      "Harrison Bohrer"
      ],
      "a": [
       "Anthony Simonetti",
@@ -78716,8 +78716,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Matheus Korndoerfer"
      ],
      "a": [
       "Luca Hendrickson",
@@ -78727,8 +78727,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Demcher",
+      "Andrew Neave"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -78738,8 +78738,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Matt Enz"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -78749,8 +78749,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lincoln Jensen",
+      "Andrew Neave"
      ],
      "a": [
       "Anthony Simonetti",
@@ -78760,8 +78760,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matheus Korndoerfer",
+      "Harrison Bohrer"
      ],
      "a": [
       "Luca Hendrickson",
@@ -78771,8 +78771,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Demcher",
+      "Jamison Rowles"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -78782,8 +78782,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Matheus Korndoerfer"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -78793,8 +78793,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jr Burrs",
+      "Jamison Rowles"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -78804,8 +78804,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Graham Heavenrich",
+      "Harrison Bohrer"
      ],
      "a": [
       "Jimmy Ramja",
@@ -78815,8 +78815,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Demcher",
+      "Matt Enz"
      ],
      "a": [
       "Kyle Korman",
@@ -78826,8 +78826,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Graham Heavenrich",
+      "Matheus Korndoerfer"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -78837,8 +78837,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matt Enz",
+      "Charles Evans"
      ],
      "a": [
       "Anthony Simonetti",
@@ -78848,8 +78848,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Demcher",
+      "Jamison Rowles"
      ],
      "a": [
       "Jimmy Ramja",
@@ -78859,8 +78859,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Lincoln Jensen"
      ],
      "a": [
       "Kyle Korman",
@@ -78870,8 +78870,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Graham Heavenrich"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -78881,8 +78881,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matheus Korndoerfer",
+      "Harrison Bohrer"
      ],
      "a": [
       "Anthony Simonetti",
@@ -78892,8 +78892,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jr Burrs",
+      "Lincoln Jensen"
      ],
      "a": [
       "Kyle Korman",
@@ -78903,8 +78903,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Demcher",
+      "Charles Evans"
      ],
      "a": [
       "David Wheeler",
@@ -78914,8 +78914,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Graham Heavenrich",
+      "Matheus Korndoerfer"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -78925,8 +78925,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Charles Evans"
      ],
      "a": [
       "Anthony Simonetti",
@@ -78936,8 +78936,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Demcher",
+      "Matt Enz"
      ],
      "a": [
       "Kyle Korman",
@@ -78947,8 +78947,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harrison Bohrer",
+      "Jr Burrs"
      ],
      "a": [
       "David Wheeler",
@@ -78971,8 +78971,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Tsang",
+      "Ram Dr"
      ],
      "a": [
       "David Brandolph",
@@ -78982,8 +78982,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Umang Pathak"
      ],
      "a": [
       "Daniel Borgia",
@@ -78993,8 +78993,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "Luke Simon"
      ],
      "a": [
       "Vincent Rigoglioso",
@@ -79004,8 +79004,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cesar Santamaria-Aranda",
+      "John Manuzza"
      ],
      "a": [
       "Yong Kim",
@@ -79015,8 +79015,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "Umang Pathak"
      ],
      "a": [
       "David Brandolph",
@@ -79026,8 +79026,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Meet Thakkar",
+      "Brandon Tsang"
      ],
      "a": [
       "Daniel Borgia",
@@ -79037,8 +79037,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "John Manuzza"
      ],
      "a": [
       "Vincent Rigoglioso",
@@ -79048,8 +79048,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cesar Santamaria-Aranda",
+      "Luke Simon"
      ],
      "a": [
       "Nicholas Brow",
@@ -79059,8 +79059,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Tsang",
+      "Ram Dr"
      ],
      "a": [
       "David Brandolph",
@@ -79070,8 +79070,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Shalin Rawal"
      ],
      "a": [
       "Daniel Borgia",
@@ -79081,8 +79081,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Umang Pathak",
+      "Luke Simon"
      ],
      "a": [
       "Vincent Rigoglioso",
@@ -79092,8 +79092,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cesar Santamaria-Aranda",
+      "John Manuzza"
      ],
      "a": [
       "Yong Kim",
@@ -79103,8 +79103,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Shalin Rawal"
      ],
      "a": [
       "David Brandolph",
@@ -79114,8 +79114,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ram Dr",
+      "Cesar Santamaria-Aranda"
      ],
      "a": [
       "Daniel Borgia",
@@ -79125,8 +79125,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "John Manuzza",
+      "Meet Thakkar"
      ],
      "a": [
       "Vincent Rigoglioso",
@@ -79136,8 +79136,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Umang Pathak",
+      "Luke Simon"
      ],
      "a": [
       "Nicholas Brow",
@@ -79147,8 +79147,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ram Dr",
+      "Luke Simon"
      ],
      "a": [
       "David Brandolph",
@@ -79158,8 +79158,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Umang Pathak",
+      "Xhulio Kola"
      ],
      "a": [
       "Daniel Borgia",
@@ -79169,8 +79169,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "Cesar Santamaria-Aranda"
      ],
      "a": [
       "Nicholas Brow",
@@ -79180,8 +79180,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Meet Thakkar",
+      "John Manuzza"
      ],
      "a": [
       "Kyle Martin",
@@ -79191,8 +79191,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luke Simon",
+      "Cesar Santamaria-Aranda"
      ],
      "a": [
       "David Brandolph",
@@ -79202,8 +79202,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ram Dr",
+      "Umang Pathak"
      ],
      "a": [
       "Kyle Martin",
@@ -79213,8 +79213,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "John Manuzza",
+      "Shalin Rawal"
      ],
      "a": [
       "Nicholas Brow",
@@ -79224,8 +79224,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Meet Thakkar",
+      "Xhulio Kola"
      ],
      "a": [
       "Vincent Rigoglioso",
@@ -79235,8 +79235,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ram Dr",
+      "Luke Simon"
      ],
      "a": [
       "David Brandolph",
@@ -79246,8 +79246,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Umang Pathak",
+      "Shalin Rawal"
      ],
      "a": [
       "Daniel Borgia",
@@ -79257,8 +79257,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "John Manuzza"
      ],
      "a": [
       "Nicholas Brow",
@@ -79268,8 +79268,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Meet Thakkar",
+      "Cesar Santamaria-Aranda"
      ],
      "a": [
       "Kyle Martin",
@@ -79279,8 +79279,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Tsang",
+      "Cesar Santamaria-Aranda"
      ],
      "a": [
       "David Brandolph",
@@ -79290,8 +79290,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "John Manuzza"
      ],
      "a": [
       "Kyle Martin",
@@ -79301,8 +79301,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Meet Thakkar",
+      "Xhulio Kola"
      ],
      "a": [
       "Nicholas Brow",
@@ -79312,8 +79312,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ram Dr",
+      "Umang Pathak"
      ],
      "a": [
       "Vincent Rigoglioso",
@@ -80217,7 +80217,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-11-30T02:44:16.894Z";
+  DATA.meta.asOf = "2026-11-30T21:50:21.400Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c118b8e9"] = DATA;
