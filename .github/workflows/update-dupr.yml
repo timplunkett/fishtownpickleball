@@ -84,6 +84,10 @@ jobs:
           fi
           git commit -m "bot(DUPR): Update player DUPR ratings"
           for attempt in 1 2 3; do
+            # Clear a rebase a previous attempt stopped on a conflict, or every
+            # later `git pull --rebase` fails instantly with "a rebase is
+            # already in progress" and the retries are free no-ops.
+            git rebase --abort 2>/dev/null || true
             git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
             echo "Push attempt ${attempt} failed; retrying..."
             sleep 5
