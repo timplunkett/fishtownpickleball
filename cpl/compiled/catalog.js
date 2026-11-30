@@ -30,7 +30,7 @@ window.CPL_CATALOG = {
       {"slug":"e27386b3","divisionName":"3.0","asOf":"2026-11-30T02:42:13.559Z"},
       {"slug":"1e12eb3f","divisionName":"3.0 (50+)","asOf":"2026-11-29T02:43:07.376Z"},
       {"slug":"b7ca04e4","divisionName":"3.5","asOf":"2026-11-29T17:59:28.516Z"},
-      {"slug":"c43b8608","divisionName":"3.5 (50+)","asOf":"2026-11-30T02:43:14.872Z"},
+      {"slug":"c43b8608","divisionName":"3.5 (50+)","asOf":"2026-11-30T08:43:00.926Z"},
       {"slug":"a1413f3d","divisionName":"4.0","asOf":"2026-11-29T17:58:36.728Z"},
       {"slug":"2edc44e7","divisionName":"4.0 (50+)","asOf":"2026-11-24T13:28:28.367Z"},
       {"slug":"6619816f","divisionName":"4.5","asOf":"2026-11-24T00:07:19.191Z"},

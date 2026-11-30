@@ -90252,6 +90252,17 @@
   {
    "result": null,
    "round": 3,
+   "home": "Pickleball Kingdom Tinton Falls",
+   "away": "Monroe",
+   "time": "2026-12-05T14:00:00",
+   "complete": false,
+   "homeSeed": 1,
+   "awaySeed": 2,
+   "game": 2
+  },
+  {
+   "result": null,
+   "round": 3,
    "home": "Montville Rocks",
    "away": "Home Court",
    "time": "2026-12-06T14:00:00",
@@ -90259,17 +90270,6 @@
    "homeSeed": 1,
    "awaySeed": 1,
    "game": 1
-  },
-  {
-   "result": null,
-   "round": 3,
-   "home": "Monroe",
-   "away": "Pickleball Kingdom Tinton Falls",
-   "time": "2026-12-06T14:00:00",
-   "complete": false,
-   "homeSeed": 2,
-   "awaySeed": 1,
-   "game": 2
   }
  ],
  "extraPlayerIds": {
@@ -91832,7 +91832,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-11-30T02:43:14.872Z";
+  DATA.meta.asOf = "2026-11-30T08:43:00.926Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c43b8608"] = DATA;
