@@ -99746,8 +99746,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Dente",
+      "Chris Balta"
      ],
      "a": [
       "Alexis Kerven",
@@ -99757,8 +99757,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Allison Sobieski",
+      "Lionell Matthews"
      ],
      "a": [
       "Line Barlow",
@@ -99768,8 +99768,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Zyanya Flores",
+      "Michael Alfaro"
      ],
      "a": [
       "Joan Harris",
@@ -99779,8 +99779,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Alina Allakhveranova",
+      "James Cooper"
      ],
      "a": [
       "Maggie Wang",
@@ -99790,8 +99790,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarah Dente",
+      "Allison Sobieski"
      ],
      "a": [
       "Maggie Wang",
@@ -99801,8 +99801,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kimberley Levins",
+      "Vanessa Tortorice"
      ],
      "a": [
       "Jenny Winters",
@@ -99812,8 +99812,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lionell Matthews",
+      "Thomas Carretta"
      ],
      "a": [
       "Jose Chariez",
@@ -99823,8 +99823,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Balta",
+      "Kevin Altieri"
      ],
      "a": [
       "Andrew Kimmel",
@@ -99834,8 +99834,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Dente",
+      "Lionell Matthews"
      ],
      "a": [
       "Maggie Wang",
@@ -99845,8 +99845,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Zyanya Flores",
+      "Michael Alfaro"
      ],
      "a": [
       "Alexis Kerven",
@@ -99856,8 +99856,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kimberley Levins",
+      "Thomas Carretta"
      ],
      "a": [
       "Joan Harris",
@@ -99867,8 +99867,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Alina Allakhveranova",
+      "James Cooper"
      ],
      "a": [
       "Jenny Winters",
@@ -99878,8 +99878,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Allison Sobieski",
+      "Alina Allakhveranova"
      ],
      "a": [
       "Line Barlow",
@@ -99889,8 +99889,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarah Dente",
+      "Vanessa Tortorice"
      ],
      "a": [
       "Alexis Kerven",
@@ -99900,8 +99900,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lionell Matthews",
+      "Chris Balta"
      ],
      "a": [
       "Rhys Gardiner",
@@ -99911,8 +99911,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Alfaro",
+      "Kevin Altieri"
      ],
      "a": [
       "Maxwell Winters",
@@ -99922,8 +99922,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Allison Sobieski",
+      "Michael Alfaro"
      ],
      "a": [
       "Maggie Wang",
@@ -99933,8 +99933,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kimberley Levins",
+      "Thomas Carretta"
      ],
      "a": [
       "Alexis Kerven",
@@ -99944,8 +99944,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Zyanya Flores",
+      "Kevin Altieri"
      ],
      "a": [
       "Line Barlow",
@@ -99955,8 +99955,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Vanessa Tortorice",
+      "James Cooper"
      ],
      "a": [
       "Joan Harris",
@@ -99966,8 +99966,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarah Dente",
+      "Kimberley Levins"
      ],
      "a": [
       "Alexis Kerven",
@@ -99977,8 +99977,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Zyanya Flores",
+      "Alina Allakhveranova"
      ],
      "a": [
       "Joan Harris",
@@ -99988,8 +99988,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Balta",
+      "Michael Alfaro"
      ],
      "a": [
       "Rhys Gardiner",
@@ -99999,8 +99999,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lionell Matthews",
+      "James Cooper"
      ],
      "a": [
       "Brian Seligson",
@@ -100010,8 +100010,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Dente",
+      "Thomas Carretta"
      ],
      "a": [
       "Alexis Kerven",
@@ -100021,8 +100021,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kimberley Levins",
+      "Michael Alfaro"
      ],
      "a": [
       "Line Barlow",
@@ -100032,8 +100032,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Allison Sobieski",
+      "Kevin Altieri"
      ],
      "a": [
       "Maggie Wang",
@@ -100043,8 +100043,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Vanessa Tortorice",
+      "Chris Balta"
      ],
      "a": [
       "Joan Harris",
@@ -100054,8 +100054,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Allison Sobieski",
+      "Sarah Dente"
      ],
      "a": [
       "Alexis Kerven",
@@ -100065,8 +100065,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Zyanya Flores",
+      "Alina Allakhveranova"
      ],
      "a": [
       "Jenny Winters",
@@ -100076,8 +100076,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Balta",
+      "Lionell Matthews"
      ],
      "a": [
       "Rhys Gardiner",
@@ -100087,8 +100087,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "James Cooper",
+      "Thomas Carretta"
      ],
      "a": [
       "Andrew Kimmel",
@@ -100528,8 +100528,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kellie Roshak",
+      "Carlos Echenique"
      ],
      "a": [
       "Jeannine Calhoun",
@@ -100539,8 +100539,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Eva Rodriguez",
+      "Cesar Alvarez"
      ],
      "a": [
       "Gail Hannagan",
@@ -100550,8 +100550,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Roanne Mae Vega",
+      "Alex Sanchez"
      ],
      "a": [
       "Jessica Wormeck",
@@ -100561,8 +100561,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kerry Eskay",
+      "Jayson Lee"
      ],
      "a": [
       "Kelly Bowers",
@@ -100572,8 +100572,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kerry Eskay",
+      "Huifang Yao"
      ],
      "a": [
       "Kelly Bowers",
@@ -100583,8 +100583,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kellie Roshak",
+      "Eva Rodriguez"
      ],
      "a": [
       "Sarah Stangota",
@@ -100594,8 +100594,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Echenique",
+      "Alex Sanchez"
      ],
      "a": [
       "Eric Brezina",
@@ -100605,8 +100605,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cesar Alvarez",
+      "Brandon Agudelo"
      ],
      "a": [
       "David Bailey",
@@ -100616,8 +100616,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Huifang Yao",
+      "Brandon Agudelo"
      ],
      "a": [
       "Jeannine Calhoun",
@@ -100627,8 +100627,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Eva Rodriguez",
+      "Jimmy Tom"
      ],
      "a": [
       "Gail Hannagan",
@@ -100638,8 +100638,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kellie Roshak",
+      "Cesar Alvarez"
      ],
      "a": [
       "Jessica Wormeck",
@@ -100649,8 +100649,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Roanne Mae Vega",
+      "Carlos Echenique"
      ],
      "a": [
       "Sarah Stangota",
@@ -100660,8 +100660,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kerry Eskay",
+      "Eva Rodriguez"
      ],
      "a": [
       "Kelly Bowers",
@@ -100671,8 +100671,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kellie Roshak",
+      "Roanne Mae Vega"
      ],
      "a": [
       "Sarah Stangota",
@@ -100682,8 +100682,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Agudelo",
+      "Jayson Lee"
      ],
      "a": [
       "Paul Matzko",
@@ -100693,8 +100693,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Echenique",
+      "Alex Sanchez"
      ],
      "a": [
       "David Bailey",
@@ -100704,8 +100704,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Eva Rodriguez",
+      "Jimmy Tom"
      ],
      "a": [
       "Kelly Bowers",
@@ -100715,8 +100715,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kellie Roshak",
+      "Cesar Alvarez"
      ],
      "a": [
       "Jessica Wormeck",
@@ -100726,8 +100726,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kerry Eskay",
+      "Jayson Lee"
      ],
      "a": [
       "Sarah Stangota",
@@ -100737,8 +100737,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Huifang Yao",
+      "Brandon Agudelo"
      ],
      "a": [
       "Jeannine Calhoun",
@@ -100748,8 +100748,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kellie Roshak",
+      "Roanne Mae Vega"
      ],
      "a": [
       "Sarah Stangota",
@@ -100759,8 +100759,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Huifang Yao",
+      "Kerry Eskay"
      ],
      "a": [
       "Jessica Wormeck",
@@ -100770,8 +100770,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Echenique",
+      "Brandon Agudelo"
      ],
      "a": [
       "Eric Brezina",
@@ -100781,8 +100781,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jimmy Tom",
+      "Jayson Lee"
      ],
      "a": [
       "David Bailey",
@@ -100792,8 +100792,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Huifang Yao",
+      "Jimmy Tom"
      ],
      "a": [
       "Gail Hannagan",
@@ -100803,8 +100803,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kerry Eskay",
+      "Carlos Echenique"
      ],
      "a": [
       "Kelly Bowers",
@@ -100814,8 +100814,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Eva Rodriguez",
+      "Cesar Alvarez"
      ],
      "a": [
       "Sarah Stangota",
@@ -100825,8 +100825,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Roanne Mae Vega",
+      "Alex Sanchez"
      ],
      "a": [
       "Jeannine Calhoun",
@@ -100836,8 +100836,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Huifang Yao",
+      "Roanne Mae Vega"
      ],
      "a": [
       "Kelly Bowers",
@@ -100847,8 +100847,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kellie Roshak",
+      "Eva Rodriguez"
      ],
      "a": [
       "Jeannine Calhoun",
@@ -100858,8 +100858,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jimmy Tom",
+      "Jayson Lee"
      ],
      "a": [
       "David Bailey",
@@ -100869,8 +100869,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cesar Alvarez",
+      "Brandon Agudelo"
      ],
      "a": [
       "Lakshmikanth Chaluvadi",
@@ -100893,8 +100893,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Megan Quigley",
+      "Timothy Lowry"
      ],
      "a": [
       "Michele Costigan",
@@ -100904,8 +100904,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Mai Chan",
+      "Thomas Nguyen"
      ],
      "a": [
       "Andrea Galanti",
@@ -100915,8 +100915,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Claire Nguyen",
+      "Jason Nguyen"
      ],
      "a": [
       "Oanh Quach",
@@ -100926,8 +100926,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Helen Goh",
+      "Thang Nguyen"
      ],
      "a": [
       "Brandi Horowitz",
@@ -100937,8 +100937,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Megan Quigley",
+      "Thuy Nguyen"
      ],
      "a": [
       "Michele Costigan",
@@ -100948,8 +100948,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Mai Chan",
+      "Claire Nguyen"
      ],
      "a": [
       "Andrea Galanti",
@@ -100959,8 +100959,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Timothy Lowry",
+      "Thomas Nguyen"
      ],
      "a": [
       "Taylor Runyen",
@@ -100970,8 +100970,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Nguyen",
+      "Tuan Nguyen"
      ],
      "a": [
       "Jonathan Jamison",
@@ -100981,8 +100981,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Thuy Nguyen",
+      "Timothy Lowry"
      ],
      "a": [
       "Michele Costigan",
@@ -100992,8 +100992,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Megan Quigley",
+      "Thang Nguyen"
      ],
      "a": [
       "Andrea Galanti",
@@ -101003,8 +101003,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Mai Chan",
+      "Thomas Nguyen"
      ],
      "a": [
       "Oanh Quach",
@@ -101014,8 +101014,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Helen Goh",
+      "Jason Nguyen"
      ],
      "a": [
       "Brandi Horowitz",
@@ -101025,8 +101025,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Megan Quigley",
+      "Mai Chan"
      ],
      "a": [
       "Michele Costigan",
@@ -101036,8 +101036,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Thuy Nguyen",
+      "Claire Nguyen"
      ],
      "a": [
       "Oanh Quach",
@@ -101047,8 +101047,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Thomas Nguyen",
+      "Tuan Nguyen"
      ],
      "a": [
       "Taylor Runyen",
@@ -101058,8 +101058,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Nguyen",
+      "Thang Nguyen"
      ],
      "a": [
       "Gerry Bissinger",
@@ -101069,8 +101069,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Mai Chan",
+      "Tuan Nguyen"
      ],
      "a": [
       "Andrea Galanti",
@@ -101080,8 +101080,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Thuy Nguyen",
+      "Timothy Lowry"
      ],
      "a": [
       "Brandi Horowitz",
@@ -101091,8 +101091,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Helen Goh",
+      "Thomas Nguyen"
      ],
      "a": [
       "Viviane Tran",
@@ -101102,8 +101102,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Megan Quigley",
+      "Thang Nguyen"
      ],
      "a": [
       "Michele Costigan",
@@ -101113,8 +101113,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Thuy Nguyen",
+      "Claire Nguyen"
      ],
      "a": [
       "Michele Costigan",
@@ -101124,8 +101124,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Megan Quigley",
+      "Helen Goh"
      ],
      "a": [
       "Oanh Quach",
@@ -101135,8 +101135,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Timothy Lowry",
+      "Thang Nguyen"
      ],
      "a": [
       "Taylor Runyen",
@@ -101146,8 +101146,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Nguyen",
+      "Tuan Nguyen"
      ],
      "a": [
       "Jonathan Jamison",
@@ -101157,8 +101157,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Thuy Nguyen",
+      "Thomas Nguyen"
      ],
      "a": [
       "Andrea Galanti",
@@ -101168,8 +101168,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Mai Chan",
+      "Tuan Nguyen"
      ],
      "a": [
       "Brandi Horowitz",
@@ -101179,8 +101179,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Megan Quigley",
+      "Timothy Lowry"
      ],
      "a": [
       "Viviane Tran",
@@ -101190,8 +101190,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Claire Nguyen",
+      "Jason Nguyen"
      ],
      "a": [
       "Michele Costigan",
@@ -101201,8 +101201,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Megan Quigley",
+      "Thuy Nguyen"
      ],
      "a": [
       "Michele Costigan",
@@ -101212,8 +101212,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Mai Chan",
+      "Claire Nguyen"
      ],
      "a": [
       "Andrea Galanti",
@@ -101223,8 +101223,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Timothy Lowry",
+      "Thang Nguyen"
      ],
      "a": [
       "Taylor Runyen",
@@ -101234,8 +101234,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tuan Nguyen",
+      "Thomas Nguyen"
      ],
      "a": [
       "Jonathan Jamison",
@@ -102285,7 +102285,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-11-29T20:42:06.905Z";
+  DATA.meta.asOf = "2026-11-30T02:42:13.559Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["e27386b3"] = DATA;
