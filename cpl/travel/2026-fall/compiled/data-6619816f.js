@@ -54209,8 +54209,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kaylyn Swankoski",
+      "Kenoa Tio"
      ],
      "a": [
       "Scotland Reynolds",
@@ -54220,8 +54220,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Allison Tarnoff",
+      "Steven Fernandez"
      ],
      "a": [
       "Sarah Kline",
@@ -54231,8 +54231,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kaylyn Swankoski",
+      "Cristi Landrigan"
      ],
      "a": [
       "Scotland Reynolds",
@@ -54242,8 +54242,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Hannah Nussbaum",
+      "Marina Cozac"
      ],
      "a": [
       "Teresa Wang",
@@ -54264,8 +54264,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jonah Fliegelman",
+      "Conor Landrigan"
      ],
      "a": [
       "Nick Meale",
@@ -54308,8 +54308,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Cristi Landrigan",
+      "Conor Landrigan"
      ],
      "a": [
       "Sarah Kline",
@@ -54319,8 +54319,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kaylyn Swankoski",
+      "Cristi Landrigan"
      ],
      "a": [
       "Teresa Wang",
@@ -54330,8 +54330,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marina Cozac",
+      "Hannah Nussbaum"
      ],
      "a": [
       "Scotland Reynolds",
@@ -54418,8 +54418,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Hannah Nussbaum",
+      "Allison Tarnoff"
      ],
      "a": [
       "Sarah Kline",
@@ -55384,7 +55384,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-11-30T21:48:27.432Z";
+  DATA.meta.asOf = "2026-12-01T02:44:54.316Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["6619816f"] = DATA;
