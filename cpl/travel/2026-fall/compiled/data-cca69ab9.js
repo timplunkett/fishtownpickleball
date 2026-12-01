@@ -53752,6 +53752,42 @@
       "Marcin Glowacki",
       "Chenfei Gao"
      ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Gary White",
+      "Boris Tserlin"
+     ],
+     "a": [
+      "",
+      ""
+     ],
+     "tb": 1
+    },
+    {
+     "t": "male",
+     "h": [
+      "Chris Frangipane",
+      "Michael Rapaglia"
+     ],
+     "a": [
+      "",
+      ""
+     ],
+     "tb": 1
+    },
+    {
+     "t": "male",
+     "h": [
+      "Nicholas Como",
+      "Jacob Yandoli"
+     ],
+     "a": [
+      "",
+      ""
+     ],
+     "tb": 1
     }
    ]
   },
@@ -53765,7 +53801,6 @@
    "homeSeed": 1,
    "awaySeed": 1,
    "game": 2,
-   "provisional": true,
    "homePoints": 624,
    "awayPoints": 535,
    "homeGW": 21,
@@ -55087,7 +55122,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-01T08:46:02.304Z";
+  DATA.meta.asOf = "2026-12-01T14:47:04.948Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["cca69ab9"] = DATA;

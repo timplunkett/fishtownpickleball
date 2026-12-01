@@ -54187,8 +54187,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Marina Cozac",
+      "Dylan Ashbach"
      ],
      "a": [
       "Yuki Kim",
@@ -54198,8 +54198,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Hannah Nussbaum",
+      "Jonah Fliegelman"
      ],
      "a": [
       "Teresa Wang",
@@ -54210,7 +54210,7 @@
      "t": "mixed",
      "h": [
       "Kaylyn Swankoski",
-      "Kenoa Tio"
+      "Varun Prakash"
      ],
      "a": [
       "Scotland Reynolds",
@@ -54253,8 +54253,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Ashbach",
+      "Jonah Fliegelman"
      ],
      "a": [
       "Lou Frignito",
@@ -54264,7 +54264,7 @@
     {
      "t": "male",
      "h": [
-      "Jonah Fliegelman",
+      "Kenoa Tio",
       "Conor Landrigan"
      ],
      "a": [
@@ -54275,8 +54275,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kaylyn Swankoski",
+      "Varun Prakash"
      ],
      "a": [
       "Yuki Kim",
@@ -54286,8 +54286,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Marina Cozac",
+      "Dylan Ashbach"
      ],
      "a": [
       "Teresa Wang",
@@ -54297,8 +54297,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Allison Tarnoff",
+      "Steven Fernandez"
      ],
      "a": [
       "Scotland Reynolds",
@@ -54341,8 +54341,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jonah Fliegelman",
+      "Kenoa Tio"
      ],
      "a": [
       "Lou Frignito",
@@ -54352,8 +54352,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Conor Landrigan",
+      "Varun Prakash"
      ],
      "a": [
       "Nick Meale",
@@ -54363,8 +54363,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kaylyn Swankoski",
+      "Dylan Ashbach"
      ],
      "a": [
       "Yuki Kim",
@@ -54374,8 +54374,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Allison Tarnoff",
+      "Conor Landrigan"
      ],
      "a": [
       "Sarah Kline",
@@ -54385,8 +54385,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Hannah Nussbaum",
+      "Jonah Fliegelman"
      ],
      "a": [
       "Teresa Wang",
@@ -54396,8 +54396,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Marina Cozac",
+      "Steven Fernandez"
      ],
      "a": [
       "Scotland Reynolds",
@@ -54407,8 +54407,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kaylyn Swankoski",
+      "Marina Cozac"
      ],
      "a": [
       "Scotland Reynolds",
@@ -54419,7 +54419,7 @@
      "t": "female",
      "h": [
       "Hannah Nussbaum",
-      "Allison Tarnoff"
+      "Cristi Landrigan"
      ],
      "a": [
       "Sarah Kline",
@@ -54429,8 +54429,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Ashbach",
+      "Steven Fernandez"
      ],
      "a": [
       "Lou Frignito",
@@ -54440,8 +54440,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kenoa Tio",
+      "Varun Prakash"
      ],
      "a": [
       "Chris Tabeling",
@@ -54451,8 +54451,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kaylyn Swankoski",
+      "Dylan Ashbach"
      ],
      "a": [
       "Yuki Kim",
@@ -54462,8 +54462,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Allison Tarnoff",
+      "Jonah Fliegelman"
      ],
      "a": [
       "Teresa Wang",
@@ -54473,8 +54473,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Hannah Nussbaum",
+      "Kenoa Tio"
      ],
      "a": [
       "Scotland Reynolds",
@@ -54484,8 +54484,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Marina Cozac",
+      "Varun Prakash"
      ],
      "a": [
       "Sarah Kline",
@@ -54495,8 +54495,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Hannah Nussbaum",
+      "Cristi Landrigan"
      ],
      "a": [
       "Teresa Wang",
@@ -54506,8 +54506,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kaylyn Swankoski",
+      "Allison Tarnoff"
      ],
      "a": [
       "Yuki Kim",
@@ -54517,8 +54517,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Ashbach",
+      "Steven Fernandez"
      ],
      "a": [
       "Lou Frignito",
@@ -54528,8 +54528,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kenoa Tio",
+      "Conor Landrigan"
      ],
      "a": [
       "Chris Tabeling",
@@ -55384,7 +55384,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-01T02:44:54.316Z";
+  DATA.meta.asOf = "2026-12-01T14:45:27.738Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["6619816f"] = DATA;
