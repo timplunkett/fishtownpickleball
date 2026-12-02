@@ -23,7 +23,7 @@
    "diff": 49,
    "ppg": 21,
    "leagueRank": 112,
-   "rating": 1.7,
+   "rating": 1.8,
    "ratingGames": 7,
    "confidence": 61,
    "strengthOfPartners": 0.8,
@@ -84,7 +84,7 @@
    "rating": 1.7,
    "ratingGames": 6,
    "confidence": 58,
-   "strengthOfPartners": 2,
+   "strengthOfPartners": 1.9,
    "strengthOfOpponents": 0.3,
    "playerId": "0534f11f-c60b-49bf-8407-3d2ce0f1b7a0"
   },
@@ -197,10 +197,10 @@
    "diff": 384,
    "ppg": 20.6,
    "leagueRank": 1,
-   "rating": 4.6,
-   "ratingGames": 96,
+   "rating": 4.5,
+   "ratingGames": 103,
    "confidence": 95,
-   "strengthOfPartners": 1.8,
+   "strengthOfPartners": 1.9,
    "strengthOfOpponents": 0.9,
    "playerId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6"
   },
@@ -400,11 +400,11 @@
    "diff": 287,
    "ppg": 20.3,
    "leagueRank": 4,
-   "rating": 4.2,
-   "ratingGames": 63,
-   "confidence": 92,
+   "rating": 4.1,
+   "ratingGames": 70,
+   "confidence": 93,
    "strengthOfPartners": 1.3,
-   "strengthOfOpponents": 0.4,
+   "strengthOfOpponents": 0.5,
    "playerId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
   },
   {
@@ -458,11 +458,11 @@
    "diff": 170,
    "ppg": 19.9,
    "leagueRank": 10,
-   "rating": 3.1,
-   "ratingGames": 53,
-   "confidence": 91,
-   "strengthOfPartners": 1,
-   "strengthOfOpponents": 0.2,
+   "rating": 2.7,
+   "ratingGames": 60,
+   "confidence": 92,
+   "strengthOfPartners": 1.2,
+   "strengthOfOpponents": 0.4,
    "playerId": "e1f41428-436c-436e-b752-af9cead487be"
   },
   {
@@ -488,10 +488,10 @@
    "ppg": 20,
    "leagueRank": 9,
    "rating": 2.7,
-   "ratingGames": 67,
-   "confidence": 93,
+   "ratingGames": 73,
+   "confidence": 94,
    "strengthOfPartners": 1.5,
-   "strengthOfOpponents": 0.2,
+   "strengthOfOpponents": 0.3,
    "playerId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90"
   },
   {
@@ -519,7 +519,7 @@
    "rating": 0.7,
    "ratingGames": 28,
    "confidence": 86,
-   "strengthOfPartners": 1.3,
+   "strengthOfPartners": 1.4,
    "strengthOfOpponents": 0,
    "playerId": "9e348e82-13d0-4911-8efa-e5a2f7afded1"
   },
@@ -574,11 +574,11 @@
    "diff": 209,
    "ppg": 20.3,
    "leagueRank": 12,
-   "rating": 1.6,
-   "ratingGames": 66,
+   "rating": 1.2,
+   "ratingGames": 71,
    "confidence": 93,
    "strengthOfPartners": 1.3,
-   "strengthOfOpponents": -0.1,
+   "strengthOfOpponents": 0,
    "playerId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3"
   },
   {
@@ -606,8 +606,8 @@
    "rating": 3.7,
    "ratingGames": 104,
    "confidence": 95,
-   "strengthOfPartners": 0.7,
-   "strengthOfOpponents": 0.4,
+   "strengthOfPartners": 0.6,
+   "strengthOfOpponents": 0.3,
    "playerId": "be10853a-1f2c-4b56-8fd7-902ddc686401"
   },
   {
@@ -632,11 +632,11 @@
    "diff": 167,
    "ppg": 20.1,
    "leagueRank": 16,
-   "rating": 1.5,
-   "ratingGames": 54,
+   "rating": 1.6,
+   "ratingGames": 59,
    "confidence": 92,
-   "strengthOfPartners": 1.7,
-   "strengthOfOpponents": 0.2,
+   "strengthOfPartners": 1.6,
+   "strengthOfOpponents": 0.3,
    "playerId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42"
   },
   {
@@ -661,11 +661,11 @@
    "diff": 266,
    "ppg": 20.3,
    "leagueRank": 7,
-   "rating": 2.9,
-   "ratingGames": 74,
-   "confidence": 93,
+   "rating": 2.6,
+   "ratingGames": 81,
+   "confidence": 94,
    "strengthOfPartners": 1.3,
-   "strengthOfOpponents": 0.3,
+   "strengthOfOpponents": 0.4,
    "playerId": "6d1beb10-bd5c-456f-95b5-1823752e8c62"
   },
   {
@@ -690,7 +690,7 @@
    "diff": 27,
    "ppg": 19.9,
    "leagueRank": 168,
-   "rating": 1.8,
+   "rating": 1.9,
    "ratingGames": 14,
    "confidence": 76,
    "strengthOfPartners": 0.8,
@@ -723,7 +723,7 @@
    "ratingGames": 79,
    "confidence": 94,
    "strengthOfPartners": 0.4,
-   "strengthOfOpponents": 0.2,
+   "strengthOfOpponents": 0.3,
    "playerId": "d0e16b4b-7708-425d-ae9d-e3992c4e7fe2"
   },
   {
@@ -809,8 +809,8 @@
    "rating": 2.7,
    "ratingGames": 48,
    "confidence": 91,
-   "strengthOfPartners": 1.3,
-   "strengthOfOpponents": 0,
+   "strengthOfPartners": 1.4,
+   "strengthOfOpponents": 0.1,
    "playerId": "bf789141-926d-44b1-83c9-d5e5853589cb"
   },
   {
@@ -835,11 +835,11 @@
    "diff": 274,
    "ppg": 20.2,
    "leagueRank": 11,
-   "rating": 3,
+   "rating": 3.1,
    "ratingGames": 79,
    "confidence": 94,
    "strengthOfPartners": 1.1,
-   "strengthOfOpponents": 0.4,
+   "strengthOfOpponents": 0.5,
    "playerId": "5df02573-21d4-40ea-8b41-f81372a474b3"
   },
   {
@@ -867,7 +867,7 @@
    "rating": 2.1,
    "ratingGames": 92,
    "confidence": 95,
-   "strengthOfPartners": 1.1,
+   "strengthOfPartners": 1.2,
    "strengthOfOpponents": 0,
    "playerId": "e4a31aff-39d6-49b3-95c4-131421e956a0"
   },
@@ -896,7 +896,7 @@
    "rating": 2.9,
    "ratingGames": 42,
    "confidence": 90,
-   "strengthOfPartners": 1.6,
+   "strengthOfPartners": 1.5,
    "strengthOfOpponents": 0.8,
    "playerId": "8b8ebfab-9618-4bba-a52b-6aa7679d3390"
   },
@@ -922,7 +922,7 @@
    "diff": 110,
    "ppg": 19.8,
    "leagueRank": 26,
-   "rating": 1.1,
+   "rating": 1.2,
    "ratingGames": 38,
    "confidence": 88,
    "strengthOfPartners": 1.9,
@@ -980,11 +980,11 @@
    "diff": 17,
    "ppg": 20.4,
    "leagueRank": 227,
-   "rating": -1.5,
+   "rating": -1.6,
    "ratingGames": 8,
    "confidence": 61,
-   "strengthOfPartners": -0.1,
-   "strengthOfOpponents": -2.2,
+   "strengthOfPartners": 0,
+   "strengthOfOpponents": -2.3,
    "playerId": "a58f9ffa-60cc-46b5-ba59-0c78a43ac986"
   },
   {
@@ -1038,11 +1038,11 @@
    "diff": 177,
    "ppg": 19.9,
    "leagueRank": 20,
-   "rating": 1.4,
-   "ratingGames": 51,
-   "confidence": 91,
-   "strengthOfPartners": 1.8,
-   "strengthOfOpponents": -0.1,
+   "rating": 1,
+   "ratingGames": 56,
+   "confidence": 92,
+   "strengthOfPartners": 1.7,
+   "strengthOfOpponents": 0.1,
    "playerId": "870112b1-afc3-4ff6-b784-7f872210bf37"
   },
   {
@@ -1097,10 +1097,10 @@
    "ppg": 19.6,
    "leagueRank": 32,
    "rating": 0.3,
-   "ratingGames": 38,
+   "ratingGames": 40,
    "confidence": 89,
-   "strengthOfPartners": 2.6,
-   "strengthOfOpponents": 0.2,
+   "strengthOfPartners": 2.4,
+   "strengthOfOpponents": 0.3,
    "playerId": "ebc8788f-79c2-4204-a14a-47b6bc480d5d"
   },
   {
@@ -1154,7 +1154,7 @@
    "diff": 28,
    "ppg": 19.7,
    "leagueRank": 161,
-   "rating": 0.7,
+   "rating": 0.8,
    "ratingGames": 19,
    "confidence": 81,
    "strengthOfPartners": 1,
@@ -1183,11 +1183,11 @@
    "diff": 249,
    "ppg": 19.9,
    "leagueRank": 25,
-   "rating": 2.3,
-   "ratingGames": 103,
+   "rating": 2.4,
+   "ratingGames": 110,
    "confidence": 95,
-   "strengthOfPartners": 1,
-   "strengthOfOpponents": 0.1,
+   "strengthOfPartners": 1.1,
+   "strengthOfOpponents": 0.2,
    "playerId": "ade57877-7c11-4a46-88bf-789a50906901"
   },
   {
@@ -1215,7 +1215,7 @@
    "rating": 3.5,
    "ratingGames": 99,
    "confidence": 95,
-   "strengthOfPartners": 0.5,
+   "strengthOfPartners": 0.4,
    "strengthOfOpponents": 0.5,
    "playerId": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2"
   },
@@ -1241,11 +1241,11 @@
    "diff": 198,
    "ppg": 20,
    "leagueRank": 22,
-   "rating": 1.6,
-   "ratingGames": 86,
-   "confidence": 94,
-   "strengthOfPartners": 1.8,
-   "strengthOfOpponents": 0.5,
+   "rating": 1.7,
+   "ratingGames": 93,
+   "confidence": 95,
+   "strengthOfPartners": 2,
+   "strengthOfOpponents": 0.6,
    "playerId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b"
   },
   {
@@ -1270,7 +1270,7 @@
    "diff": 38,
    "ppg": 19.6,
    "leagueRank": 167,
-   "rating": 0,
+   "rating": 0.1,
    "ratingGames": 18,
    "confidence": 79,
    "strengthOfPartners": 1.9,
@@ -1299,10 +1299,10 @@
    "diff": 78,
    "ppg": 19.5,
    "leagueRank": 43,
-   "rating": 0.3,
+   "rating": 0.2,
    "ratingGames": 42,
    "confidence": 90,
-   "strengthOfPartners": 1.3,
+   "strengthOfPartners": 1.2,
    "strengthOfOpponents": -0.2,
    "playerId": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
   },
@@ -1331,8 +1331,8 @@
    "rating": 2,
    "ratingGames": 7,
    "confidence": 61,
-   "strengthOfPartners": 0.2,
-   "strengthOfOpponents": -0.3,
+   "strengthOfPartners": 0.3,
+   "strengthOfOpponents": -0.2,
    "playerId": "331d44ad-9004-4801-9978-45938dc3272d"
   },
   {
@@ -1360,8 +1360,8 @@
    "rating": 1.2,
    "ratingGames": 7,
    "confidence": 62,
-   "strengthOfPartners": 0.8,
-   "strengthOfOpponents": -0.6,
+   "strengthOfPartners": 0.7,
+   "strengthOfOpponents": -0.7,
    "playerId": "81de0241-17f5-4c13-9214-0b914709e971"
   },
   {
@@ -1386,11 +1386,11 @@
    "diff": 264,
    "ppg": 20,
    "leagueRank": 23,
-   "rating": 2.7,
-   "ratingGames": 96,
+   "rating": 2.8,
+   "ratingGames": 103,
    "confidence": 95,
-   "strengthOfPartners": 2,
-   "strengthOfOpponents": 0.6,
+   "strengthOfPartners": 2.1,
+   "strengthOfOpponents": 0.7,
    "playerId": "bd14255e-c654-49a4-99a1-26e02c67c7c7"
   },
   {
@@ -1415,7 +1415,7 @@
    "diff": 266,
    "ppg": 19.8,
    "leagueRank": 27,
-   "rating": 2.4,
+   "rating": 2.5,
    "ratingGames": 78,
    "confidence": 94,
    "strengthOfPartners": 0.9,
@@ -1444,7 +1444,7 @@
    "diff": 49,
    "ppg": 19.6,
    "leagueRank": 74,
-   "rating": 0.8,
+   "rating": 0.7,
    "ratingGames": 32,
    "confidence": 88,
    "strengthOfPartners": 1.1,
@@ -1506,7 +1506,7 @@
    "ratingGames": 76,
    "confidence": 93,
    "strengthOfPartners": 1.4,
-   "strengthOfOpponents": 0.1,
+   "strengthOfOpponents": 0.2,
    "playerId": "9886815c-3bf4-42b1-b650-1ec17ff2c167"
   },
   {
@@ -1531,11 +1531,11 @@
    "diff": 23,
    "ppg": 18.7,
    "leagueRank": 162,
-   "rating": -1.2,
-   "ratingGames": 27,
-   "confidence": 85,
-   "strengthOfPartners": 1.4,
-   "strengthOfOpponents": -0.6,
+   "rating": -0.9,
+   "ratingGames": 32,
+   "confidence": 87,
+   "strengthOfPartners": 1.5,
+   "strengthOfOpponents": -0.3,
    "playerId": "98842749-0d7d-4b20-b78a-50c79d087699"
   },
   {
@@ -1560,10 +1560,10 @@
    "diff": 71,
    "ppg": 20,
    "leagueRank": 63,
-   "rating": 2.1,
+   "rating": 2,
    "ratingGames": 33,
    "confidence": 88,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": -0.2,
    "strengthOfOpponents": 0,
    "playerId": "d7bb9db3-39bc-4f9b-9c8c-f1415ef09a27"
   },
@@ -1618,11 +1618,11 @@
    "diff": 129,
    "ppg": 19.7,
    "leagueRank": 36,
-   "rating": 1.5,
-   "ratingGames": 49,
-   "confidence": 91,
-   "strengthOfPartners": 1.7,
-   "strengthOfOpponents": 0.3,
+   "rating": 1.4,
+   "ratingGames": 52,
+   "confidence": 92,
+   "strengthOfPartners": 1.6,
+   "strengthOfOpponents": 0.4,
    "playerId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
   },
   {
@@ -1650,7 +1650,7 @@
    "rating": 2.3,
    "ratingGames": 73,
    "confidence": 94,
-   "strengthOfPartners": 0.9,
+   "strengthOfPartners": 1,
    "strengthOfOpponents": 0.2,
    "playerId": "5636cdc5-7a65-4202-abbb-5999eee35ab3"
   },
@@ -1738,7 +1738,7 @@
    "ratingGames": 51,
    "confidence": 91,
    "strengthOfPartners": 1.5,
-   "strengthOfOpponents": -0.1,
+   "strengthOfOpponents": 0,
    "playerId": "06d52e99-941a-4ced-9968-f56e6075105a"
   },
   {
@@ -1763,7 +1763,7 @@
    "diff": 186,
    "ppg": 19.7,
    "leagueRank": 37,
-   "rating": 2,
+   "rating": 1.9,
    "ratingGames": 95,
    "confidence": 95,
    "strengthOfPartners": 1.5,
@@ -1792,11 +1792,11 @@
    "diff": 169,
    "ppg": 19.8,
    "leagueRank": 41,
-   "rating": 2.1,
-   "ratingGames": 88,
+   "rating": 2.2,
+   "ratingGames": 95,
    "confidence": 95,
-   "strengthOfPartners": 0.5,
-   "strengthOfOpponents": 0.2,
+   "strengthOfPartners": 0.6,
+   "strengthOfOpponents": 0.3,
    "playerId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
   {
@@ -1850,7 +1850,7 @@
    "diff": 178,
    "ppg": 19.7,
    "leagueRank": 44,
-   "rating": 1.9,
+   "rating": 2,
    "ratingGames": 89,
    "confidence": 94,
    "strengthOfPartners": 0.9,
@@ -1908,7 +1908,7 @@
    "diff": 82,
    "ppg": 19.4,
    "leagueRank": 70,
-   "rating": 2.5,
+   "rating": 2.4,
    "ratingGames": 35,
    "confidence": 88,
    "strengthOfPartners": 0.6,
@@ -2057,7 +2057,7 @@
    "ratingGames": 71,
    "confidence": 93,
    "strengthOfPartners": 1.4,
-   "strengthOfOpponents": 0.1,
+   "strengthOfOpponents": 0.2,
    "playerId": "8cebf901-66b9-41d0-963d-12dac7334c8f"
   },
   {
@@ -2114,7 +2114,7 @@
    "rating": 2.4,
    "ratingGames": 64,
    "confidence": 93,
-   "strengthOfPartners": 0.1,
+   "strengthOfPartners": 0,
    "strengthOfOpponents": 0.3,
    "playerId": "899ba1d1-37e5-4ad6-8daa-f726376776e5"
   },
@@ -2227,10 +2227,10 @@
    "diff": 85,
    "ppg": 19.2,
    "leagueRank": 66,
-   "rating": -0.1,
+   "rating": 0,
    "ratingGames": 38,
    "confidence": 89,
-   "strengthOfPartners": 1.7,
+   "strengthOfPartners": 1.5,
    "strengthOfOpponents": -0.3,
    "playerId": "3196f425-e79a-4def-b7c3-bc3205976ba3"
   },
@@ -2289,7 +2289,7 @@
    "ratingGames": 91,
    "confidence": 94,
    "strengthOfPartners": 2.1,
-   "strengthOfOpponents": 0.1,
+   "strengthOfOpponents": 0.2,
    "playerId": "66b5f8fe-1456-4ca5-ba6a-9ee4de2052cb"
   },
   {
@@ -2433,8 +2433,8 @@
    "rating": 0.5,
    "ratingGames": 87,
    "confidence": 94,
-   "strengthOfPartners": 1.4,
-   "strengthOfOpponents": 0,
+   "strengthOfPartners": 1.5,
+   "strengthOfOpponents": 0.1,
    "playerId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527"
   },
   {
@@ -2459,11 +2459,11 @@
    "diff": 165,
    "ppg": 19.8,
    "leagueRank": 60,
-   "rating": 1.3,
-   "ratingGames": 96,
+   "rating": 1.5,
+   "ratingGames": 103,
    "confidence": 95,
-   "strengthOfPartners": 2.1,
-   "strengthOfOpponents": 0.6,
+   "strengthOfPartners": 2.2,
+   "strengthOfOpponents": 0.8,
    "playerId": "67f9503a-202f-4982-8e97-9b3383a35aee"
   },
   {
@@ -2488,11 +2488,11 @@
    "diff": 51,
    "ppg": 19.4,
    "leagueRank": 75,
-   "rating": -0.7,
-   "ratingGames": 50,
-   "confidence": 91,
-   "strengthOfPartners": 2.2,
-   "strengthOfOpponents": 0,
+   "rating": -0.6,
+   "ratingGames": 54,
+   "confidence": 92,
+   "strengthOfPartners": 1.9,
+   "strengthOfOpponents": 0.1,
    "playerId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0"
   },
   {
@@ -2546,7 +2546,7 @@
    "diff": 171,
    "ppg": 19.5,
    "leagueRank": 29,
-   "rating": 3,
+   "rating": 3.1,
    "ratingGames": 79,
    "confidence": 94,
    "strengthOfPartners": 1,
@@ -2604,11 +2604,11 @@
    "diff": 38,
    "ppg": 19.9,
    "leagueRank": 116,
-   "rating": -1.1,
-   "ratingGames": 35,
-   "confidence": 88,
-   "strengthOfPartners": 1.1,
-   "strengthOfOpponents": -0.5,
+   "rating": -1.3,
+   "ratingGames": 38,
+   "confidence": 89,
+   "strengthOfPartners": 1.2,
+   "strengthOfOpponents": -0.3,
    "playerId": "021fbd88-6b98-47eb-aa92-96ed959d8a4b"
   },
   {
@@ -2633,7 +2633,7 @@
    "diff": 14,
    "ppg": 19.4,
    "leagueRank": 73,
-   "rating": 1,
+   "rating": 1.1,
    "ratingGames": 35,
    "confidence": 88,
    "strengthOfPartners": 0,
@@ -2778,10 +2778,10 @@
    "diff": 51,
    "ppg": 19.8,
    "leagueRank": 173,
-   "rating": 0.8,
+   "rating": 1,
    "ratingGames": 21,
    "confidence": 82,
-   "strengthOfPartners": 2.1,
+   "strengthOfPartners": 1.9,
    "strengthOfOpponents": 0,
    "playerId": "5c88bc5a-3350-4271-8305-114385b45a3d"
   },
@@ -2836,11 +2836,11 @@
    "diff": 61,
    "ppg": 19,
    "leagueRank": 146,
-   "rating": 0.9,
+   "rating": 1,
    "ratingGames": 23,
    "confidence": 84,
-   "strengthOfPartners": 1.7,
-   "strengthOfOpponents": 0.1,
+   "strengthOfPartners": 1.5,
+   "strengthOfOpponents": 0,
    "playerId": "31b78615-afb3-4856-8cb1-de2b8d43a115"
   },
   {
@@ -2956,7 +2956,7 @@
    "ratingGames": 67,
    "confidence": 93,
    "strengthOfPartners": 1.9,
-   "strengthOfOpponents": 0.4,
+   "strengthOfOpponents": 0.5,
    "playerId": "f68fa078-e500-4427-9d65-338e840f318c"
   },
   {
@@ -3213,11 +3213,11 @@
    "diff": 52,
    "ppg": 19.1,
    "leagueRank": 92,
-   "rating": 0.3,
-   "ratingGames": 84,
-   "confidence": 94,
+   "rating": 0.4,
+   "ratingGames": 91,
+   "confidence": 95,
    "strengthOfPartners": 1.5,
-   "strengthOfOpponents": 0.3,
+   "strengthOfOpponents": 0.4,
    "playerId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
   },
   {
@@ -3242,11 +3242,11 @@
    "diff": -10,
    "ppg": 18.1,
    "leagueRank": 239,
-   "rating": -0.4,
+   "rating": -0.5,
    "ratingGames": 12,
    "confidence": 73,
-   "strengthOfPartners": 2.2,
-   "strengthOfOpponents": 1.2,
+   "strengthOfPartners": 2.1,
+   "strengthOfOpponents": 1.1,
    "playerId": "e0faca04-4875-4806-b0a3-4830f4dcd52e"
   },
   {
@@ -3329,10 +3329,10 @@
    "diff": 69,
    "ppg": 19.2,
    "leagueRank": 83,
-   "rating": 0.2,
+   "rating": 0.3,
    "ratingGames": 35,
    "confidence": 88,
-   "strengthOfPartners": 1.4,
+   "strengthOfPartners": 1.3,
    "strengthOfOpponents": -0.2,
    "playerId": "43d2bf2c-e732-4ce8-adae-035d989fa792"
   },
@@ -3387,7 +3387,7 @@
    "diff": 20,
    "ppg": 18.7,
    "leagueRank": 228,
-   "rating": 3,
+   "rating": 3.1,
    "ratingGames": 7,
    "confidence": 60,
    "strengthOfPartners": 1,
@@ -3477,7 +3477,7 @@
    "rating": 0.8,
    "ratingGames": 7,
    "confidence": 61,
-   "strengthOfPartners": 0.4,
+   "strengthOfPartners": 0.5,
    "strengthOfOpponents": 1,
    "playerId": "d88f1d1e-be4e-449e-b9b2-c468753e1dd3"
   },
@@ -3506,7 +3506,7 @@
    "rating": 0.7,
    "ratingGames": 92,
    "confidence": 95,
-   "strengthOfPartners": 0.8,
+   "strengthOfPartners": 0.7,
    "strengthOfOpponents": 0.3,
    "playerId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
   },
@@ -3648,10 +3648,10 @@
    "diff": 41,
    "ppg": 18.9,
    "leagueRank": 91,
-   "rating": 1.1,
+   "rating": 1,
    "ratingGames": 61,
    "confidence": 93,
-   "strengthOfPartners": 0.9,
+   "strengthOfPartners": 0.8,
    "strengthOfOpponents": 0.5,
    "playerId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3"
   },
@@ -3677,7 +3677,7 @@
    "diff": 35,
    "ppg": 18.9,
    "leagueRank": 85,
-   "rating": 1.7,
+   "rating": 1.6,
    "ratingGames": 63,
    "confidence": 93,
    "strengthOfPartners": -0.8,
@@ -3738,7 +3738,7 @@
    "rating": 0.5,
    "ratingGames": 64,
    "confidence": 93,
-   "strengthOfPartners": 0.6,
+   "strengthOfPartners": 0.7,
    "strengthOfOpponents": 0.2,
    "playerId": "7f44421c-476c-4857-99ed-3376b32289ca"
   },
@@ -3793,7 +3793,7 @@
    "diff": 77,
    "ppg": 19,
    "leagueRank": 100,
-   "rating": 0.2,
+   "rating": 0.3,
    "ratingGames": 84,
    "confidence": 94,
    "strengthOfPartners": 0.9,
@@ -3822,10 +3822,10 @@
    "diff": 28,
    "ppg": 18.7,
    "leagueRank": 107,
-   "rating": 0.5,
-   "ratingGames": 45,
-   "confidence": 90,
-   "strengthOfPartners": 0.4,
+   "rating": 0.3,
+   "ratingGames": 49,
+   "confidence": 91,
+   "strengthOfPartners": 0.5,
    "strengthOfOpponents": 0.2,
    "playerId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d"
   },
@@ -3913,7 +3913,7 @@
    "ratingGames": 80,
    "confidence": 94,
    "strengthOfPartners": 0.8,
-   "strengthOfOpponents": -0.1,
+   "strengthOfOpponents": 0,
    "playerId": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3"
   },
   {
@@ -4000,7 +4000,7 @@
    "ratingGames": 89,
    "confidence": 95,
    "strengthOfPartners": 0.6,
-   "strengthOfOpponents": 0.5,
+   "strengthOfOpponents": 0.4,
    "playerId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9"
   },
   {
@@ -4057,7 +4057,7 @@
    "rating": 1.8,
    "ratingGames": 64,
    "confidence": 93,
-   "strengthOfPartners": -1.4,
+   "strengthOfPartners": -1.5,
    "strengthOfOpponents": -0.3,
    "playerId": "593561e7-e873-4261-85ee-25b6ab524bfa"
   },
@@ -4112,7 +4112,7 @@
    "diff": 15,
    "ppg": 18.9,
    "leagueRank": 109,
-   "rating": 0.4,
+   "rating": 0.3,
    "ratingGames": 40,
    "confidence": 89,
    "strengthOfPartners": -0.4,
@@ -4144,7 +4144,7 @@
    "rating": -0.2,
    "ratingGames": 42,
    "confidence": 90,
-   "strengthOfPartners": -0.2,
+   "strengthOfPartners": -0.3,
    "strengthOfOpponents": -0.4,
    "playerId": "bd958367-8cce-4f24-ba5a-208bac9b42b0"
   },
@@ -4228,7 +4228,7 @@
    "diff": 22,
    "ppg": 18.4,
    "leagueRank": 117,
-   "rating": 0.2,
+   "rating": 0.3,
    "ratingGames": 78,
    "confidence": 94,
    "strengthOfPartners": 1.4,
@@ -4406,7 +4406,7 @@
    "ratingGames": 95,
    "confidence": 95,
    "strengthOfPartners": 1.2,
-   "strengthOfOpponents": 0.4,
+   "strengthOfOpponents": 0.3,
    "playerId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
   },
   {
@@ -4464,7 +4464,7 @@
    "ratingGames": 60,
    "confidence": 92,
    "strengthOfPartners": -0.3,
-   "strengthOfOpponents": 0.6,
+   "strengthOfOpponents": 0.7,
    "playerId": "763342e5-4d13-45b7-8630-9d840cb7b8b3"
   },
   {
@@ -4492,7 +4492,7 @@
    "rating": -0.9,
    "ratingGames": 44,
    "confidence": 90,
-   "strengthOfPartners": -0.7,
+   "strengthOfPartners": -0.8,
    "strengthOfOpponents": -0.9,
    "playerId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f"
   },
@@ -4663,11 +4663,11 @@
    "diff": 1,
    "ppg": 18.1,
    "leagueRank": 140,
-   "rating": -0.2,
+   "rating": -0.3,
    "ratingGames": 41,
    "confidence": 89,
    "strengthOfPartners": 0,
-   "strengthOfOpponents": -0.1,
+   "strengthOfOpponents": -0.2,
    "playerId": "a8585e9c-872e-466c-9583-9680e557f757"
   },
   {
@@ -4750,7 +4750,7 @@
    "diff": -9,
    "ppg": 18.7,
    "leagueRank": 125,
-   "rating": 1.4,
+   "rating": 1.5,
    "ratingGames": 81,
    "confidence": 94,
    "strengthOfPartners": -0.2,
@@ -4808,7 +4808,7 @@
    "diff": -37,
    "ppg": 18.5,
    "leagueRank": 136,
-   "rating": -0.4,
+   "rating": -0.5,
    "ratingGames": 69,
    "confidence": 93,
    "strengthOfPartners": 0.6,
@@ -4899,7 +4899,7 @@
    "ratingGames": 44,
    "confidence": 90,
    "strengthOfPartners": 0.6,
-   "strengthOfOpponents": -0.3,
+   "strengthOfOpponents": -0.4,
    "playerId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd"
   },
   {
@@ -4924,7 +4924,7 @@
    "diff": -14,
    "ppg": 18.6,
    "leagueRank": 132,
-   "rating": 0.5,
+   "rating": 0.4,
    "ratingGames": 38,
    "confidence": 89,
    "strengthOfPartners": -0.1,
@@ -4982,7 +4982,7 @@
    "diff": 1,
    "ppg": 18.4,
    "leagueRank": 128,
-   "rating": 1.1,
+   "rating": 1.2,
    "ratingGames": 38,
    "confidence": 89,
    "strengthOfPartners": 0.1,
@@ -5014,8 +5014,8 @@
    "rating": -1,
    "ratingGames": 15,
    "confidence": 77,
-   "strengthOfPartners": -0.6,
-   "strengthOfOpponents": -0.3,
+   "strengthOfPartners": -0.7,
+   "strengthOfOpponents": -0.4,
    "playerId": "c5e40aa9-efbf-4937-b44d-1b8f06693ba4"
   },
   {
@@ -5040,7 +5040,7 @@
    "diff": 5,
    "ppg": 18.7,
    "leagueRank": 131,
-   "rating": 0.7,
+   "rating": 0.8,
    "ratingGames": 79,
    "confidence": 94,
    "strengthOfPartners": 1.1,
@@ -5072,7 +5072,7 @@
    "rating": -0.1,
    "ratingGames": 79,
    "confidence": 94,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": -0.2,
    "strengthOfOpponents": 0.6,
    "playerId": "b4cbf5ad-5c2c-46bf-bf50-f50683964b46"
   },
@@ -5102,7 +5102,7 @@
    "ratingGames": 13,
    "confidence": 74,
    "strengthOfPartners": -0.3,
-   "strengthOfOpponents": 0.7,
+   "strengthOfOpponents": 0.8,
    "playerId": "85c7fc54-57f2-4b1d-9601-a2265de3b295"
   },
   {
@@ -5188,7 +5188,7 @@
    "rating": -2.8,
    "ratingGames": 44,
    "confidence": 90,
-   "strengthOfPartners": 0,
+   "strengthOfPartners": 0.1,
    "strengthOfOpponents": -1,
    "playerId": "9571d7b5-fc34-4c77-a51f-c99b286e4304"
   },
@@ -5330,10 +5330,10 @@
    "diff": -31,
    "ppg": 18,
    "leagueRank": 156,
-   "rating": -0.7,
+   "rating": -0.8,
    "ratingGames": 74,
    "confidence": 94,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": -0.2,
    "strengthOfOpponents": -0.2,
    "playerId": "51ceabf9-8258-4835-9835-c7d915220185"
   },
@@ -5392,7 +5392,7 @@
    "ratingGames": 32,
    "confidence": 87,
    "strengthOfPartners": 0.5,
-   "strengthOfOpponents": -0.3,
+   "strengthOfOpponents": -0.2,
    "playerId": "c737d3dd-dfe2-4f58-a095-fb40fc601866"
   },
   {
@@ -5446,7 +5446,7 @@
    "diff": -76,
    "ppg": 17.8,
    "leagueRank": 158,
-   "rating": 1.3,
+   "rating": 1.2,
    "ratingGames": 69,
    "confidence": 93,
    "strengthOfPartners": -0.6,
@@ -5533,7 +5533,7 @@
    "diff": 0,
    "ppg": 18.1,
    "leagueRank": 263,
-   "rating": -1.4,
+   "rating": -1.3,
    "ratingGames": 14,
    "confidence": 76,
    "strengthOfPartners": 1.6,
@@ -5649,11 +5649,11 @@
    "diff": -13,
    "ppg": 18.5,
    "leagueRank": 219,
-   "rating": 0.6,
+   "rating": 0.5,
    "ratingGames": 24,
    "confidence": 84,
-   "strengthOfPartners": 0,
-   "strengthOfOpponents": 0.7,
+   "strengthOfPartners": 0.1,
+   "strengthOfOpponents": 0.6,
    "playerId": "4516a66f-67b3-4981-a16d-036deb8db9bc"
   },
   {
@@ -5682,7 +5682,7 @@
    "ratingGames": 60,
    "confidence": 92,
    "strengthOfPartners": -0.1,
-   "strengthOfOpponents": 0.1,
+   "strengthOfOpponents": 0.2,
    "playerId": "5bec8637-0324-4af8-8084-3779e0f43521"
   },
   {
@@ -5736,7 +5736,7 @@
    "diff": -93,
    "ppg": 18,
    "leagueRank": 163,
-   "rating": 0.6,
+   "rating": 0.5,
    "ratingGames": 68,
    "confidence": 93,
    "strengthOfPartners": -1.4,
@@ -5881,7 +5881,7 @@
    "diff": -54,
    "ppg": 18,
    "leagueRank": 164,
-   "rating": 1.1,
+   "rating": 1.2,
    "ratingGames": 30,
    "confidence": 87,
    "strengthOfPartners": -0.8,
@@ -5939,7 +5939,7 @@
    "diff": -66,
    "ppg": 17.7,
    "leagueRank": 183,
-   "rating": -1,
+   "rating": -1.1,
    "ratingGames": 41,
    "confidence": 90,
    "strengthOfPartners": -0.2,
@@ -6000,7 +6000,7 @@
    "rating": -1.5,
    "ratingGames": 76,
    "confidence": 94,
-   "strengthOfPartners": 0.6,
+   "strengthOfPartners": 0.5,
    "strengthOfOpponents": 0.2,
    "playerId": "1baee0ad-faae-4c61-894a-a347710fdfea"
   },
@@ -6026,7 +6026,7 @@
    "diff": -69,
    "ppg": 18.2,
    "leagueRank": 171,
-   "rating": 0.1,
+   "rating": 0.2,
    "ratingGames": 63,
    "confidence": 93,
    "strengthOfPartners": 0.4,
@@ -6055,7 +6055,7 @@
    "diff": -104,
    "ppg": 17.5,
    "leagueRank": 189,
-   "rating": -1.6,
+   "rating": -1.7,
    "ratingGames": 50,
    "confidence": 91,
    "strengthOfPartners": -0.1,
@@ -6087,7 +6087,7 @@
    "rating": 0.1,
    "ratingGames": 58,
    "confidence": 92,
-   "strengthOfPartners": -0.7,
+   "strengthOfPartners": -0.6,
    "strengthOfOpponents": 0.4,
    "playerId": "c39cd158-0c19-4819-8653-18084e6ce982"
   },
@@ -6403,10 +6403,10 @@
    "diff": -135,
    "ppg": 17.6,
    "leagueRank": 195,
-   "rating": -2.2,
+   "rating": -2.3,
    "ratingGames": 80,
    "confidence": 94,
-   "strengthOfPartners": 0.5,
+   "strengthOfPartners": 0.4,
    "strengthOfOpponents": 0,
    "playerId": "e9878f35-8a92-4887-834e-d8a76881ae41"
   },
@@ -6551,7 +6551,7 @@
    "rating": -2.5,
    "ratingGames": 31,
    "confidence": 87,
-   "strengthOfPartners": -0.9,
+   "strengthOfPartners": -1,
    "strengthOfOpponents": -0.5,
    "playerId": "a63211cf-31ed-448e-8c87-2aaaf8e84a7b"
   },
@@ -6726,7 +6726,7 @@
    "ratingGames": 9,
    "confidence": 67,
    "strengthOfPartners": -1.5,
-   "strengthOfOpponents": 0.5,
+   "strengthOfOpponents": 0.4,
    "playerId": "790dc637-f23d-4942-af8a-bfd20b474282"
   },
   {
@@ -6754,7 +6754,7 @@
    "rating": -1.8,
    "ratingGames": 68,
    "confidence": 93,
-   "strengthOfPartners": -0.5,
+   "strengthOfPartners": -0.6,
    "strengthOfOpponents": 0.2,
    "playerId": "323d96c3-4160-410b-96a5-87263e825f62"
   },
@@ -6841,8 +6841,8 @@
    "rating": -1.4,
    "ratingGames": 65,
    "confidence": 93,
-   "strengthOfPartners": -0.1,
-   "strengthOfOpponents": 0.4,
+   "strengthOfPartners": -0.2,
+   "strengthOfOpponents": 0.3,
    "playerId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb"
   },
   {
@@ -6925,10 +6925,10 @@
    "diff": -38,
    "ppg": 16.9,
    "leagueRank": 268,
-   "rating": -0.2,
+   "rating": -0.1,
    "ratingGames": 16,
    "confidence": 77,
-   "strengthOfPartners": -1.4,
+   "strengthOfPartners": -1.3,
    "strengthOfOpponents": 0.4,
    "playerId": "159ef92f-0a83-4619-b65d-3ba60a2ba992"
   },
@@ -7157,7 +7157,7 @@
    "diff": -10,
    "ppg": 18.7,
    "leagueRank": 288,
-   "rating": 0.1,
+   "rating": 0.2,
    "ratingGames": 7,
    "confidence": 61,
    "strengthOfPartners": -0.1,
@@ -7186,7 +7186,7 @@
    "diff": -47,
    "ppg": 16.9,
    "leagueRank": 291,
-   "rating": -0.7,
+   "rating": -0.8,
    "ratingGames": 14,
    "confidence": 76,
    "strengthOfPartners": -1.8,
@@ -7306,7 +7306,7 @@
    "ratingGames": 74,
    "confidence": 94,
    "strengthOfPartners": -1,
-   "strengthOfOpponents": 0.4,
+   "strengthOfOpponents": 0.5,
    "playerId": "4d89659f-a86c-4416-93f2-5c868fe0e984"
   },
   {
@@ -7476,7 +7476,7 @@
    "diff": -84,
    "ppg": 17.6,
    "leagueRank": 207,
-   "rating": 0.5,
+   "rating": 0.6,
    "ratingGames": 35,
    "confidence": 88,
    "strengthOfPartners": -1.8,
@@ -7508,7 +7508,7 @@
    "rating": 0.5,
    "ratingGames": 4,
    "confidence": 44,
-   "strengthOfPartners": 1.8,
+   "strengthOfPartners": 1.9,
    "strengthOfOpponents": 1.5,
    "playerId": "bd59a857-a4a5-454c-af97-114b01faff8b"
   },
@@ -7624,7 +7624,7 @@
    "rating": -1.2,
    "ratingGames": 8,
    "confidence": 64,
-   "strengthOfPartners": -0.9,
+   "strengthOfPartners": -0.8,
    "strengthOfOpponents": 1.4,
    "playerId": "af3befcf-981a-433d-a065-c107cdfa42c4"
   },
@@ -7653,7 +7653,7 @@
    "rating": -2.1,
    "ratingGames": 8,
    "confidence": 63,
-   "strengthOfPartners": 0.5,
+   "strengthOfPartners": 0.6,
    "strengthOfOpponents": 1.5,
    "playerId": "5703a27e-6977-4afd-a735-fbf43f0313a8"
   },
@@ -7770,7 +7770,7 @@
    "ratingGames": 24,
    "confidence": 84,
    "strengthOfPartners": -1.4,
-   "strengthOfOpponents": 0.5,
+   "strengthOfOpponents": 0.6,
    "playerId": "d6628146-5ecf-46fa-9ec2-4385171098fd"
   },
   {
@@ -7798,7 +7798,7 @@
    "rating": -1.9,
    "ratingGames": 28,
    "confidence": 85,
-   "strengthOfPartners": -1.9,
+   "strengthOfPartners": -1.8,
    "strengthOfOpponents": 0,
    "playerId": "29646b59-bcf0-4a90-a70d-2824eb639c4c"
   },
@@ -7853,7 +7853,7 @@
    "diff": -200,
    "ppg": 16.5,
    "leagueRank": 230,
-   "rating": -1.2,
+   "rating": -1.3,
    "ratingGames": 56,
    "confidence": 92,
    "strengthOfPartners": -1.9,
@@ -8059,8 +8059,8 @@
    "rating": -2.3,
    "ratingGames": 52,
    "confidence": 92,
-   "strengthOfPartners": -1.6,
-   "strengthOfOpponents": 0,
+   "strengthOfPartners": -1.7,
+   "strengthOfOpponents": -0.1,
    "playerId": "088a0cec-3f4c-4100-afd4-33d4462dc7e3"
   },
   {
@@ -8146,7 +8146,7 @@
    "rating": -1,
    "ratingGames": 14,
    "confidence": 76,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": 0,
    "strengthOfOpponents": 1.2,
    "playerId": "26c05976-e276-4316-bf43-3ea1316de1e7"
   },
@@ -8349,7 +8349,7 @@
    "rating": -4.1,
    "ratingGames": 16,
    "confidence": 78,
-   "strengthOfPartners": -0.9,
+   "strengthOfPartners": -1,
    "strengthOfOpponents": -0.9,
    "playerId": "1cd5949a-4196-4e3a-a611-7188d34f4708"
   },
@@ -8491,7 +8491,7 @@
    "diff": -42,
    "ppg": 16.5,
    "leagueRank": 303,
-   "rating": -2.2,
+   "rating": -2.3,
    "ratingGames": 12,
    "confidence": 73,
    "strengthOfPartners": 0,
@@ -8607,11 +8607,11 @@
    "diff": -20,
    "ppg": 16.9,
    "leagueRank": 314,
-   "rating": -2.5,
+   "rating": -2.6,
    "ratingGames": 7,
    "confidence": 62,
-   "strengthOfPartners": -0.3,
-   "strengthOfOpponents": -0.7,
+   "strengthOfPartners": -0.4,
+   "strengthOfOpponents": -0.8,
    "playerId": "3ea74039-550d-4a76-a514-e024aea9fd85"
   },
   {
@@ -8694,7 +8694,7 @@
    "diff": -101,
    "ppg": 14.3,
    "leagueRank": 302,
-   "rating": -1.6,
+   "rating": -1.5,
    "ratingGames": 16,
    "confidence": 78,
    "strengthOfPartners": -1.9,
@@ -8756,7 +8756,7 @@
    "ratingGames": 37,
    "confidence": 89,
    "strengthOfPartners": -0.4,
-   "strengthOfOpponents": 0.7,
+   "strengthOfOpponents": 0.8,
    "playerId": "099e3831-88c1-4907-9869-f193db58b64b"
   },
   {
@@ -8781,7 +8781,7 @@
    "diff": -330,
    "ppg": 14.8,
    "leagueRank": 266,
-   "rating": -3.6,
+   "rating": -3.5,
    "ratingGames": 57,
    "confidence": 92,
    "strengthOfPartners": -0.4,
@@ -8842,7 +8842,7 @@
    "rating": -4,
    "ratingGames": 74,
    "confidence": 94,
-   "strengthOfPartners": -1.3,
+   "strengthOfPartners": -1.2,
    "strengthOfOpponents": 0,
    "playerId": "f75516ca-4ed9-4ca2-84d3-a6af16b16a27"
   },
@@ -8868,7 +8868,7 @@
    "diff": -513,
    "ppg": 13.8,
    "leagueRank": 277,
-   "rating": -5.3,
+   "rating": -5.4,
    "ratingGames": 74,
    "confidence": 93,
    "strengthOfPartners": -1.7,
@@ -9016,7 +9016,7 @@
    "rating": -3.1,
    "ratingGames": 24,
    "confidence": 83,
-   "strengthOfPartners": -1.4,
+   "strengthOfPartners": -1.3,
    "strengthOfOpponents": 0.7,
    "playerId": "abd55992-7237-4a92-817d-3d39388369c9"
   },
@@ -9042,7 +9042,7 @@
    "diff": -140,
    "ppg": 15.7,
    "leagueRank": 280,
-   "rating": -3,
+   "rating": -2.9,
    "ratingGames": 27,
    "confidence": 85,
    "strengthOfPartners": -1,
@@ -9303,11 +9303,11 @@
    "diff": -30,
    "ppg": 13.5,
    "leagueRank": 322,
-   "rating": -2.3,
+   "rating": -2.4,
    "ratingGames": 4,
    "confidence": 48,
    "strengthOfPartners": -0.7,
-   "strengthOfOpponents": 1.1,
+   "strengthOfOpponents": 1,
    "playerId": "e1859a0e-b6a3-451b-a14e-f4d978fc520d"
   },
   {
@@ -9481,7 +9481,7 @@
    "ratingGames": 8,
    "confidence": 63,
    "strengthOfPartners": -1.2,
-   "strengthOfOpponents": 1.5,
+   "strengthOfOpponents": 1.6,
    "playerId": "3f0dfdbb-e1c2-429e-83c5-2f06da11a2f1"
   },
   {
@@ -9506,11 +9506,11 @@
    "diff": -96,
    "ppg": 12.3,
    "leagueRank": 318,
-   "rating": -4.2,
+   "rating": -4.1,
    "ratingGames": 11,
    "confidence": 72,
    "strengthOfPartners": -2.6,
-   "strengthOfOpponents": 0.2,
+   "strengthOfOpponents": 0.3,
    "playerId": "3e2aac0c-7c01-4c71-a288-900b54059019"
   },
   {
@@ -9535,7 +9535,7 @@
    "diff": -131,
    "ppg": 12.8,
    "leagueRank": 315,
-   "rating": -3.7,
+   "rating": -3.8,
    "ratingGames": 16,
    "confidence": 78,
    "strengthOfPartners": -1.9,
@@ -9554,7 +9554,7 @@
    "gl": 96,
    "diff": 1160,
    "gameDiff": 192,
-   "power": 1.6,
+   "power": 1.5,
    "powerRank": 1,
    "pod": 1,
    "reportedPod": "South",
@@ -9644,7 +9644,7 @@
    "gl": 135,
    "diff": 740,
    "gameDiff": 114,
-   "power": 1.2,
+   "power": 1.3,
    "powerRank": 1,
    "pod": 1,
    "reportedPod": "East",
@@ -9674,7 +9674,7 @@
    "gl": 137,
    "diff": 381,
    "gameDiff": 78,
-   "power": 1,
+   "power": 1.1,
    "powerRank": 2,
    "pod": 1,
    "reportedPod": "East",
@@ -9824,7 +9824,7 @@
    "gl": 176,
    "diff": 177,
    "gameDiff": 32,
-   "power": 0.6,
+   "power": 0.7,
    "powerRank": 4,
    "pod": 1,
    "reportedPod": "East",
@@ -9854,7 +9854,7 @@
    "gl": 179,
    "diff": 88,
    "gameDiff": -6,
-   "power": 0.2,
+   "power": 0.1,
    "powerRank": 3,
    "pod": 1,
    "reportedPod": "South",
@@ -9944,7 +9944,7 @@
    "gl": 231,
    "diff": -577,
    "gameDiff": -78,
-   "power": -0.6,
+   "power": -0.7,
    "powerRank": 5,
    "pod": 1,
    "reportedPod": "South",
@@ -10117,6 +10117,19 @@
  ],
  "duos": [
   {
+   "a": "Rahul Edla",
+   "b": "Tayon Hart",
+   "team": "Monroe",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": 2.7,
+   "avgActual": 1.5,
+   "avgExpected": -3.8,
+   "aId": "26c05976-e276-4316-bf43-3ea1316de1e7",
+   "bId": "545f9968-fc0a-420b-ba42-db16c6e1f884"
+  },
+  {
    "a": "Tyler Bayly",
    "b": "Uzoma Nwankwo",
    "team": "APC Garden State",
@@ -10125,7 +10138,7 @@
    "l": 1,
    "synergy": 2.6,
    "avgActual": 7.2,
-   "avgExpected": 3.5,
+   "avgExpected": 3.4,
    "aId": "642b7fc5-f304-459a-889e-e726dc9edeab",
    "bId": "c6482905-6954-4241-a6c3-ba077c367846"
   },
@@ -10156,17 +10169,17 @@
    "bId": "aabb2c71-bc56-468e-91b9-d431d6f2d26b"
   },
   {
-   "a": "Rahul Edla",
-   "b": "Tayon Hart",
-   "team": "Monroe",
-   "n": 4,
+   "a": "Luke Simon",
+   "b": "Sandeep Malhotra",
+   "team": "Montville",
+   "n": 3,
    "w": 3,
-   "l": 1,
+   "l": 0,
    "synergy": 2.6,
-   "avgActual": 1.5,
-   "avgExpected": -3.8,
-   "aId": "26c05976-e276-4316-bf43-3ea1316de1e7",
-   "bId": "545f9968-fc0a-420b-ba42-db16c6e1f884"
+   "avgActual": 10,
+   "avgExpected": 4,
+   "aId": "0069c456-f712-435e-abd7-461018159661",
+   "bId": "c24596e0-9eeb-4195-b1ff-d4ca3e418d84"
   },
   {
    "a": "Matt Inzerillo",
@@ -10206,19 +10219,6 @@
    "avgExpected": 2.1,
    "aId": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
    "bId": "b50c51e8-3ce3-44ec-98e7-6cc11a705f17"
-  },
-  {
-   "a": "Luke Simon",
-   "b": "Sandeep Malhotra",
-   "team": "Montville",
-   "n": 3,
-   "w": 3,
-   "l": 0,
-   "synergy": 2.5,
-   "avgActual": 10,
-   "avgExpected": 4.1,
-   "aId": "0069c456-f712-435e-abd7-461018159661",
-   "bId": "c24596e0-9eeb-4195-b1ff-d4ca3e418d84"
   },
   {
    "a": "Leon Li",
@@ -10281,7 +10281,7 @@
    "l": 1,
    "synergy": 2.2,
    "avgActual": 5.4,
-   "avgExpected": 1.4,
+   "avgExpected": 1.5,
    "aId": "4a5131e4-a912-4913-8ff5-9281e53c6974",
    "bId": "a63211cf-31ed-448e-8c87-2aaaf8e84a7b"
   },
@@ -10320,7 +10320,7 @@
    "l": 0,
    "synergy": 2.1,
    "avgActual": 8,
-   "avgExpected": 3.1,
+   "avgExpected": 3.2,
    "aId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
    "bId": "b4af1ed9-5d7e-4212-a206-3c9a97b6958a"
   },
@@ -10336,19 +10336,6 @@
    "avgExpected": 3.6,
    "aId": "45ea05c6-ef48-4b0a-9f71-a640be038d08",
    "bId": "a24bc2af-aca9-45dd-a827-12fb12f7b784"
-  },
-  {
-   "a": "Uzoma Nwankwo",
-   "b": "Yongzhe Tian",
-   "team": "APC Garden State",
-   "n": 7,
-   "w": 5,
-   "l": 2,
-   "synergy": 2.1,
-   "avgActual": 3.7,
-   "avgExpected": 0.4,
-   "aId": "c6482905-6954-4241-a6c3-ba077c367846",
-   "bId": "e1a924b8-3b3a-4780-8348-08a730ba61f2"
   },
   {
    "a": "Elliott Albanese",
@@ -10390,6 +10377,19 @@
    "bId": "be19bf10-b8a5-4626-8c10-f13ac708231d"
   },
   {
+   "a": "Karan N",
+   "b": "Aidan Fredericks",
+   "team": "Pickle House",
+   "n": 3,
+   "w": 3,
+   "l": 0,
+   "synergy": 2.1,
+   "avgActual": 6.3,
+   "avgExpected": 1.5,
+   "aId": "4c3b5a3a-2cbe-4287-a060-5b73d9fbf12b",
+   "bId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce"
+  },
+  {
    "a": "Umang Pathak",
    "b": "Ram Dr",
    "team": "Montville",
@@ -10398,9 +10398,22 @@
    "l": 0,
    "synergy": 2,
    "avgActual": 4.8,
-   "avgExpected": 1.5,
+   "avgExpected": 1.6,
    "aId": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
    "bId": "93280d5d-b0c8-49cd-94fe-0350f3e2dac5"
+  },
+  {
+   "a": "Mathew Yang",
+   "b": "Michael Johnson",
+   "team": "Picklr Newtown",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 2,
+   "avgActual": 2,
+   "avgExpected": -2.6,
+   "aId": "12ec758b-f05d-40ec-b082-a76f07cbe792",
+   "bId": "4f98756a-9726-48fe-a241-2579f96eee16"
   },
   {
    "a": "Jesse Pettit",
@@ -10414,6 +10427,19 @@
    "avgExpected": 1.3,
    "aId": "d6e30691-3b20-465b-8fa8-560017c20c15",
    "bId": "fa546fa2-45f5-4ad6-91ec-b6f6044ad8b0"
+  },
+  {
+   "a": "Uzoma Nwankwo",
+   "b": "Yongzhe Tian",
+   "team": "APC Garden State",
+   "n": 7,
+   "w": 5,
+   "l": 2,
+   "synergy": 2,
+   "avgActual": 3.7,
+   "avgExpected": 0.6,
+   "aId": "c6482905-6954-4241-a6c3-ba077c367846",
+   "bId": "e1a924b8-3b3a-4780-8348-08a730ba61f2"
   },
   {
    "a": "Sean Diamond",
@@ -10442,56 +10468,17 @@
    "bId": "c39cd158-0c19-4819-8653-18084e6ce982"
   },
   {
-   "a": "Kevin Sheehan",
-   "b": "Ricky Jutkiewicz",
-   "team": "Home Court",
-   "n": 4,
-   "w": 4,
-   "l": 0,
-   "synergy": 2,
-   "avgActual": 4,
-   "avgExpected": 0.1,
-   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
-   "bId": "a24bc2af-aca9-45dd-a827-12fb12f7b784"
-  },
-  {
-   "a": "Yong Kim",
-   "b": "Vincent Rigoglioso",
-   "team": "Bounce Tempest",
-   "n": 13,
-   "w": 8,
-   "l": 5,
-   "synergy": 2,
-   "avgActual": 2.3,
-   "avgExpected": -0.2,
-   "aId": "ca670ae8-0768-49d4-9984-f708cd52786c",
-   "bId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
-  },
-  {
-   "a": "Karan N",
-   "b": "Aidan Fredericks",
-   "team": "Pickle House",
-   "n": 3,
-   "w": 3,
-   "l": 0,
-   "synergy": 2,
-   "avgActual": 6.3,
-   "avgExpected": 1.6,
-   "aId": "4c3b5a3a-2cbe-4287-a060-5b73d9fbf12b",
-   "bId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce"
-  },
-  {
-   "a": "Mathew Yang",
-   "b": "Michael Johnson",
-   "team": "Picklr Newtown",
+   "a": "Leland Weinert",
+   "b": "Matt Enz",
+   "team": "Bounce Malvern",
    "n": 3,
    "w": 2,
    "l": 1,
    "synergy": 1.9,
-   "avgActual": 2,
-   "avgExpected": -2.5,
-   "aId": "12ec758b-f05d-40ec-b082-a76f07cbe792",
-   "bId": "4f98756a-9726-48fe-a241-2579f96eee16"
+   "avgActual": 7.3,
+   "avgExpected": 2.9,
+   "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
+   "bId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3"
   },
   {
    "a": "Rakshit Maddur Gopinath",
@@ -10507,17 +10494,43 @@
    "bId": "176df588-c3ff-4b50-a66a-4df99647254b"
   },
   {
-   "a": "Leland Weinert",
-   "b": "Matt Enz",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 2,
-   "l": 1,
+   "a": "Kevin Sheehan",
+   "b": "Ricky Jutkiewicz",
+   "team": "Home Court",
+   "n": 4,
+   "w": 4,
+   "l": 0,
+   "synergy": 1.9,
+   "avgActual": 4,
+   "avgExpected": 0.1,
+   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
+   "bId": "a24bc2af-aca9-45dd-a827-12fb12f7b784"
+  },
+  {
+   "a": "Yong Kim",
+   "b": "Vincent Rigoglioso",
+   "team": "Bounce Tempest",
+   "n": 13,
+   "w": 8,
+   "l": 5,
+   "synergy": 1.9,
+   "avgActual": 2.3,
+   "avgExpected": -0.2,
+   "aId": "ca670ae8-0768-49d4-9984-f708cd52786c",
+   "bId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
+  },
+  {
+   "a": "Kevin Lew",
+   "b": "Hua Lin",
+   "team": "Dill Dinkers Freehold",
+   "n": 16,
+   "w": 11,
+   "l": 5,
    "synergy": 1.8,
-   "avgActual": 7.3,
-   "avgExpected": 3.2,
-   "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
-   "bId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3"
+   "avgActual": 1.6,
+   "avgExpected": -0.7,
+   "aId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
+   "bId": "6b263caa-80f7-40d2-9248-559f91ffe71e"
   },
   {
    "a": "Peter David",
@@ -10531,6 +10544,32 @@
    "avgExpected": 0.1,
    "aId": "c5e40aa9-efbf-4937-b44d-1b8f06693ba4",
    "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
+  },
+  {
+   "a": "Harsh Upadhyaya",
+   "b": "Syed Haider",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": 1.8,
+   "avgActual": 1.8,
+   "avgExpected": -1.7,
+   "aId": "3b9648e1-481c-4007-9932-d8df648f7bab",
+   "bId": "e9d967d2-d906-43e5-9ab9-afc93f17df03"
+  },
+  {
+   "a": "Graham Heavenrich",
+   "b": "Harrison Bohrer",
+   "team": "Bounce Malvern",
+   "n": 9,
+   "w": 7,
+   "l": 2,
+   "synergy": 1.7,
+   "avgActual": 5.6,
+   "avgExpected": 3.1,
+   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
+   "bId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42"
   },
   {
    "a": "Paul Chantler",
@@ -10557,19 +10596,6 @@
    "avgExpected": 3.2,
    "aId": "40681083-620d-4293-829f-91121323135c",
    "bId": "ade57877-7c11-4a46-88bf-789a50906901"
-  },
-  {
-   "a": "Kevin Lew",
-   "b": "Hua Lin",
-   "team": "Dill Dinkers Freehold",
-   "n": 16,
-   "w": 11,
-   "l": 5,
-   "synergy": 1.7,
-   "avgActual": 1.6,
-   "avgExpected": -0.6,
-   "aId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
-   "bId": "6b263caa-80f7-40d2-9248-559f91ffe71e"
   },
   {
    "a": "Erik Reilly",
@@ -10619,7 +10645,7 @@
    "l": 0,
    "synergy": 1.7,
    "avgActual": 7,
-   "avgExpected": 3.6,
+   "avgExpected": 3.5,
    "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
    "bId": "4c6d1b49-9a66-4e43-8a49-cf56c2901a3b"
   },
@@ -10632,7 +10658,7 @@
    "l": 1,
    "synergy": 1.7,
    "avgActual": 6.2,
-   "avgExpected": 4,
+   "avgExpected": 3.9,
    "aId": "3c3bad12-ae4f-4bbc-8b16-31468717f50a",
    "bId": "631b24ae-9bc2-4db3-964b-33f86933021e"
   },
@@ -10650,19 +10676,6 @@
    "bId": "bf932162-305c-4efe-8b6d-b7316c0b4136"
   },
   {
-   "a": "Harsh Upadhyaya",
-   "b": "Syed Haider",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": 1.7,
-   "avgActual": 1.8,
-   "avgExpected": -1.7,
-   "aId": "3b9648e1-481c-4007-9932-d8df648f7bab",
-   "bId": "e9d967d2-d906-43e5-9ab9-afc93f17df03"
-  },
-  {
    "a": "Jonathan Ye",
    "b": "Elliott Albanese",
    "team": "Pickleball Kingdom Hillsborough",
@@ -10674,6 +10687,19 @@
    "avgExpected": 0.8,
    "aId": "4009508f-3759-4929-92e6-6bd9f850a74f",
    "bId": "6af88387-5e2b-4ea7-b732-22885e4931a8"
+  },
+  {
+   "a": "Matthew Rafaniello",
+   "b": "Carlos Idrovo",
+   "team": "Pickleball HQ",
+   "n": 6,
+   "w": 3,
+   "l": 3,
+   "synergy": 1.7,
+   "avgActual": 0.7,
+   "avgExpected": -2.2,
+   "aId": "021fbd88-6b98-47eb-aa92-96ed959d8a4b",
+   "bId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d"
   },
   {
    "a": "Cory Mintz",
@@ -10689,6 +10715,19 @@
    "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
   },
   {
+   "a": "Kurt Skalamera",
+   "b": "Jason Mcmanmon",
+   "team": "Monroe",
+   "n": 5,
+   "w": 3,
+   "l": 2,
+   "synergy": 1.6,
+   "avgActual": 0.2,
+   "avgExpected": -2.7,
+   "aId": "04000200-8214-42ff-9a0d-2189ffaccd42",
+   "bId": "9adf9c4e-91c0-4483-af44-9ad4a86a81ce"
+  },
+  {
    "a": "Matt Inzerillo",
    "b": "Neale Smith",
    "team": "APC Garden State",
@@ -10697,7 +10736,7 @@
    "l": 2,
    "synergy": 1.6,
    "avgActual": 3,
-   "avgExpected": 0.6,
+   "avgExpected": 0.5,
    "aId": "51ceabf9-8258-4835-9835-c7d915220185",
    "bId": "bd958367-8cce-4f24-ba5a-208bac9b42b0"
   },
@@ -10710,35 +10749,35 @@
    "l": 5,
    "synergy": 1.6,
    "avgActual": 2.1,
-   "avgExpected": 0,
+   "avgExpected": -0.1,
    "aId": "176df588-c3ff-4b50-a66a-4df99647254b",
    "bId": "8fea334f-ad12-4c45-b67d-a127ec551f4e"
   },
   {
-   "a": "Alessio Muscara",
-   "b": "Gary Garretson",
-   "team": "Picklr Newtown",
-   "n": 8,
-   "w": 5,
-   "l": 3,
+   "a": "Noah Ludwigsen",
+   "b": "David Wheeler",
+   "team": "Pickleball HQ",
+   "n": 15,
+   "w": 11,
+   "l": 4,
    "synergy": 1.6,
-   "avgActual": 4.4,
-   "avgExpected": 2,
-   "aId": "4a5131e4-a912-4913-8ff5-9281e53c6974",
-   "bId": "d4126276-6b83-42be-b943-9957df46992c"
+   "avgActual": 2.4,
+   "avgExpected": 0.4,
+   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
+   "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
   },
   {
-   "a": "Gianni Roman",
-   "b": "Bing Zhu",
-   "team": "Allstar Pickler",
-   "n": 3,
-   "w": 2,
-   "l": 1,
+   "a": "Harvey Mitchell",
+   "b": "Charles Evans",
+   "team": "Bounce Malvern",
+   "n": 10,
+   "w": 8,
+   "l": 2,
    "synergy": 1.6,
-   "avgActual": -1.3,
-   "avgExpected": -5,
-   "aId": "22294f41-611f-4e8f-962e-377e43209945",
-   "bId": "e6f1ad88-f91d-41ca-9771-833b1f38eff3"
+   "avgActual": 5.2,
+   "avgExpected": 3,
+   "aId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
+   "bId": "ebc8788f-79c2-4204-a14a-47b6bc480d5d"
   },
   {
    "a": "Mathew Yang",
@@ -10762,9 +10801,22 @@
    "l": 3,
    "synergy": 1.6,
    "avgActual": 0.8,
-   "avgExpected": -1.7,
+   "avgExpected": -1.8,
    "aId": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
    "bId": "741048e8-2c91-4466-bb1c-1a624d1dabd9"
+  },
+  {
+   "a": "Russell Cripps",
+   "b": "Jr Burrs",
+   "team": "Bounce Malvern",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 1.6,
+   "avgActual": 3.7,
+   "avgExpected": 0,
+   "aId": "43d2bf2c-e732-4ce8-adae-035d989fa792",
+   "bId": "870112b1-afc3-4ff6-b784-7f872210bf37"
   },
   {
    "a": "Ren Macalalag",
@@ -10780,17 +10832,17 @@
    "bId": "e1d9f3bc-ec4e-4690-810c-a67452049768"
   },
   {
-   "a": "Joseph Lynskey",
-   "b": "Jason Ilkowitz",
-   "team": "Premiere",
-   "n": 3,
+   "a": "Luke Simon",
+   "b": "Cesar Santamaria-Aranda",
+   "team": "Montville",
+   "n": 4,
    "w": 3,
-   "l": 0,
+   "l": 1,
    "synergy": 1.6,
-   "avgActual": 2.7,
-   "avgExpected": -1.1,
-   "aId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
-   "bId": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17"
+   "avgActual": 3.3,
+   "avgExpected": 0.1,
+   "aId": "0069c456-f712-435e-abd7-461018159661",
+   "bId": "fbde98cb-9eee-431b-b164-244249c26728"
   },
   {
    "a": "Neale Smith",
@@ -10806,17 +10858,17 @@
    "bId": "e1a924b8-3b3a-4780-8348-08a730ba61f2"
   },
   {
-   "a": "Kurt Skalamera",
-   "b": "Jason Mcmanmon",
-   "team": "Monroe",
-   "n": 5,
-   "w": 3,
+   "a": "Leland Weinert",
+   "b": "Matheus Korndoerfer",
+   "team": "Bounce Malvern",
+   "n": 8,
+   "w": 6,
    "l": 2,
    "synergy": 1.5,
-   "avgActual": 0.2,
-   "avgExpected": -2.6,
-   "aId": "04000200-8214-42ff-9a0d-2189ffaccd42",
-   "bId": "9adf9c4e-91c0-4483-af44-9ad4a86a81ce"
+   "avgActual": 4.8,
+   "avgExpected": 2.6,
+   "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
+   "bId": "e1f41428-436c-436e-b752-af9cead487be"
   },
   {
    "a": "Neale Smith",
@@ -10833,6 +10885,32 @@
   },
   {
    "a": "Sree Harsha Konduru",
+   "b": "Varun Gurram",
+   "team": "Pickle House",
+   "n": 24,
+   "w": 17,
+   "l": 7,
+   "synergy": 1.5,
+   "avgActual": 2.9,
+   "avgExpected": 1.1,
+   "aId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
+   "bId": "44864b51-f901-4470-a6bd-891495ffd132"
+  },
+  {
+   "a": "Sushil Rijhwani",
+   "b": "Avneesh Agarwal",
+   "team": "Pickle House",
+   "n": 8,
+   "w": 3,
+   "l": 5,
+   "synergy": 1.5,
+   "avgActual": 0.1,
+   "avgExpected": -2.1,
+   "aId": "8fea334f-ad12-4c45-b67d-a127ec551f4e",
+   "bId": "f0ac7d85-0e7b-4f28-80fe-3282c3c875ed"
+  },
+  {
+   "a": "Sree Harsha Konduru",
    "b": "Ping Peng",
    "team": "Pickle House",
    "n": 4,
@@ -10840,22 +10918,22 @@
    "l": 1,
    "synergy": 1.5,
    "avgActual": 5,
-   "avgExpected": 2.1,
+   "avgExpected": 2,
    "aId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
    "bId": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9"
   },
   {
-   "a": "Francis Thai",
-   "b": "Andy Knight",
-   "team": "PickleRage Union County",
-   "n": 4,
-   "w": 0,
-   "l": 4,
+   "a": "Alessio Muscara",
+   "b": "Gary Garretson",
+   "team": "Picklr Newtown",
+   "n": 8,
+   "w": 5,
+   "l": 3,
    "synergy": 1.5,
-   "avgActual": -6.2,
-   "avgExpected": -9.2,
-   "aId": "a78758b7-fe50-4865-b059-83a9d177e857",
-   "bId": "fd8fa2a4-7f58-41d2-897e-e7df225c4ad0"
+   "avgActual": 4.4,
+   "avgExpected": 2.1,
+   "aId": "4a5131e4-a912-4913-8ff5-9281e53c6974",
+   "bId": "d4126276-6b83-42be-b943-9957df46992c"
   },
   {
    "a": "Rick Olafsson",
@@ -10879,7 +10957,7 @@
    "l": 1,
    "synergy": 1.5,
    "avgActual": 4.6,
-   "avgExpected": 2.3,
+   "avgExpected": 2.2,
    "aId": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
    "bId": "c24596e0-9eeb-4195-b1ff-d4ca3e418d84"
   },
@@ -10897,6 +10975,19 @@
    "bId": "c80b5964-35f3-46b9-a0fa-9c3c9c673161"
   },
   {
+   "a": "Gianni Roman",
+   "b": "Bing Zhu",
+   "team": "Allstar Pickler",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 1.5,
+   "avgActual": -1.3,
+   "avgExpected": -4.9,
+   "aId": "22294f41-611f-4e8f-962e-377e43209945",
+   "bId": "e6f1ad88-f91d-41ca-9771-833b1f38eff3"
+  },
+  {
    "a": "Bruce Nguyen",
    "b": "Chris Machuzak",
    "team": "APC Garden State",
@@ -10905,22 +10996,9 @@
    "l": 2,
    "synergy": 1.5,
    "avgActual": 3.2,
-   "avgExpected": 0.4,
+   "avgExpected": 0.5,
    "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
    "bId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7"
-  },
-  {
-   "a": "Harvey Mitchell",
-   "b": "Charles Evans",
-   "team": "Bounce Malvern",
-   "n": 10,
-   "w": 8,
-   "l": 2,
-   "synergy": 1.5,
-   "avgActual": 5.2,
-   "avgExpected": 3.1,
-   "aId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
-   "bId": "ebc8788f-79c2-4204-a14a-47b6bc480d5d"
   },
   {
    "a": "Sean Diamond",
@@ -10957,7 +11035,7 @@
    "l": 0,
    "synergy": 1.5,
    "avgActual": 4.3,
-   "avgExpected": 1.9,
+   "avgExpected": 1.8,
    "aId": "63950363-4747-4faf-b89a-eb88f8b9e81d",
    "bId": "d0e16b4b-7708-425d-ae9d-e3992c4e7fe2"
   },
@@ -10970,35 +11048,9 @@
    "l": 1,
    "synergy": 1.5,
    "avgActual": 7.5,
-   "avgExpected": 4.5,
+   "avgExpected": 4.6,
    "aId": "08b7041c-a90b-47ba-802a-5f71e6b98999",
    "bId": "23adcd68-130d-4176-b367-d3cd31260d21"
-  },
-  {
-   "a": "Russell Cripps",
-   "b": "Jr Burrs",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": 1.5,
-   "avgActual": 3.7,
-   "avgExpected": 0.3,
-   "aId": "43d2bf2c-e732-4ce8-adae-035d989fa792",
-   "bId": "870112b1-afc3-4ff6-b784-7f872210bf37"
-  },
-  {
-   "a": "Jason Wu",
-   "b": "Angelo Disipio",
-   "team": "Picklr Newtown",
-   "n": 4,
-   "w": 1,
-   "l": 3,
-   "synergy": 1.5,
-   "avgActual": 0.3,
-   "avgExpected": -2.8,
-   "aId": "5e42a5f7-22d1-4613-a829-b62121ddc704",
-   "bId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb"
   },
   {
    "a": "Arnold Poblete",
@@ -11027,56 +11079,43 @@
    "bId": "add792d2-e174-42b1-8bf8-bc9e2c2aa354"
   },
   {
-   "a": "Luke Simon",
+   "a": "Joseph Lynskey",
+   "b": "Jason Ilkowitz",
+   "team": "Premiere",
+   "n": 3,
+   "w": 3,
+   "l": 0,
+   "synergy": 1.5,
+   "avgActual": 2.7,
+   "avgExpected": -0.9,
+   "aId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
+   "bId": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17"
+  },
+  {
+   "a": "Francis Thai",
+   "b": "Andy Knight",
+   "team": "PickleRage Union County",
+   "n": 4,
+   "w": 0,
+   "l": 4,
+   "synergy": 1.4,
+   "avgActual": -6.2,
+   "avgExpected": -9.1,
+   "aId": "a78758b7-fe50-4865-b059-83a9d177e857",
+   "bId": "fd8fa2a4-7f58-41d2-897e-e7df225c4ad0"
+  },
+  {
+   "a": "John Manuzza",
    "b": "Cesar Santamaria-Aranda",
    "team": "Montville",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": 1.5,
-   "avgActual": 3.3,
-   "avgExpected": 0.2,
-   "aId": "0069c456-f712-435e-abd7-461018159661",
+   "n": 13,
+   "w": 11,
+   "l": 2,
+   "synergy": 1.4,
+   "avgActual": 2.2,
+   "avgExpected": 0.4,
+   "aId": "5d3156e6-7886-4184-9d2f-3ec44d72bb3b",
    "bId": "fbde98cb-9eee-431b-b164-244249c26728"
-  },
-  {
-   "a": "Matthew Rafaniello",
-   "b": "Carlos Idrovo",
-   "team": "Pickleball HQ",
-   "n": 6,
-   "w": 3,
-   "l": 3,
-   "synergy": 1.5,
-   "avgActual": 0.7,
-   "avgExpected": -1.8,
-   "aId": "021fbd88-6b98-47eb-aa92-96ed959d8a4b",
-   "bId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d"
-  },
-  {
-   "a": "Sree Harsha Konduru",
-   "b": "Varun Gurram",
-   "team": "Pickle House",
-   "n": 24,
-   "w": 17,
-   "l": 7,
-   "synergy": 1.4,
-   "avgActual": 2.9,
-   "avgExpected": 1.2,
-   "aId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
-   "bId": "44864b51-f901-4470-a6bd-891495ffd132"
-  },
-  {
-   "a": "Sushil Rijhwani",
-   "b": "Avneesh Agarwal",
-   "team": "Pickle House",
-   "n": 8,
-   "w": 3,
-   "l": 5,
-   "synergy": 1.4,
-   "avgActual": 0.1,
-   "avgExpected": -2,
-   "aId": "8fea334f-ad12-4c45-b67d-a127ec551f4e",
-   "bId": "f0ac7d85-0e7b-4f28-80fe-3282c3c875ed"
   },
   {
    "a": "Kevin Tran",
@@ -11103,6 +11142,19 @@
    "avgExpected": 3.5,
    "aId": "541e3e2d-76eb-4cd3-9bfe-9f94c0b9cdeb",
    "bId": "e4a31aff-39d6-49b3-95c4-131421e956a0"
+  },
+  {
+   "a": "Noah Ludwigsen",
+   "b": "Jimmy Ramja",
+   "team": "Pickleball HQ",
+   "n": 13,
+   "w": 11,
+   "l": 2,
+   "synergy": 1.4,
+   "avgActual": 3.6,
+   "avgExpected": 1.7,
+   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
+   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
   },
   {
    "a": "Jun Zhi Tan",
@@ -11144,17 +11196,17 @@
    "bId": "75496a80-8064-40ae-ba4b-36c156d70885"
   },
   {
-   "a": "Graham Heavenrich",
-   "b": "Ryan Hathaway",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 2,
-   "l": 1,
+   "a": "Jason Wu",
+   "b": "Angelo Disipio",
+   "team": "Picklr Newtown",
+   "n": 4,
+   "w": 1,
+   "l": 3,
    "synergy": 1.4,
-   "avgActual": 6,
-   "avgExpected": 2.8,
-   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
-   "bId": "8b8ebfab-9618-4bba-a52b-6aa7679d3390"
+   "avgActual": 0.3,
+   "avgExpected": -2.6,
+   "aId": "5e42a5f7-22d1-4613-a829-b62121ddc704",
+   "bId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb"
   },
   {
    "a": "Mark Waters",
@@ -11178,35 +11230,35 @@
    "l": 3,
    "synergy": 1.4,
    "avgActual": 3.1,
-   "avgExpected": 1.2,
+   "avgExpected": 1.1,
    "aId": "3b9648e1-481c-4007-9932-d8df648f7bab",
    "bId": "bf932162-305c-4efe-8b6d-b7316c0b4136"
   },
   {
-   "a": "Shawn Gold",
-   "b": "David Bogatyrev",
+   "a": "Tayon Hart",
+   "b": "Salman Saad",
    "team": "Monroe",
-   "n": 16,
-   "w": 9,
-   "l": 7,
-   "synergy": 1.3,
-   "avgActual": 2.1,
-   "avgExpected": 0.5,
-   "aId": "e2d70cc7-b655-43d5-a059-063bfe722001",
-   "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
+   "n": 4,
+   "w": 4,
+   "l": 0,
+   "synergy": 1.4,
+   "avgActual": 6.3,
+   "avgExpected": 3.5,
+   "aId": "545f9968-fc0a-420b-ba42-db16c6e1f884",
+   "bId": "f7c4d103-d246-456d-8fd5-6418c6a0e002"
   },
   {
-   "a": "Leland Weinert",
-   "b": "Matheus Korndoerfer",
-   "team": "Bounce Malvern",
-   "n": 8,
-   "w": 6,
-   "l": 2,
+   "a": "Kyle Martin",
+   "b": "Ethan Fu",
+   "team": "Bounce Tempest",
+   "n": 3,
+   "w": 2,
+   "l": 1,
    "synergy": 1.3,
-   "avgActual": 4.8,
-   "avgExpected": 2.8,
-   "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
-   "bId": "e1f41428-436c-436e-b752-af9cead487be"
+   "avgActual": 6,
+   "avgExpected": 3,
+   "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
+   "bId": "a8585e9c-872e-466c-9583-9680e557f757"
   },
   {
    "a": "Bryan Mccourt",
@@ -11235,19 +11287,6 @@
    "bId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0"
   },
   {
-   "a": "John Manuzza",
-   "b": "Cesar Santamaria-Aranda",
-   "team": "Montville",
-   "n": 13,
-   "w": 11,
-   "l": 2,
-   "synergy": 1.3,
-   "avgActual": 2.2,
-   "avgExpected": 0.4,
-   "aId": "5d3156e6-7886-4184-9d2f-3ec44d72bb3b",
-   "bId": "fbde98cb-9eee-431b-b164-244249c26728"
-  },
-  {
    "a": "Michael Barndt",
    "b": "David Reyes",
    "team": "Pickleball Kingdom Lehigh Valley",
@@ -11256,7 +11295,7 @@
    "l": 2,
    "synergy": 1.3,
    "avgActual": 3.9,
-   "avgExpected": 2.2,
+   "avgExpected": 2.3,
    "aId": "50853eee-28e0-4380-b379-35935eb2115a",
    "bId": "adc043ce-7b2d-4ae9-87e0-c927f28c473a"
   },
@@ -11274,17 +11313,17 @@
    "bId": "cb2183c7-8c7b-4ebf-93da-66aeabe13d3b"
   },
   {
-   "a": "Noah Ludwigsen",
-   "b": "Jimmy Ramja",
-   "team": "Pickleball HQ",
-   "n": 11,
-   "w": 9,
-   "l": 2,
+   "a": "Kurt Skalamera",
+   "b": "Salman Saad",
+   "team": "Monroe",
+   "n": 4,
+   "w": 3,
+   "l": 1,
    "synergy": 1.3,
-   "avgActual": 3.9,
-   "avgExpected": 2.2,
-   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
-   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
+   "avgActual": 0.8,
+   "avgExpected": -1.8,
+   "aId": "04000200-8214-42ff-9a0d-2189ffaccd42",
+   "bId": "f7c4d103-d246-456d-8fd5-6418c6a0e002"
   },
   {
    "a": "Kevin Lew",
@@ -11298,6 +11337,19 @@
    "avgExpected": -1.4,
    "aId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
    "bId": "29646b59-bcf0-4a90-a70d-2824eb639c4c"
+  },
+  {
+   "a": "Graham Heavenrich",
+   "b": "Ryan Hathaway",
+   "team": "Bounce Malvern",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 1.3,
+   "avgActual": 6,
+   "avgExpected": 2.9,
+   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
+   "bId": "8b8ebfab-9618-4bba-a52b-6aa7679d3390"
   },
   {
    "a": "Ren Macalalag",
@@ -11334,22 +11386,9 @@
    "l": 3,
    "synergy": 1.3,
    "avgActual": -0.6,
-   "avgExpected": -2.9,
+   "avgExpected": -3,
    "aId": "41f7a2a8-8fcd-4282-b501-cd5b83ec7440",
    "bId": "c45a1c4a-3aec-4920-ac7b-22142f13030f"
-  },
-  {
-   "a": "Jason Wu",
-   "b": "Andy Ro",
-   "team": "Picklr Newtown",
-   "n": 5,
-   "w": 2,
-   "l": 3,
-   "synergy": 1.3,
-   "avgActual": 0.6,
-   "avgExpected": -1.8,
-   "aId": "5e42a5f7-22d1-4613-a829-b62121ddc704",
-   "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
   },
   {
    "a": "Harlos Vizcarrondo",
@@ -11378,69 +11417,30 @@
    "bId": "b549a93c-acec-4419-9e30-5d8375518d2d"
   },
   {
-   "a": "Ayon Codner",
-   "b": "Rahul Desai",
-   "team": "Pickleball Kingdom Lehigh Valley",
-   "n": 8,
-   "w": 6,
-   "l": 2,
-   "synergy": 1.3,
-   "avgActual": 4.3,
-   "avgExpected": 2.3,
-   "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
-   "bId": "ccf688a3-76c8-4dfe-8fd0-19dfb8f0ccd9"
-  },
-  {
-   "a": "Tayon Hart",
-   "b": "Salman Saad",
+   "a": "Shawn Gold",
+   "b": "David Bogatyrev",
    "team": "Monroe",
-   "n": 4,
-   "w": 4,
-   "l": 0,
-   "synergy": 1.3,
-   "avgActual": 6.3,
-   "avgExpected": 3.6,
-   "aId": "545f9968-fc0a-420b-ba42-db16c6e1f884",
-   "bId": "f7c4d103-d246-456d-8fd5-6418c6a0e002"
-  },
-  {
-   "a": "Tayon Hart",
-   "b": "Shawn Gold",
-   "team": "Monroe",
-   "n": 9,
-   "w": 4,
-   "l": 5,
+   "n": 16,
+   "w": 9,
+   "l": 7,
    "synergy": 1.2,
-   "avgActual": 0,
-   "avgExpected": -1.8,
-   "aId": "545f9968-fc0a-420b-ba42-db16c6e1f884",
-   "bId": "e2d70cc7-b655-43d5-a059-063bfe722001"
+   "avgActual": 2.1,
+   "avgExpected": 0.6,
+   "aId": "e2d70cc7-b655-43d5-a059-063bfe722001",
+   "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
   },
   {
-   "a": "Kyle Martin",
-   "b": "Ethan Fu",
-   "team": "Bounce Tempest",
-   "n": 3,
-   "w": 2,
+   "a": "Dan Ladislaw",
+   "b": "Jordan Demcher",
+   "team": "Bounce Malvern",
+   "n": 4,
+   "w": 3,
    "l": 1,
    "synergy": 1.2,
-   "avgActual": 6,
-   "avgExpected": 3.1,
-   "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
-   "bId": "a8585e9c-872e-466c-9583-9680e557f757"
-  },
-  {
-   "a": "Graham Heavenrich",
-   "b": "Harrison Bohrer",
-   "team": "Bounce Malvern",
-   "n": 8,
-   "w": 6,
-   "l": 2,
-   "synergy": 1.2,
    "avgActual": 5,
-   "avgExpected": 3.2,
-   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
-   "bId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42"
+   "avgExpected": 2.7,
+   "aId": "31b78615-afb3-4856-8cb1-de2b8d43a115",
+   "bId": "6d1beb10-bd5c-456f-95b5-1823752e8c62"
   },
   {
    "a": "Daniel Borgia",
@@ -11456,19 +11456,6 @@
    "bId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
   },
   {
-   "a": "Bryan Mccourt",
-   "b": "Jacob Yoo",
-   "team": "Home Court",
-   "n": 4,
-   "w": 4,
-   "l": 0,
-   "synergy": 1.2,
-   "avgActual": 6,
-   "avgExpected": 3.6,
-   "aId": "74f9fe34-f8c5-49dd-b504-939d0b4f5aaa",
-   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
-  },
-  {
    "a": "Franklin Yiu",
    "b": "Brandon Fulford",
    "team": "Allstar Pickler",
@@ -11480,6 +11467,19 @@
    "avgExpected": -3.6,
    "aId": "020affa0-bff4-49cb-94c0-a9eb9ba09b77",
    "bId": "906383cd-e781-48bc-9004-0fc5427c7e62"
+  },
+  {
+   "a": "Daniel Dechristopher",
+   "b": "Andress Mims",
+   "team": "APC Garden State",
+   "n": 9,
+   "w": 7,
+   "l": 2,
+   "synergy": 1.2,
+   "avgActual": 1.8,
+   "avgExpected": 0.1,
+   "aId": "899ba1d1-37e5-4ad6-8daa-f726376776e5",
+   "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
   },
   {
    "a": "Dhruv Dobariya",
@@ -11503,7 +11503,7 @@
    "l": 5,
    "synergy": 1.2,
    "avgActual": -1,
-   "avgExpected": -2.7,
+   "avgExpected": -2.8,
    "aId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168",
    "bId": "96042156-2ff1-44d0-9b96-8448964b4981"
   },
@@ -11521,6 +11521,19 @@
    "bId": "c39cd158-0c19-4819-8653-18084e6ce982"
   },
   {
+   "a": "Keith Richard",
+   "b": "Aleks Mirkovic",
+   "team": "Dill Dinkers Newport",
+   "n": 7,
+   "w": 4,
+   "l": 3,
+   "synergy": 1.2,
+   "avgActual": 0.6,
+   "avgExpected": -1.3,
+   "aId": "cb2183c7-8c7b-4ebf-93da-66aeabe13d3b",
+   "bId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c"
+  },
+  {
    "a": "Erik Reilly",
    "b": "Ben CortéS",
    "team": "Dill Dinkers Freehold",
@@ -11529,7 +11542,7 @@
    "l": 12,
    "synergy": 1.2,
    "avgActual": -1.4,
-   "avgExpected": -2.8,
+   "avgExpected": -2.9,
    "aId": "479815f2-1e14-4b96-9423-d99c15b2fe2b",
    "bId": "4d89659f-a86c-4416-93f2-5c868fe0e984"
   },
@@ -11542,22 +11555,9 @@
    "l": 3,
    "synergy": 1.2,
    "avgActual": 2.2,
-   "avgExpected": 0,
+   "avgExpected": 0.1,
    "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
    "bId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74"
-  },
-  {
-   "a": "Kurt Skalamera",
-   "b": "Salman Saad",
-   "team": "Monroe",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": 1.2,
-   "avgActual": 0.8,
-   "avgExpected": -1.6,
-   "aId": "04000200-8214-42ff-9a0d-2189ffaccd42",
-   "bId": "f7c4d103-d246-456d-8fd5-6418c6a0e002"
   },
   {
    "a": "Timothy Lynskey",
@@ -11586,6 +11586,19 @@
    "bId": "e1f6c6fa-db86-4fed-9faa-dbc2fe29f373"
   },
   {
+   "a": "Anthony Simonetti",
+   "b": "Christopher Hendrickson",
+   "team": "Pickleball HQ",
+   "n": 19,
+   "w": 18,
+   "l": 1,
+   "synergy": 1.2,
+   "avgActual": 5.2,
+   "avgExpected": 3.7,
+   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
+   "bId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6"
+  },
+  {
    "a": "John Pineda",
    "b": "Josh Fink",
    "team": "Flemington",
@@ -11612,6 +11625,71 @@
    "bId": "d5e18b3e-0836-42c4-9774-810e048ef675"
   },
   {
+   "a": "Ren Macalalag",
+   "b": "Jonathan Dong",
+   "team": "PickleRage Union County",
+   "n": 6,
+   "w": 4,
+   "l": 2,
+   "synergy": 1.2,
+   "avgActual": 1.5,
+   "avgExpected": -0.4,
+   "aId": "24db47b3-dedc-418d-9210-3b5fea1952da",
+   "bId": "edbeb52a-85fd-48ff-acc5-a5c8415a731d"
+  },
+  {
+   "a": "Jason Wu",
+   "b": "Andy Ro",
+   "team": "Picklr Newtown",
+   "n": 5,
+   "w": 2,
+   "l": 3,
+   "synergy": 1.2,
+   "avgActual": 0.6,
+   "avgExpected": -1.6,
+   "aId": "5e42a5f7-22d1-4613-a829-b62121ddc704",
+   "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
+  },
+  {
+   "a": "Lincoln Jensen",
+   "b": "Harvey Mitchell",
+   "team": "Bounce Malvern",
+   "n": 3,
+   "w": 3,
+   "l": 0,
+   "synergy": 1.2,
+   "avgActual": 7,
+   "avgExpected": 4.3,
+   "aId": "98842749-0d7d-4b20-b78a-50c79d087699",
+   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
+  },
+  {
+   "a": "Ayon Codner",
+   "b": "Rahul Desai",
+   "team": "Pickleball Kingdom Lehigh Valley",
+   "n": 8,
+   "w": 6,
+   "l": 2,
+   "synergy": 1.2,
+   "avgActual": 4.3,
+   "avgExpected": 2.4,
+   "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
+   "bId": "ccf688a3-76c8-4dfe-8fd0-19dfb8f0ccd9"
+  },
+  {
+   "a": "Stephane Sabathier",
+   "b": "Gary Garretson",
+   "team": "Picklr Newtown",
+   "n": 6,
+   "w": 4,
+   "l": 2,
+   "synergy": 1.2,
+   "avgActual": 0.8,
+   "avgExpected": -1.1,
+   "aId": "c45a1c4a-3aec-4920-ac7b-22142f13030f",
+   "bId": "d4126276-6b83-42be-b943-9957df46992c"
+  },
+  {
    "a": "Bruce Nguyen",
    "b": "Andrew Ferraro",
    "team": "APC Garden State",
@@ -11620,74 +11698,35 @@
    "l": 1,
    "synergy": 1.2,
    "avgActual": 5.1,
-   "avgExpected": 3.3,
+   "avgExpected": 3.4,
    "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
    "bId": "d7bb9db3-39bc-4f9b-9c8c-f1415ef09a27"
   },
   {
-   "a": "Daniel Hadley",
-   "b": "Tom Kresky",
-   "team": "Jersey Devil",
-   "n": 6,
-   "w": 2,
-   "l": 4,
-   "synergy": 1.2,
-   "avgActual": -1.5,
-   "avgExpected": -3.5,
-   "aId": "23adcd68-130d-4176-b367-d3cd31260d21",
-   "bId": "81875a5e-2b65-4152-bace-b4c96517579d"
-  },
-  {
-   "a": "John Darrah",
-   "b": "Tom Kresky",
-   "team": "Jersey Devil",
-   "n": 12,
-   "w": 5,
-   "l": 7,
-   "synergy": 1.2,
-   "avgActual": -0.8,
-   "avgExpected": -2.4,
-   "aId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84",
-   "bId": "81875a5e-2b65-4152-bace-b4c96517579d"
-  },
-  {
-   "a": "Dan Ladislaw",
-   "b": "Jordan Demcher",
-   "team": "Bounce Malvern",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": 1.1,
-   "avgActual": 5,
-   "avgExpected": 2.8,
-   "aId": "31b78615-afb3-4856-8cb1-de2b8d43a115",
-   "bId": "6d1beb10-bd5c-456f-95b5-1823752e8c62"
-  },
-  {
-   "a": "Daniel Dechristopher",
-   "b": "Andress Mims",
-   "team": "APC Garden State",
+   "a": "Tayon Hart",
+   "b": "Shawn Gold",
+   "team": "Monroe",
    "n": 9,
-   "w": 7,
-   "l": 2,
+   "w": 4,
+   "l": 5,
    "synergy": 1.1,
-   "avgActual": 1.8,
-   "avgExpected": 0.2,
-   "aId": "899ba1d1-37e5-4ad6-8daa-f726376776e5",
-   "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
+   "avgActual": 0,
+   "avgExpected": -1.7,
+   "aId": "545f9968-fc0a-420b-ba42-db16c6e1f884",
+   "bId": "e2d70cc7-b655-43d5-a059-063bfe722001"
   },
   {
-   "a": "Michael Barndt",
-   "b": "Carlos Rincon",
-   "team": "Pickleball Kingdom Lehigh Valley",
-   "n": 20,
-   "w": 13,
-   "l": 7,
+   "a": "Bryan Mccourt",
+   "b": "Jacob Yoo",
+   "team": "Home Court",
+   "n": 4,
+   "w": 4,
+   "l": 0,
    "synergy": 1.1,
-   "avgActual": 4.6,
-   "avgExpected": 3.2,
-   "aId": "50853eee-28e0-4380-b379-35935eb2115a",
-   "bId": "9886815c-3bf4-42b1-b650-1ec17ff2c167"
+   "avgActual": 6,
+   "avgExpected": 3.8,
+   "aId": "74f9fe34-f8c5-49dd-b504-939d0b4f5aaa",
+   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
   {
    "a": "Ayon Codner",
@@ -11716,32 +11755,6 @@
    "bId": "e4a31aff-39d6-49b3-95c4-131421e956a0"
   },
   {
-   "a": "Keith Richard",
-   "b": "Aleks Mirkovic",
-   "team": "Dill Dinkers Newport",
-   "n": 7,
-   "w": 4,
-   "l": 3,
-   "synergy": 1.1,
-   "avgActual": 0.6,
-   "avgExpected": -1.2,
-   "aId": "cb2183c7-8c7b-4ebf-93da-66aeabe13d3b",
-   "bId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c"
-  },
-  {
-   "a": "Kevin Sheehan",
-   "b": "Michael Gilbert",
-   "team": "Home Court",
-   "n": 10,
-   "w": 5,
-   "l": 5,
-   "synergy": 1.1,
-   "avgActual": 0.1,
-   "avgExpected": -1.4,
-   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
-   "bId": "5acb8305-77d8-4089-88b6-9fbfa9400f6a"
-  },
-  {
    "a": "Marc Padre",
    "b": "Jun Zhi Tan",
    "team": "Pickleball Kingdom Hillsborough",
@@ -11763,7 +11776,7 @@
    "l": 2,
    "synergy": 1.1,
    "avgActual": 0.3,
-   "avgExpected": -2.3,
+   "avgExpected": -2.2,
    "aId": "32712f41-d770-4a6c-b536-d596bab73e13",
    "bId": "cb2183c7-8c7b-4ebf-93da-66aeabe13d3b"
   },
@@ -11781,17 +11794,17 @@
    "bId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
   },
   {
-   "a": "Christopher Uston",
-   "b": "Tim Bruno",
+   "a": "Mario Contreras",
+   "b": "Derek Livingston",
    "team": "Jersey Devil",
    "n": 4,
    "w": 2,
    "l": 2,
    "synergy": 1.1,
-   "avgActual": 0.3,
-   "avgExpected": -1.8,
-   "aId": "e1f6c6fa-db86-4fed-9faa-dbc2fe29f373",
-   "bId": "ef5a4f7c-58d1-42fa-81c2-1f9f09a60a0f"
+   "avgActual": 1,
+   "avgExpected": -1.1,
+   "aId": "323d96c3-4160-410b-96a5-87263e825f62",
+   "bId": "593561e7-e873-4261-85ee-25b6ab524bfa"
   },
   {
    "a": "Dan Carpenter",
@@ -11805,19 +11818,6 @@
    "avgExpected": -1.7,
    "aId": "2811dd08-7b50-455b-bc23-46b064a912eb",
    "bId": "33fe293d-5913-41af-8f89-4a431ed92ab7"
-  },
-  {
-   "a": "Ren Macalalag",
-   "b": "Jonathan Dong",
-   "team": "PickleRage Union County",
-   "n": 6,
-   "w": 4,
-   "l": 2,
-   "synergy": 1.1,
-   "avgActual": 1.5,
-   "avgExpected": -0.4,
-   "aId": "24db47b3-dedc-418d-9210-3b5fea1952da",
-   "bId": "edbeb52a-85fd-48ff-acc5-a5c8415a731d"
   },
   {
    "a": "Harlos Vizcarrondo",
@@ -11872,19 +11872,6 @@
    "bId": "593561e7-e873-4261-85ee-25b6ab524bfa"
   },
   {
-   "a": "Stephane Sabathier",
-   "b": "Gary Garretson",
-   "team": "Picklr Newtown",
-   "n": 6,
-   "w": 4,
-   "l": 2,
-   "synergy": 1.1,
-   "avgActual": 0.8,
-   "avgExpected": -1,
-   "aId": "c45a1c4a-3aec-4920-ac7b-22142f13030f",
-   "bId": "d4126276-6b83-42be-b943-9957df46992c"
-  },
-  {
    "a": "Andrew Mclean",
    "b": "Stephane Sabathier",
    "team": "Picklr Newtown",
@@ -11906,9 +11893,35 @@
    "l": 1,
    "synergy": 1.1,
    "avgActual": 8.2,
-   "avgExpected": 6.3,
+   "avgExpected": 6.4,
    "aId": "50853eee-28e0-4380-b379-35935eb2115a",
    "bId": "bf789141-926d-44b1-83c9-d5e5853589cb"
+  },
+  {
+   "a": "Daniel Hadley",
+   "b": "Tom Kresky",
+   "team": "Jersey Devil",
+   "n": 6,
+   "w": 2,
+   "l": 4,
+   "synergy": 1.1,
+   "avgActual": -1.5,
+   "avgExpected": -3.3,
+   "aId": "23adcd68-130d-4176-b367-d3cd31260d21",
+   "bId": "81875a5e-2b65-4152-bace-b4c96517579d"
+  },
+  {
+   "a": "John Darrah",
+   "b": "Tom Kresky",
+   "team": "Jersey Devil",
+   "n": 12,
+   "w": 5,
+   "l": 7,
+   "synergy": 1.1,
+   "avgActual": -0.8,
+   "avgExpected": -2.3,
+   "aId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84",
+   "bId": "81875a5e-2b65-4152-bace-b4c96517579d"
   },
   {
    "a": "Michael Gilbert",
@@ -11922,19 +11935,6 @@
    "avgExpected": 1.6,
    "aId": "5acb8305-77d8-4089-88b6-9fbfa9400f6a",
    "bId": "a24bc2af-aca9-45dd-a827-12fb12f7b784"
-  },
-  {
-   "a": "Matthew Rafaniello",
-   "b": "Kyle Korman",
-   "team": "Pickleball HQ",
-   "n": 10,
-   "w": 7,
-   "l": 3,
-   "synergy": 1.1,
-   "avgActual": 2.4,
-   "avgExpected": 0.8,
-   "aId": "021fbd88-6b98-47eb-aa92-96ed959d8a4b",
-   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
   {
    "a": "Bill Olderman",
@@ -11958,22 +11958,9 @@
    "l": 0,
    "synergy": 1.1,
    "avgActual": 4.7,
-   "avgExpected": 2.1,
+   "avgExpected": 2,
    "aId": "5c88bc5a-3350-4271-8305-114385b45a3d",
    "bId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3"
-  },
-  {
-   "a": "Stephen Fredericksen",
-   "b": "Jacob Rosengarten",
-   "team": "Monroe",
-   "n": 18,
-   "w": 9,
-   "l": 9,
-   "synergy": 1,
-   "avgActual": -0.3,
-   "avgExpected": -1.5,
-   "aId": "622cb64f-dd0c-4bff-8c19-81d287977c53",
-   "bId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc"
   },
   {
    "a": "Harrison Bohrer",
@@ -11997,7 +11984,7 @@
    "l": 7,
    "synergy": 1,
    "avgActual": -2.3,
-   "avgExpected": -3.6,
+   "avgExpected": -3.7,
    "aId": "020affa0-bff4-49cb-94c0-a9eb9ba09b77",
    "bId": "e41c0cda-fb97-4912-8e8a-fa99ff1725d0"
   },
@@ -12041,6 +12028,32 @@
    "bId": "717d97f0-4f08-476f-9c53-7595605bc0b0"
   },
   {
+   "a": "Michael Barndt",
+   "b": "Carlos Rincon",
+   "team": "Pickleball Kingdom Lehigh Valley",
+   "n": 20,
+   "w": 13,
+   "l": 7,
+   "synergy": 1,
+   "avgActual": 4.6,
+   "avgExpected": 3.3,
+   "aId": "50853eee-28e0-4380-b379-35935eb2115a",
+   "bId": "9886815c-3bf4-42b1-b650-1ec17ff2c167"
+  },
+  {
+   "a": "Keith Richard",
+   "b": "Xan Hong",
+   "team": "Dill Dinkers Newport",
+   "n": 10,
+   "w": 2,
+   "l": 8,
+   "synergy": 1,
+   "avgActual": -4.7,
+   "avgExpected": -6.1,
+   "aId": "cb2183c7-8c7b-4ebf-93da-66aeabe13d3b",
+   "bId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df"
+  },
+  {
    "a": "Michael Johnson",
    "b": "Gary Garretson",
    "team": "Picklr Newtown",
@@ -12055,16 +12068,16 @@
   },
   {
    "a": "Luca Hendrickson",
-   "b": "David Wheeler",
+   "b": "Kyle Korman",
    "team": "Pickleball HQ",
    "n": 10,
-   "w": 6,
-   "l": 4,
+   "w": 9,
+   "l": 1,
    "synergy": 1,
-   "avgActual": 3.6,
-   "avgExpected": 2.3,
+   "avgActual": 3.8,
+   "avgExpected": 2.5,
    "aId": "bd14255e-c654-49a4-99a1-26e02c67c7c7",
-   "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
+   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
   {
    "a": "Shalin Rawal",
@@ -12080,6 +12093,19 @@
    "bId": "c24596e0-9eeb-4195-b1ff-d4ca3e418d84"
   },
   {
+   "a": "Kevin Sheehan",
+   "b": "Michael Gilbert",
+   "team": "Home Court",
+   "n": 10,
+   "w": 5,
+   "l": 5,
+   "synergy": 1,
+   "avgActual": 0.1,
+   "avgExpected": -1.3,
+   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
+   "bId": "5acb8305-77d8-4089-88b6-9fbfa9400f6a"
+  },
+  {
    "a": "J-P Lautenschlager",
    "b": "Andy Ro",
    "team": "Picklr Newtown",
@@ -12088,7 +12114,7 @@
    "l": 3,
    "synergy": 1,
    "avgActual": 0.2,
-   "avgExpected": -1.6,
+   "avgExpected": -1.5,
    "aId": "5c3659f9-08d3-4745-832b-f7dd3f8c5ae5",
    "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
   },
@@ -12114,48 +12140,22 @@
    "l": 1,
    "synergy": 1,
    "avgActual": 0.3,
-   "avgExpected": -2,
+   "avgExpected": -1.9,
    "aId": "8f076d51-25ba-4203-97f8-12194ba5b001",
    "bId": "fa546fa2-45f5-4ad6-91ec-b6f6044ad8b0"
   },
   {
-   "a": "Jason Feldman",
-   "b": "Eden Ksendzovsky",
-   "team": "Premiere",
-   "n": 17,
-   "w": 11,
-   "l": 6,
-   "synergy": 1,
-   "avgActual": 2.9,
-   "avgExpected": 1.7,
-   "aId": "5636cdc5-7a65-4202-abbb-5999eee35ab3",
-   "bId": "75496a80-8064-40ae-ba4b-36c156d70885"
-  },
-  {
-   "a": "Vincent Demarco",
-   "b": "Harvey Mitchell",
-   "team": "Bounce Malvern",
-   "n": 5,
-   "w": 4,
-   "l": 1,
-   "synergy": 1,
-   "avgActual": 5.6,
-   "avgExpected": 3.8,
-   "aId": "5c88bc5a-3350-4271-8305-114385b45a3d",
-   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
-  },
-  {
-   "a": "Mario Contreras",
-   "b": "Derek Livingston",
+   "a": "Christopher Uston",
+   "b": "Tim Bruno",
    "team": "Jersey Devil",
    "n": 4,
    "w": 2,
    "l": 2,
    "synergy": 1,
-   "avgActual": 1,
-   "avgExpected": -1,
-   "aId": "323d96c3-4160-410b-96a5-87263e825f62",
-   "bId": "593561e7-e873-4261-85ee-25b6ab524bfa"
+   "avgActual": 0.3,
+   "avgExpected": -1.7,
+   "aId": "e1f6c6fa-db86-4fed-9faa-dbc2fe29f373",
+   "bId": "ef5a4f7c-58d1-42fa-81c2-1f9f09a60a0f"
   },
   {
    "a": "Rajeeth Nadig",
@@ -12171,17 +12171,17 @@
    "bId": "8fea334f-ad12-4c45-b67d-a127ec551f4e"
   },
   {
-   "a": "Anthony Simonetti",
-   "b": "Christopher Hendrickson",
-   "team": "Pickleball HQ",
-   "n": 17,
-   "w": 16,
-   "l": 1,
+   "a": "Matt Enz",
+   "b": "Jamison Rowles",
+   "team": "Bounce Malvern",
+   "n": 10,
+   "w": 7,
+   "l": 3,
    "synergy": 1,
-   "avgActual": 4.9,
-   "avgExpected": 3.7,
-   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
-   "bId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6"
+   "avgActual": 3.1,
+   "avgExpected": 1.7,
+   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
+   "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
   },
   {
    "a": "Franklin Lupianez",
@@ -12223,19 +12223,6 @@
    "bId": "e41c0cda-fb97-4912-8e8a-fa99ff1725d0"
   },
   {
-   "a": "Harrison Bohrer",
-   "b": "Matheus Korndoerfer",
-   "team": "Bounce Malvern",
-   "n": 8,
-   "w": 7,
-   "l": 1,
-   "synergy": 1,
-   "avgActual": 5.5,
-   "avgExpected": 4,
-   "aId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42",
-   "bId": "e1f41428-436c-436e-b752-af9cead487be"
-  },
-  {
    "a": "Matthew Carrington",
    "b": "Michael Vincent",
    "team": "Home Court",
@@ -12249,17 +12236,17 @@
    "bId": "7f44421c-476c-4857-99ed-3376b32289ca"
   },
   {
-   "a": "Matthew Schwartz",
-   "b": "Rob Telles",
-   "team": "Premiere",
+   "a": "Sal Bwint",
+   "b": "Jamison Rowles",
+   "team": "Bounce Malvern",
    "n": 3,
    "w": 2,
    "l": 1,
    "synergy": 1,
-   "avgActual": 2,
-   "avgExpected": -0.3,
-   "aId": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f",
-   "bId": "d27652b4-447c-4563-b89f-19a8e1e79568"
+   "avgActual": 3.3,
+   "avgExpected": 1.1,
+   "aId": "8db75058-7f84-48bc-9a6c-e15a8fa1a71e",
+   "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
   },
   {
    "a": "Saad Talat Siddiqui",
@@ -12314,6 +12301,19 @@
    "bId": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f"
   },
   {
+   "a": "Stephen Fredericksen",
+   "b": "Jacob Rosengarten",
+   "team": "Monroe",
+   "n": 18,
+   "w": 9,
+   "l": 9,
+   "synergy": 0.9,
+   "avgActual": -0.3,
+   "avgExpected": -1.4,
+   "aId": "622cb64f-dd0c-4bff-8c19-81d287977c53",
+   "bId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc"
+  },
+  {
    "a": "Jason Feldman",
    "b": "Daniel Antonelli",
    "team": "Premiere",
@@ -12325,45 +12325,6 @@
    "avgExpected": 3.8,
    "aId": "5636cdc5-7a65-4202-abbb-5999eee35ab3",
    "bId": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0"
-  },
-  {
-   "a": "Kyle Martin",
-   "b": "Ken Weinstein",
-   "team": "Bounce Tempest",
-   "n": 5,
-   "w": 3,
-   "l": 2,
-   "synergy": 0.9,
-   "avgActual": 1.4,
-   "avgExpected": -0.1,
-   "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
-   "bId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd"
-  },
-  {
-   "a": "Andrew Neave",
-   "b": "Jordan Demcher",
-   "team": "Bounce Malvern",
-   "n": 14,
-   "w": 11,
-   "l": 3,
-   "synergy": 0.9,
-   "avgActual": 3.5,
-   "avgExpected": 2.4,
-   "aId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0",
-   "bId": "6d1beb10-bd5c-456f-95b5-1823752e8c62"
-  },
-  {
-   "a": "Graham Heavenrich",
-   "b": "Matheus Korndoerfer",
-   "team": "Bounce Malvern",
-   "n": 6,
-   "w": 6,
-   "l": 0,
-   "synergy": 0.9,
-   "avgActual": 5.7,
-   "avgExpected": 4.2,
-   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
-   "bId": "e1f41428-436c-436e-b752-af9cead487be"
   },
   {
    "a": "Jonathan Carter",
@@ -12392,32 +12353,6 @@
    "bId": "ef5a4f7c-58d1-42fa-81c2-1f9f09a60a0f"
   },
   {
-   "a": "Keith Richard",
-   "b": "Xan Hong",
-   "team": "Dill Dinkers Newport",
-   "n": 10,
-   "w": 2,
-   "l": 8,
-   "synergy": 0.9,
-   "avgActual": -4.7,
-   "avgExpected": -6,
-   "aId": "cb2183c7-8c7b-4ebf-93da-66aeabe13d3b",
-   "bId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df"
-  },
-  {
-   "a": "Noah Ludwigsen",
-   "b": "David Wheeler",
-   "team": "Pickleball HQ",
-   "n": 13,
-   "w": 9,
-   "l": 4,
-   "synergy": 0.9,
-   "avgActual": 1.7,
-   "avgExpected": 0.6,
-   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
-   "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
-  },
-  {
    "a": "Jose Campos",
    "b": "Nesip Cengiz",
    "team": "Pickleball HQ",
@@ -12426,7 +12361,7 @@
    "l": 1,
    "synergy": 0.9,
    "avgActual": 2.8,
-   "avgExpected": 1,
+   "avgExpected": 0.9,
    "aId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f",
    "bId": "c737d3dd-dfe2-4f58-a095-fb40fc601866"
   },
@@ -12444,19 +12379,6 @@
    "bId": "66b5f8fe-1456-4ca5-ba6a-9ee4de2052cb"
   },
   {
-   "a": "Michael Gilbert",
-   "b": "Jacob Yoo",
-   "team": "Home Court",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": 0.9,
-   "avgActual": 0.3,
-   "avgExpected": -1.5,
-   "aId": "5acb8305-77d8-4089-88b6-9fbfa9400f6a",
-   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
-  },
-  {
    "a": "George Vega Jr",
    "b": "Jun Zhi Tan",
    "team": "Pickleball Kingdom Hillsborough",
@@ -12465,7 +12387,7 @@
    "l": 1,
    "synergy": 0.9,
    "avgActual": 5.7,
-   "avgExpected": 4.3,
+   "avgExpected": 4.2,
    "aId": "be19bf10-b8a5-4626-8c10-f13ac708231d",
    "bId": "d0e16b4b-7708-425d-ae9d-e3992c4e7fe2"
   },
@@ -12483,17 +12405,30 @@
    "bId": "ebfeb773-e8cd-4b6a-aafd-ee2772540168"
   },
   {
-   "a": "Anthony Simonetti",
-   "b": "Thomas Moran",
-   "team": "Pickleball HQ",
-   "n": 6,
-   "w": 5,
+   "a": "Jason Feldman",
+   "b": "Eden Ksendzovsky",
+   "team": "Premiere",
+   "n": 17,
+   "w": 11,
+   "l": 6,
+   "synergy": 0.9,
+   "avgActual": 2.9,
+   "avgExpected": 1.8,
+   "aId": "5636cdc5-7a65-4202-abbb-5999eee35ab3",
+   "bId": "75496a80-8064-40ae-ba4b-36c156d70885"
+  },
+  {
+   "a": "Vincent Demarco",
+   "b": "Harvey Mitchell",
+   "team": "Bounce Malvern",
+   "n": 5,
+   "w": 4,
    "l": 1,
    "synergy": 0.9,
-   "avgActual": 3.3,
-   "avgExpected": 1.8,
-   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
-   "bId": "9571d7b5-fc34-4c77-a51f-c99b286e4304"
+   "avgActual": 5.6,
+   "avgExpected": 3.9,
+   "aId": "5c88bc5a-3350-4271-8305-114385b45a3d",
+   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
   },
   {
    "a": "Ashish Kumar",
@@ -12504,7 +12439,7 @@
    "l": 1,
    "synergy": 0.9,
    "avgActual": 3,
-   "avgExpected": 0.9,
+   "avgExpected": 1,
    "aId": "5df02573-21d4-40ea-8b41-f81372a474b3",
    "bId": "da802117-fbc3-4b98-9653-9924387691cc"
   },
@@ -12530,7 +12465,7 @@
    "l": 3,
    "synergy": 0.9,
    "avgActual": -2.2,
-   "avgExpected": -4,
+   "avgExpected": -3.9,
    "aId": "7f4b7644-6117-4eee-b3d8-a4955507923e",
    "bId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df"
   },
@@ -12574,6 +12509,19 @@
    "bId": "e4cb9932-d672-4089-a643-f2d16e3bd98a"
   },
   {
+   "a": "Prashanth Koshy",
+   "b": "Christopher Monzon",
+   "team": "Pickleball Kingdom Hillsborough",
+   "n": 9,
+   "w": 4,
+   "l": 5,
+   "synergy": 0.9,
+   "avgActual": -1.9,
+   "avgExpected": -3.1,
+   "aId": "5b619b72-b78a-49ba-872d-c64db6084a67",
+   "bId": "b205e6a7-d62d-42bf-b2d5-e7e5d0c109ec"
+  },
+  {
    "a": "Yash Mehta",
    "b": "Venu Yengala",
    "team": "Pickleball Kingdom Hamilton",
@@ -12582,7 +12530,7 @@
    "l": 0,
    "synergy": 0.9,
    "avgActual": 4.8,
-   "avgExpected": 3.2,
+   "avgExpected": 3.1,
    "aId": "adc25ed0-4bc3-47da-9509-4caeb8f90185",
    "bId": "b4cbf5ad-5c2c-46bf-bf50-f50683964b46"
   },
@@ -12590,14 +12538,27 @@
    "a": "Jordan Demcher",
    "b": "Jr Burrs",
    "team": "Bounce Malvern",
-   "n": 8,
+   "n": 9,
    "w": 7,
-   "l": 1,
+   "l": 2,
    "synergy": 0.9,
-   "avgActual": 5.1,
-   "avgExpected": 3.8,
+   "avgActual": 4,
+   "avgExpected": 2.7,
    "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
    "bId": "870112b1-afc3-4ff6-b784-7f872210bf37"
+  },
+  {
+   "a": "Larry Minsky",
+   "b": "Arnold Poblete",
+   "team": "Picklr Newtown",
+   "n": 8,
+   "w": 5,
+   "l": 3,
+   "synergy": 0.9,
+   "avgActual": 1.5,
+   "avgExpected": 0.2,
+   "aId": "41f7a2a8-8fcd-4282-b501-cd5b83ec7440",
+   "bId": "c19e964a-d126-4e9f-9ce4-83c315f2f535"
   },
   {
    "a": "Rakshit Maddur Gopinath",
@@ -12608,48 +12569,22 @@
    "l": 1,
    "synergy": 0.9,
    "avgActual": 2,
-   "avgExpected": 0.3,
+   "avgExpected": 0.2,
    "aId": "1448a485-6172-48af-96e0-f4876e9c5268",
    "bId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd"
   },
   {
-   "a": "Matt Enz",
-   "b": "Charles Evans",
-   "team": "Bounce Malvern",
-   "n": 7,
-   "w": 6,
-   "l": 1,
-   "synergy": 0.9,
-   "avgActual": 3.6,
-   "avgExpected": 2.1,
-   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
-   "bId": "ebc8788f-79c2-4204-a14a-47b6bc480d5d"
-  },
-  {
-   "a": "Xavier Vazquez",
-   "b": "Jesse Pettit",
-   "team": "Dill Dinkers Newport",
-   "n": 6,
-   "w": 2,
-   "l": 4,
-   "synergy": 0.9,
-   "avgActual": -2.5,
-   "avgExpected": -3.9,
-   "aId": "24bfad4a-0221-485a-8550-c0bdd971484a",
-   "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
-  },
-  {
-   "a": "Sal Bwint",
-   "b": "Jamison Rowles",
-   "team": "Bounce Malvern",
+   "a": "Matthew Schwartz",
+   "b": "Rob Telles",
+   "team": "Premiere",
    "n": 3,
    "w": 2,
    "l": 1,
    "synergy": 0.9,
-   "avgActual": 3.3,
-   "avgExpected": 1.1,
-   "aId": "8db75058-7f84-48bc-9a6c-e15a8fa1a71e",
-   "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
+   "avgActual": 2,
+   "avgExpected": -0.1,
+   "aId": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f",
+   "bId": "d27652b4-447c-4563-b89f-19a8e1e79568"
   },
   {
    "a": "Rahul Desai",
@@ -12660,7 +12595,7 @@
    "l": 2,
    "synergy": 0.9,
    "avgActual": 4.8,
-   "avgExpected": 3.6,
+   "avgExpected": 3.7,
    "aId": "ccf688a3-76c8-4dfe-8fd0-19dfb8f0ccd9",
    "bId": "e4a31aff-39d6-49b3-95c4-131421e956a0"
   },
@@ -12673,22 +12608,9 @@
    "l": 0,
    "synergy": 0.9,
    "avgActual": 2.7,
-   "avgExpected": 0.6,
+   "avgExpected": 0.7,
    "aId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0",
    "bId": "aabb2c71-bc56-468e-91b9-d431d6f2d26b"
-  },
-  {
-   "a": "Eden Ksendzovsky",
-   "b": "Matthew Schwartz",
-   "team": "Premiere",
-   "n": 9,
-   "w": 5,
-   "l": 4,
-   "synergy": 0.9,
-   "avgActual": 0.4,
-   "avgExpected": -0.8,
-   "aId": "75496a80-8064-40ae-ba4b-36c156d70885",
-   "bId": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f"
   },
   {
    "a": "Michael Dombrowiecki",
@@ -12699,7 +12621,7 @@
    "l": 4,
    "synergy": 0.9,
    "avgActual": -0.9,
-   "avgExpected": -2.2,
+   "avgExpected": -2.3,
    "aId": "3ac34ef1-17a5-4ab6-8d17-be4bd5a0a040",
    "bId": "5bec8637-0324-4af8-8084-3779e0f43521"
   },
@@ -12738,7 +12660,7 @@
    "l": 5,
    "synergy": 0.8,
    "avgActual": 1.9,
-   "avgExpected": 0.8,
+   "avgExpected": 0.9,
    "aId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
    "bId": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0"
   },
@@ -12756,17 +12678,30 @@
    "bId": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f"
   },
   {
-   "a": "Paul Perumaly",
-   "b": "Jimmy Lee",
+   "a": "Kyle Martin",
+   "b": "Ken Weinstein",
    "team": "Bounce Tempest",
-   "n": 4,
-   "w": 2,
+   "n": 5,
+   "w": 3,
    "l": 2,
    "synergy": 0.8,
-   "avgActual": 4,
-   "avgExpected": 2.5,
-   "aId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
-   "bId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
+   "avgActual": 1.4,
+   "avgExpected": -0.1,
+   "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
+   "bId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd"
+  },
+  {
+   "a": "Andrew Neave",
+   "b": "Jordan Demcher",
+   "team": "Bounce Malvern",
+   "n": 15,
+   "w": 11,
+   "l": 4,
+   "synergy": 0.8,
+   "avgActual": 2.7,
+   "avgExpected": 1.7,
+   "aId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0",
+   "bId": "6d1beb10-bd5c-456f-95b5-1823752e8c62"
   },
   {
    "a": "Paul Perumaly",
@@ -12777,7 +12712,7 @@
    "l": 3,
    "synergy": 0.8,
    "avgActual": 4.1,
-   "avgExpected": 3.1,
+   "avgExpected": 3.2,
    "aId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
    "bId": "be10853a-1f2c-4b56-8fd7-902ddc686401"
   },
@@ -12806,6 +12741,32 @@
    "avgExpected": 2.5,
    "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
    "bId": "541e3e2d-76eb-4cd3-9bfe-9f94c0b9cdeb"
+  },
+  {
+   "a": "Luca Hendrickson",
+   "b": "David Wheeler",
+   "team": "Pickleball HQ",
+   "n": 10,
+   "w": 6,
+   "l": 4,
+   "synergy": 0.8,
+   "avgActual": 3.6,
+   "avgExpected": 2.4,
+   "aId": "bd14255e-c654-49a4-99a1-26e02c67c7c7",
+   "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
+  },
+  {
+   "a": "Michael Gilbert",
+   "b": "Jacob Yoo",
+   "team": "Home Court",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": 0.8,
+   "avgActual": 0.3,
+   "avgExpected": -1.4,
+   "aId": "5acb8305-77d8-4089-88b6-9fbfa9400f6a",
+   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
   {
    "a": "Matthew Carrington",
@@ -12842,22 +12803,22 @@
    "l": 1,
    "synergy": 0.8,
    "avgActual": 3.5,
-   "avgExpected": 1.9,
+   "avgExpected": 2,
    "aId": "3651f648-493a-4517-8085-a8b9cb086c07",
    "bId": "50853eee-28e0-4380-b379-35935eb2115a"
   },
   {
    "a": "Anthony Simonetti",
-   "b": "Noah Ludwigsen",
+   "b": "Thomas Moran",
    "team": "Pickleball HQ",
-   "n": 10,
-   "w": 6,
-   "l": 4,
+   "n": 6,
+   "w": 5,
+   "l": 1,
    "synergy": 0.8,
-   "avgActual": 2.9,
-   "avgExpected": 1.8,
+   "avgActual": 3.3,
+   "avgExpected": 1.9,
    "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
-   "bId": "67f9503a-202f-4982-8e97-9b3383a35aee"
+   "bId": "9571d7b5-fc34-4c77-a51f-c99b286e4304"
   },
   {
    "a": "Joseph Luka",
@@ -12868,7 +12829,7 @@
    "l": 3,
    "synergy": 0.8,
    "avgActual": -0.3,
-   "avgExpected": -1.6,
+   "avgExpected": -1.7,
    "aId": "482a6a13-3cb9-438b-8494-3f70a4f1cffe",
    "bId": "a8585e9c-872e-466c-9583-9680e557f757"
   },
@@ -12912,6 +12873,19 @@
    "bId": "d6ca21c0-822e-422f-9721-34120ba90184"
   },
   {
+   "a": "Graham Heavenrich",
+   "b": "Lincoln Jensen",
+   "team": "Bounce Malvern",
+   "n": 8,
+   "w": 7,
+   "l": 1,
+   "synergy": 0.8,
+   "avgActual": 3.8,
+   "avgExpected": 2.5,
+   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
+   "bId": "98842749-0d7d-4b20-b78a-50c79d087699"
+  },
+  {
    "a": "Varun Gurram",
    "b": "Jitendra Arora",
    "team": "Pickle House",
@@ -12938,19 +12912,6 @@
    "bId": "edbeb52a-85fd-48ff-acc5-a5c8415a731d"
   },
   {
-   "a": "Prashanth Koshy",
-   "b": "Christopher Monzon",
-   "team": "Pickleball Kingdom Hillsborough",
-   "n": 9,
-   "w": 4,
-   "l": 5,
-   "synergy": 0.8,
-   "avgActual": -1.9,
-   "avgExpected": -3.1,
-   "aId": "5b619b72-b78a-49ba-872d-c64db6084a67",
-   "bId": "b205e6a7-d62d-42bf-b2d5-e7e5d0c109ec"
-  },
-  {
    "a": "Thomas Moran",
    "b": "Kyle Korman",
    "team": "Pickleball HQ",
@@ -12959,7 +12920,7 @@
    "l": 2,
    "synergy": 0.8,
    "avgActual": 2.2,
-   "avgExpected": 0.7,
+   "avgExpected": 0.8,
    "aId": "9571d7b5-fc34-4c77-a51f-c99b286e4304",
    "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
@@ -12972,22 +12933,9 @@
    "l": 3,
    "synergy": 0.8,
    "avgActual": -1.2,
-   "avgExpected": -2.8,
+   "avgExpected": -2.9,
    "aId": "41f7a2a8-8fcd-4282-b501-cd5b83ec7440",
    "bId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca"
-  },
-  {
-   "a": "Larry Minsky",
-   "b": "Arnold Poblete",
-   "team": "Picklr Newtown",
-   "n": 8,
-   "w": 5,
-   "l": 3,
-   "synergy": 0.8,
-   "avgActual": 1.5,
-   "avgExpected": 0.2,
-   "aId": "41f7a2a8-8fcd-4282-b501-cd5b83ec7440",
-   "bId": "c19e964a-d126-4e9f-9ce4-83c315f2f535"
   },
   {
    "a": "Aleks Mirkovic",
@@ -12998,9 +12946,35 @@
    "l": 2,
    "synergy": 0.8,
    "avgActual": 1.2,
-   "avgExpected": -0.2,
+   "avgExpected": -0.1,
    "aId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c",
    "bId": "fa546fa2-45f5-4ad6-91ec-b6f6044ad8b0"
+  },
+  {
+   "a": "Matt Enz",
+   "b": "Charles Evans",
+   "team": "Bounce Malvern",
+   "n": 8,
+   "w": 6,
+   "l": 2,
+   "synergy": 0.8,
+   "avgActual": 2.1,
+   "avgExpected": 1,
+   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
+   "bId": "ebc8788f-79c2-4204-a14a-47b6bc480d5d"
+  },
+  {
+   "a": "Xavier Vazquez",
+   "b": "Jesse Pettit",
+   "team": "Dill Dinkers Newport",
+   "n": 6,
+   "w": 2,
+   "l": 4,
+   "synergy": 0.8,
+   "avgActual": -2.5,
+   "avgExpected": -3.8,
+   "aId": "24bfad4a-0221-485a-8550-c0bdd971484a",
+   "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
   },
   {
    "a": "Dion Brown",
@@ -13016,6 +12990,19 @@
    "bId": "8cebf901-66b9-41d0-963d-12dac7334c8f"
   },
   {
+   "a": "Eden Ksendzovsky",
+   "b": "Matthew Schwartz",
+   "team": "Premiere",
+   "n": 9,
+   "w": 5,
+   "l": 4,
+   "synergy": 0.8,
+   "avgActual": 0.4,
+   "avgExpected": -0.8,
+   "aId": "75496a80-8064-40ae-ba4b-36c156d70885",
+   "bId": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f"
+  },
+  {
    "a": "Shalin Rawal",
    "b": "Xhulio Kola",
    "team": "Montville",
@@ -13024,7 +13011,7 @@
    "l": 1,
    "synergy": 0.8,
    "avgActual": 5.2,
-   "avgExpected": 3.8,
+   "avgExpected": 3.7,
    "aId": "08530d21-2dc5-4f71-9d49-9191ec192860",
    "bId": "765b48a2-1800-4796-9b6e-39f78b3dfe8c"
   },
@@ -13040,6 +13027,19 @@
    "avgExpected": 1.6,
    "aId": "adc25ed0-4bc3-47da-9509-4caeb8f90185",
    "bId": "bf932162-305c-4efe-8b6d-b7316c0b4136"
+  },
+  {
+   "a": "Paul Perumaly",
+   "b": "Jimmy Lee",
+   "team": "Bounce Tempest",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": 0.7,
+   "avgActual": 4,
+   "avgExpected": 2.7,
+   "aId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
+   "bId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
   },
   {
    "a": "Daniel Borgia",
@@ -13063,9 +13063,22 @@
    "l": 2,
    "synergy": 0.7,
    "avgActual": -1,
-   "avgExpected": -2.6,
+   "avgExpected": -2.7,
    "aId": "a8585e9c-872e-466c-9583-9680e557f757",
    "bId": "b19f3a31-ce60-4c40-b903-1fd60c95f649"
+  },
+  {
+   "a": "Graham Heavenrich",
+   "b": "Matheus Korndoerfer",
+   "team": "Bounce Malvern",
+   "n": 7,
+   "w": 6,
+   "l": 1,
+   "synergy": 0.7,
+   "avgActual": 4.6,
+   "avgExpected": 3.5,
+   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
+   "bId": "e1f41428-436c-436e-b752-af9cead487be"
   },
   {
    "a": "Franklin Yiu",
@@ -13089,7 +13102,7 @@
    "l": 5,
    "synergy": 0.7,
    "avgActual": 3.2,
-   "avgExpected": 2.3,
+   "avgExpected": 2.4,
    "aId": "45ea05c6-ef48-4b0a-9f71-a640be038d08",
    "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
@@ -13102,9 +13115,22 @@
    "l": 4,
    "synergy": 0.7,
    "avgActual": -1.3,
-   "avgExpected": -2.5,
+   "avgExpected": -2.4,
    "aId": "d50feac2-f147-47d2-8930-99b21b2842ba",
    "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
+  },
+  {
+   "a": "Eric Ruiz",
+   "b": "Cullen Curley",
+   "team": "Pickleball Kingdom Lehigh Valley",
+   "n": 10,
+   "w": 6,
+   "l": 4,
+   "synergy": 0.7,
+   "avgActual": 2.7,
+   "avgExpected": 1.8,
+   "aId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527",
+   "bId": "8cebf901-66b9-41d0-963d-12dac7334c8f"
   },
   {
    "a": "Steppan Konoplev",
@@ -13115,7 +13141,7 @@
    "l": 2,
    "synergy": 0.7,
    "avgActual": -0.3,
-   "avgExpected": -1.9,
+   "avgExpected": -2,
    "aId": "8f076d51-25ba-4203-97f8-12194ba5b001",
    "bId": "f5a96445-7d1c-459b-8642-12a5d11554db"
   },
@@ -13128,7 +13154,7 @@
    "l": 2,
    "synergy": 0.7,
    "avgActual": -1,
-   "avgExpected": -2.6,
+   "avgExpected": -2.7,
    "aId": "2d439cdc-347e-4beb-9975-1b31bc46f2df",
    "bId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca"
   },
@@ -13146,43 +13172,17 @@
    "bId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df"
   },
   {
-   "a": "Pedro Delgado",
-   "b": "Big G",
-   "team": "Dill Dinkers Freehold",
+   "a": "Uttam Purohit",
+   "b": "David Bogatyrev",
+   "team": "Monroe",
    "n": 3,
-   "w": 0,
-   "l": 3,
+   "w": 1,
+   "l": 2,
    "synergy": 0.7,
-   "avgActual": -4.7,
-   "avgExpected": -6.2,
-   "aId": "3e2aac0c-7c01-4c71-a288-900b54059019",
-   "bId": "f75516ca-4ed9-4ca2-84d3-a6af16b16a27"
-  },
-  {
-   "a": "Michael Vollmer",
-   "b": "Siva Indupuru",
-   "team": "Dill Dinkers Freehold",
-   "n": 4,
-   "w": 0,
-   "l": 4,
-   "synergy": 0.7,
-   "avgActual": -2,
-   "avgExpected": -3.4,
-   "aId": "148387a8-f20a-44df-981d-0d9d2e7bf443",
-   "bId": "5f264528-efdb-4bda-88ed-8003f98c1c9b"
-  },
-  {
-   "a": "Graham Heavenrich",
-   "b": "Lincoln Jensen",
-   "team": "Bounce Malvern",
-   "n": 7,
-   "w": 6,
-   "l": 1,
-   "synergy": 0.7,
-   "avgActual": 3.4,
-   "avgExpected": 2.4,
-   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
-   "bId": "98842749-0d7d-4b20-b78a-50c79d087699"
+   "avgActual": 1.3,
+   "avgExpected": -0.2,
+   "aId": "5bec8637-0324-4af8-8084-3779e0f43521",
+   "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
   },
   {
    "a": "Harvey Mitchell",
@@ -13193,7 +13193,7 @@
    "l": 0,
    "synergy": 0.7,
    "avgActual": 6.3,
-   "avgExpected": 4.8,
+   "avgExpected": 4.6,
    "aId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
    "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
   },
@@ -13232,22 +13232,9 @@
    "l": 3,
    "synergy": 0.7,
    "avgActual": -3,
-   "avgExpected": -4.2,
+   "avgExpected": -4.3,
    "aId": "29646b59-bcf0-4a90-a70d-2824eb639c4c",
    "bId": "f75516ca-4ed9-4ca2-84d3-a6af16b16a27"
-  },
-  {
-   "a": "Matt Enz",
-   "b": "Jamison Rowles",
-   "team": "Bounce Malvern",
-   "n": 10,
-   "w": 7,
-   "l": 3,
-   "synergy": 0.7,
-   "avgActual": 3.1,
-   "avgExpected": 2.1,
-   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
-   "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
   },
   {
    "a": "Jeff Laniado",
@@ -13258,22 +13245,9 @@
    "l": 2,
    "synergy": 0.7,
    "avgActual": -0.7,
-   "avgExpected": -2.3,
+   "avgExpected": -2.4,
    "aId": "06d52e99-941a-4ced-9968-f56e6075105a",
    "bId": "c24596e0-9eeb-4195-b1ff-d4ca3e418d84"
-  },
-  {
-   "a": "Tom Kresky",
-   "b": "Christopher Uston",
-   "team": "Jersey Devil",
-   "n": 8,
-   "w": 5,
-   "l": 3,
-   "synergy": 0.7,
-   "avgActual": -0.2,
-   "avgExpected": -1.3,
-   "aId": "81875a5e-2b65-4152-bace-b4c96517579d",
-   "bId": "e1f6c6fa-db86-4fed-9faa-dbc2fe29f373"
   },
   {
    "a": "Sujoy Gayen",
@@ -13284,7 +13258,7 @@
    "l": 1,
    "synergy": 0.7,
    "avgActual": 1,
-   "avgExpected": -0.6,
+   "avgExpected": -0.7,
    "aId": "159ef92f-0a83-4619-b65d-3ba60a2ba992",
    "bId": "6b263caa-80f7-40d2-9248-559f91ffe71e"
   },
@@ -13336,7 +13310,7 @@
    "l": 1,
    "synergy": 0.7,
    "avgActual": 1,
-   "avgExpected": -0.5,
+   "avgExpected": -0.6,
    "aId": "5b619b72-b78a-49ba-872d-c64db6084a67",
    "bId": "a2fc30f9-b494-4781-900e-1e0b7d531f02"
   },
@@ -13349,7 +13323,7 @@
    "l": 2,
    "synergy": 0.7,
    "avgActual": 3.8,
-   "avgExpected": 2.7,
+   "avgExpected": 2.6,
    "aId": "adc043ce-7b2d-4ae9-87e0-c927f28c473a",
    "bId": "e4a31aff-39d6-49b3-95c4-131421e956a0"
   },
@@ -13393,6 +13367,19 @@
    "bId": "8db75058-7f84-48bc-9a6c-e15a8fa1a71e"
   },
   {
+   "a": "Eric Ruiz",
+   "b": "Zane Pagotto",
+   "team": "Pickleball Kingdom Lehigh Valley",
+   "n": 9,
+   "w": 7,
+   "l": 2,
+   "synergy": 0.7,
+   "avgActual": 5.1,
+   "avgExpected": 4.1,
+   "aId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527",
+   "bId": "bf789141-926d-44b1-83c9-d5e5853589cb"
+  },
+  {
    "a": "Steven Santiago",
    "b": "Rob Telles",
    "team": "Premiere",
@@ -13414,35 +13401,22 @@
    "l": 2,
    "synergy": 0.7,
    "avgActual": 2.7,
-   "avgExpected": 1,
+   "avgExpected": 1.1,
    "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
    "bId": "2e77eb09-81b2-4cc7-8ed1-4cbf034705f6"
   },
   {
-   "a": "Karan N",
-   "b": "Shyler Smith",
-   "team": "Pickle House",
-   "n": 3,
-   "w": 2,
+   "a": "Xhulio Kola",
+   "b": "Meet Thakkar",
+   "team": "Montville",
+   "n": 7,
+   "w": 6,
    "l": 1,
    "synergy": 0.7,
-   "avgActual": 5.7,
-   "avgExpected": 4,
-   "aId": "4c3b5a3a-2cbe-4287-a060-5b73d9fbf12b",
-   "bId": "aabb2c71-bc56-468e-91b9-d431d6f2d26b"
-  },
-  {
-   "a": "John Darrah",
-   "b": "Christopher Uston",
-   "team": "Jersey Devil",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": 0.7,
-   "avgActual": -1.3,
-   "avgExpected": -2.9,
-   "aId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84",
-   "bId": "e1f6c6fa-db86-4fed-9faa-dbc2fe29f373"
+   "avgActual": 4.6,
+   "avgExpected": 3.5,
+   "aId": "765b48a2-1800-4796-9b6e-39f78b3dfe8c",
+   "bId": "f68fa078-e500-4427-9d65-338e840f318c"
   },
   {
    "a": "Bill Olderman",
@@ -13471,19 +13445,6 @@
    "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
   },
   {
-   "a": "David Brandolph",
-   "b": "Ken Weinstein",
-   "team": "Bounce Tempest",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": 0.6,
-   "avgActual": 6,
-   "avgExpected": 4.9,
-   "aId": "be10853a-1f2c-4b56-8fd7-902ddc686401",
-   "bId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd"
-  },
-  {
    "a": "Kyle Martin",
    "b": "Paul Perumaly",
    "team": "Bounce Tempest",
@@ -13497,30 +13458,17 @@
    "bId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b"
   },
   {
-   "a": "Ken Weinstein",
-   "b": "Jimmy Lee",
-   "team": "Bounce Tempest",
+   "a": "Jordan Demcher",
+   "b": "Harvey Mitchell",
+   "team": "Bounce Malvern",
    "n": 4,
-   "w": 1,
-   "l": 3,
+   "w": 3,
+   "l": 1,
    "synergy": 0.6,
-   "avgActual": -2.5,
-   "avgExpected": -3.6,
-   "aId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd",
-   "bId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
-  },
-  {
-   "a": "Marc Kunesch",
-   "b": "Jacob Yoo",
-   "team": "Home Court",
-   "n": 10,
-   "w": 7,
-   "l": 3,
-   "synergy": 0.6,
-   "avgActual": 4,
-   "avgExpected": 3.1,
-   "aId": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3",
-   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
+   "avgActual": 6.8,
+   "avgExpected": 5.6,
+   "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
+   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
   },
   {
    "a": "Dan Ruble",
@@ -13583,22 +13531,22 @@
    "l": 3,
    "synergy": 0.6,
    "avgActual": 3.1,
-   "avgExpected": 2.4,
+   "avgExpected": 2.3,
    "aId": "8cebf901-66b9-41d0-963d-12dac7334c8f",
    "bId": "e4a31aff-39d6-49b3-95c4-131421e956a0"
   },
   {
-   "a": "Eric Ruiz",
-   "b": "Cullen Curley",
-   "team": "Pickleball Kingdom Lehigh Valley",
-   "n": 10,
+   "a": "Angelo Disipio",
+   "b": "Arnold Poblete",
+   "team": "Picklr Newtown",
+   "n": 12,
    "w": 6,
-   "l": 4,
+   "l": 6,
    "synergy": 0.6,
-   "avgActual": 2.7,
-   "avgExpected": 1.8,
-   "aId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527",
-   "bId": "8cebf901-66b9-41d0-963d-12dac7334c8f"
+   "avgActual": 0.3,
+   "avgExpected": -0.5,
+   "aId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb",
+   "bId": "c19e964a-d126-4e9f-9ce4-83c315f2f535"
   },
   {
    "a": "Andrew Mclean",
@@ -13622,22 +13570,35 @@
    "l": 3,
    "synergy": 0.6,
    "avgActual": -3.2,
-   "avgExpected": -4.5,
+   "avgExpected": -4.4,
    "aId": "63eeb91c-2c9c-4dbe-8662-58fbb1d95092",
    "bId": "8f076d51-25ba-4203-97f8-12194ba5b001"
   },
   {
-   "a": "Luca Hendrickson",
-   "b": "Kyle Korman",
-   "team": "Pickleball HQ",
-   "n": 8,
-   "w": 7,
-   "l": 1,
+   "a": "Pedro Delgado",
+   "b": "Big G",
+   "team": "Dill Dinkers Freehold",
+   "n": 3,
+   "w": 0,
+   "l": 3,
    "synergy": 0.6,
-   "avgActual": 4,
-   "avgExpected": 3.1,
-   "aId": "bd14255e-c654-49a4-99a1-26e02c67c7c7",
-   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
+   "avgActual": -4.7,
+   "avgExpected": -6.1,
+   "aId": "3e2aac0c-7c01-4c71-a288-900b54059019",
+   "bId": "f75516ca-4ed9-4ca2-84d3-a6af16b16a27"
+  },
+  {
+   "a": "Michael Vollmer",
+   "b": "Siva Indupuru",
+   "team": "Dill Dinkers Freehold",
+   "n": 4,
+   "w": 0,
+   "l": 4,
+   "synergy": 0.6,
+   "avgActual": -2,
+   "avgExpected": -3.2,
+   "aId": "148387a8-f20a-44df-981d-0d9d2e7bf443",
+   "bId": "5f264528-efdb-4bda-88ed-8003f98c1c9b"
   },
   {
    "a": "Yashraj Kurani",
@@ -13653,30 +13614,17 @@
    "bId": "e2f86c8b-755e-42a0-8828-f2965f4fbbe7"
   },
   {
-   "a": "Uttam Purohit",
-   "b": "David Bogatyrev",
-   "team": "Monroe",
-   "n": 3,
-   "w": 1,
-   "l": 2,
+   "a": "Anthony Simonetti",
+   "b": "Noah Ludwigsen",
+   "team": "Pickleball HQ",
+   "n": 10,
+   "w": 6,
+   "l": 4,
    "synergy": 0.6,
-   "avgActual": 1.3,
-   "avgExpected": -0.1,
-   "aId": "5bec8637-0324-4af8-8084-3779e0f43521",
-   "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
-  },
-  {
-   "a": "Andrew Neave",
-   "b": "Harrison Bohrer",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": 0.6,
-   "avgActual": 1,
-   "avgExpected": -0.4,
-   "aId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0",
-   "bId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42"
+   "avgActual": 2.9,
+   "avgExpected": 2.1,
+   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
+   "bId": "67f9503a-202f-4982-8e97-9b3383a35aee"
   },
   {
    "a": "Kevin Lew",
@@ -13690,19 +13638,6 @@
    "avgExpected": -0.3,
    "aId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
    "bId": "d11f5bc0-8b23-488d-86fb-13eebe9e2257"
-  },
-  {
-   "a": "Michael Dombrowiecki",
-   "b": "Nicholas Lugo",
-   "team": "Monroe",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": 0.6,
-   "avgActual": 1,
-   "avgExpected": -0.4,
-   "aId": "3ac34ef1-17a5-4ab6-8d17-be4bd5a0a040",
-   "bId": "8f9be7cc-3ddf-436f-8727-02cbdd0d453f"
   },
   {
    "a": "Josh Rito",
@@ -13739,7 +13674,7 @@
    "l": 3,
    "synergy": 0.6,
    "avgActual": -3.2,
-   "avgExpected": -4.5,
+   "avgExpected": -4.4,
    "aId": "159ef92f-0a83-4619-b65d-3ba60a2ba992",
    "bId": "f75516ca-4ed9-4ca2-84d3-a6af16b16a27"
   },
@@ -13752,22 +13687,22 @@
    "l": 1,
    "synergy": 0.6,
    "avgActual": 1.7,
-   "avgExpected": 0.3,
+   "avgExpected": 0.2,
    "aId": "3ac34ef1-17a5-4ab6-8d17-be4bd5a0a040",
    "bId": "f7c4d103-d246-456d-8fd5-6418c6a0e002"
   },
   {
-   "a": "Kyle Martin",
-   "b": "Kyle Kelly",
-   "team": "Bounce Tempest",
-   "n": 3,
-   "w": 2,
-   "l": 1,
+   "a": "Harrison Bohrer",
+   "b": "Matheus Korndoerfer",
+   "team": "Bounce Malvern",
+   "n": 10,
+   "w": 7,
+   "l": 3,
    "synergy": 0.6,
-   "avgActual": -0.3,
-   "avgExpected": -1.8,
-   "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
-   "bId": "e0faca04-4875-4806-b0a3-4830f4dcd52e"
+   "avgActual": 3.8,
+   "avgExpected": 2.9,
+   "aId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42",
+   "bId": "e1f41428-436c-436e-b752-af9cead487be"
   },
   {
    "a": "Eric Ruiz",
@@ -13778,22 +13713,9 @@
    "l": 2,
    "synergy": 0.6,
    "avgActual": 2.3,
-   "avgExpected": 1.5,
+   "avgExpected": 1.4,
    "aId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527",
    "bId": "9886815c-3bf4-42b1-b650-1ec17ff2c167"
-  },
-  {
-   "a": "Tayon Hart",
-   "b": "Nicholas Lugo",
-   "team": "Monroe",
-   "n": 4,
-   "w": 4,
-   "l": 0,
-   "synergy": 0.6,
-   "avgActual": 3.8,
-   "avgExpected": 2.6,
-   "aId": "545f9968-fc0a-420b-ba42-db16c6e1f884",
-   "bId": "8f9be7cc-3ddf-436f-8727-02cbdd0d453f"
   },
   {
    "a": "Ryan Hathaway",
@@ -13804,7 +13726,7 @@
    "l": 1,
    "synergy": 0.6,
    "avgActual": 4.3,
-   "avgExpected": 3,
+   "avgExpected": 2.9,
    "aId": "8b8ebfab-9618-4bba-a52b-6aa7679d3390",
    "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
   },
@@ -13835,19 +13757,6 @@
    "bId": "c5d07eb6-d276-4503-a077-c092e89c2ae8"
   },
   {
-   "a": "Eric Ruiz",
-   "b": "Zane Pagotto",
-   "team": "Pickleball Kingdom Lehigh Valley",
-   "n": 9,
-   "w": 7,
-   "l": 2,
-   "synergy": 0.6,
-   "avgActual": 5.1,
-   "avgExpected": 4.2,
-   "aId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527",
-   "bId": "bf789141-926d-44b1-83c9-d5e5853589cb"
-  },
-  {
    "a": "Jacob Alpert",
    "b": "Frederick Cox",
    "team": "Jersey Devil",
@@ -13861,6 +13770,19 @@
    "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
   },
   {
+   "a": "Karan N",
+   "b": "Shyler Smith",
+   "team": "Pickle House",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 0.6,
+   "avgActual": 5.7,
+   "avgExpected": 4.2,
+   "aId": "4c3b5a3a-2cbe-4287-a060-5b73d9fbf12b",
+   "bId": "aabb2c71-bc56-468e-91b9-d431d6f2d26b"
+  },
+  {
    "a": "Ashish Kumar",
    "b": "Yash Mehta",
    "team": "Pickleball Kingdom Hamilton",
@@ -13869,22 +13791,35 @@
    "l": 2,
    "synergy": 0.6,
    "avgActual": 5.4,
-   "avgExpected": 4.4,
+   "avgExpected": 4.5,
    "aId": "5df02573-21d4-40ea-8b41-f81372a474b3",
    "bId": "adc25ed0-4bc3-47da-9509-4caeb8f90185"
   },
   {
-   "a": "Xhulio Kola",
-   "b": "Meet Thakkar",
-   "team": "Montville",
-   "n": 7,
-   "w": 6,
-   "l": 1,
+   "a": "John Darrah",
+   "b": "Christopher Uston",
+   "team": "Jersey Devil",
+   "n": 3,
+   "w": 1,
+   "l": 2,
    "synergy": 0.6,
-   "avgActual": 4.6,
-   "avgExpected": 3.6,
-   "aId": "765b48a2-1800-4796-9b6e-39f78b3dfe8c",
-   "bId": "f68fa078-e500-4427-9d65-338e840f318c"
+   "avgActual": -1.3,
+   "avgExpected": -2.8,
+   "aId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84",
+   "bId": "e1f6c6fa-db86-4fed-9faa-dbc2fe29f373"
+  },
+  {
+   "a": "Matthew Rafaniello",
+   "b": "Kyle Korman",
+   "team": "Pickleball HQ",
+   "n": 12,
+   "w": 7,
+   "l": 5,
+   "synergy": 0.6,
+   "avgActual": 1,
+   "avgExpected": 0.1,
+   "aId": "021fbd88-6b98-47eb-aa92-96ed959d8a4b",
+   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
   {
    "a": "John Coyle",
@@ -13895,7 +13830,7 @@
    "l": 2,
    "synergy": 0.5,
    "avgActual": 0.5,
-   "avgExpected": -0.4,
+   "avgExpected": -0.5,
    "aId": "54d78d2c-c0d7-42c0-aef4-567311f2e51e",
    "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
   },
@@ -13913,6 +13848,32 @@
    "bId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc"
   },
   {
+   "a": "David Brandolph",
+   "b": "Ken Weinstein",
+   "team": "Bounce Tempest",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": 0.5,
+   "avgActual": 6,
+   "avgExpected": 4.9,
+   "aId": "be10853a-1f2c-4b56-8fd7-902ddc686401",
+   "bId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd"
+  },
+  {
+   "a": "Ken Weinstein",
+   "b": "Jimmy Lee",
+   "team": "Bounce Tempest",
+   "n": 4,
+   "w": 1,
+   "l": 3,
+   "synergy": 0.5,
+   "avgActual": -2.5,
+   "avgExpected": -3.5,
+   "aId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd",
+   "bId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
+  },
+  {
    "a": "Paul Perumaly",
    "b": "Daniel Borgia",
    "team": "Bounce Tempest",
@@ -13924,6 +13885,32 @@
    "avgExpected": 2.6,
    "aId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
    "bId": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2"
+  },
+  {
+   "a": "Matt Enz",
+   "b": "Jr Burrs",
+   "team": "Bounce Malvern",
+   "n": 5,
+   "w": 4,
+   "l": 1,
+   "synergy": 0.5,
+   "avgActual": 4.6,
+   "avgExpected": 3.7,
+   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
+   "bId": "870112b1-afc3-4ff6-b784-7f872210bf37"
+  },
+  {
+   "a": "Marc Kunesch",
+   "b": "Jacob Yoo",
+   "team": "Home Court",
+   "n": 10,
+   "w": 7,
+   "l": 3,
+   "synergy": 0.5,
+   "avgActual": 4,
+   "avgExpected": 3.2,
+   "aId": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3",
+   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
   {
    "a": "Elias Eid",
@@ -13947,9 +13934,22 @@
    "l": 2,
    "synergy": 0.5,
    "avgActual": 2,
-   "avgExpected": 1.1,
+   "avgExpected": 1.2,
    "aId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74",
    "bId": "bd958367-8cce-4f24-ba5a-208bac9b42b0"
+  },
+  {
+   "a": "Rajeeth Nadig",
+   "b": "Sree Harsha Konduru",
+   "team": "Pickle House",
+   "n": 17,
+   "w": 12,
+   "l": 5,
+   "synergy": 0.5,
+   "avgActual": 3.1,
+   "avgExpected": 2.5,
+   "aId": "20c15f19-5b27-4c9f-bc75-da3d516a015b",
+   "bId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd"
   },
   {
    "a": "Ashish Kumar",
@@ -13960,7 +13960,7 @@
    "l": 0,
    "synergy": 0.5,
    "avgActual": 5.8,
-   "avgExpected": 4.9,
+   "avgExpected": 4.8,
    "aId": "5df02573-21d4-40ea-8b41-f81372a474b3",
    "bId": "d06d8b3c-72d6-4ae3-ade8-d7cb7cbd70f7"
   },
@@ -13976,19 +13976,6 @@
    "avgExpected": -0.3,
    "aId": "3b9648e1-481c-4007-9932-d8df648f7bab",
    "bId": "b4cbf5ad-5c2c-46bf-bf50-f50683964b46"
-  },
-  {
-   "a": "Ashish Kumar",
-   "b": "Pritpal Singh",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 19,
-   "w": 15,
-   "l": 4,
-   "synergy": 0.5,
-   "avgActual": 5.2,
-   "avgExpected": 4.6,
-   "aId": "5df02573-21d4-40ea-8b41-f81372a474b3",
-   "bId": "631b24ae-9bc2-4db3-964b-33f86933021e"
   },
   {
    "a": "Franklin Lupianez",
@@ -14038,74 +14025,48 @@
    "l": 1,
    "synergy": 0.5,
    "avgActual": -0.3,
-   "avgExpected": -1.5,
+   "avgExpected": -1.4,
    "aId": "27009a0b-037c-4934-9f52-d21c928ef173",
    "bId": "5d3156e6-7886-4184-9d2f-3ec44d72bb3b"
   },
   {
-   "a": "Jeff Axelrad",
-   "b": "Jesse Mynahan",
-   "team": "Montville",
-   "n": 3,
-   "w": 3,
-   "l": 0,
-   "synergy": 0.5,
-   "avgActual": 2.7,
-   "avgExpected": 1.5,
-   "aId": "27009a0b-037c-4934-9f52-d21c928ef173",
-   "bId": "66b5f8fe-1456-4ca5-ba6a-9ee4de2052cb"
-  },
-  {
-   "a": "Angelo Disipio",
-   "b": "Arnold Poblete",
-   "team": "Picklr Newtown",
+   "a": "Xan Hong",
+   "b": "Aleks Mirkovic",
+   "team": "Dill Dinkers Newport",
    "n": 12,
-   "w": 6,
-   "l": 6,
+   "w": 2,
+   "l": 10,
    "synergy": 0.5,
-   "avgActual": 0.3,
-   "avgExpected": -0.4,
-   "aId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb",
-   "bId": "c19e964a-d126-4e9f-9ce4-83c315f2f535"
-  },
-  {
-   "a": "David Wheeler",
-   "b": "Kyle Korman",
-   "team": "Pickleball HQ",
-   "n": 9,
-   "w": 6,
-   "l": 3,
-   "synergy": 0.5,
-   "avgActual": 3.1,
-   "avgExpected": 2.3,
-   "aId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f",
-   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
+   "avgActual": -5.4,
+   "avgExpected": -6,
+   "aId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df",
+   "bId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c"
   },
   {
    "a": "Jimmy Ramja",
-   "b": "David Wheeler",
+   "b": "Kyle Korman",
    "team": "Pickleball HQ",
-   "n": 21,
-   "w": 16,
-   "l": 5,
-   "synergy": 0.5,
-   "avgActual": 2.6,
-   "avgExpected": 1.9,
-   "aId": "ade57877-7c11-4a46-88bf-789a50906901",
-   "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
-  },
-  {
-   "a": "Sal Bwint",
-   "b": "Lincoln Jensen",
-   "team": "Bounce Malvern",
-   "n": 4,
-   "w": 2,
+   "n": 12,
+   "w": 10,
    "l": 2,
    "synergy": 0.5,
-   "avgActual": 1.3,
-   "avgExpected": 0.3,
-   "aId": "8db75058-7f84-48bc-9a6c-e15a8fa1a71e",
-   "bId": "98842749-0d7d-4b20-b78a-50c79d087699"
+   "avgActual": 4.7,
+   "avgExpected": 4,
+   "aId": "ade57877-7c11-4a46-88bf-789a50906901",
+   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
+  },
+  {
+   "a": "Andrew Neave",
+   "b": "Harrison Bohrer",
+   "team": "Bounce Malvern",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": 0.5,
+   "avgActual": 1,
+   "avgExpected": -0.2,
+   "aId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0",
+   "bId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42"
   },
   {
    "a": "Russell Cripps",
@@ -14116,9 +14077,35 @@
    "l": 1,
    "synergy": 0.5,
    "avgActual": 5.5,
-   "avgExpected": 4.5,
+   "avgExpected": 4.4,
    "aId": "43d2bf2c-e732-4ce8-adae-035d989fa792",
    "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
+  },
+  {
+   "a": "Neil Dedhia",
+   "b": "Jitendra Arora",
+   "team": "Pickle House",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": 0.5,
+   "avgActual": -0.2,
+   "avgExpected": -1.2,
+   "aId": "20f3e907-41d8-40bb-8cef-cb6fed84a2aa",
+   "bId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0"
+  },
+  {
+   "a": "Andrew Neave",
+   "b": "Matheus Korndoerfer",
+   "team": "Bounce Malvern",
+   "n": 10,
+   "w": 9,
+   "l": 1,
+   "synergy": 0.5,
+   "avgActual": 3.7,
+   "avgExpected": 3.1,
+   "aId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0",
+   "bId": "e1f41428-436c-436e-b752-af9cead487be"
   },
   {
    "a": "Matt Inzerillo",
@@ -14129,22 +14116,61 @@
    "l": 1,
    "synergy": 0.5,
    "avgActual": -0.7,
-   "avgExpected": -1.7,
+   "avgExpected": -1.9,
    "aId": "51ceabf9-8258-4835-9835-c7d915220185",
    "bId": "d7bb9db3-39bc-4f9b-9c8c-f1415ef09a27"
   },
   {
-   "a": "Ashish Kumar",
-   "b": "Dilip Patel",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 9,
-   "w": 7,
-   "l": 2,
+   "a": "John Pineda",
+   "b": "David Tabacco",
+   "team": "Flemington",
+   "n": 5,
+   "w": 1,
+   "l": 4,
    "synergy": 0.5,
-   "avgActual": 4,
-   "avgExpected": 3.3,
-   "aId": "5df02573-21d4-40ea-8b41-f81372a474b3",
-   "bId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168"
+   "avgActual": -3.8,
+   "avgExpected": -4.6,
+   "aId": "099e3831-88c1-4907-9869-f193db58b64b",
+   "bId": "717d97f0-4f08-476f-9c53-7595605bc0b0"
+  },
+  {
+   "a": "Tom Kresky",
+   "b": "Christopher Uston",
+   "team": "Jersey Devil",
+   "n": 8,
+   "w": 5,
+   "l": 3,
+   "synergy": 0.5,
+   "avgActual": -0.2,
+   "avgExpected": -1.1,
+   "aId": "81875a5e-2b65-4152-bace-b4c96517579d",
+   "bId": "e1f6c6fa-db86-4fed-9faa-dbc2fe29f373"
+  },
+  {
+   "a": "Michael Dombrowiecki",
+   "b": "Nicholas Lugo",
+   "team": "Monroe",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 0.5,
+   "avgActual": 1,
+   "avgExpected": -0.3,
+   "aId": "3ac34ef1-17a5-4ab6-8d17-be4bd5a0a040",
+   "bId": "8f9be7cc-3ddf-436f-8727-02cbdd0d453f"
+  },
+  {
+   "a": "Kyle Martin",
+   "b": "Kyle Kelly",
+   "team": "Bounce Tempest",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 0.5,
+   "avgActual": -0.3,
+   "avgExpected": -1.6,
+   "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
+   "bId": "e0faca04-4875-4806-b0a3-4830f4dcd52e"
   },
   {
    "a": "Michael Gilbert",
@@ -14181,7 +14207,7 @@
    "l": 1,
    "synergy": 0.5,
    "avgActual": 4,
-   "avgExpected": 3.1,
+   "avgExpected": 3.2,
    "aId": "57666861-23d0-4809-9556-b646579f2fd6",
    "bId": "adc25ed0-4bc3-47da-9509-4caeb8f90185"
   },
@@ -14194,7 +14220,7 @@
    "l": 3,
    "synergy": 0.5,
    "avgActual": 4.8,
-   "avgExpected": 4,
+   "avgExpected": 4.1,
    "aId": "631b24ae-9bc2-4db3-964b-33f86933021e",
    "bId": "adc25ed0-4bc3-47da-9509-4caeb8f90185"
   },
@@ -14207,22 +14233,22 @@
    "l": 2,
    "synergy": 0.5,
    "avgActual": 3.2,
-   "avgExpected": 2.4,
+   "avgExpected": 2.3,
    "aId": "1448a485-6172-48af-96e0-f4876e9c5268",
    "bId": "20c15f19-5b27-4c9f-bc75-da3d516a015b"
   },
   {
-   "a": "Jr Burrs",
-   "b": "Harrison Bohrer",
-   "team": "Bounce Malvern",
-   "n": 5,
-   "w": 5,
+   "a": "Tayon Hart",
+   "b": "Nicholas Lugo",
+   "team": "Monroe",
+   "n": 4,
+   "w": 4,
    "l": 0,
    "synergy": 0.5,
-   "avgActual": 4.8,
-   "avgExpected": 4,
-   "aId": "870112b1-afc3-4ff6-b784-7f872210bf37",
-   "bId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42"
+   "avgActual": 3.8,
+   "avgExpected": 2.7,
+   "aId": "545f9968-fc0a-420b-ba42-db16c6e1f884",
+   "bId": "8f9be7cc-3ddf-436f-8727-02cbdd0d453f"
   },
   {
    "a": "Ashish Kumar",
@@ -14236,6 +14262,19 @@
    "avgExpected": -2.5,
    "aId": "5df02573-21d4-40ea-8b41-f81372a474b3",
    "bId": "ac44fd3c-0c87-47aa-bf26-4333b632f524"
+  },
+  {
+   "a": "Daniel Hadley",
+   "b": "Dan Carpenter",
+   "team": "Jersey Devil",
+   "n": 9,
+   "w": 4,
+   "l": 5,
+   "synergy": 0.5,
+   "avgActual": 0,
+   "avgExpected": -0.7,
+   "aId": "23adcd68-130d-4176-b367-d3cd31260d21",
+   "bId": "2811dd08-7b50-455b-bc23-46b064a912eb"
   },
   {
    "a": "Eric Ruiz",
@@ -14285,61 +14324,22 @@
    "l": 4,
    "synergy": 0.4,
    "avgActual": 0.4,
-   "avgExpected": -0.2,
+   "avgExpected": -0.1,
    "aId": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
    "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
   },
   {
-   "a": "Jordan Demcher",
-   "b": "Harvey Mitchell",
-   "team": "Bounce Malvern",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": 0.4,
-   "avgActual": 6.8,
-   "avgExpected": 5.9,
-   "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
-   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
-  },
-  {
-   "a": "Kevin Sheehan",
-   "b": "Bryan Mccourt",
-   "team": "Home Court",
+   "a": "Kyle Martin",
+   "b": "David Brandolph",
+   "team": "Bounce Tempest",
    "n": 9,
-   "w": 6,
-   "l": 3,
+   "w": 7,
+   "l": 2,
    "synergy": 0.4,
-   "avgActual": 2.2,
-   "avgExpected": 1.7,
-   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
-   "bId": "74f9fe34-f8c5-49dd-b504-939d0b4f5aaa"
-  },
-  {
-   "a": "Kevin Sheehan",
-   "b": "Michael Vincent",
-   "team": "Home Court",
-   "n": 10,
-   "w": 6,
-   "l": 4,
-   "synergy": 0.4,
-   "avgActual": 1.8,
-   "avgExpected": 1.3,
-   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
-   "bId": "7f44421c-476c-4857-99ed-3376b32289ca"
-  },
-  {
-   "a": "Mario Contreras",
-   "b": "Frederick Cox",
-   "team": "Jersey Devil",
-   "n": 12,
-   "w": 2,
-   "l": 10,
-   "synergy": 0.4,
-   "avgActual": -4.4,
-   "avgExpected": -4.9,
-   "aId": "323d96c3-4160-410b-96a5-87263e825f62",
-   "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
+   "avgActual": 4.2,
+   "avgExpected": 3.6,
+   "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
+   "bId": "be10853a-1f2c-4b56-8fd7-902ddc686401"
   },
   {
    "a": "Mark Waters",
@@ -14355,17 +14355,30 @@
    "bId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9"
   },
   {
-   "a": "Rajeeth Nadig",
-   "b": "Sree Harsha Konduru",
-   "team": "Pickle House",
-   "n": 17,
-   "w": 12,
-   "l": 5,
+   "a": "Dilip Patel",
+   "b": "Ziyu Huang",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 4,
+   "w": 2,
+   "l": 2,
    "synergy": 0.4,
-   "avgActual": 3.1,
-   "avgExpected": 2.6,
-   "aId": "20c15f19-5b27-4c9f-bc75-da3d516a015b",
-   "bId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd"
+   "avgActual": 1.3,
+   "avgExpected": 0.6,
+   "aId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168",
+   "bId": "d06d8b3c-72d6-4ae3-ade8-d7cb7cbd70f7"
+  },
+  {
+   "a": "Ashish Kumar",
+   "b": "Pritpal Singh",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 19,
+   "w": 15,
+   "l": 4,
+   "synergy": 0.4,
+   "avgActual": 5.2,
+   "avgExpected": 4.7,
+   "aId": "5df02573-21d4-40ea-8b41-f81372a474b3",
+   "bId": "631b24ae-9bc2-4db3-964b-33f86933021e"
   },
   {
    "a": "Jeff Laniado",
@@ -14376,34 +14389,47 @@
    "l": 4,
    "synergy": 0.4,
    "avgActual": 1.7,
-   "avgExpected": 1.1,
+   "avgExpected": 1,
    "aId": "06d52e99-941a-4ced-9968-f56e6075105a",
    "bId": "f68fa078-e500-4427-9d65-338e840f318c"
   },
   {
-   "a": "Xan Hong",
-   "b": "Aleks Mirkovic",
-   "team": "Dill Dinkers Newport",
-   "n": 12,
-   "w": 2,
-   "l": 10,
+   "a": "Jeff Axelrad",
+   "b": "Jesse Mynahan",
+   "team": "Montville",
+   "n": 3,
+   "w": 3,
+   "l": 0,
    "synergy": 0.4,
-   "avgActual": -5.4,
-   "avgExpected": -6,
-   "aId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df",
-   "bId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c"
+   "avgActual": 2.7,
+   "avgExpected": 1.6,
+   "aId": "27009a0b-037c-4934-9f52-d21c928ef173",
+   "bId": "66b5f8fe-1456-4ca5-ba6a-9ee4de2052cb"
   },
   {
-   "a": "Jimmy Ramja",
+   "a": "Alessio Muscara",
+   "b": "Steven Hummel",
+   "team": "Picklr Newtown",
+   "n": 6,
+   "w": 5,
+   "l": 1,
+   "synergy": 0.4,
+   "avgActual": 1.3,
+   "avgExpected": 0.7,
+   "aId": "4a5131e4-a912-4913-8ff5-9281e53c6974",
+   "bId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca"
+  },
+  {
+   "a": "David Wheeler",
    "b": "Kyle Korman",
    "team": "Pickleball HQ",
-   "n": 11,
-   "w": 9,
-   "l": 2,
+   "n": 9,
+   "w": 6,
+   "l": 3,
    "synergy": 0.4,
-   "avgActual": 4.3,
-   "avgExpected": 3.8,
-   "aId": "ade57877-7c11-4a46-88bf-789a50906901",
+   "avgActual": 3.1,
+   "avgExpected": 2.5,
+   "aId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f",
    "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
   {
@@ -14433,6 +14459,32 @@
    "bId": "a2fc30f9-b494-4781-900e-1e0b7d531f02"
   },
   {
+   "a": "Matt Inzerillo",
+   "b": "Andress Mims",
+   "team": "APC Garden State",
+   "n": 12,
+   "w": 4,
+   "l": 8,
+   "synergy": 0.4,
+   "avgActual": -1.7,
+   "avgExpected": -2.3,
+   "aId": "51ceabf9-8258-4835-9835-c7d915220185",
+   "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
+  },
+  {
+   "a": "Jose Campos",
+   "b": "Carlos Idrovo",
+   "team": "Pickleball HQ",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": 0.4,
+   "avgActual": 0.5,
+   "avgExpected": -0.2,
+   "aId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f",
+   "bId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d"
+  },
+  {
    "a": "Malay Kaity",
    "b": "Jesse Pettit",
    "team": "Dill Dinkers Newport",
@@ -14444,6 +14496,19 @@
    "avgExpected": -5.7,
    "aId": "199ae8e1-22b4-4d8d-a41d-29cb984a3b33",
    "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
+  },
+  {
+   "a": "Sal Bwint",
+   "b": "Lincoln Jensen",
+   "team": "Bounce Malvern",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": 0.4,
+   "avgActual": 1.3,
+   "avgExpected": 0.5,
+   "aId": "8db75058-7f84-48bc-9a6c-e15a8fa1a71e",
+   "bId": "98842749-0d7d-4b20-b78a-50c79d087699"
   },
   {
    "a": "Mario Contreras",
@@ -14459,42 +14524,16 @@
    "bId": "d411862a-491a-47dc-93a8-4a12f821afd7"
   },
   {
-   "a": "Neil Dedhia",
-   "b": "Jitendra Arora",
-   "team": "Pickle House",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": 0.4,
-   "avgActual": -0.2,
-   "avgExpected": -1.1,
-   "aId": "20f3e907-41d8-40bb-8cef-cb6fed84a2aa",
-   "bId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0"
-  },
-  {
-   "a": "Graham Heavenrich",
-   "b": "Matt Enz",
-   "team": "Bounce Malvern",
-   "n": 6,
-   "w": 6,
-   "l": 0,
-   "synergy": 0.4,
-   "avgActual": 4.3,
-   "avgExpected": 3.6,
-   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
-   "bId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3"
-  },
-  {
-   "a": "Aaron Chan",
+   "a": "Ashish Kumar",
    "b": "Dilip Patel",
    "team": "Pickleball Kingdom Hamilton",
-   "n": 3,
-   "w": 1,
+   "n": 9,
+   "w": 7,
    "l": 2,
    "synergy": 0.4,
-   "avgActual": -1.3,
-   "avgExpected": -2.3,
-   "aId": "57666861-23d0-4809-9556-b646579f2fd6",
+   "avgActual": 4,
+   "avgExpected": 3.4,
+   "aId": "5df02573-21d4-40ea-8b41-f81372a474b3",
    "bId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168"
   },
   {
@@ -14511,19 +14550,6 @@
    "bId": "b4cbf5ad-5c2c-46bf-bf50-f50683964b46"
   },
   {
-   "a": "John Pineda",
-   "b": "David Tabacco",
-   "team": "Flemington",
-   "n": 5,
-   "w": 1,
-   "l": 4,
-   "synergy": 0.4,
-   "avgActual": -3.8,
-   "avgExpected": -4.6,
-   "aId": "099e3831-88c1-4907-9869-f193db58b64b",
-   "bId": "717d97f0-4f08-476f-9c53-7595605bc0b0"
-  },
-  {
    "a": "Joel Steinbrunner",
    "b": "Aleks Mirkovic",
    "team": "Dill Dinkers Newport",
@@ -14537,6 +14563,19 @@
    "bId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c"
   },
   {
+   "a": "Hua Lin",
+   "b": "Ian Kohn",
+   "team": "Dill Dinkers Freehold",
+   "n": 9,
+   "w": 2,
+   "l": 7,
+   "synergy": 0.4,
+   "avgActual": -2.3,
+   "avgExpected": -2.9,
+   "aId": "6b263caa-80f7-40d2-9248-559f91ffe71e",
+   "bId": "ef0e9803-0038-4cb9-ad16-a55c54f00339"
+  },
+  {
    "a": "Alexander King",
    "b": "Andrew Lin",
    "team": "Allstar Pickler",
@@ -14548,19 +14587,6 @@
    "avgExpected": 5.8,
    "aId": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8",
    "bId": "3bdfa83e-2025-4441-b347-fade413a4179"
-  },
-  {
-   "a": "Alessio Muscara",
-   "b": "Angelo Disipio",
-   "team": "Picklr Newtown",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": 0.4,
-   "avgActual": -3.7,
-   "avgExpected": -4.5,
-   "aId": "4a5131e4-a912-4913-8ff5-9281e53c6974",
-   "bId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb"
   },
   {
    "a": "Sean Diamond",
@@ -14615,6 +14641,19 @@
    "bId": "e41c0cda-fb97-4912-8e8a-fa99ff1725d0"
   },
   {
+   "a": "Carlos Idrovo",
+   "b": "Kyle Korman",
+   "team": "Pickleball HQ",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": 0.4,
+   "avgActual": 2,
+   "avgExpected": 1.3,
+   "aId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d",
+   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
+  },
+  {
    "a": "John Pineda",
    "b": "Josh Rito",
    "team": "Flemington",
@@ -14628,17 +14667,17 @@
    "bId": "a4c54a14-35b4-4b90-aabd-3d81ad719f4d"
   },
   {
-   "a": "Daniel Hadley",
-   "b": "Dan Carpenter",
-   "team": "Jersey Devil",
-   "n": 9,
+   "a": "Paul Perumaly",
+   "b": "Jared Rapoport",
+   "team": "Bounce Tempest",
+   "n": 8,
    "w": 4,
-   "l": 5,
+   "l": 4,
    "synergy": 0.4,
-   "avgActual": 0,
-   "avgExpected": -0.6,
-   "aId": "23adcd68-130d-4176-b367-d3cd31260d21",
-   "bId": "2811dd08-7b50-455b-bc23-46b064a912eb"
+   "avgActual": 0.8,
+   "avgExpected": 0.2,
+   "aId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
+   "bId": "b19f3a31-ce60-4c40-b903-1fd60c95f649"
   },
   {
    "a": "Ben CortéS",
@@ -14649,7 +14688,7 @@
    "l": 2,
    "synergy": 0.4,
    "avgActual": -1,
-   "avgExpected": -2,
+   "avgExpected": -1.9,
    "aId": "4d89659f-a86c-4416-93f2-5c868fe0e984",
    "bId": "cf86f914-08ca-4df6-9cdb-74a23afc2478"
   },
@@ -14667,19 +14706,6 @@
    "bId": "e9d967d2-d906-43e5-9ab9-afc93f17df03"
   },
   {
-   "a": "Derek Livingston",
-   "b": "John Darrah",
-   "team": "Jersey Devil",
-   "n": 8,
-   "w": 6,
-   "l": 2,
-   "synergy": 0.4,
-   "avgActual": 2.1,
-   "avgExpected": 1.6,
-   "aId": "593561e7-e873-4261-85ee-25b6ab524bfa",
-   "bId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84"
-  },
-  {
    "a": "Jesse Mynahan",
    "b": "Xhulio Kola",
    "team": "Montville",
@@ -14688,7 +14714,7 @@
    "l": 3,
    "synergy": 0.4,
    "avgActual": 3.4,
-   "avgExpected": 2.9,
+   "avgExpected": 2.8,
    "aId": "66b5f8fe-1456-4ca5-ba6a-9ee4de2052cb",
    "bId": "765b48a2-1800-4796-9b6e-39f78b3dfe8c"
   },
@@ -14706,17 +14732,17 @@
    "bId": "2d37c246-0ab5-45ca-bb7b-c869e24452b5"
   },
   {
-   "a": "Kyle Martin",
-   "b": "David Brandolph",
-   "team": "Bounce Tempest",
-   "n": 9,
-   "w": 7,
-   "l": 2,
+   "a": "Jr Burrs",
+   "b": "Ryan Hathaway",
+   "team": "Bounce Malvern",
+   "n": 5,
+   "w": 4,
+   "l": 1,
    "synergy": 0.3,
-   "avgActual": 4.2,
-   "avgExpected": 3.7,
-   "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
-   "bId": "be10853a-1f2c-4b56-8fd7-902ddc686401"
+   "avgActual": 4.8,
+   "avgExpected": 4.3,
+   "aId": "870112b1-afc3-4ff6-b784-7f872210bf37",
+   "bId": "8b8ebfab-9618-4bba-a52b-6aa7679d3390"
   },
   {
    "a": "David Brandolph",
@@ -14732,17 +14758,56 @@
    "bId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
   },
   {
-   "a": "Dilip Patel",
-   "b": "Ziyu Huang",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 4,
-   "w": 2,
-   "l": 2,
+   "a": "Kevin Sheehan",
+   "b": "Bryan Mccourt",
+   "team": "Home Court",
+   "n": 9,
+   "w": 6,
+   "l": 3,
    "synergy": 0.3,
-   "avgActual": 1.3,
-   "avgExpected": 0.6,
-   "aId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168",
-   "bId": "d06d8b3c-72d6-4ae3-ade8-d7cb7cbd70f7"
+   "avgActual": 2.2,
+   "avgExpected": 1.8,
+   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
+   "bId": "74f9fe34-f8c5-49dd-b504-939d0b4f5aaa"
+  },
+  {
+   "a": "Kevin Sheehan",
+   "b": "Michael Vincent",
+   "team": "Home Court",
+   "n": 10,
+   "w": 6,
+   "l": 4,
+   "synergy": 0.3,
+   "avgActual": 1.8,
+   "avgExpected": 1.4,
+   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
+   "bId": "7f44421c-476c-4857-99ed-3376b32289ca"
+  },
+  {
+   "a": "Mario Contreras",
+   "b": "Frederick Cox",
+   "team": "Jersey Devil",
+   "n": 12,
+   "w": 2,
+   "l": 10,
+   "synergy": 0.3,
+   "avgActual": -4.4,
+   "avgExpected": -4.8,
+   "aId": "323d96c3-4160-410b-96a5-87263e825f62",
+   "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
+  },
+  {
+   "a": "Harsh Upadhyaya",
+   "b": "Pritpal Singh",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 16,
+   "w": 10,
+   "l": 6,
+   "synergy": 0.3,
+   "avgActual": 2.1,
+   "avgExpected": 1.8,
+   "aId": "3b9648e1-481c-4007-9932-d8df648f7bab",
+   "bId": "631b24ae-9bc2-4db3-964b-33f86933021e"
   },
   {
    "a": "Sree Harsha Konduru",
@@ -14753,7 +14818,7 @@
    "l": 1,
    "synergy": 0.3,
    "avgActual": 1.4,
-   "avgExpected": 0.9,
+   "avgExpected": 0.8,
    "aId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
    "bId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0"
   },
@@ -14769,19 +14834,6 @@
    "avgExpected": -1.6,
    "aId": "667a80aa-7b06-46b5-a4ae-6989224ab5f9",
    "bId": "e1d9f3bc-ec4e-4690-810c-a67452049768"
-  },
-  {
-   "a": "Shreyas Suresh Hassan",
-   "b": "Andy Knight",
-   "team": "PickleRage Union County",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": 0.3,
-   "avgActual": -1,
-   "avgExpected": -1.6,
-   "aId": "e1d9f3bc-ec4e-4690-810c-a67452049768",
-   "bId": "fd8fa2a4-7f58-41d2-897e-e7df225c4ad0"
   },
   {
    "a": "John Fallone",
@@ -14810,19 +14862,6 @@
    "bId": "fbde98cb-9eee-431b-b164-244249c26728"
   },
   {
-   "a": "Alessio Muscara",
-   "b": "Steven Hummel",
-   "team": "Picklr Newtown",
-   "n": 6,
-   "w": 5,
-   "l": 1,
-   "synergy": 0.3,
-   "avgActual": 1.3,
-   "avgExpected": 0.8,
-   "aId": "4a5131e4-a912-4913-8ff5-9281e53c6974",
-   "bId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca"
-  },
-  {
    "a": "Michael Vollmer",
    "b": "Big G",
    "team": "Dill Dinkers Freehold",
@@ -14844,9 +14883,22 @@
    "l": 4,
    "synergy": 0.3,
    "avgActual": 0.6,
-   "avgExpected": 0.2,
+   "avgExpected": 0.1,
    "aId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f",
    "bId": "40681083-620d-4293-829f-91121323135c"
+  },
+  {
+   "a": "Jimmy Ramja",
+   "b": "David Wheeler",
+   "team": "Pickleball HQ",
+   "n": 23,
+   "w": 17,
+   "l": 6,
+   "synergy": 0.3,
+   "avgActual": 2.2,
+   "avgExpected": 1.8,
+   "aId": "ade57877-7c11-4a46-88bf-789a50906901",
+   "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
   },
   {
    "a": "John Fallone",
@@ -14875,19 +14927,6 @@
    "bId": "6a70d918-9cd3-47d0-a40a-901a406452b6"
   },
   {
-   "a": "Michael Vincent",
-   "b": "Jacob Yoo",
-   "team": "Home Court",
-   "n": 5,
-   "w": 3,
-   "l": 2,
-   "synergy": 0.3,
-   "avgActual": 0.4,
-   "avgExpected": -0.1,
-   "aId": "7f44421c-476c-4857-99ed-3376b32289ca",
-   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
-  },
-  {
    "a": "Marc Padre",
    "b": "Akash Raju",
    "team": "Pickleball Kingdom Hillsborough",
@@ -14896,48 +14935,9 @@
    "l": 0,
    "synergy": 0.3,
    "avgActual": 8,
-   "avgExpected": 7.3,
+   "avgExpected": 7.2,
    "aId": "a131a707-f20e-4838-9dcf-7cecb40c2705",
    "bId": "a2fc30f9-b494-4781-900e-1e0b7d531f02"
-  },
-  {
-   "a": "Michael Johnson",
-   "b": "Andy Ro",
-   "team": "Picklr Newtown",
-   "n": 5,
-   "w": 3,
-   "l": 2,
-   "synergy": 0.3,
-   "avgActual": -0.4,
-   "avgExpected": -0.9,
-   "aId": "4f98756a-9726-48fe-a241-2579f96eee16",
-   "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
-  },
-  {
-   "a": "Matt Inzerillo",
-   "b": "Andress Mims",
-   "team": "APC Garden State",
-   "n": 12,
-   "w": 4,
-   "l": 8,
-   "synergy": 0.3,
-   "avgActual": -1.7,
-   "avgExpected": -2.2,
-   "aId": "51ceabf9-8258-4835-9835-c7d915220185",
-   "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
-  },
-  {
-   "a": "Jose Campos",
-   "b": "Carlos Idrovo",
-   "team": "Pickleball HQ",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": 0.3,
-   "avgActual": 0.5,
-   "avgExpected": -0.1,
-   "aId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f",
-   "bId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d"
   },
   {
    "a": "Harsh Upadhyaya",
@@ -14948,22 +14948,22 @@
    "l": 2,
    "synergy": 0.3,
    "avgActual": 2,
-   "avgExpected": 1.5,
+   "avgExpected": 1.6,
    "aId": "3b9648e1-481c-4007-9932-d8df648f7bab",
    "bId": "5df02573-21d4-40ea-8b41-f81372a474b3"
   },
   {
-   "a": "Andrew Neave",
-   "b": "Matheus Korndoerfer",
+   "a": "Dan Ladislaw",
+   "b": "Jr Burrs",
    "team": "Bounce Malvern",
-   "n": 9,
-   "w": 8,
+   "n": 3,
+   "w": 2,
    "l": 1,
    "synergy": 0.3,
-   "avgActual": 3.9,
-   "avgExpected": 3.5,
-   "aId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0",
-   "bId": "e1f41428-436c-436e-b752-af9cead487be"
+   "avgActual": 4.7,
+   "avgExpected": 3.9,
+   "aId": "31b78615-afb3-4856-8cb1-de2b8d43a115",
+   "bId": "870112b1-afc3-4ff6-b784-7f872210bf37"
   },
   {
    "a": "Yongzhe Tian",
@@ -14979,43 +14979,17 @@
    "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
   },
   {
-   "a": "Timothy Lynskey",
-   "b": "Gary White",
-   "team": "Premiere",
-   "n": 10,
-   "w": 4,
-   "l": 6,
+   "a": "Aaron Chan",
+   "b": "Dilip Patel",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 3,
+   "w": 1,
+   "l": 2,
    "synergy": 0.3,
-   "avgActual": -0.1,
-   "avgExpected": -0.5,
-   "aId": "718c6948-a987-43bb-a1f3-cf7aead75edb",
-   "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
-  },
-  {
-   "a": "Vinay Mutt",
-   "b": "Andy Knight",
-   "team": "PickleRage Union County",
-   "n": 6,
-   "w": 0,
-   "l": 6,
-   "synergy": 0.3,
-   "avgActual": -6.2,
-   "avgExpected": -6.7,
-   "aId": "7caafc32-1aed-4fb7-b145-baf82cbbe2d2",
-   "bId": "fd8fa2a4-7f58-41d2-897e-e7df225c4ad0"
-  },
-  {
-   "a": "Hua Lin",
-   "b": "Ian Kohn",
-   "team": "Dill Dinkers Freehold",
-   "n": 9,
-   "w": 2,
-   "l": 7,
-   "synergy": 0.3,
-   "avgActual": -2.3,
-   "avgExpected": -2.8,
-   "aId": "6b263caa-80f7-40d2-9248-559f91ffe71e",
-   "bId": "ef0e9803-0038-4cb9-ad16-a55c54f00339"
+   "avgActual": -1.3,
+   "avgExpected": -2.1,
+   "aId": "57666861-23d0-4809-9556-b646579f2fd6",
+   "bId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168"
   },
   {
    "a": "Ren Macalalag",
@@ -15044,6 +15018,19 @@
    "bId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce"
   },
   {
+   "a": "Alessio Muscara",
+   "b": "Angelo Disipio",
+   "team": "Picklr Newtown",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": 0.3,
+   "avgActual": -3.7,
+   "avgExpected": -4.3,
+   "aId": "4a5131e4-a912-4913-8ff5-9281e53c6974",
+   "bId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb"
+  },
+  {
    "a": "Uttam Purohit",
    "b": "Shawn Gold",
    "team": "Monroe",
@@ -15070,6 +15057,19 @@
    "bId": "45ea05c6-ef48-4b0a-9f71-a640be038d08"
   },
   {
+   "a": "Jr Burrs",
+   "b": "Harrison Bohrer",
+   "team": "Bounce Malvern",
+   "n": 6,
+   "w": 5,
+   "l": 1,
+   "synergy": 0.3,
+   "avgActual": 3.7,
+   "avgExpected": 3.2,
+   "aId": "870112b1-afc3-4ff6-b784-7f872210bf37",
+   "bId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42"
+  },
+  {
    "a": "J-P Lautenschlager",
    "b": "Gary Garretson",
    "team": "Picklr Newtown",
@@ -15078,7 +15078,7 @@
    "l": 4,
    "synergy": 0.3,
    "avgActual": -3.2,
-   "avgExpected": -3.8,
+   "avgExpected": -3.7,
    "aId": "5c3659f9-08d3-4745-832b-f7dd3f8c5ae5",
    "bId": "d4126276-6b83-42be-b943-9957df46992c"
   },
@@ -15094,32 +15094,6 @@
    "avgExpected": 3.2,
    "aId": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8",
    "bId": "f46a315a-aae5-44b5-ab45-6949706396fd"
-  },
-  {
-   "a": "Carlos Idrovo",
-   "b": "Kyle Korman",
-   "team": "Pickleball HQ",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": 0.3,
-   "avgActual": 2,
-   "avgExpected": 1.4,
-   "aId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d",
-   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
-  },
-  {
-   "a": "Paul Perumaly",
-   "b": "Jared Rapoport",
-   "team": "Bounce Tempest",
-   "n": 8,
-   "w": 4,
-   "l": 4,
-   "synergy": 0.3,
-   "avgActual": 0.8,
-   "avgExpected": 0.2,
-   "aId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
-   "bId": "b19f3a31-ce60-4c40-b903-1fd60c95f649"
   },
   {
    "a": "Christopher Monzon",
@@ -15143,7 +15117,7 @@
    "l": 3,
    "synergy": 0.3,
    "avgActual": 5.2,
-   "avgExpected": 4.8,
+   "avgExpected": 4.9,
    "aId": "20c15f19-5b27-4c9f-bc75-da3d516a015b",
    "bId": "aabb2c71-bc56-468e-91b9-d431d6f2d26b"
   },
@@ -15156,9 +15130,22 @@
    "l": 2,
    "synergy": 0.3,
    "avgActual": 0.3,
-   "avgExpected": -0.5,
+   "avgExpected": -0.4,
    "aId": "0adc78f0-0318-418d-bae1-f92d3ca5443d",
    "bId": "4d89659f-a86c-4416-93f2-5c868fe0e984"
+  },
+  {
+   "a": "Derek Livingston",
+   "b": "John Darrah",
+   "team": "Jersey Devil",
+   "n": 8,
+   "w": 6,
+   "l": 2,
+   "synergy": 0.3,
+   "avgActual": 2.1,
+   "avgExpected": 1.6,
+   "aId": "593561e7-e873-4261-85ee-25b6ab524bfa",
+   "bId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84"
   },
   {
    "a": "Guanqin Ma",
@@ -15169,7 +15156,7 @@
    "l": 1,
    "synergy": 0.3,
    "avgActual": 1,
-   "avgExpected": 0.4,
+   "avgExpected": 0.5,
    "aId": "b8b05708-e9f0-4f12-aa4a-f4993f2551fb",
    "bId": "edbeb52a-85fd-48ff-acc5-a5c8415a731d"
   },
@@ -15195,22 +15182,22 @@
    "l": 1,
    "synergy": 0.2,
    "avgActual": 1.3,
-   "avgExpected": 0.8,
+   "avgExpected": 0.9,
    "aId": "39c75937-8a66-4688-85f8-6c547400e441",
    "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
   },
   {
-   "a": "Jared Rapoport",
-   "b": "Vincent Rigoglioso",
-   "team": "Bounce Tempest",
-   "n": 12,
-   "w": 3,
-   "l": 9,
+   "a": "Graham Heavenrich",
+   "b": "Harvey Mitchell",
+   "team": "Bounce Malvern",
+   "n": 15,
+   "w": 12,
+   "l": 3,
    "synergy": 0.2,
-   "avgActual": -1.6,
-   "avgExpected": -1.8,
-   "aId": "b19f3a31-ce60-4c40-b903-1fd60c95f649",
-   "bId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
+   "avgActual": 5.9,
+   "avgExpected": 5.6,
+   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
+   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
   },
   {
    "a": "Kevin Sheehan",
@@ -15221,7 +15208,7 @@
    "l": 5,
    "synergy": 0.2,
    "avgActual": 1.4,
-   "avgExpected": 1.1,
+   "avgExpected": 1.2,
    "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
    "bId": "b5dec967-9e3a-49b4-b136-597711d099cc"
   },
@@ -15252,6 +15239,32 @@
    "bId": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3"
   },
   {
+   "a": "Chris Machuzak",
+   "b": "Andress Mims",
+   "team": "APC Garden State",
+   "n": 12,
+   "w": 1,
+   "l": 11,
+   "synergy": 0.2,
+   "avgActual": -4,
+   "avgExpected": -4.2,
+   "aId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7",
+   "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
+  },
+  {
+   "a": "Uzoma Nwankwo",
+   "b": "Andress Mims",
+   "team": "APC Garden State",
+   "n": 11,
+   "w": 5,
+   "l": 6,
+   "synergy": 0.2,
+   "avgActual": -1.2,
+   "avgExpected": -1.4,
+   "aId": "c6482905-6954-4241-a6c3-ba077c367846",
+   "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
+  },
+  {
    "a": "Jimmy Shapiro",
    "b": "Andress Mims",
    "team": "APC Garden State",
@@ -15278,19 +15291,6 @@
    "bId": "6a2ea39b-8b67-4cdf-83f7-c16fb3224655"
   },
   {
-   "a": "Harsh Upadhyaya",
-   "b": "Pritpal Singh",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 16,
-   "w": 10,
-   "l": 6,
-   "synergy": 0.2,
-   "avgActual": 2.1,
-   "avgExpected": 1.8,
-   "aId": "3b9648e1-481c-4007-9932-d8df648f7bab",
-   "bId": "631b24ae-9bc2-4db3-964b-33f86933021e"
-  },
-  {
    "a": "Pritpal Singh",
    "b": "Dhruv Dobariya",
    "team": "Pickleball Kingdom Hamilton",
@@ -15304,6 +15304,19 @@
    "bId": "ac44fd3c-0c87-47aa-bf26-4333b632f524"
   },
   {
+   "a": "Shreyas Suresh Hassan",
+   "b": "Andy Knight",
+   "team": "PickleRage Union County",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 0.2,
+   "avgActual": -1,
+   "avgExpected": -1.5,
+   "aId": "e1d9f3bc-ec4e-4690-810c-a67452049768",
+   "bId": "fd8fa2a4-7f58-41d2-897e-e7df225c4ad0"
+  },
+  {
    "a": "Jason Wu",
    "b": "Steven Hummel",
    "team": "Picklr Newtown",
@@ -15312,7 +15325,7 @@
    "l": 7,
    "synergy": 0.2,
    "avgActual": 0.5,
-   "avgExpected": 0.2,
+   "avgExpected": 0.1,
    "aId": "5e42a5f7-22d1-4613-a829-b62121ddc704",
    "bId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca"
   },
@@ -15325,9 +15338,22 @@
    "l": 1,
    "synergy": 0.2,
    "avgActual": 2,
-   "avgExpected": 1.5,
+   "avgExpected": 1.6,
    "aId": "06a3741d-10e5-462b-ba95-aa997d4eb8ea",
    "bId": "5e42a5f7-22d1-4613-a829-b62121ddc704"
+  },
+  {
+   "a": "Michael Vincent",
+   "b": "Jacob Yoo",
+   "team": "Home Court",
+   "n": 5,
+   "w": 3,
+   "l": 2,
+   "synergy": 0.2,
+   "avgActual": 0.4,
+   "avgExpected": 0,
+   "aId": "7f44421c-476c-4857-99ed-3376b32289ca",
+   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
   {
    "a": "Christopher Monzon",
@@ -15369,6 +15395,19 @@
    "bId": "8cebf901-66b9-41d0-963d-12dac7334c8f"
   },
   {
+   "a": "Michael Johnson",
+   "b": "Andy Ro",
+   "team": "Picklr Newtown",
+   "n": 5,
+   "w": 3,
+   "l": 2,
+   "synergy": 0.2,
+   "avgActual": -0.4,
+   "avgExpected": -0.8,
+   "aId": "4f98756a-9726-48fe-a241-2579f96eee16",
+   "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
+  },
+  {
    "a": "Joseph Luka",
    "b": "Jimmy Lee",
    "team": "Bounce Tempest",
@@ -15390,35 +15429,9 @@
    "l": 5,
    "synergy": 0.2,
    "avgActual": -1.6,
-   "avgExpected": -1.9,
+   "avgExpected": -1.8,
    "aId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168",
    "bId": "ac44fd3c-0c87-47aa-bf26-4333b632f524"
-  },
-  {
-   "a": "Dan Ladislaw",
-   "b": "Jr Burrs",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": 0.2,
-   "avgActual": 4.7,
-   "avgExpected": 4.1,
-   "aId": "31b78615-afb3-4856-8cb1-de2b8d43a115",
-   "bId": "870112b1-afc3-4ff6-b784-7f872210bf37"
-  },
-  {
-   "a": "Jr Burrs",
-   "b": "Jamison Rowles",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": 0.2,
-   "avgActual": 2.7,
-   "avgExpected": 2.2,
-   "aId": "870112b1-afc3-4ff6-b784-7f872210bf37",
-   "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
   },
   {
    "a": "Andrew Ferraro",
@@ -15434,17 +15447,30 @@
    "bId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7"
   },
   {
-   "a": "Jacob Rosengarten",
-   "b": "David Bogatyrev",
-   "team": "Monroe",
-   "n": 14,
-   "w": 8,
+   "a": "Timothy Lynskey",
+   "b": "Gary White",
+   "team": "Premiere",
+   "n": 10,
+   "w": 4,
    "l": 6,
    "synergy": 0.2,
-   "avgActual": 2.5,
-   "avgExpected": 2.2,
-   "aId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc",
-   "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
+   "avgActual": -0.1,
+   "avgExpected": -0.4,
+   "aId": "718c6948-a987-43bb-a1f3-cf7aead75edb",
+   "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
+  },
+  {
+   "a": "Vinay Mutt",
+   "b": "Andy Knight",
+   "team": "PickleRage Union County",
+   "n": 6,
+   "w": 0,
+   "l": 6,
+   "synergy": 0.2,
+   "avgActual": -6.2,
+   "avgExpected": -6.6,
+   "aId": "7caafc32-1aed-4fb7-b145-baf82cbbe2d2",
+   "bId": "fd8fa2a4-7f58-41d2-897e-e7df225c4ad0"
   },
   {
    "a": "Matthew Carrington",
@@ -15481,7 +15507,7 @@
    "l": 2,
    "synergy": 0.2,
    "avgActual": 0.3,
-   "avgExpected": -0.2,
+   "avgExpected": -0.1,
    "aId": "2d439cdc-347e-4beb-9975-1b31bc46f2df",
    "bId": "d4126276-6b83-42be-b943-9957df46992c"
   },
@@ -15494,7 +15520,7 @@
    "l": 3,
    "synergy": 0.2,
    "avgActual": 0.5,
-   "avgExpected": 0.1,
+   "avgExpected": 0.2,
    "aId": "c737d3dd-dfe2-4f58-a095-fb40fc601866",
    "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
@@ -15507,7 +15533,7 @@
    "l": 4,
    "synergy": 0.2,
    "avgActual": -1.6,
-   "avgExpected": -1.8,
+   "avgExpected": -1.9,
    "aId": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
    "bId": "c5d07eb6-d276-4503-a077-c092e89c2ae8"
   },
@@ -15520,22 +15546,9 @@
    "l": 2,
    "synergy": 0.2,
    "avgActual": 0.8,
-   "avgExpected": 0.5,
+   "avgExpected": 0.6,
    "aId": "5df02573-21d4-40ea-8b41-f81372a474b3",
    "bId": "bf932162-305c-4efe-8b6d-b7316c0b4136"
-  },
-  {
-   "a": "Paul Perumaly",
-   "b": "Nicholas Brow",
-   "team": "Bounce Tempest",
-   "n": 9,
-   "w": 7,
-   "l": 2,
-   "synergy": 0.2,
-   "avgActual": 1.9,
-   "avgExpected": 1.7,
-   "aId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
-   "bId": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
   },
   {
    "a": "Derek Livingston",
@@ -15549,6 +15562,19 @@
    "avgExpected": 2.3,
    "aId": "593561e7-e873-4261-85ee-25b6ab524bfa",
    "bId": "81875a5e-2b65-4152-bace-b4c96517579d"
+  },
+  {
+   "a": "Ayon Codner",
+   "b": "Zane Pagotto",
+   "team": "Pickleball Kingdom Lehigh Valley",
+   "n": 7,
+   "w": 6,
+   "l": 1,
+   "synergy": 0.2,
+   "avgActual": 3.3,
+   "avgExpected": 3,
+   "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
+   "bId": "bf789141-926d-44b1-83c9-d5e5853589cb"
   },
   {
    "a": "Anthony Solares",
@@ -15572,7 +15598,7 @@
    "l": 3,
    "synergy": 0.2,
    "avgActual": 1.6,
-   "avgExpected": 1.3,
+   "avgExpected": 1.2,
    "aId": "9adf9c4e-91c0-4483-af44-9ad4a86a81ce",
    "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
   },
@@ -15585,7 +15611,7 @@
    "l": 1,
    "synergy": 0.2,
    "avgActual": 2.7,
-   "avgExpected": 2.3,
+   "avgExpected": 2.4,
    "aId": "4c6d1b49-9a66-4e43-8a49-cf56c2901a3b",
    "bId": "adc043ce-7b2d-4ae9-87e0-c927f28c473a"
   },
@@ -15601,6 +15627,19 @@
    "avgExpected": -0.5,
    "aId": "75496a80-8064-40ae-ba4b-36c156d70885",
    "bId": "add792d2-e174-42b1-8bf8-bc9e2c2aa354"
+  },
+  {
+   "a": "John Darrah",
+   "b": "Frederick Cox",
+   "team": "Jersey Devil",
+   "n": 8,
+   "w": 3,
+   "l": 5,
+   "synergy": 0.2,
+   "avgActual": -3.6,
+   "avgExpected": -3.9,
+   "aId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84",
+   "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
   },
   {
    "a": "Ren Macalalag",
@@ -15637,7 +15676,7 @@
    "l": 3,
    "synergy": 0.1,
    "avgActual": -1.6,
-   "avgExpected": -1.7,
+   "avgExpected": -1.9,
    "aId": "3ac34ef1-17a5-4ab6-8d17-be4bd5a0a040",
    "bId": "9adf9c4e-91c0-4483-af44-9ad4a86a81ce"
   },
@@ -15650,35 +15689,9 @@
    "l": 2,
    "synergy": 0.1,
    "avgActual": 2,
-   "avgExpected": 1.7,
+   "avgExpected": 1.8,
    "aId": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2",
    "bId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd"
-  },
-  {
-   "a": "Jr Burrs",
-   "b": "Ryan Hathaway",
-   "team": "Bounce Malvern",
-   "n": 5,
-   "w": 4,
-   "l": 1,
-   "synergy": 0.1,
-   "avgActual": 4.8,
-   "avgExpected": 4.6,
-   "aId": "870112b1-afc3-4ff6-b784-7f872210bf37",
-   "bId": "8b8ebfab-9618-4bba-a52b-6aa7679d3390"
-  },
-  {
-   "a": "Graham Heavenrich",
-   "b": "Harvey Mitchell",
-   "team": "Bounce Malvern",
-   "n": 13,
-   "w": 11,
-   "l": 2,
-   "synergy": 0.1,
-   "avgActual": 6.4,
-   "avgExpected": 6.2,
-   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
-   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
   },
   {
    "a": "Kyle Martin",
@@ -15689,61 +15702,35 @@
    "l": 4,
    "synergy": 0.1,
    "avgActual": -1,
-   "avgExpected": -1.2,
+   "avgExpected": -1.1,
    "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
    "bId": "b19f3a31-ce60-4c40-b903-1fd60c95f649"
   },
   {
-   "a": "Matt Enz",
-   "b": "Jr Burrs",
-   "team": "Bounce Malvern",
-   "n": 5,
-   "w": 4,
-   "l": 1,
-   "synergy": 0.1,
-   "avgActual": 4.6,
-   "avgExpected": 4.4,
-   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
-   "bId": "870112b1-afc3-4ff6-b784-7f872210bf37"
-  },
-  {
-   "a": "Jarred Goeckeler",
-   "b": "Tom Kresky",
-   "team": "Jersey Devil",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": 0.1,
-   "avgActual": 0.5,
-   "avgExpected": 0.4,
-   "aId": "084f4667-3553-4f23-b4c7-62d6c8afb42a",
-   "bId": "81875a5e-2b65-4152-bace-b4c96517579d"
-  },
-  {
-   "a": "Chris Machuzak",
-   "b": "Andress Mims",
-   "team": "APC Garden State",
+   "a": "Jared Rapoport",
+   "b": "Vincent Rigoglioso",
+   "team": "Bounce Tempest",
    "n": 12,
-   "w": 1,
-   "l": 11,
+   "w": 3,
+   "l": 9,
    "synergy": 0.1,
-   "avgActual": -4,
-   "avgExpected": -4.2,
-   "aId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7",
-   "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
+   "avgActual": -1.6,
+   "avgExpected": -1.7,
+   "aId": "b19f3a31-ce60-4c40-b903-1fd60c95f649",
+   "bId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
   },
   {
-   "a": "Uzoma Nwankwo",
-   "b": "Andress Mims",
-   "team": "APC Garden State",
-   "n": 11,
-   "w": 5,
+   "a": "John Fallone",
+   "b": "David Tabacco",
+   "team": "Flemington",
+   "n": 7,
+   "w": 1,
    "l": 6,
    "synergy": 0.1,
-   "avgActual": -1.2,
-   "avgExpected": -1.3,
-   "aId": "c6482905-6954-4241-a6c3-ba077c367846",
-   "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
+   "avgActual": -3.6,
+   "avgExpected": -3.7,
+   "aId": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
+   "bId": "717d97f0-4f08-476f-9c53-7595605bc0b0"
   },
   {
    "a": "Dan Yang",
@@ -15806,9 +15793,48 @@
    "l": 0,
    "synergy": 0.1,
    "avgActual": 5.4,
-   "avgExpected": 5.3,
+   "avgExpected": 5.2,
    "aId": "5e42a5f7-22d1-4613-a829-b62121ddc704",
    "bId": "c19e964a-d126-4e9f-9ce4-83c315f2f535"
+  },
+  {
+   "a": "Angelo Disipio",
+   "b": "Steven Hummel",
+   "team": "Picklr Newtown",
+   "n": 8,
+   "w": 4,
+   "l": 4,
+   "synergy": 0.1,
+   "avgActual": -0.4,
+   "avgExpected": -0.5,
+   "aId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb",
+   "bId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca"
+  },
+  {
+   "a": "Christopher Hendrickson",
+   "b": "Luca Hendrickson",
+   "team": "Pickleball HQ",
+   "n": 26,
+   "w": 23,
+   "l": 3,
+   "synergy": 0.1,
+   "avgActual": 5.7,
+   "avgExpected": 5.5,
+   "aId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6",
+   "bId": "bd14255e-c654-49a4-99a1-26e02c67c7c7"
+  },
+  {
+   "a": "Christopher Hendrickson",
+   "b": "Jimmy Ramja",
+   "team": "Pickleball HQ",
+   "n": 21,
+   "w": 19,
+   "l": 2,
+   "synergy": 0.1,
+   "avgActual": 5.4,
+   "avgExpected": 5.2,
+   "aId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6",
+   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
   },
   {
    "a": "Erik Reilly",
@@ -15824,6 +15850,19 @@
    "bId": "d11f5bc0-8b23-488d-86fb-13eebe9e2257"
   },
   {
+   "a": "Akash Raju",
+   "b": "Christopher Monzon",
+   "team": "Pickleball Kingdom Hillsborough",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": 0.1,
+   "avgActual": -1.7,
+   "avgExpected": -1.8,
+   "aId": "a2fc30f9-b494-4781-900e-1e0b7d531f02",
+   "bId": "b205e6a7-d62d-42bf-b2d5-e7e5d0c109ec"
+  },
+  {
    "a": "Bryan Mccourt",
    "b": "Robert Huntley",
    "team": "Home Court",
@@ -15837,32 +15876,6 @@
    "bId": "b5dec967-9e3a-49b4-b136-597711d099cc"
   },
   {
-   "a": "Angelo Disipio",
-   "b": "Andy Ro",
-   "team": "Picklr Newtown",
-   "n": 10,
-   "w": 4,
-   "l": 6,
-   "synergy": 0.1,
-   "avgActual": -1,
-   "avgExpected": -1.1,
-   "aId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb",
-   "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
-  },
-  {
-   "a": "David Brond",
-   "b": "Keith Richard",
-   "team": "Dill Dinkers Newport",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": 0.1,
-   "avgActual": -4.7,
-   "avgExpected": -4.8,
-   "aId": "790dc637-f23d-4942-af8a-bfd20b474282",
-   "bId": "cb2183c7-8c7b-4ebf-93da-66aeabe13d3b"
-  },
-  {
    "a": "Pritpal Singh",
    "b": "Ziyu Huang",
    "team": "Pickleball Kingdom Hamilton",
@@ -15871,7 +15884,7 @@
    "l": 2,
    "synergy": 0.1,
    "avgActual": 0.5,
-   "avgExpected": 0.3,
+   "avgExpected": 0.4,
    "aId": "631b24ae-9bc2-4db3-964b-33f86933021e",
    "bId": "d06d8b3c-72d6-4ae3-ade8-d7cb7cbd70f7"
   },
@@ -15910,22 +15923,9 @@
    "l": 4,
    "synergy": 0.1,
    "avgActual": -3.5,
-   "avgExpected": -3.7,
+   "avgExpected": -3.6,
    "aId": "718c6948-a987-43bb-a1f3-cf7aead75edb",
    "bId": "d27652b4-447c-4563-b89f-19a8e1e79568"
-  },
-  {
-   "a": "Ken Weinstein",
-   "b": "Vincent Rigoglioso",
-   "team": "Bounce Tempest",
-   "n": 10,
-   "w": 5,
-   "l": 5,
-   "synergy": 0.1,
-   "avgActual": -0.2,
-   "avgExpected": -0.3,
-   "aId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd",
-   "bId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
   },
   {
    "a": "Elliott Albanese",
@@ -15941,6 +15941,19 @@
    "bId": "b549a93c-acec-4419-9e30-5d8375518d2d"
   },
   {
+   "a": "Jacob Rosengarten",
+   "b": "David Bogatyrev",
+   "team": "Monroe",
+   "n": 14,
+   "w": 8,
+   "l": 6,
+   "synergy": 0.1,
+   "avgActual": 2.5,
+   "avgExpected": 2.3,
+   "aId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc",
+   "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
+  },
+  {
    "a": "Jack Barry",
    "b": "Vinay Mutt",
    "team": "PickleRage Union County",
@@ -15952,19 +15965,6 @@
    "avgExpected": -1.5,
    "aId": "763342e5-4d13-45b7-8630-9d840cb7b8b3",
    "bId": "7caafc32-1aed-4fb7-b145-baf82cbbe2d2"
-  },
-  {
-   "a": "Pat Wilson",
-   "b": "Jacob Yoo",
-   "team": "Home Court",
-   "n": 8,
-   "w": 5,
-   "l": 3,
-   "synergy": 0.1,
-   "avgActual": 1.6,
-   "avgExpected": 1.5,
-   "aId": "2e77eb09-81b2-4cc7-8ed1-4cbf034705f6",
-   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
   {
    "a": "Julian Edgren",
@@ -15980,6 +15980,19 @@
    "bId": "c39cd158-0c19-4819-8653-18084e6ce982"
   },
   {
+   "a": "Dhruv Dobariya",
+   "b": "Imran Mazhar",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": 0.1,
+   "avgActual": -2.7,
+   "avgExpected": -3,
+   "aId": "ac44fd3c-0c87-47aa-bf26-4333b632f524",
+   "bId": "bf932162-305c-4efe-8b6d-b7316c0b4136"
+  },
+  {
    "a": "Dilip Patel",
    "b": "Syed Haider",
    "team": "Pickleball Kingdom Hamilton",
@@ -15988,35 +16001,22 @@
    "l": 4,
    "synergy": 0.1,
    "avgActual": -2.8,
-   "avgExpected": -3,
+   "avgExpected": -2.9,
    "aId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168",
    "bId": "e9d967d2-d906-43e5-9ab9-afc93f17df03"
   },
   {
-   "a": "Ayon Codner",
-   "b": "Zane Pagotto",
-   "team": "Pickleball Kingdom Lehigh Valley",
-   "n": 7,
-   "w": 6,
-   "l": 1,
+   "a": "Paul Perumaly",
+   "b": "Nicholas Brow",
+   "team": "Bounce Tempest",
+   "n": 9,
+   "w": 7,
+   "l": 2,
    "synergy": 0.1,
-   "avgActual": 3.3,
-   "avgExpected": 3.1,
-   "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
-   "bId": "bf789141-926d-44b1-83c9-d5e5853589cb"
-  },
-  {
-   "a": "Dan Ruble",
-   "b": "Brandon Dejesus",
-   "team": "Jersey Devil",
-   "n": 7,
-   "w": 6,
-   "l": 1,
-   "synergy": 0.1,
-   "avgActual": 3.3,
-   "avgExpected": 3.1,
-   "aId": "d411862a-491a-47dc-93a8-4a12f821afd7",
-   "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
+   "avgActual": 1.9,
+   "avgExpected": 1.7,
+   "aId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
+   "bId": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
   },
   {
    "a": "Kevin Lew",
@@ -16030,32 +16030,6 @@
    "avgExpected": -4.1,
    "aId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
    "bId": "ef0e9803-0038-4cb9-ad16-a55c54f00339"
-  },
-  {
-   "a": "John Darrah",
-   "b": "Frederick Cox",
-   "team": "Jersey Devil",
-   "n": 8,
-   "w": 3,
-   "l": 5,
-   "synergy": 0.1,
-   "avgActual": -3.6,
-   "avgExpected": -3.8,
-   "aId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84",
-   "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
-  },
-  {
-   "a": "Matt Enz",
-   "b": "Harvey Mitchell",
-   "team": "Bounce Malvern",
-   "n": 4,
-   "w": 4,
-   "l": 0,
-   "synergy": 0,
-   "avgActual": 4.5,
-   "avgExpected": 4.4,
-   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
-   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
   },
   {
    "a": "David Brandolph",
@@ -16079,9 +16053,22 @@
    "l": 2,
    "synergy": 0,
    "avgActual": 0.8,
-   "avgExpected": 0.9,
+   "avgExpected": 0.7,
    "aId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0",
    "bId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3"
+  },
+  {
+   "a": "Jordan Demcher",
+   "b": "Ryan Hathaway",
+   "team": "Bounce Malvern",
+   "n": 12,
+   "w": 10,
+   "l": 2,
+   "synergy": 0,
+   "avgActual": 3.1,
+   "avgExpected": 3.1,
+   "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
+   "bId": "8b8ebfab-9618-4bba-a52b-6aa7679d3390"
   },
   {
    "a": "Dennis Yap",
@@ -16095,6 +16082,19 @@
    "avgExpected": 2.9,
    "aId": "45ea05c6-ef48-4b0a-9f71-a640be038d08",
    "bId": "b5dec967-9e3a-49b4-b136-597711d099cc"
+  },
+  {
+   "a": "Jarred Goeckeler",
+   "b": "Tom Kresky",
+   "team": "Jersey Devil",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": 0,
+   "avgActual": 0.5,
+   "avgExpected": 0.5,
+   "aId": "084f4667-3553-4f23-b4c7-62d6c8afb42a",
+   "bId": "81875a5e-2b65-4152-bace-b4c96517579d"
   },
   {
    "a": "Mark Waters",
@@ -16121,6 +16121,19 @@
    "avgExpected": 2.4,
    "aId": "176df588-c3ff-4b50-a66a-4df99647254b",
    "bId": "20c15f19-5b27-4c9f-bc75-da3d516a015b"
+  },
+  {
+   "a": "Pritpal Singh",
+   "b": "Venu Yengala",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 7,
+   "w": 5,
+   "l": 2,
+   "synergy": 0,
+   "avgActual": 1.6,
+   "avgExpected": 1.6,
+   "aId": "631b24ae-9bc2-4db3-964b-33f86933021e",
+   "bId": "b4cbf5ad-5c2c-46bf-bf50-f50683964b46"
   },
   {
    "a": "Ping Peng",
@@ -16188,19 +16201,6 @@
    "bId": "e1d9f3bc-ec4e-4690-810c-a67452049768"
   },
   {
-   "a": "John Fallone",
-   "b": "David Tabacco",
-   "team": "Flemington",
-   "n": 7,
-   "w": 1,
-   "l": 6,
-   "synergy": 0,
-   "avgActual": -3.6,
-   "avgExpected": -3.6,
-   "aId": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
-   "bId": "717d97f0-4f08-476f-9c53-7595605bc0b0"
-  },
-  {
    "a": "Bill Olderman",
    "b": "Meet Thakkar",
    "team": "Montville",
@@ -16209,7 +16209,7 @@
    "l": 5,
    "synergy": 0,
    "avgActual": 0,
-   "avgExpected": 0.1,
+   "avgExpected": 0,
    "aId": "30c847e2-9b5e-4ad7-851d-9d624f94a11b",
    "bId": "f68fa078-e500-4427-9d65-338e840f318c"
   },
@@ -16227,43 +16227,17 @@
    "bId": "8cebf901-66b9-41d0-963d-12dac7334c8f"
   },
   {
-   "a": "Angelo Disipio",
-   "b": "Steven Hummel",
-   "team": "Picklr Newtown",
-   "n": 8,
-   "w": 4,
-   "l": 4,
-   "synergy": 0,
-   "avgActual": -0.4,
-   "avgExpected": -0.4,
-   "aId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb",
-   "bId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca"
-  },
-  {
-   "a": "Christopher Hendrickson",
+   "a": "Noah Ludwigsen",
    "b": "Luca Hendrickson",
    "team": "Pickleball HQ",
    "n": 24,
-   "w": 21,
-   "l": 3,
-   "synergy": 0,
-   "avgActual": 5.4,
-   "avgExpected": 5.4,
-   "aId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6",
-   "bId": "bd14255e-c654-49a4-99a1-26e02c67c7c7"
-  },
-  {
-   "a": "Christopher Hendrickson",
-   "b": "Jimmy Ramja",
-   "team": "Pickleball HQ",
-   "n": 19,
    "w": 17,
-   "l": 2,
+   "l": 7,
    "synergy": 0,
-   "avgActual": 5.4,
-   "avgExpected": 5.4,
-   "aId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6",
-   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
+   "avgActual": 2.8,
+   "avgExpected": 2.8,
+   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
+   "bId": "bd14255e-c654-49a4-99a1-26e02c67c7c7"
   },
   {
    "a": "Ben CortéS",
@@ -16277,19 +16251,6 @@
    "avgExpected": -1.3,
    "aId": "4d89659f-a86c-4416-93f2-5c868fe0e984",
    "bId": "6b263caa-80f7-40d2-9248-559f91ffe71e"
-  },
-  {
-   "a": "Akash Raju",
-   "b": "Christopher Monzon",
-   "team": "Pickleball Kingdom Hillsborough",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": 0,
-   "avgActual": -1.7,
-   "avgExpected": -1.8,
-   "aId": "a2fc30f9-b494-4781-900e-1e0b7d531f02",
-   "bId": "b205e6a7-d62d-42bf-b2d5-e7e5d0c109ec"
   },
   {
    "a": "Yashraj Kurani",
@@ -16313,22 +16274,22 @@
    "l": 7,
    "synergy": 0,
    "avgActual": -7.3,
-   "avgExpected": -7.2,
+   "avgExpected": -7.3,
    "aId": "abd55992-7237-4a92-817d-3d39388369c9",
    "bId": "ebfeb773-e8cd-4b6a-aafd-ee2772540168"
   },
   {
-   "a": "Jimmy Duong",
-   "b": "Alessio Muscara",
+   "a": "Angelo Disipio",
+   "b": "Andy Ro",
    "team": "Picklr Newtown",
-   "n": 4,
-   "w": 1,
-   "l": 3,
+   "n": 10,
+   "w": 4,
+   "l": 6,
    "synergy": 0,
-   "avgActual": -4.7,
-   "avgExpected": -4.6,
-   "aId": "06a3741d-10e5-462b-ba95-aa997d4eb8ea",
-   "bId": "4a5131e4-a912-4913-8ff5-9281e53c6974"
+   "avgActual": -1,
+   "avgExpected": -1.1,
+   "aId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb",
+   "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
   },
   {
    "a": "Steven Hummel",
@@ -16339,7 +16300,7 @@
    "l": 1,
    "synergy": 0,
    "avgActual": 1.5,
-   "avgExpected": 1.6,
+   "avgExpected": 1.5,
    "aId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca",
    "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
   },
@@ -16357,6 +16318,19 @@
    "bId": "c6482905-6954-4241-a6c3-ba077c367846"
   },
   {
+   "a": "David Brond",
+   "b": "Keith Richard",
+   "team": "Dill Dinkers Newport",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": 0,
+   "avgActual": -4.7,
+   "avgExpected": -4.7,
+   "aId": "790dc637-f23d-4942-af8a-bfd20b474282",
+   "bId": "cb2183c7-8c7b-4ebf-93da-66aeabe13d3b"
+  },
+  {
    "a": "Joseph Luka",
    "b": "Jared Rapoport",
    "team": "Bounce Tempest",
@@ -16370,6 +16344,19 @@
    "bId": "b19f3a31-ce60-4c40-b903-1fd60c95f649"
   },
   {
+   "a": "Derek Livingston",
+   "b": "Frederick Cox",
+   "team": "Jersey Devil",
+   "n": 9,
+   "w": 5,
+   "l": 4,
+   "synergy": 0,
+   "avgActual": -0.2,
+   "avgExpected": -0.2,
+   "aId": "593561e7-e873-4261-85ee-25b6ab524bfa",
+   "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
+  },
+  {
    "a": "Joseph Lynskey",
    "b": "Gary White",
    "team": "Premiere",
@@ -16381,6 +16368,32 @@
    "avgExpected": 0,
    "aId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
    "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
+  },
+  {
+   "a": "Daniel Antonelli",
+   "b": "Rob Telles",
+   "team": "Premiere",
+   "n": 6,
+   "w": 5,
+   "l": 1,
+   "synergy": 0,
+   "avgActual": 2.8,
+   "avgExpected": 2.9,
+   "aId": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0",
+   "bId": "d27652b4-447c-4563-b89f-19a8e1e79568"
+  },
+  {
+   "a": "Ken Weinstein",
+   "b": "Vincent Rigoglioso",
+   "team": "Bounce Tempest",
+   "n": 10,
+   "w": 5,
+   "l": 5,
+   "synergy": 0,
+   "avgActual": -0.2,
+   "avgExpected": -0.2,
+   "aId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd",
+   "bId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
   },
   {
    "a": "Sean Majury",
@@ -16435,30 +16448,17 @@
    "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
   },
   {
-   "a": "Wensheng Yue",
-   "b": "Ian Kohn",
-   "team": "Dill Dinkers Freehold",
-   "n": 5,
-   "w": 1,
-   "l": 4,
-   "synergy": 0,
-   "avgActual": -5.4,
-   "avgExpected": -5.3,
-   "aId": "d11f5bc0-8b23-488d-86fb-13eebe9e2257",
-   "bId": "ef0e9803-0038-4cb9-ad16-a55c54f00339"
-  },
-  {
-   "a": "Sujoy Gayen",
-   "b": "Erik Reilly",
-   "team": "Dill Dinkers Freehold",
-   "n": 4,
-   "w": 1,
+   "a": "Josh Fink",
+   "b": "Tom Hadler",
+   "team": "Flemington",
+   "n": 3,
+   "w": 0,
    "l": 3,
    "synergy": 0,
-   "avgActual": -2,
-   "avgExpected": -1.9,
-   "aId": "159ef92f-0a83-4619-b65d-3ba60a2ba992",
-   "bId": "479815f2-1e14-4b96-9423-d99c15b2fe2b"
+   "avgActual": -3.7,
+   "avgExpected": -3.6,
+   "aId": "6a70d918-9cd3-47d0-a40a-901a406452b6",
+   "bId": "c5d07eb6-d276-4503-a077-c092e89c2ae8"
   },
   {
    "a": "Mario Contreras",
@@ -16472,6 +16472,19 @@
    "avgExpected": -1,
    "aId": "323d96c3-4160-410b-96a5-87263e825f62",
    "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
+  },
+  {
+   "a": "Pat Wilson",
+   "b": "Jacob Yoo",
+   "team": "Home Court",
+   "n": 8,
+   "w": 5,
+   "l": 3,
+   "synergy": 0,
+   "avgActual": 1.6,
+   "avgExpected": 1.6,
+   "aId": "2e77eb09-81b2-4cc7-8ed1-4cbf034705f6",
+   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
   {
    "a": "Todd Mitchell",
@@ -16521,48 +16534,74 @@
    "l": 4,
    "synergy": 0,
    "avgActual": 0.8,
-   "avgExpected": 0.8,
+   "avgExpected": 0.7,
    "aId": "5e42a5f7-22d1-4613-a829-b62121ddc704",
    "bId": "c45a1c4a-3aec-4920-ac7b-22142f13030f"
   },
   {
-   "a": "Steppan Konoplev",
-   "b": "Jesse Pettit",
-   "team": "Dill Dinkers Newport",
+   "a": "Jared Rapoport",
+   "b": "Nicholas Brow",
+   "team": "Bounce Tempest",
+   "n": 5,
+   "w": 2,
+   "l": 3,
+   "synergy": 0,
+   "avgActual": 0,
+   "avgExpected": 0,
+   "aId": "b19f3a31-ce60-4c40-b903-1fd60c95f649",
+   "bId": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
+  },
+  {
+   "a": "Dan Ruble",
+   "b": "Brandon Dejesus",
+   "team": "Jersey Devil",
+   "n": 7,
+   "w": 6,
+   "l": 1,
+   "synergy": 0,
+   "avgActual": 3.3,
+   "avgExpected": 3.2,
+   "aId": "d411862a-491a-47dc-93a8-4a12f821afd7",
+   "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
+  },
+  {
+   "a": "Matt Enz",
+   "b": "Jordan Demcher",
+   "team": "Bounce Malvern",
+   "n": 8,
+   "w": 7,
+   "l": 1,
+   "synergy": 0,
+   "avgActual": 3.5,
+   "avgExpected": 3.5,
+   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
+   "bId": "6d1beb10-bd5c-456f-95b5-1823752e8c62"
+  },
+  {
+   "a": "Kyle Martin",
+   "b": "Yong Kim",
+   "team": "Bounce Tempest",
    "n": 3,
    "w": 2,
    "l": 1,
    "synergy": 0,
-   "avgActual": -0.7,
-   "avgExpected": -0.6,
-   "aId": "8f076d51-25ba-4203-97f8-12194ba5b001",
-   "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
+   "avgActual": -1,
+   "avgExpected": -1,
+   "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
+   "bId": "ca670ae8-0768-49d4-9984-f708cd52786c"
   },
   {
-   "a": "Dhruv Dobariya",
-   "b": "Imran Mazhar",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": 0,
-   "avgActual": -2.7,
-   "avgExpected": -2.8,
-   "aId": "ac44fd3c-0c87-47aa-bf26-4333b632f524",
-   "bId": "bf932162-305c-4efe-8b6d-b7316c0b4136"
-  },
-  {
-   "a": "Anthony Simonetti",
-   "b": "Carlos Idrovo",
-   "team": "Pickleball HQ",
-   "n": 6,
-   "w": 5,
+   "a": "Dan Ladislaw",
+   "b": "Matheus Korndoerfer",
+   "team": "Bounce Malvern",
+   "n": 4,
+   "w": 3,
    "l": 1,
-   "synergy": 0,
-   "avgActual": 1.5,
-   "avgExpected": 1.6,
-   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
-   "bId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d"
+   "synergy": -0.1,
+   "avgActual": 1,
+   "avgExpected": 1.2,
+   "aId": "31b78615-afb3-4856-8cb1-de2b8d43a115",
+   "bId": "e1f41428-436c-436e-b752-af9cead487be"
   },
   {
    "a": "Daniel Borgia",
@@ -16599,74 +16638,22 @@
    "l": 3,
    "synergy": -0.1,
    "avgActual": -1.4,
-   "avgExpected": -1.3,
+   "avgExpected": -1.2,
    "aId": "b19f3a31-ce60-4c40-b903-1fd60c95f649",
    "bId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd"
   },
   {
-   "a": "Jarred Goeckeler",
-   "b": "Brandon Dejesus",
-   "team": "Jersey Devil",
+   "a": "Eric Berlinger",
+   "b": "Roberto Marcillo",
+   "team": "Flemington",
    "n": 4,
-   "w": 4,
-   "l": 0,
-   "synergy": -0.1,
-   "avgActual": 4,
-   "avgExpected": 4.3,
-   "aId": "084f4667-3553-4f23-b4c7-62d6c8afb42a",
-   "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
-  },
-  {
-   "a": "Bruce Nguyen",
-   "b": "Matt Inzerillo",
-   "team": "APC Garden State",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": -0.1,
-   "avgActual": -2,
-   "avgExpected": -1.7,
-   "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
-   "bId": "51ceabf9-8258-4835-9835-c7d915220185"
-  },
-  {
-   "a": "Uzoma Nwankwo",
-   "b": "Chris Machuzak",
-   "team": "APC Garden State",
-   "n": 6,
    "w": 3,
-   "l": 3,
+   "l": 1,
    "synergy": -0.1,
-   "avgActual": 0.7,
-   "avgExpected": 0.9,
-   "aId": "c6482905-6954-4241-a6c3-ba077c367846",
-   "bId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7"
-  },
-  {
-   "a": "Pritpal Singh",
-   "b": "Venu Yengala",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 7,
-   "w": 5,
-   "l": 2,
-   "synergy": -0.1,
-   "avgActual": 1.6,
-   "avgExpected": 1.7,
-   "aId": "631b24ae-9bc2-4db3-964b-33f86933021e",
-   "bId": "b4cbf5ad-5c2c-46bf-bf50-f50683964b46"
-  },
-  {
-   "a": "Ren Macalalag",
-   "b": "Andy Knight",
-   "team": "PickleRage Union County",
-   "n": 15,
-   "w": 1,
-   "l": 14,
-   "synergy": -0.1,
-   "avgActual": -5.8,
-   "avgExpected": -5.7,
-   "aId": "24db47b3-dedc-418d-9210-3b5fea1952da",
-   "bId": "fd8fa2a4-7f58-41d2-897e-e7df225c4ad0"
+   "avgActual": 3.3,
+   "avgExpected": 3.5,
+   "aId": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
+   "bId": "4516a66f-67b3-4981-a16d-036deb8db9bc"
   },
   {
    "a": "Francis Thai",
@@ -16755,9 +16742,22 @@
    "l": 3,
    "synergy": -0.1,
    "avgActual": -5.3,
-   "avgExpected": -5.1,
+   "avgExpected": -5,
    "aId": "088a0cec-3f4c-4100-afd4-33d4462dc7e3",
    "bId": "b1f8fd31-d4ed-4824-9ae6-174e5e2f21c2"
+  },
+  {
+   "a": "Hua Lin",
+   "b": "Wensheng Yue",
+   "team": "Dill Dinkers Freehold",
+   "n": 9,
+   "w": 3,
+   "l": 6,
+   "synergy": -0.1,
+   "avgActual": -1.6,
+   "avgExpected": -1.4,
+   "aId": "6b263caa-80f7-40d2-9248-559f91ffe71e",
+   "bId": "d11f5bc0-8b23-488d-86fb-13eebe9e2257"
   },
   {
    "a": "Niman Ahmeti",
@@ -16768,22 +16768,9 @@
    "l": 3,
    "synergy": -0.1,
    "avgActual": -2.6,
-   "avgExpected": -2.4,
+   "avgExpected": -2.5,
    "aId": "40681083-620d-4293-829f-91121323135c",
    "bId": "c737d3dd-dfe2-4f58-a095-fb40fc601866"
-  },
-  {
-   "a": "Noah Ludwigsen",
-   "b": "Luca Hendrickson",
-   "team": "Pickleball HQ",
-   "n": 22,
-   "w": 15,
-   "l": 7,
-   "synergy": -0.1,
-   "avgActual": 2.8,
-   "avgExpected": 2.9,
-   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
-   "bId": "bd14255e-c654-49a4-99a1-26e02c67c7c7"
   },
   {
    "a": "Shalin Rawal",
@@ -16794,7 +16781,7 @@
    "l": 2,
    "synergy": -0.1,
    "avgActual": 3.8,
-   "avgExpected": 3.9,
+   "avgExpected": 3.8,
    "aId": "08530d21-2dc5-4f71-9d49-9191ec192860",
    "bId": "5d3156e6-7886-4184-9d2f-3ec44d72bb3b"
   },
@@ -16825,17 +16812,43 @@
    "bId": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3"
   },
   {
-   "a": "Angelo Disipio",
-   "b": "Gary Garretson",
+   "a": "Jimmy Duong",
+   "b": "Alessio Muscara",
    "team": "Picklr Newtown",
-   "n": 3,
+   "n": 4,
    "w": 1,
+   "l": 3,
+   "synergy": -0.1,
+   "avgActual": -4.7,
+   "avgExpected": -4.5,
+   "aId": "06a3741d-10e5-462b-ba95-aa997d4eb8ea",
+   "bId": "4a5131e4-a912-4913-8ff5-9281e53c6974"
+  },
+  {
+   "a": "Uttam Purohit",
+   "b": "Salman Saad",
+   "team": "Monroe",
+   "n": 7,
+   "w": 2,
+   "l": 5,
+   "synergy": -0.1,
+   "avgActual": -0.7,
+   "avgExpected": -0.5,
+   "aId": "5bec8637-0324-4af8-8084-3779e0f43521",
+   "bId": "f7c4d103-d246-456d-8fd5-6418c6a0e002"
+  },
+  {
+   "a": "Carlos Idrovo",
+   "b": "Jimmy Ramja",
+   "team": "Pickleball HQ",
+   "n": 6,
+   "w": 4,
    "l": 2,
    "synergy": -0.1,
-   "avgActual": -3,
-   "avgExpected": -2.7,
-   "aId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb",
-   "bId": "d4126276-6b83-42be-b943-9957df46992c"
+   "avgActual": 2.8,
+   "avgExpected": 3,
+   "aId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d",
+   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
   },
   {
    "a": "Joseph Luka",
@@ -16846,22 +16859,9 @@
    "l": 2,
    "synergy": -0.1,
    "avgActual": 2,
-   "avgExpected": 2.1,
+   "avgExpected": 2.2,
    "aId": "482a6a13-3cb9-438b-8494-3f70a4f1cffe",
    "bId": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2"
-  },
-  {
-   "a": "Derek Livingston",
-   "b": "Frederick Cox",
-   "team": "Jersey Devil",
-   "n": 9,
-   "w": 5,
-   "l": 4,
-   "synergy": -0.1,
-   "avgActual": -0.2,
-   "avgExpected": -0.1,
-   "aId": "593561e7-e873-4261-85ee-25b6ab524bfa",
-   "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
   },
   {
    "a": "Harrison Bohrer",
@@ -16885,9 +16885,22 @@
    "l": 8,
    "synergy": -0.1,
    "avgActual": -2.9,
-   "avgExpected": -2.8,
+   "avgExpected": -2.7,
    "aId": "23adcd68-130d-4176-b367-d3cd31260d21",
    "bId": "323d96c3-4160-410b-96a5-87263e825f62"
+  },
+  {
+   "a": "Jr Burrs",
+   "b": "Jamison Rowles",
+   "team": "Bounce Malvern",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -0.1,
+   "avgActual": 0.3,
+   "avgExpected": 0.4,
+   "aId": "870112b1-afc3-4ff6-b784-7f872210bf37",
+   "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
   },
   {
    "a": "Gary White",
@@ -16898,22 +16911,9 @@
    "l": 1,
    "synergy": -0.1,
    "avgActual": 4.3,
-   "avgExpected": 4.5,
+   "avgExpected": 4.7,
    "aId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
    "bId": "d6ca21c0-822e-422f-9721-34120ba90184"
-  },
-  {
-   "a": "Eden Ksendzovsky",
-   "b": "Rob Telles",
-   "team": "Premiere",
-   "n": 6,
-   "w": 1,
-   "l": 5,
-   "synergy": -0.1,
-   "avgActual": -1.5,
-   "avgExpected": -1.3,
-   "aId": "75496a80-8064-40ae-ba4b-36c156d70885",
-   "bId": "d27652b4-447c-4563-b89f-19a8e1e79568"
   },
   {
    "a": "Joseph Lynskey",
@@ -16927,19 +16927,6 @@
    "avgExpected": 0.7,
    "aId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
    "bId": "718c6948-a987-43bb-a1f3-cf7aead75edb"
-  },
-  {
-   "a": "Daniel Antonelli",
-   "b": "Rob Telles",
-   "team": "Premiere",
-   "n": 6,
-   "w": 5,
-   "l": 1,
-   "synergy": -0.1,
-   "avgActual": 2.8,
-   "avgExpected": 3,
-   "aId": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0",
-   "bId": "d27652b4-447c-4563-b89f-19a8e1e79568"
   },
   {
    "a": "Ben CortéS",
@@ -16963,22 +16950,22 @@
    "l": 3,
    "synergy": -0.1,
    "avgActual": -0.2,
-   "avgExpected": 0,
+   "avgExpected": 0.1,
    "aId": "41f7a2a8-8fcd-4282-b501-cd5b83ec7440",
    "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
   },
   {
-   "a": "Josh Fink",
-   "b": "Tom Hadler",
-   "team": "Flemington",
-   "n": 3,
-   "w": 0,
-   "l": 3,
+   "a": "Anil Kumar Jakkaladki",
+   "b": "Aidan Fredericks",
+   "team": "Pickle House",
+   "n": 5,
+   "w": 1,
+   "l": 4,
    "synergy": -0.1,
-   "avgActual": -3.7,
-   "avgExpected": -3.5,
-   "aId": "6a70d918-9cd3-47d0-a40a-901a406452b6",
-   "bId": "c5d07eb6-d276-4503-a077-c092e89c2ae8"
+   "avgActual": -1.2,
+   "avgExpected": -1.1,
+   "aId": "176df588-c3ff-4b50-a66a-4df99647254b",
+   "bId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce"
   },
   {
    "a": "Ben CortéS",
@@ -16992,6 +16979,32 @@
    "avgExpected": -7.6,
    "aId": "4d89659f-a86c-4416-93f2-5c868fe0e984",
    "bId": "ef0e9803-0038-4cb9-ad16-a55c54f00339"
+  },
+  {
+   "a": "Wensheng Yue",
+   "b": "Ian Kohn",
+   "team": "Dill Dinkers Freehold",
+   "n": 5,
+   "w": 1,
+   "l": 4,
+   "synergy": -0.1,
+   "avgActual": -5.4,
+   "avgExpected": -5.3,
+   "aId": "d11f5bc0-8b23-488d-86fb-13eebe9e2257",
+   "bId": "ef0e9803-0038-4cb9-ad16-a55c54f00339"
+  },
+  {
+   "a": "Sujoy Gayen",
+   "b": "Erik Reilly",
+   "team": "Dill Dinkers Freehold",
+   "n": 4,
+   "w": 1,
+   "l": 3,
+   "synergy": -0.1,
+   "avgActual": -2,
+   "avgExpected": -1.8,
+   "aId": "159ef92f-0a83-4619-b65d-3ba60a2ba992",
+   "bId": "479815f2-1e14-4b96-9423-d99c15b2fe2b"
   },
   {
    "a": "Todd Mitchell",
@@ -17018,19 +17031,6 @@
    "avgExpected": 0.6,
    "aId": "164bf044-d118-4bee-8bd6-d0bad38b79ea",
    "bId": "5d3156e6-7886-4184-9d2f-3ec44d72bb3b"
-  },
-  {
-   "a": "Ricky Jutkiewicz",
-   "b": "Jacob Yoo",
-   "team": "Home Court",
-   "n": 12,
-   "w": 9,
-   "l": 3,
-   "synergy": -0.1,
-   "avgActual": 2,
-   "avgExpected": 2.2,
-   "aId": "a24bc2af-aca9-45dd-a827-12fb12f7b784",
-   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
   {
    "a": "Andrew Mclean",
@@ -17080,22 +17080,22 @@
    "l": 5,
    "synergy": -0.1,
    "avgActual": -2.3,
-   "avgExpected": -2.2,
+   "avgExpected": -2.1,
    "aId": "40681083-620d-4293-829f-91121323135c",
    "bId": "9571d7b5-fc34-4c77-a51f-c99b286e4304"
   },
   {
-   "a": "Leland Weinert",
-   "b": "Russell Cripps",
-   "team": "Bounce Malvern",
+   "a": "Steppan Konoplev",
+   "b": "Jesse Pettit",
+   "team": "Dill Dinkers Newport",
    "n": 3,
    "w": 2,
    "l": 1,
    "synergy": -0.1,
-   "avgActual": 1.3,
-   "avgExpected": 1.6,
-   "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
-   "bId": "43d2bf2c-e732-4ce8-adae-035d989fa792"
+   "avgActual": -0.7,
+   "avgExpected": -0.5,
+   "aId": "8f076d51-25ba-4203-97f8-12194ba5b001",
+   "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
   },
   {
    "a": "Dennis Yap",
@@ -17106,7 +17106,7 @@
    "l": 1,
    "synergy": -0.1,
    "avgActual": -1,
-   "avgExpected": -0.7,
+   "avgExpected": -0.8,
    "aId": "45ea05c6-ef48-4b0a-9f71-a640be038d08",
    "bId": "5acb8305-77d8-4089-88b6-9fbfa9400f6a"
   },
@@ -17132,22 +17132,9 @@
    "l": 2,
    "synergy": -0.1,
    "avgActual": 0.3,
-   "avgExpected": 0.5,
+   "avgExpected": 0.6,
    "aId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7",
    "bId": "e1a924b8-3b3a-4780-8348-08a730ba61f2"
-  },
-  {
-   "a": "Jared Rapoport",
-   "b": "Nicholas Brow",
-   "team": "Bounce Tempest",
-   "n": 5,
-   "w": 2,
-   "l": 3,
-   "synergy": -0.1,
-   "avgActual": 0,
-   "avgExpected": 0.1,
-   "aId": "b19f3a31-ce60-4c40-b903-1fd60c95f649",
-   "bId": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
   },
   {
    "a": "Varun Kabaria",
@@ -17184,22 +17171,9 @@
    "l": 2,
    "synergy": -0.1,
    "avgActual": -2.3,
-   "avgExpected": -2.1,
+   "avgExpected": -2.2,
    "aId": "6a2ea39b-8b67-4cdf-83f7-c16fb3224655",
    "bId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce"
-  },
-  {
-   "a": "Anthony Simonetti",
-   "b": "Jimmy Ramja",
-   "team": "Pickleball HQ",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": -0.1,
-   "avgActual": 3.5,
-   "avgExpected": 3.7,
-   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
-   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
   },
   {
    "a": "Jonathan Ye",
@@ -17228,19 +17202,6 @@
    "bId": "3c3bad12-ae4f-4bbc-8b16-31468717f50a"
   },
   {
-   "a": "Kyle Martin",
-   "b": "Yong Kim",
-   "team": "Bounce Tempest",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": -0.1,
-   "avgActual": -1,
-   "avgExpected": -0.8,
-   "aId": "639af9e8-08fd-496d-84d6-6e7859e8c6d3",
-   "bId": "ca670ae8-0768-49d4-9984-f708cd52786c"
-  },
-  {
    "a": "Michael Dombrowiecki",
    "b": "Shawn Gold",
    "team": "Monroe",
@@ -17249,48 +17210,9 @@
    "l": 4,
    "synergy": -0.2,
    "avgActual": -1.5,
-   "avgExpected": -1.2,
+   "avgExpected": -1.1,
    "aId": "3ac34ef1-17a5-4ab6-8d17-be4bd5a0a040",
    "bId": "e2d70cc7-b655-43d5-a059-063bfe722001"
-  },
-  {
-   "a": "Leland Weinert",
-   "b": "Dan Ladislaw",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": -0.2,
-   "avgActual": 3,
-   "avgExpected": 3.5,
-   "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
-   "bId": "31b78615-afb3-4856-8cb1-de2b8d43a115"
-  },
-  {
-   "a": "Dan Ladislaw",
-   "b": "Matheus Korndoerfer",
-   "team": "Bounce Malvern",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": -0.2,
-   "avgActual": 1,
-   "avgExpected": 1.4,
-   "aId": "31b78615-afb3-4856-8cb1-de2b8d43a115",
-   "bId": "e1f41428-436c-436e-b752-af9cead487be"
-  },
-  {
-   "a": "Jordan Demcher",
-   "b": "Ryan Hathaway",
-   "team": "Bounce Malvern",
-   "n": 12,
-   "w": 10,
-   "l": 2,
-   "synergy": -0.2,
-   "avgActual": 3.1,
-   "avgExpected": 3.3,
-   "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
-   "bId": "8b8ebfab-9618-4bba-a52b-6aa7679d3390"
   },
   {
    "a": "Bruce Nguyen",
@@ -17306,17 +17228,17 @@
    "bId": "899ba1d1-37e5-4ad6-8daa-f726376776e5"
   },
   {
-   "a": "Bruce Nguyen",
-   "b": "Uzoma Nwankwo",
-   "team": "APC Garden State",
-   "n": 20,
-   "w": 12,
-   "l": 8,
+   "a": "Jarred Goeckeler",
+   "b": "Brandon Dejesus",
+   "team": "Jersey Devil",
+   "n": 4,
+   "w": 4,
+   "l": 0,
    "synergy": -0.2,
-   "avgActual": -0.3,
-   "avgExpected": 0,
-   "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
-   "bId": "c6482905-6954-4241-a6c3-ba077c367846"
+   "avgActual": 4,
+   "avgExpected": 4.3,
+   "aId": "084f4667-3553-4f23-b4c7-62d6c8afb42a",
+   "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
   },
   {
    "a": "Mark Waters",
@@ -17345,30 +17267,56 @@
    "bId": "d411862a-491a-47dc-93a8-4a12f821afd7"
   },
   {
-   "a": "Pritpal Singh",
-   "b": "Dilip Patel",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 4,
-   "w": 2,
+   "a": "Bruce Nguyen",
+   "b": "Matt Inzerillo",
+   "team": "APC Garden State",
+   "n": 3,
+   "w": 1,
    "l": 2,
    "synergy": -0.2,
-   "avgActual": -0.7,
-   "avgExpected": -0.3,
-   "aId": "631b24ae-9bc2-4db3-964b-33f86933021e",
-   "bId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168"
+   "avgActual": -2,
+   "avgExpected": -1.6,
+   "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
+   "bId": "51ceabf9-8258-4835-9835-c7d915220185"
   },
   {
-   "a": "Eric Berlinger",
-   "b": "Roberto Marcillo",
-   "team": "Flemington",
-   "n": 4,
+   "a": "Uzoma Nwankwo",
+   "b": "Chris Machuzak",
+   "team": "APC Garden State",
+   "n": 6,
    "w": 3,
-   "l": 1,
+   "l": 3,
    "synergy": -0.2,
-   "avgActual": 3.3,
-   "avgExpected": 3.6,
-   "aId": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
-   "bId": "4516a66f-67b3-4981-a16d-036deb8db9bc"
+   "avgActual": 0.7,
+   "avgExpected": 1,
+   "aId": "c6482905-6954-4241-a6c3-ba077c367846",
+   "bId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7"
+  },
+  {
+   "a": "Sree Harsha Konduru",
+   "b": "Sushil Rijhwani",
+   "team": "Pickle House",
+   "n": 5,
+   "w": 3,
+   "l": 2,
+   "synergy": -0.2,
+   "avgActual": 0.8,
+   "avgExpected": 1.2,
+   "aId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
+   "bId": "8fea334f-ad12-4c45-b67d-a127ec551f4e"
+  },
+  {
+   "a": "Ren Macalalag",
+   "b": "Andy Knight",
+   "team": "PickleRage Union County",
+   "n": 15,
+   "w": 1,
+   "l": 14,
+   "synergy": -0.2,
+   "avgActual": -5.8,
+   "avgExpected": -5.6,
+   "aId": "24db47b3-dedc-418d-9210-3b5fea1952da",
+   "bId": "fd8fa2a4-7f58-41d2-897e-e7df225c4ad0"
   },
   {
    "a": "Jeff Axelrad",
@@ -17379,7 +17327,7 @@
    "l": 0,
    "synergy": -0.2,
    "avgActual": 2.3,
-   "avgExpected": 2.8,
+   "avgExpected": 2.9,
    "aId": "27009a0b-037c-4934-9f52-d21c928ef173",
    "bId": "c80b5964-35f3-46b9-a0fa-9c3c9c673161"
   },
@@ -17397,19 +17345,6 @@
    "bId": "adc043ce-7b2d-4ae9-87e0-c927f28c473a"
   },
   {
-   "a": "Hua Lin",
-   "b": "Wensheng Yue",
-   "team": "Dill Dinkers Freehold",
-   "n": 9,
-   "w": 3,
-   "l": 6,
-   "synergy": -0.2,
-   "avgActual": -1.6,
-   "avgExpected": -1.3,
-   "aId": "6b263caa-80f7-40d2-9248-559f91ffe71e",
-   "bId": "d11f5bc0-8b23-488d-86fb-13eebe9e2257"
-  },
-  {
    "a": "Jose Campos",
    "b": "Luca Hendrickson",
    "team": "Pickleball HQ",
@@ -17418,7 +17353,7 @@
    "l": 1,
    "synergy": -0.2,
    "avgActual": 1,
-   "avgExpected": 1.4,
+   "avgExpected": 1.5,
    "aId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f",
    "bId": "bd14255e-c654-49a4-99a1-26e02c67c7c7"
   },
@@ -17431,7 +17366,7 @@
    "l": 3,
    "synergy": -0.2,
    "avgActual": -2,
-   "avgExpected": -1.6,
+   "avgExpected": -1.5,
    "aId": "1baee0ad-faae-4c61-894a-a347710fdfea",
    "bId": "bd958367-8cce-4f24-ba5a-208bac9b42b0"
   },
@@ -17449,56 +17384,43 @@
    "bId": "a63211cf-31ed-448e-8c87-2aaaf8e84a7b"
   },
   {
-   "a": "Uttam Purohit",
-   "b": "Salman Saad",
-   "team": "Monroe",
-   "n": 7,
-   "w": 2,
-   "l": 5,
-   "synergy": -0.2,
-   "avgActual": -0.7,
-   "avgExpected": -0.5,
-   "aId": "5bec8637-0324-4af8-8084-3779e0f43521",
-   "bId": "f7c4d103-d246-456d-8fd5-6418c6a0e002"
-  },
-  {
-   "a": "Carlos Idrovo",
-   "b": "David Wheeler",
-   "team": "Pickleball HQ",
-   "n": 9,
-   "w": 5,
-   "l": 4,
-   "synergy": -0.2,
-   "avgActual": -0.1,
-   "avgExpected": 0.2,
-   "aId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d",
-   "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
-  },
-  {
-   "a": "Carlos Idrovo",
-   "b": "Jimmy Ramja",
-   "team": "Pickleball HQ",
-   "n": 6,
-   "w": 4,
+   "a": "Angelo Disipio",
+   "b": "Gary Garretson",
+   "team": "Picklr Newtown",
+   "n": 3,
+   "w": 1,
    "l": 2,
    "synergy": -0.2,
-   "avgActual": 2.8,
-   "avgExpected": 3.1,
-   "aId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d",
-   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
+   "avgActual": -3,
+   "avgExpected": -2.6,
+   "aId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb",
+   "bId": "d4126276-6b83-42be-b943-9957df46992c"
   },
   {
-   "a": "Rajeeth Nadig",
-   "b": "Jitendra Arora",
+   "a": "Varun Gurram",
+   "b": "Sushil Rijhwani",
    "team": "Pickle House",
-   "n": 9,
-   "w": 4,
+   "n": 7,
+   "w": 5,
+   "l": 2,
+   "synergy": -0.2,
+   "avgActual": 0.4,
+   "avgExpected": 0.8,
+   "aId": "44864b51-f901-4470-a6bd-891495ffd132",
+   "bId": "8fea334f-ad12-4c45-b67d-a127ec551f4e"
+  },
+  {
+   "a": "Eden Ksendzovsky",
+   "b": "Rob Telles",
+   "team": "Premiere",
+   "n": 6,
+   "w": 1,
    "l": 5,
    "synergy": -0.2,
-   "avgActual": 0.8,
-   "avgExpected": 1.1,
-   "aId": "20c15f19-5b27-4c9f-bc75-da3d516a015b",
-   "bId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0"
+   "avgActual": -1.5,
+   "avgExpected": -1.1,
+   "aId": "75496a80-8064-40ae-ba4b-36c156d70885",
+   "bId": "d27652b4-447c-4563-b89f-19a8e1e79568"
   },
   {
    "a": "Ed Villaverde",
@@ -17535,7 +17457,7 @@
    "l": 7,
    "synergy": -0.2,
    "avgActual": -1,
-   "avgExpected": -0.8,
+   "avgExpected": -0.7,
    "aId": "2811dd08-7b50-455b-bc23-46b064a912eb",
    "bId": "323d96c3-4160-410b-96a5-87263e825f62"
   },
@@ -17551,19 +17473,6 @@
    "avgExpected": 0.2,
    "aId": "81875a5e-2b65-4152-bace-b4c96517579d",
    "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
-  },
-  {
-   "a": "Anil Kumar Jakkaladki",
-   "b": "Aidan Fredericks",
-   "team": "Pickle House",
-   "n": 5,
-   "w": 1,
-   "l": 4,
-   "synergy": -0.2,
-   "avgActual": -1.2,
-   "avgExpected": -0.9,
-   "aId": "176df588-c3ff-4b50-a66a-4df99647254b",
-   "bId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce"
   },
   {
    "a": "Wensheng Yue",
@@ -17587,22 +17496,35 @@
    "l": 2,
    "synergy": -0.2,
    "avgActual": -1.2,
-   "avgExpected": -0.8,
+   "avgExpected": -0.9,
    "aId": "2811dd08-7b50-455b-bc23-46b064a912eb",
    "bId": "ef5a4f7c-58d1-42fa-81c2-1f9f09a60a0f"
   },
   {
-   "a": "Dhruv Dobariya",
-   "b": "Yash Mehta",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 4,
-   "w": 3,
-   "l": 1,
+   "a": "Ricky Jutkiewicz",
+   "b": "Jacob Yoo",
+   "team": "Home Court",
+   "n": 12,
+   "w": 9,
+   "l": 3,
    "synergy": -0.2,
-   "avgActual": 3,
-   "avgExpected": 3.4,
-   "aId": "ac44fd3c-0c87-47aa-bf26-4333b632f524",
-   "bId": "adc25ed0-4bc3-47da-9509-4caeb8f90185"
+   "avgActual": 2,
+   "avgExpected": 2.2,
+   "aId": "a24bc2af-aca9-45dd-a827-12fb12f7b784",
+   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
+  },
+  {
+   "a": "Russell Cripps",
+   "b": "Matt Enz",
+   "team": "Bounce Malvern",
+   "n": 6,
+   "w": 4,
+   "l": 2,
+   "synergy": -0.2,
+   "avgActual": 2.2,
+   "avgExpected": 2.5,
+   "aId": "43d2bf2c-e732-4ce8-adae-035d989fa792",
+   "bId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3"
   },
   {
    "a": "Daniel Borgia",
@@ -17616,19 +17538,6 @@
    "avgExpected": 1.1,
    "aId": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2",
    "bId": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
-  },
-  {
-   "a": "Jimmy Shapiro",
-   "b": "Yongzhe Tian",
-   "team": "APC Garden State",
-   "n": 7,
-   "w": 3,
-   "l": 4,
-   "synergy": -0.2,
-   "avgActual": 0.7,
-   "avgExpected": 1.1,
-   "aId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74",
-   "bId": "e1a924b8-3b3a-4780-8348-08a730ba61f2"
   },
   {
    "a": "Tayon Hart",
@@ -17657,6 +17566,32 @@
    "bId": "f008538f-037a-4850-ad1d-fd9108382a81"
   },
   {
+   "a": "Leland Weinert",
+   "b": "Russell Cripps",
+   "team": "Bounce Malvern",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": -0.2,
+   "avgActual": 1.3,
+   "avgExpected": 1.7,
+   "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
+   "bId": "43d2bf2c-e732-4ce8-adae-035d989fa792"
+  },
+  {
+   "a": "Larry Minsky",
+   "b": "Angelo Disipio",
+   "team": "Picklr Newtown",
+   "n": 4,
+   "w": 1,
+   "l": 3,
+   "synergy": -0.2,
+   "avgActual": -4.5,
+   "avgExpected": -4,
+   "aId": "41f7a2a8-8fcd-4282-b501-cd5b83ec7440",
+   "bId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb"
+  },
+  {
    "a": "Dennis Yap",
    "b": "Matthew Carrington",
    "team": "Home Court",
@@ -17668,19 +17603,6 @@
    "avgExpected": 0.1,
    "aId": "45ea05c6-ef48-4b0a-9f71-a640be038d08",
    "bId": "6a2f3777-38b2-4f02-b550-ce38395914d2"
-  },
-  {
-   "a": "Gary White",
-   "b": "Steven Santiago",
-   "team": "Premiere",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": -0.2,
-   "avgActual": -0.7,
-   "avgExpected": -0.2,
-   "aId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
-   "bId": "add792d2-e174-42b1-8bf8-bc9e2c2aa354"
   },
   {
    "a": "Aidan Fredericks",
@@ -17722,17 +17644,17 @@
    "bId": "33fe293d-5913-41af-8f89-4a431ed92ab7"
   },
   {
-   "a": "Ping Peng",
-   "b": "Shyler Smith",
-   "team": "Pickle House",
-   "n": 8,
-   "w": 4,
-   "l": 4,
+   "a": "Anthony Simonetti",
+   "b": "Jimmy Ramja",
+   "team": "Pickleball HQ",
+   "n": 4,
+   "w": 3,
+   "l": 1,
    "synergy": -0.2,
-   "avgActual": 0.3,
-   "avgExpected": 0.6,
-   "aId": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9",
-   "bId": "aabb2c71-bc56-468e-91b9-d431d6f2d26b"
+   "avgActual": 3.5,
+   "avgExpected": 3.8,
+   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
+   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
   },
   {
    "a": "Michael Johnson",
@@ -17748,6 +17670,19 @@
    "bId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca"
   },
   {
+   "a": "Anthony Simonetti",
+   "b": "Carlos Idrovo",
+   "team": "Pickleball HQ",
+   "n": 8,
+   "w": 6,
+   "l": 2,
+   "synergy": -0.2,
+   "avgActual": 1.1,
+   "avgExpected": 1.5,
+   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
+   "bId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d"
+  },
+  {
    "a": "John Coyle",
    "b": "Stephen Fredericksen",
    "team": "Monroe",
@@ -17761,30 +17696,30 @@
    "bId": "622cb64f-dd0c-4bff-8c19-81d287977c53"
   },
   {
-   "a": "Gary White",
-   "b": "Matthew Schwartz",
-   "team": "Premiere",
-   "n": 15,
-   "w": 4,
-   "l": 11,
+   "a": "Leland Weinert",
+   "b": "Jr Burrs",
+   "team": "Bounce Malvern",
+   "n": 8,
+   "w": 6,
+   "l": 2,
    "synergy": -0.3,
-   "avgActual": -1.3,
-   "avgExpected": -0.9,
-   "aId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
-   "bId": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f"
+   "avgActual": 1.6,
+   "avgExpected": 2,
+   "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
+   "bId": "870112b1-afc3-4ff6-b784-7f872210bf37"
   },
   {
-   "a": "Paul Perumaly",
-   "b": "Vincent Rigoglioso",
-   "team": "Bounce Tempest",
-   "n": 5,
+   "a": "Leland Weinert",
+   "b": "Dan Ladislaw",
+   "team": "Bounce Malvern",
+   "n": 3,
    "w": 2,
-   "l": 3,
+   "l": 1,
    "synergy": -0.3,
-   "avgActual": 1,
-   "avgExpected": 1.6,
-   "aId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
-   "bId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
+   "avgActual": 3,
+   "avgExpected": 3.8,
+   "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
+   "bId": "31b78615-afb3-4856-8cb1-de2b8d43a115"
   },
   {
    "a": "Harrison Bohrer",
@@ -17826,6 +17761,19 @@
    "bId": "a24bc2af-aca9-45dd-a827-12fb12f7b784"
   },
   {
+   "a": "Bruce Nguyen",
+   "b": "Uzoma Nwankwo",
+   "team": "APC Garden State",
+   "n": 20,
+   "w": 12,
+   "l": 8,
+   "synergy": -0.3,
+   "avgActual": -0.3,
+   "avgExpected": 0.1,
+   "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
+   "bId": "c6482905-6954-4241-a6c3-ba077c367846"
+  },
+  {
    "a": "Mark Waters",
    "b": "Matt Inzerillo",
    "team": "APC Garden State",
@@ -17847,9 +17795,22 @@
    "l": 5,
    "synergy": -0.3,
    "avgActual": -6.7,
-   "avgExpected": -6.2,
+   "avgExpected": -6.1,
    "aId": "323d96c3-4160-410b-96a5-87263e825f62",
    "bId": "33fe293d-5913-41af-8f89-4a431ed92ab7"
+  },
+  {
+   "a": "Pritpal Singh",
+   "b": "Dilip Patel",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -0.3,
+   "avgActual": -0.7,
+   "avgExpected": -0.2,
+   "aId": "631b24ae-9bc2-4db3-964b-33f86933021e",
+   "bId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168"
   },
   {
    "a": "Varun Gurram",
@@ -17860,22 +17821,9 @@
    "l": 5,
    "synergy": -0.3,
    "avgActual": -4.5,
-   "avgExpected": -3.9,
+   "avgExpected": -4,
    "aId": "44864b51-f901-4470-a6bd-891495ffd132",
    "bId": "f0ac7d85-0e7b-4f28-80fe-3282c3c875ed"
-  },
-  {
-   "a": "Sree Harsha Konduru",
-   "b": "Sushil Rijhwani",
-   "team": "Pickle House",
-   "n": 5,
-   "w": 3,
-   "l": 2,
-   "synergy": -0.3,
-   "avgActual": 0.8,
-   "avgExpected": 1.3,
-   "aId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
-   "bId": "8fea334f-ad12-4c45-b67d-a127ec551f4e"
   },
   {
    "a": "Michael Barndt",
@@ -17902,19 +17850,6 @@
    "avgExpected": -1.7,
    "aId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
    "bId": "479815f2-1e14-4b96-9423-d99c15b2fe2b"
-  },
-  {
-   "a": "Noah Ludwigsen",
-   "b": "Christopher Hendrickson",
-   "team": "Pickleball HQ",
-   "n": 22,
-   "w": 18,
-   "l": 4,
-   "synergy": -0.3,
-   "avgActual": 3.5,
-   "avgExpected": 4,
-   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
-   "bId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6"
   },
   {
    "a": "Jeff Laniado",
@@ -17982,30 +17917,17 @@
    "bId": "ebfeb773-e8cd-4b6a-aafd-ee2772540168"
   },
   {
-   "a": "Jordan Demcher",
-   "b": "Jamison Rowles",
-   "team": "Bounce Malvern",
-   "n": 9,
-   "w": 6,
-   "l": 3,
+   "a": "Mark Waters",
+   "b": "Uzoma Nwankwo",
+   "team": "APC Garden State",
+   "n": 8,
+   "w": 4,
+   "l": 4,
    "synergy": -0.3,
-   "avgActual": 2.9,
-   "avgExpected": 3.3,
-   "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
-   "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
-  },
-  {
-   "a": "Russell Cripps",
-   "b": "Vincent Demarco",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": -0.3,
-   "avgActual": 0.3,
-   "avgExpected": 1,
-   "aId": "43d2bf2c-e732-4ce8-adae-035d989fa792",
-   "bId": "5c88bc5a-3350-4271-8305-114385b45a3d"
+   "avgActual": -1.2,
+   "avgExpected": -0.7,
+   "aId": "1baee0ad-faae-4c61-894a-a347710fdfea",
+   "bId": "c6482905-6954-4241-a6c3-ba077c367846"
   },
   {
    "a": "Graham Heavenrich",
@@ -18021,17 +17943,30 @@
    "bId": "8db75058-7f84-48bc-9a6c-e15a8fa1a71e"
   },
   {
-   "a": "Varun Gurram",
-   "b": "Sushil Rijhwani",
+   "a": "Rajeeth Nadig",
+   "b": "Jitendra Arora",
    "team": "Pickle House",
-   "n": 7,
-   "w": 5,
-   "l": 2,
+   "n": 9,
+   "w": 4,
+   "l": 5,
    "synergy": -0.3,
-   "avgActual": 0.4,
-   "avgExpected": 0.9,
-   "aId": "44864b51-f901-4470-a6bd-891495ffd132",
-   "bId": "8fea334f-ad12-4c45-b67d-a127ec551f4e"
+   "avgActual": 0.8,
+   "avgExpected": 1.2,
+   "aId": "20c15f19-5b27-4c9f-bc75-da3d516a015b",
+   "bId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0"
+  },
+  {
+   "a": "Graham Heavenrich",
+   "b": "Jamison Rowles",
+   "team": "Bounce Malvern",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": -0.3,
+   "avgActual": 3.3,
+   "avgExpected": 3.9,
+   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
+   "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
   },
   {
    "a": "Tyler Bayly",
@@ -18042,7 +17977,7 @@
    "l": 1,
    "synergy": -0.3,
    "avgActual": 3.8,
-   "avgExpected": 4.4,
+   "avgExpected": 4.3,
    "aId": "642b7fc5-f304-459a-889e-e726dc9edeab",
    "bId": "e1a924b8-3b3a-4780-8348-08a730ba61f2"
   },
@@ -18058,6 +17993,19 @@
    "avgExpected": -4.1,
    "aId": "020affa0-bff4-49cb-94c0-a9eb9ba09b77",
    "bId": "f46a315a-aae5-44b5-ab45-6949706396fd"
+  },
+  {
+   "a": "Joel Steinbrunner",
+   "b": "Jesse Pettit",
+   "team": "Dill Dinkers Newport",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -0.3,
+   "avgActual": -0.2,
+   "avgExpected": 0.4,
+   "aId": "d6628146-5ecf-46fa-9ec2-4385171098fd",
+   "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
   },
   {
    "a": "Neil Dedhia",
@@ -18086,19 +18034,6 @@
    "bId": "81875a5e-2b65-4152-bace-b4c96517579d"
   },
   {
-   "a": "Tom Kresky",
-   "b": "Brandon Dejesus",
-   "team": "Jersey Devil",
-   "n": 12,
-   "w": 7,
-   "l": 5,
-   "synergy": -0.3,
-   "avgActual": 0.5,
-   "avgExpected": 0.9,
-   "aId": "81875a5e-2b65-4152-bace-b4c96517579d",
-   "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
-  },
-  {
    "a": "David Brandolph",
    "b": "Kyle Kelly",
    "team": "Bounce Tempest",
@@ -18107,22 +18042,9 @@
    "l": 1,
    "synergy": -0.3,
    "avgActual": -1,
-   "avgExpected": -0.4,
+   "avgExpected": -0.5,
    "aId": "be10853a-1f2c-4b56-8fd7-902ddc686401",
    "bId": "e0faca04-4875-4806-b0a3-4830f4dcd52e"
-  },
-  {
-   "a": "Matthew Carrington",
-   "b": "Jacob Yoo",
-   "team": "Home Court",
-   "n": 11,
-   "w": 8,
-   "l": 3,
-   "synergy": -0.3,
-   "avgActual": 1.8,
-   "avgExpected": 2.3,
-   "aId": "6a2f3777-38b2-4f02-b550-ce38395914d2",
-   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
   {
    "a": "Pat Wilson",
@@ -18146,8 +18068,21 @@
    "l": 3,
    "synergy": -0.3,
    "avgActual": 1.2,
-   "avgExpected": 1.7,
+   "avgExpected": 1.8,
    "aId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168",
+   "bId": "adc25ed0-4bc3-47da-9509-4caeb8f90185"
+  },
+  {
+   "a": "Dhruv Dobariya",
+   "b": "Yash Mehta",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": -0.3,
+   "avgActual": 3,
+   "avgExpected": 3.6,
+   "aId": "ac44fd3c-0c87-47aa-bf26-4333b632f524",
    "bId": "adc25ed0-4bc3-47da-9509-4caeb8f90185"
   },
   {
@@ -18164,6 +18099,19 @@
    "bId": "d4126276-6b83-42be-b943-9957df46992c"
   },
   {
+   "a": "Jimmy Shapiro",
+   "b": "Yongzhe Tian",
+   "team": "APC Garden State",
+   "n": 7,
+   "w": 3,
+   "l": 4,
+   "synergy": -0.3,
+   "avgActual": 0.7,
+   "avgExpected": 1.2,
+   "aId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74",
+   "bId": "e1a924b8-3b3a-4780-8348-08a730ba61f2"
+  },
+  {
    "a": "Craig Butler",
    "b": "Tom Hadler",
    "team": "Flemington",
@@ -18172,22 +18120,22 @@
    "l": 7,
    "synergy": -0.3,
    "avgActual": -2.6,
-   "avgExpected": -2.1,
+   "avgExpected": -2.2,
    "aId": "b50c51e8-3ce3-44ec-98e7-6cc11a705f17",
    "bId": "c5d07eb6-d276-4503-a077-c092e89c2ae8"
   },
   {
-   "a": "Larry Minsky",
-   "b": "Angelo Disipio",
-   "team": "Picklr Newtown",
-   "n": 4,
+   "a": "Gary White",
+   "b": "Steven Santiago",
+   "team": "Premiere",
+   "n": 3,
    "w": 1,
-   "l": 3,
+   "l": 2,
    "synergy": -0.3,
-   "avgActual": -4.5,
-   "avgExpected": -3.9,
-   "aId": "41f7a2a8-8fcd-4282-b501-cd5b83ec7440",
-   "bId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb"
+   "avgActual": -0.7,
+   "avgExpected": 0,
+   "aId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
+   "bId": "add792d2-e174-42b1-8bf8-bc9e2c2aa354"
   },
   {
    "a": "Kapil Khanna",
@@ -18216,17 +18164,17 @@
    "bId": "622cb64f-dd0c-4bff-8c19-81d287977c53"
   },
   {
-   "a": "Matt Enz",
-   "b": "Jordan Demcher",
-   "team": "Bounce Malvern",
-   "n": 7,
-   "w": 6,
-   "l": 1,
+   "a": "Ping Peng",
+   "b": "Shyler Smith",
+   "team": "Pickle House",
+   "n": 8,
+   "w": 4,
+   "l": 4,
    "synergy": -0.3,
-   "avgActual": 3.7,
-   "avgExpected": 4.2,
-   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
-   "bId": "6d1beb10-bd5c-456f-95b5-1823752e8c62"
+   "avgActual": 0.3,
+   "avgExpected": 0.7,
+   "aId": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9",
+   "bId": "aabb2c71-bc56-468e-91b9-d431d6f2d26b"
   },
   {
    "a": "Umang Pathak",
@@ -18237,7 +18185,7 @@
    "l": 1,
    "synergy": -0.3,
    "avgActual": 2.3,
-   "avgExpected": 2.9,
+   "avgExpected": 2.8,
    "aId": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
    "bId": "765b48a2-1800-4796-9b6e-39f78b3dfe8c"
   },
@@ -18255,6 +18203,19 @@
    "bId": "3ac34ef1-17a5-4ab6-8d17-be4bd5a0a040"
   },
   {
+   "a": "Gary White",
+   "b": "Matthew Schwartz",
+   "team": "Premiere",
+   "n": 15,
+   "w": 4,
+   "l": 11,
+   "synergy": -0.4,
+   "avgActual": -1.3,
+   "avgExpected": -0.8,
+   "aId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
+   "bId": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f"
+  },
+  {
    "a": "Michael Mazzola",
    "b": "Daniel Antonelli",
    "team": "Premiere",
@@ -18263,22 +18224,35 @@
    "l": 3,
    "synergy": -0.4,
    "avgActual": -0.7,
-   "avgExpected": -0.1,
+   "avgExpected": -0.2,
    "aId": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
    "bId": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0"
   },
   {
-   "a": "Leland Weinert",
+   "a": "Graham Heavenrich",
    "b": "Jr Burrs",
    "team": "Bounce Malvern",
-   "n": 8,
-   "w": 6,
-   "l": 2,
+   "n": 3,
+   "w": 2,
+   "l": 1,
    "synergy": -0.4,
-   "avgActual": 1.6,
-   "avgExpected": 2.3,
-   "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
+   "avgActual": 4.7,
+   "avgExpected": 5.6,
+   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
    "bId": "870112b1-afc3-4ff6-b784-7f872210bf37"
+  },
+  {
+   "a": "Paul Perumaly",
+   "b": "Vincent Rigoglioso",
+   "team": "Bounce Tempest",
+   "n": 5,
+   "w": 2,
+   "l": 3,
+   "synergy": -0.4,
+   "avgActual": 1,
+   "avgExpected": 1.7,
+   "aId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
+   "bId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
   },
   {
    "a": "Ethan Fu",
@@ -18289,7 +18263,7 @@
    "l": 6,
    "synergy": -0.4,
    "avgActual": -2,
-   "avgExpected": -1.4,
+   "avgExpected": -1.5,
    "aId": "a8585e9c-872e-466c-9583-9680e557f757",
    "bId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
   },
@@ -18333,6 +18307,19 @@
    "bId": "541e3e2d-76eb-4cd3-9bfe-9f94c0b9cdeb"
   },
   {
+   "a": "Mathew Yang",
+   "b": "Arnold Poblete",
+   "team": "Picklr Newtown",
+   "n": 12,
+   "w": 6,
+   "l": 6,
+   "synergy": -0.4,
+   "avgActual": -0.4,
+   "avgExpected": 0.2,
+   "aId": "12ec758b-f05d-40ec-b082-a76f07cbe792",
+   "bId": "c19e964a-d126-4e9f-9ce4-83c315f2f535"
+  },
+  {
    "a": "Jose Campos",
    "b": "Kyle Korman",
    "team": "Pickleball HQ",
@@ -18341,7 +18328,7 @@
    "l": 2,
    "synergy": -0.4,
    "avgActual": 1,
-   "avgExpected": 1.6,
+   "avgExpected": 1.7,
    "aId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f",
    "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
@@ -18398,32 +18385,6 @@
    "bId": "9886815c-3bf4-42b1-b650-1ec17ff2c167"
   },
   {
-   "a": "Mark Waters",
-   "b": "Uzoma Nwankwo",
-   "team": "APC Garden State",
-   "n": 8,
-   "w": 4,
-   "l": 4,
-   "synergy": -0.4,
-   "avgActual": -1.2,
-   "avgExpected": -0.7,
-   "aId": "1baee0ad-faae-4c61-894a-a347710fdfea",
-   "bId": "c6482905-6954-4241-a6c3-ba077c367846"
-  },
-  {
-   "a": "Jimmy Shapiro",
-   "b": "Uzoma Nwankwo",
-   "team": "APC Garden State",
-   "n": 5,
-   "w": 3,
-   "l": 2,
-   "synergy": -0.4,
-   "avgActual": 2.2,
-   "avgExpected": 3,
-   "aId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74",
-   "bId": "c6482905-6954-4241-a6c3-ba077c367846"
-  },
-  {
    "a": "Alessio Muscara",
    "b": "J-P Lautenschlager",
    "team": "Picklr Newtown",
@@ -18445,7 +18406,7 @@
    "l": 4,
    "synergy": -0.4,
    "avgActual": -4.5,
-   "avgExpected": -3.8,
+   "avgExpected": -3.9,
    "aId": "06a3741d-10e5-462b-ba95-aa997d4eb8ea",
    "bId": "4f98756a-9726-48fe-a241-2579f96eee16"
   },
@@ -18458,22 +18419,9 @@
    "l": 8,
    "synergy": -0.4,
    "avgActual": -2.5,
-   "avgExpected": -2,
+   "avgExpected": -1.9,
    "aId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f",
    "bId": "9571d7b5-fc34-4c77-a51f-c99b286e4304"
-  },
-  {
-   "a": "Anthony Simonetti",
-   "b": "Luca Hendrickson",
-   "team": "Pickleball HQ",
-   "n": 20,
-   "w": 14,
-   "l": 6,
-   "synergy": -0.4,
-   "avgActual": 2.5,
-   "avgExpected": 3,
-   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
-   "bId": "bd14255e-c654-49a4-99a1-26e02c67c7c7"
   },
   {
    "a": "Joseph Luka",
@@ -18502,17 +18450,30 @@
    "bId": "718c6948-a987-43bb-a1f3-cf7aead75edb"
   },
   {
-   "a": "Graham Heavenrich",
+   "a": "Jordan Demcher",
    "b": "Jamison Rowles",
    "team": "Bounce Malvern",
-   "n": 4,
-   "w": 3,
-   "l": 1,
+   "n": 11,
+   "w": 6,
+   "l": 5,
    "synergy": -0.4,
-   "avgActual": 3.3,
-   "avgExpected": 4,
-   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
+   "avgActual": 1.6,
+   "avgExpected": 2.2,
+   "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
    "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
+  },
+  {
+   "a": "Russell Cripps",
+   "b": "Vincent Demarco",
+   "team": "Bounce Malvern",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": -0.4,
+   "avgActual": 0.3,
+   "avgExpected": 1.3,
+   "aId": "43d2bf2c-e732-4ce8-adae-035d989fa792",
+   "bId": "5c88bc5a-3350-4271-8305-114385b45a3d"
   },
   {
    "a": "Eden Ksendzovsky",
@@ -18523,22 +18484,22 @@
    "l": 2,
    "synergy": -0.4,
    "avgActual": -1.3,
-   "avgExpected": -0.4,
+   "avgExpected": -0.3,
    "aId": "75496a80-8064-40ae-ba4b-36c156d70885",
    "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
   },
   {
-   "a": "Joel Steinbrunner",
-   "b": "Jesse Pettit",
-   "team": "Dill Dinkers Newport",
-   "n": 4,
-   "w": 2,
-   "l": 2,
+   "a": "Anthony Simonetti",
+   "b": "Kyle Korman",
+   "team": "Pickleball HQ",
+   "n": 12,
+   "w": 9,
+   "l": 3,
    "synergy": -0.4,
-   "avgActual": -0.2,
-   "avgExpected": 0.5,
-   "aId": "d6628146-5ecf-46fa-9ec2-4385171098fd",
-   "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
+   "avgActual": 2.3,
+   "avgExpected": 2.8,
+   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
+   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
   {
    "a": "Elliott Albanese",
@@ -18549,22 +18510,35 @@
    "l": 1,
    "synergy": -0.4,
    "avgActual": 4.4,
-   "avgExpected": 5,
+   "avgExpected": 4.9,
    "aId": "6af88387-5e2b-4ea7-b732-22885e4931a8",
    "bId": "d0e16b4b-7708-425d-ae9d-e3992c4e7fe2"
   },
   {
-   "a": "Russell Cripps",
-   "b": "Matt Enz",
-   "team": "Bounce Malvern",
-   "n": 6,
-   "w": 4,
-   "l": 2,
+   "a": "Tom Kresky",
+   "b": "Brandon Dejesus",
+   "team": "Jersey Devil",
+   "n": 12,
+   "w": 7,
+   "l": 5,
    "synergy": -0.4,
-   "avgActual": 2.2,
-   "avgExpected": 2.8,
-   "aId": "43d2bf2c-e732-4ce8-adae-035d989fa792",
-   "bId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3"
+   "avgActual": 0.5,
+   "avgExpected": 1,
+   "aId": "81875a5e-2b65-4152-bace-b4c96517579d",
+   "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
+  },
+  {
+   "a": "Matthew Carrington",
+   "b": "Jacob Yoo",
+   "team": "Home Court",
+   "n": 11,
+   "w": 8,
+   "l": 3,
+   "synergy": -0.4,
+   "avgActual": 1.8,
+   "avgExpected": 2.4,
+   "aId": "6a2f3777-38b2-4f02-b550-ce38395914d2",
+   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
   {
    "a": "David Brandolph",
@@ -18580,6 +18554,19 @@
    "bId": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
   },
   {
+   "a": "Neil Dedhia",
+   "b": "Sree Harsha Konduru",
+   "team": "Pickle House",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": -0.4,
+   "avgActual": 1,
+   "avgExpected": 1.9,
+   "aId": "20f3e907-41d8-40bb-8cef-cb6fed84a2aa",
+   "bId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd"
+  },
+  {
    "a": "Carlos Rincon",
    "b": "Harlos Vizcarrondo",
    "team": "Pickleball Kingdom Lehigh Valley",
@@ -18588,7 +18575,7 @@
    "l": 2,
    "synergy": -0.4,
    "avgActual": 0.8,
-   "avgExpected": 1.4,
+   "avgExpected": 1.3,
    "aId": "9886815c-3bf4-42b1-b650-1ec17ff2c167",
    "bId": "9e348e82-13d0-4911-8efa-e5a2f7afded1"
   },
@@ -18604,6 +18591,32 @@
    "avgExpected": -7.3,
    "aId": "4c208ee3-c374-413b-8941-b1ad278acfb5",
    "bId": "ebfeb773-e8cd-4b6a-aafd-ee2772540168"
+  },
+  {
+   "a": "Imran Mazhar",
+   "b": "Syed Haider",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 16,
+   "w": 7,
+   "l": 9,
+   "synergy": -0.4,
+   "avgActual": -2.7,
+   "avgExpected": -2.1,
+   "aId": "bf932162-305c-4efe-8b6d-b7316c0b4136",
+   "bId": "e9d967d2-d906-43e5-9ab9-afc93f17df03"
+  },
+  {
+   "a": "Dilip Patel",
+   "b": "Imran Mazhar",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 6,
+   "w": 4,
+   "l": 2,
+   "synergy": -0.4,
+   "avgActual": -0.2,
+   "avgExpected": 0.5,
+   "aId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168",
+   "bId": "bf932162-305c-4efe-8b6d-b7316c0b4136"
   },
   {
    "a": "Varun Kabaria",
@@ -18666,7 +18679,7 @@
    "l": 2,
    "synergy": -0.4,
    "avgActual": 1.6,
-   "avgExpected": 2.4,
+   "avgExpected": 2.3,
    "aId": "44864b51-f901-4470-a6bd-891495ffd132",
    "bId": "4c3b5a3a-2cbe-4287-a060-5b73d9fbf12b"
   },
@@ -18679,7 +18692,7 @@
    "l": 2,
    "synergy": -0.4,
    "avgActual": -2.3,
-   "avgExpected": -1.3,
+   "avgExpected": -1.4,
    "aId": "4009508f-3759-4929-92e6-6bd9f850a74f",
    "bId": "63950363-4747-4faf-b89a-eb88f8b9e81d"
   },
@@ -18692,22 +18705,9 @@
    "l": 3,
    "synergy": -0.5,
    "avgActual": -0.7,
-   "avgExpected": 0.1,
+   "avgExpected": 0.2,
    "aId": "5636cdc5-7a65-4202-abbb-5999eee35ab3",
    "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
-  },
-  {
-   "a": "Kurt Skalamera",
-   "b": "Jacob Rosengarten",
-   "team": "Monroe",
-   "n": 3,
-   "w": 0,
-   "l": 3,
-   "synergy": -0.5,
-   "avgActual": -5.7,
-   "avgExpected": -4.4,
-   "aId": "04000200-8214-42ff-9a0d-2189ffaccd42",
-   "bId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc"
   },
   {
    "a": "Joseph Lynskey",
@@ -18731,7 +18731,7 @@
    "l": 9,
    "synergy": -0.5,
    "avgActual": -3.2,
-   "avgExpected": -2.6,
+   "avgExpected": -2.5,
    "aId": "b19f3a31-ce60-4c40-b903-1fd60c95f649",
    "bId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
   },
@@ -18744,7 +18744,7 @@
    "l": 3,
    "synergy": -0.5,
    "avgActual": 0.1,
-   "avgExpected": 0.9,
+   "avgExpected": 1,
    "aId": "a8585e9c-872e-466c-9583-9680e557f757",
    "bId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
   },
@@ -18827,19 +18827,6 @@
    "bId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df"
   },
   {
-   "a": "Mathew Yang",
-   "b": "Arnold Poblete",
-   "team": "Picklr Newtown",
-   "n": 12,
-   "w": 6,
-   "l": 6,
-   "synergy": -0.5,
-   "avgActual": -0.4,
-   "avgExpected": 0.2,
-   "aId": "12ec758b-f05d-40ec-b082-a76f07cbe792",
-   "bId": "c19e964a-d126-4e9f-9ce4-83c315f2f535"
-  },
-  {
    "a": "Siva Indupuru",
    "b": "Big G",
    "team": "Dill Dinkers Freehold",
@@ -18848,9 +18835,22 @@
    "l": 8,
    "synergy": -0.5,
    "avgActual": -5.6,
-   "avgExpected": -4.9,
+   "avgExpected": -4.8,
    "aId": "5f264528-efdb-4bda-88ed-8003f98c1c9b",
    "bId": "f75516ca-4ed9-4ca2-84d3-a6af16b16a27"
+  },
+  {
+   "a": "John Fallone",
+   "b": "Josh Rito",
+   "team": "Flemington",
+   "n": 3,
+   "w": 0,
+   "l": 3,
+   "synergy": -0.5,
+   "avgActual": -7,
+   "avgExpected": -5.7,
+   "aId": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
+   "bId": "a4c54a14-35b4-4b90-aabd-3d81ad719f4d"
   },
   {
    "a": "Pat Wilson",
@@ -18887,9 +18887,61 @@
    "l": 5,
    "synergy": -0.5,
    "avgActual": -2.6,
-   "avgExpected": -1.7,
+   "avgExpected": -1.8,
    "aId": "12ec758b-f05d-40ec-b082-a76f07cbe792",
    "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
+  },
+  {
+   "a": "Jimmy Shapiro",
+   "b": "Uzoma Nwankwo",
+   "team": "APC Garden State",
+   "n": 5,
+   "w": 3,
+   "l": 2,
+   "synergy": -0.5,
+   "avgActual": 2.2,
+   "avgExpected": 3.1,
+   "aId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74",
+   "bId": "c6482905-6954-4241-a6c3-ba077c367846"
+  },
+  {
+   "a": "Carlos Idrovo",
+   "b": "David Wheeler",
+   "team": "Pickleball HQ",
+   "n": 11,
+   "w": 5,
+   "l": 6,
+   "synergy": -0.5,
+   "avgActual": -0.8,
+   "avgExpected": -0.1,
+   "aId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d",
+   "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
+  },
+  {
+   "a": "Anthony Simonetti",
+   "b": "Luca Hendrickson",
+   "team": "Pickleball HQ",
+   "n": 21,
+   "w": 15,
+   "l": 6,
+   "synergy": -0.5,
+   "avgActual": 2.4,
+   "avgExpected": 3,
+   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
+   "bId": "bd14255e-c654-49a4-99a1-26e02c67c7c7"
+  },
+  {
+   "a": "Michael Dombrowiecki",
+   "b": "Stephen Fredericksen",
+   "team": "Monroe",
+   "n": 5,
+   "w": 2,
+   "l": 3,
+   "synergy": -0.5,
+   "avgActual": -3.2,
+   "avgExpected": -2.2,
+   "aId": "3ac34ef1-17a5-4ab6-8d17-be4bd5a0a040",
+   "bId": "622cb64f-dd0c-4bff-8c19-81d287977c53"
   },
   {
    "a": "Rick Olafsson",
@@ -18900,7 +18952,7 @@
    "l": 6,
    "synergy": -0.5,
    "avgActual": -3.7,
-   "avgExpected": -3.1,
+   "avgExpected": -2.9,
    "aId": "088a0cec-3f4c-4100-afd4-33d4462dc7e3",
    "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
   },
@@ -18913,7 +18965,7 @@
    "l": 3,
    "synergy": -0.5,
    "avgActual": 4.1,
-   "avgExpected": 4.7,
+   "avgExpected": 4.8,
    "aId": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2",
    "bId": "ca670ae8-0768-49d4-9984-f708cd52786c"
   },
@@ -18926,7 +18978,7 @@
    "l": 1,
    "synergy": -0.5,
    "avgActual": 3.8,
-   "avgExpected": 4.9,
+   "avgExpected": 4.8,
    "aId": "5c88bc5a-3350-4271-8305-114385b45a3d",
    "bId": "6d1beb10-bd5c-456f-95b5-1823752e8c62"
   },
@@ -18934,12 +18986,12 @@
    "a": "Jordan Demcher",
    "b": "Charles Evans",
    "team": "Bounce Malvern",
-   "n": 7,
-   "w": 5,
+   "n": 8,
+   "w": 6,
    "l": 2,
    "synergy": -0.5,
-   "avgActual": 2.7,
-   "avgExpected": 3.5,
+   "avgActual": 2.6,
+   "avgExpected": 3.3,
    "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
    "bId": "ebc8788f-79c2-4204-a14a-47b6bc480d5d"
   },
@@ -18955,6 +19007,19 @@
    "avgExpected": 0,
    "aId": "29646b59-bcf0-4a90-a70d-2824eb639c4c",
    "bId": "5f264528-efdb-4bda-88ed-8003f98c1c9b"
+  },
+  {
+   "a": "Andrew Ferraro",
+   "b": "Andress Mims",
+   "team": "APC Garden State",
+   "n": 5,
+   "w": 1,
+   "l": 4,
+   "synergy": -0.5,
+   "avgActual": -1.2,
+   "avgExpected": -0.2,
+   "aId": "d7bb9db3-39bc-4f9b-9c8c-f1415ef09a27",
+   "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
   },
   {
    "a": "Shalin Rawal",
@@ -18983,56 +19048,43 @@
    "bId": "e1a924b8-3b3a-4780-8348-08a730ba61f2"
   },
   {
-   "a": "Neil Dedhia",
-   "b": "Sree Harsha Konduru",
-   "team": "Pickle House",
+   "a": "Saad Talat Siddiqui",
+   "b": "Madhu Raghunathan",
+   "team": "Allstar Pickler",
+   "n": 9,
+   "w": 0,
+   "l": 9,
+   "synergy": -0.5,
+   "avgActual": -9,
+   "avgExpected": -8.2,
+   "aId": "ebfeb773-e8cd-4b6a-aafd-ee2772540168",
+   "bId": "f008538f-037a-4850-ad1d-fd9108382a81"
+  },
+  {
+   "a": "Eric Berlinger",
+   "b": "Julian Edgren",
+   "team": "Flemington",
    "n": 3,
    "w": 2,
    "l": 1,
    "synergy": -0.5,
-   "avgActual": 1,
-   "avgExpected": 2.1,
-   "aId": "20f3e907-41d8-40bb-8cef-cb6fed84a2aa",
-   "bId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd"
+   "avgActual": -0.7,
+   "avgExpected": 0.6,
+   "aId": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
+   "bId": "b979a109-08fd-4041-8da4-e306ef13330a"
   },
   {
-   "a": "Noah Ludwigsen",
-   "b": "Kyle Korman",
-   "team": "Pickleball HQ",
-   "n": 7,
-   "w": 4,
+   "a": "J-P Lautenschlager",
+   "b": "Angelo Disipio",
+   "team": "Picklr Newtown",
+   "n": 3,
+   "w": 0,
    "l": 3,
    "synergy": -0.5,
-   "avgActual": 1.4,
-   "avgExpected": 2.3,
-   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
-   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
-  },
-  {
-   "a": "Imran Mazhar",
-   "b": "Syed Haider",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 16,
-   "w": 7,
-   "l": 9,
-   "synergy": -0.5,
-   "avgActual": -2.7,
-   "avgExpected": -2.1,
-   "aId": "bf932162-305c-4efe-8b6d-b7316c0b4136",
-   "bId": "e9d967d2-d906-43e5-9ab9-afc93f17df03"
-  },
-  {
-   "a": "Dilip Patel",
-   "b": "Imran Mazhar",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 6,
-   "w": 4,
-   "l": 2,
-   "synergy": -0.5,
-   "avgActual": -0.2,
-   "avgExpected": 0.6,
-   "aId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168",
-   "bId": "bf932162-305c-4efe-8b6d-b7316c0b4136"
+   "avgActual": -7,
+   "avgExpected": -5.8,
+   "aId": "5c3659f9-08d3-4745-832b-f7dd3f8c5ae5",
+   "bId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb"
   },
   {
    "a": "Zane Pagotto",
@@ -19043,7 +19095,7 @@
    "l": 4,
    "synergy": -0.5,
    "avgActual": 2.5,
-   "avgExpected": 3.1,
+   "avgExpected": 3.2,
    "aId": "bf789141-926d-44b1-83c9-d5e5853589cb",
    "bId": "ccf688a3-76c8-4dfe-8fd0-19dfb8f0ccd9"
   },
@@ -19056,7 +19108,7 @@
    "l": 1,
    "synergy": -0.5,
    "avgActual": 2.3,
-   "avgExpected": 3.3,
+   "avgExpected": 3.2,
    "aId": "9886815c-3bf4-42b1-b650-1ec17ff2c167",
    "bId": "e4a31aff-39d6-49b3-95c4-131421e956a0"
   },
@@ -19072,19 +19124,6 @@
    "avgExpected": 3.2,
    "aId": "49f9e3a4-2ae2-4335-ada3-28486b1a65d4",
    "bId": "6af88387-5e2b-4ea7-b732-22885e4931a8"
-  },
-  {
-   "a": "Gary White",
-   "b": "Jason Ilkowitz",
-   "team": "Premiere",
-   "n": 5,
-   "w": 2,
-   "l": 3,
-   "synergy": -0.5,
-   "avgActual": -2.6,
-   "avgExpected": -1.6,
-   "aId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
-   "bId": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17"
   },
   {
    "a": "Dan Carpenter",
@@ -19113,6 +19152,19 @@
    "bId": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f"
   },
   {
+   "a": "Kurt Skalamera",
+   "b": "Jacob Rosengarten",
+   "team": "Monroe",
+   "n": 3,
+   "w": 0,
+   "l": 3,
+   "synergy": -0.6,
+   "avgActual": -5.7,
+   "avgExpected": -4.3,
+   "aId": "04000200-8214-42ff-9a0d-2189ffaccd42",
+   "bId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc"
+  },
+  {
    "a": "Jared Rapoport",
    "b": "David Brandolph",
    "team": "Bounce Tempest",
@@ -19126,19 +19178,6 @@
    "bId": "be10853a-1f2c-4b56-8fd7-902ddc686401"
   },
   {
-   "a": "Graham Heavenrich",
-   "b": "Jr Burrs",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": -0.6,
-   "avgActual": 4.7,
-   "avgExpected": 6,
-   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
-   "bId": "870112b1-afc3-4ff6-b784-7f872210bf37"
-  },
-  {
    "a": "Brandon Fulford",
    "b": "Sean Majury",
    "team": "Allstar Pickler",
@@ -19147,9 +19186,22 @@
    "l": 3,
    "synergy": -0.6,
    "avgActual": -3,
-   "avgExpected": -1.9,
+   "avgExpected": -2,
    "aId": "906383cd-e781-48bc-9004-0fc5427c7e62",
    "bId": "e41c0cda-fb97-4912-8e8a-fa99ff1725d0"
+  },
+  {
+   "a": "Bryan Mccourt",
+   "b": "Ricky Jutkiewicz",
+   "team": "Home Court",
+   "n": 13,
+   "w": 9,
+   "l": 4,
+   "synergy": -0.6,
+   "avgActual": 2.8,
+   "avgExpected": 3.6,
+   "aId": "74f9fe34-f8c5-49dd-b504-939d0b4f5aaa",
+   "bId": "a24bc2af-aca9-45dd-a827-12fb12f7b784"
   },
   {
    "a": "Jonathan Carter",
@@ -19165,6 +19217,19 @@
    "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
   },
   {
+   "a": "Bennett Pereira",
+   "b": "Ping Peng",
+   "team": "Pickle House",
+   "n": 6,
+   "w": 1,
+   "l": 5,
+   "synergy": -0.6,
+   "avgActual": -2.7,
+   "avgExpected": -1.6,
+   "aId": "6a2ea39b-8b67-4cdf-83f7-c16fb3224655",
+   "bId": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9"
+  },
+  {
    "a": "Aaron Chan",
    "b": "Dhruv Dobariya",
    "team": "Pickleball Kingdom Hamilton",
@@ -19176,19 +19241,6 @@
    "avgExpected": -4.3,
    "aId": "57666861-23d0-4809-9556-b646579f2fd6",
    "bId": "ac44fd3c-0c87-47aa-bf26-4333b632f524"
-  },
-  {
-   "a": "Harsh Upadhyaya",
-   "b": "Jaiveer Narwal",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 4,
-   "w": 1,
-   "l": 3,
-   "synergy": -0.6,
-   "avgActual": -2.5,
-   "avgExpected": -1.2,
-   "aId": "3b9648e1-481c-4007-9932-d8df648f7bab",
-   "bId": "96042156-2ff1-44d0-9b96-8448964b4981"
   },
   {
    "a": "Aaron Chan",
@@ -19243,19 +19295,6 @@
    "bId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb"
   },
   {
-   "a": "Rick Olafsson",
-   "b": "Bill Violette",
-   "team": "Dill Dinkers Newport",
-   "n": 5,
-   "w": 0,
-   "l": 5,
-   "synergy": -0.6,
-   "avgActual": -6.4,
-   "avgExpected": -5.3,
-   "aId": "088a0cec-3f4c-4100-afd4-33d4462dc7e3",
-   "bId": "63eeb91c-2c9c-4dbe-8662-58fbb1d95092"
-  },
-  {
    "a": "Bill Violette",
    "b": "Paul Chantler",
    "team": "Dill Dinkers Newport",
@@ -19264,9 +19303,48 @@
    "l": 2,
    "synergy": -0.6,
    "avgActual": -6.7,
-   "avgExpected": -5.4,
+   "avgExpected": -5.3,
    "aId": "63eeb91c-2c9c-4dbe-8662-58fbb1d95092",
    "bId": "b1f8fd31-d4ed-4824-9ae6-174e5e2f21c2"
+  },
+  {
+   "a": "Paul Chantler",
+   "b": "Xan Hong",
+   "team": "Dill Dinkers Newport",
+   "n": 7,
+   "w": 0,
+   "l": 7,
+   "synergy": -0.6,
+   "avgActual": -7.9,
+   "avgExpected": -6.9,
+   "aId": "b1f8fd31-d4ed-4824-9ae6-174e5e2f21c2",
+   "bId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df"
+  },
+  {
+   "a": "Noah Ludwigsen",
+   "b": "Christopher Hendrickson",
+   "team": "Pickleball HQ",
+   "n": 23,
+   "w": 18,
+   "l": 5,
+   "synergy": -0.6,
+   "avgActual": 3.1,
+   "avgExpected": 3.8,
+   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
+   "bId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6"
+  },
+  {
+   "a": "Sandeep Malhotra",
+   "b": "Brandon Tsang",
+   "team": "Montville",
+   "n": 9,
+   "w": 5,
+   "l": 4,
+   "synergy": -0.6,
+   "avgActual": 0.6,
+   "avgExpected": 1.5,
+   "aId": "c24596e0-9eeb-4195-b1ff-d4ca3e418d84",
+   "bId": "c80b5964-35f3-46b9-a0fa-9c3c9c673161"
   },
   {
    "a": "Shalin Rawal",
@@ -19290,22 +19368,9 @@
    "l": 8,
    "synergy": -0.6,
    "avgActual": -5.4,
-   "avgExpected": -4.4,
+   "avgExpected": -4.5,
    "aId": "17caef8b-84d4-4052-9695-7c74190925a1",
    "bId": "6a70d918-9cd3-47d0-a40a-901a406452b6"
-  },
-  {
-   "a": "John Fallone",
-   "b": "Josh Rito",
-   "team": "Flemington",
-   "n": 3,
-   "w": 0,
-   "l": 3,
-   "synergy": -0.6,
-   "avgActual": -7,
-   "avgExpected": -5.7,
-   "aId": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
-   "bId": "a4c54a14-35b4-4b90-aabd-3d81ad719f4d"
   },
   {
    "a": "Ali Bhimji",
@@ -19321,19 +19386,6 @@
    "bId": "497b0077-b7ae-4025-ad32-94c9da47ab80"
   },
   {
-   "a": "Michael Dombrowiecki",
-   "b": "Stephen Fredericksen",
-   "team": "Monroe",
-   "n": 5,
-   "w": 2,
-   "l": 3,
-   "synergy": -0.6,
-   "avgActual": -3.2,
-   "avgExpected": -2.2,
-   "aId": "3ac34ef1-17a5-4ab6-8d17-be4bd5a0a040",
-   "bId": "622cb64f-dd0c-4bff-8c19-81d287977c53"
-  },
-  {
    "a": "Xan Hong",
    "b": "David Fiscella",
    "team": "Dill Dinkers Newport",
@@ -19342,7 +19394,7 @@
    "l": 3,
    "synergy": -0.6,
    "avgActual": -6.3,
-   "avgExpected": -4.9,
+   "avgExpected": -5,
    "aId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df",
    "bId": "fa546fa2-45f5-4ad6-91ec-b6f6044ad8b0"
   },
@@ -19355,35 +19407,9 @@
    "l": 3,
    "synergy": -0.6,
    "avgActual": -0.8,
-   "avgExpected": 0.4,
+   "avgExpected": 0.3,
    "aId": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0",
    "bId": "d6ca21c0-822e-422f-9721-34120ba90184"
-  },
-  {
-   "a": "Andrew Ferraro",
-   "b": "Andress Mims",
-   "team": "APC Garden State",
-   "n": 5,
-   "w": 1,
-   "l": 4,
-   "synergy": -0.6,
-   "avgActual": -1.2,
-   "avgExpected": -0.1,
-   "aId": "d7bb9db3-39bc-4f9b-9c8c-f1415ef09a27",
-   "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
-  },
-  {
-   "a": "Leon Li",
-   "b": "Nicholas Lugo",
-   "team": "Monroe",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": -0.6,
-   "avgActual": -1.2,
-   "avgExpected": 0,
-   "aId": "528de93e-9cf4-480d-a9ba-5b20f6f23f87",
-   "bId": "8f9be7cc-3ddf-436f-8727-02cbdd0d453f"
   },
   {
    "a": "Franklin Yiu",
@@ -19399,32 +19425,6 @@
    "bId": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8"
   },
   {
-   "a": "Jonathan Carter",
-   "b": "Frederick Cox",
-   "team": "Jersey Devil",
-   "n": 8,
-   "w": 0,
-   "l": 8,
-   "synergy": -0.6,
-   "avgActual": -6.1,
-   "avgExpected": -5.2,
-   "aId": "33fe293d-5913-41af-8f89-4a431ed92ab7",
-   "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
-  },
-  {
-   "a": "Saad Talat Siddiqui",
-   "b": "Madhu Raghunathan",
-   "team": "Allstar Pickler",
-   "n": 9,
-   "w": 0,
-   "l": 9,
-   "synergy": -0.6,
-   "avgActual": -9,
-   "avgExpected": -8.2,
-   "aId": "ebfeb773-e8cd-4b6a-aafd-ee2772540168",
-   "bId": "f008538f-037a-4850-ad1d-fd9108382a81"
-  },
-  {
    "a": "Dion Brown",
    "b": "Rohit Mankotia",
    "team": "Pickleball Kingdom Lehigh Valley",
@@ -19433,35 +19433,22 @@
    "l": 4,
    "synergy": -0.6,
    "avgActual": 2.8,
-   "avgExpected": 3.7,
+   "avgExpected": 3.6,
    "aId": "4c6d1b49-9a66-4e43-8a49-cf56c2901a3b",
    "bId": "541e3e2d-76eb-4cd3-9bfe-9f94c0b9cdeb"
   },
   {
-   "a": "Eric Berlinger",
-   "b": "Julian Edgren",
-   "team": "Flemington",
-   "n": 3,
+   "a": "Matt Enz",
+   "b": "Sal Bwint",
+   "team": "Bounce Malvern",
+   "n": 4,
    "w": 2,
-   "l": 1,
+   "l": 2,
    "synergy": -0.6,
-   "avgActual": -0.7,
-   "avgExpected": 0.7,
-   "aId": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
-   "bId": "b979a109-08fd-4041-8da4-e306ef13330a"
-  },
-  {
-   "a": "J-P Lautenschlager",
-   "b": "Angelo Disipio",
-   "team": "Picklr Newtown",
-   "n": 3,
-   "w": 0,
-   "l": 3,
-   "synergy": -0.6,
-   "avgActual": -7,
-   "avgExpected": -5.6,
-   "aId": "5c3659f9-08d3-4745-832b-f7dd3f8c5ae5",
-   "bId": "79bb5bba-c449-4cdd-948b-fb5f8efdaebb"
+   "avgActual": 1,
+   "avgExpected": 2.2,
+   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
+   "bId": "8db75058-7f84-48bc-9a6c-e15a8fa1a71e"
   },
   {
    "a": "Nathan Labarba",
@@ -19490,17 +19477,17 @@
    "bId": "ef5a4f7c-58d1-42fa-81c2-1f9f09a60a0f"
   },
   {
-   "a": "Michael Mazzola",
-   "b": "Eden Ksendzovsky",
+   "a": "Gary White",
+   "b": "Jason Ilkowitz",
    "team": "Premiere",
-   "n": 4,
+   "n": 5,
    "w": 2,
-   "l": 2,
+   "l": 3,
    "synergy": -0.6,
-   "avgActual": -1.5,
-   "avgExpected": -0.2,
-   "aId": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
-   "bId": "75496a80-8064-40ae-ba4b-36c156d70885"
+   "avgActual": -2.6,
+   "avgExpected": -1.5,
+   "aId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
+   "bId": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17"
   },
   {
    "a": "Dan Yang",
@@ -19511,9 +19498,22 @@
    "l": 2,
    "synergy": -0.6,
    "avgActual": -1.7,
-   "avgExpected": -0.6,
+   "avgExpected": -0.5,
    "aId": "667a80aa-7b06-46b5-a4ae-6989224ab5f9",
    "bId": "b8b05708-e9f0-4f12-aa4a-f4993f2551fb"
+  },
+  {
+   "a": "Sree Harsha Konduru",
+   "b": "Karan N",
+   "team": "Pickle House",
+   "n": 8,
+   "w": 6,
+   "l": 2,
+   "synergy": -0.6,
+   "avgActual": 0.4,
+   "avgExpected": 1.3,
+   "aId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
+   "bId": "4c3b5a3a-2cbe-4287-a060-5b73d9fbf12b"
   },
   {
    "a": "Michael Mazzola",
@@ -19542,43 +19542,43 @@
    "bId": "765b48a2-1800-4796-9b6e-39f78b3dfe8c"
   },
   {
-   "a": "Ren Macalalag",
-   "b": "Guanqin Ma",
-   "team": "PickleRage Union County",
-   "n": 4,
-   "w": 1,
+   "a": "Rahul Edla",
+   "b": "Uttam Purohit",
+   "team": "Monroe",
+   "n": 3,
+   "w": 0,
    "l": 3,
    "synergy": -0.6,
-   "avgActual": -2.7,
-   "avgExpected": -1.4,
-   "aId": "24db47b3-dedc-418d-9210-3b5fea1952da",
-   "bId": "b8b05708-e9f0-4f12-aa4a-f4993f2551fb"
+   "avgActual": -4.7,
+   "avgExpected": -3.2,
+   "aId": "26c05976-e276-4316-bf43-3ea1316de1e7",
+   "bId": "5bec8637-0324-4af8-8084-3779e0f43521"
   },
   {
-   "a": "Bryan Mccourt",
-   "b": "Ricky Jutkiewicz",
-   "team": "Home Court",
-   "n": 13,
-   "w": 9,
-   "l": 4,
-   "synergy": -0.7,
-   "avgActual": 2.8,
-   "avgExpected": 3.6,
-   "aId": "74f9fe34-f8c5-49dd-b504-939d0b4f5aaa",
-   "bId": "a24bc2af-aca9-45dd-a827-12fb12f7b784"
-  },
-  {
-   "a": "Bennett Pereira",
-   "b": "Ping Peng",
-   "team": "Pickle House",
+   "a": "Matt Enz",
+   "b": "Harvey Mitchell",
+   "team": "Bounce Malvern",
    "n": 6,
-   "w": 1,
-   "l": 5,
+   "w": 4,
+   "l": 2,
    "synergy": -0.7,
-   "avgActual": -2.7,
-   "avgExpected": -1.6,
-   "aId": "6a2ea39b-8b67-4cdf-83f7-c16fb3224655",
-   "bId": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9"
+   "avgActual": 2.3,
+   "avgExpected": 3.4,
+   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
+   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
+  },
+  {
+   "a": "Gianni Roman",
+   "b": "Peter Chen",
+   "team": "Allstar Pickler",
+   "n": 3,
+   "w": 0,
+   "l": 3,
+   "synergy": -0.7,
+   "avgActual": -9,
+   "avgExpected": -7.3,
+   "aId": "22294f41-611f-4e8f-962e-377e43209945",
+   "bId": "8767c73e-fa5a-4e68-9ded-850b7ab50693"
   },
   {
    "a": "Anil Kumar Jakkaladki",
@@ -19589,7 +19589,7 @@
    "l": 8,
    "synergy": -0.7,
    "avgActual": -1.2,
-   "avgExpected": -0.4,
+   "avgExpected": -0.3,
    "aId": "176df588-c3ff-4b50-a66a-4df99647254b",
    "bId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0"
   },
@@ -19605,6 +19605,19 @@
    "avgExpected": -1.2,
    "aId": "b4cbf5ad-5c2c-46bf-bf50-f50683964b46",
    "bId": "d06d8b3c-72d6-4ae3-ade8-d7cb7cbd70f7"
+  },
+  {
+   "a": "Harsh Upadhyaya",
+   "b": "Jaiveer Narwal",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 4,
+   "w": 1,
+   "l": 3,
+   "synergy": -0.7,
+   "avgActual": -2.5,
+   "avgExpected": -1.2,
+   "aId": "3b9648e1-481c-4007-9932-d8df648f7bab",
+   "bId": "96042156-2ff1-44d0-9b96-8448964b4981"
   },
   {
    "a": "Franklin Lupianez",
@@ -19628,74 +19641,22 @@
    "l": 4,
    "synergy": -0.7,
    "avgActual": 0.8,
-   "avgExpected": 1.9,
+   "avgExpected": 1.8,
    "aId": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
    "bId": "66b5f8fe-1456-4ca5-ba6a-9ee4de2052cb"
   },
   {
-   "a": "Ayon Codner",
-   "b": "Michael Barndt",
-   "team": "Pickleball Kingdom Lehigh Valley",
-   "n": 6,
-   "w": 3,
-   "l": 3,
-   "synergy": -0.7,
-   "avgActual": 0,
-   "avgExpected": 1.3,
-   "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
-   "bId": "50853eee-28e0-4380-b379-35935eb2115a"
-  },
-  {
-   "a": "Paul Chantler",
-   "b": "Xan Hong",
+   "a": "Rick Olafsson",
+   "b": "Bill Violette",
    "team": "Dill Dinkers Newport",
-   "n": 7,
-   "w": 0,
-   "l": 7,
-   "synergy": -0.7,
-   "avgActual": -7.9,
-   "avgExpected": -6.8,
-   "aId": "b1f8fd31-d4ed-4824-9ae6-174e5e2f21c2",
-   "bId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df"
-  },
-  {
-   "a": "Sandeep Malhotra",
-   "b": "Brandon Tsang",
-   "team": "Montville",
-   "n": 9,
-   "w": 5,
-   "l": 4,
-   "synergy": -0.7,
-   "avgActual": 0.6,
-   "avgExpected": 1.5,
-   "aId": "c24596e0-9eeb-4195-b1ff-d4ca3e418d84",
-   "bId": "c80b5964-35f3-46b9-a0fa-9c3c9c673161"
-  },
-  {
-   "a": "Thomas Moran",
-   "b": "Jimmy Ramja",
-   "team": "Pickleball HQ",
    "n": 5,
-   "w": 2,
-   "l": 3,
+   "w": 0,
+   "l": 5,
    "synergy": -0.7,
-   "avgActual": 0.2,
-   "avgExpected": 1.5,
-   "aId": "9571d7b5-fc34-4c77-a51f-c99b286e4304",
-   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
-  },
-  {
-   "a": "Jimmy Ramja",
-   "b": "Luca Hendrickson",
-   "team": "Pickleball HQ",
-   "n": 6,
-   "w": 4,
-   "l": 2,
-   "synergy": -0.7,
-   "avgActual": 2.8,
-   "avgExpected": 4,
-   "aId": "ade57877-7c11-4a46-88bf-789a50906901",
-   "bId": "bd14255e-c654-49a4-99a1-26e02c67c7c7"
+   "avgActual": -6.4,
+   "avgExpected": -5.2,
+   "aId": "088a0cec-3f4c-4100-afd4-33d4462dc7e3",
+   "bId": "63eeb91c-2c9c-4dbe-8662-58fbb1d95092"
   },
   {
    "a": "Joseph Lynskey",
@@ -19719,7 +19680,7 @@
    "l": 3,
    "synergy": -0.7,
    "avgActual": 1.2,
-   "avgExpected": 2.4,
+   "avgExpected": 2.5,
    "aId": "d411862a-491a-47dc-93a8-4a12f821afd7",
    "bId": "e1f6c6fa-db86-4fed-9faa-dbc2fe29f373"
   },
@@ -19735,6 +19696,32 @@
    "avgExpected": 3.1,
    "aId": "20f3e907-41d8-40bb-8cef-cb6fed84a2aa",
    "bId": "44864b51-f901-4470-a6bd-891495ffd132"
+  },
+  {
+   "a": "Graham Heavenrich",
+   "b": "Matt Enz",
+   "team": "Bounce Malvern",
+   "n": 7,
+   "w": 6,
+   "l": 1,
+   "synergy": -0.7,
+   "avgActual": 2,
+   "avgExpected": 3.1,
+   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
+   "bId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3"
+  },
+  {
+   "a": "Kevin Lew",
+   "b": "Michael Vollmer",
+   "team": "Dill Dinkers Freehold",
+   "n": 3,
+   "w": 0,
+   "l": 3,
+   "synergy": -0.7,
+   "avgActual": -8.7,
+   "avgExpected": -7,
+   "aId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
+   "bId": "148387a8-f20a-44df-981d-0d9d2e7bf443"
   },
   {
    "a": "Arnold Poblete",
@@ -19763,6 +19750,45 @@
    "bId": "edbeb52a-85fd-48ff-acc5-a5c8415a731d"
   },
   {
+   "a": "Leon Li",
+   "b": "Nicholas Lugo",
+   "team": "Monroe",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -0.7,
+   "avgActual": -1.2,
+   "avgExpected": 0.1,
+   "aId": "528de93e-9cf4-480d-a9ba-5b20f6f23f87",
+   "bId": "8f9be7cc-3ddf-436f-8727-02cbdd0d453f"
+  },
+  {
+   "a": "Matheus Korndoerfer",
+   "b": "Charles Evans",
+   "team": "Bounce Malvern",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": -0.7,
+   "avgActual": -0.7,
+   "avgExpected": 0.6,
+   "aId": "e1f41428-436c-436e-b752-af9cead487be",
+   "bId": "ebc8788f-79c2-4204-a14a-47b6bc480d5d"
+  },
+  {
+   "a": "Jonathan Carter",
+   "b": "Frederick Cox",
+   "team": "Jersey Devil",
+   "n": 8,
+   "w": 0,
+   "l": 8,
+   "synergy": -0.7,
+   "avgActual": -6.1,
+   "avgExpected": -5.1,
+   "aId": "33fe293d-5913-41af-8f89-4a431ed92ab7",
+   "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
+  },
+  {
    "a": "John Pineda",
    "b": "John Fallone",
    "team": "Flemington",
@@ -19776,6 +19802,19 @@
    "bId": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8"
   },
   {
+   "a": "Noah Ludwigsen",
+   "b": "Kyle Korman",
+   "team": "Pickleball HQ",
+   "n": 7,
+   "w": 4,
+   "l": 3,
+   "synergy": -0.7,
+   "avgActual": 1.4,
+   "avgExpected": 2.5,
+   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
+   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
+  },
+  {
    "a": "Tayon Hart",
    "b": "David Bogatyrev",
    "team": "Monroe",
@@ -19787,6 +19826,19 @@
    "avgExpected": 2.9,
    "aId": "545f9968-fc0a-420b-ba42-db16c6e1f884",
    "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
+  },
+  {
+   "a": "Dion Brown",
+   "b": "Carlos Rincon",
+   "team": "Pickleball Kingdom Lehigh Valley",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": -0.7,
+   "avgActual": 3.3,
+   "avgExpected": 4.8,
+   "aId": "4c6d1b49-9a66-4e43-8a49-cf56c2901a3b",
+   "bId": "9886815c-3bf4-42b1-b650-1ec17ff2c167"
   },
   {
    "a": "Ayon Codner",
@@ -19810,9 +19862,22 @@
    "l": 2,
    "synergy": -0.7,
    "avgActual": -1.3,
-   "avgExpected": 0.4,
+   "avgExpected": 0.3,
    "aId": "33feb337-f2ab-4e6d-819b-9535ec743685",
    "bId": "f7c4d103-d246-456d-8fd5-6418c6a0e002"
+  },
+  {
+   "a": "Carlos Idrovo",
+   "b": "Nesip Cengiz",
+   "team": "Pickleball HQ",
+   "n": 4,
+   "w": 1,
+   "l": 3,
+   "synergy": -0.7,
+   "avgActual": -4,
+   "avgExpected": -2.5,
+   "aId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d",
+   "bId": "c737d3dd-dfe2-4f58-a095-fb40fc601866"
   },
   {
    "a": "Nathan Labarba",
@@ -19828,43 +19893,56 @@
    "bId": "30ecad69-b82a-45aa-94c5-f0f7869a0d12"
   },
   {
-   "a": "Francis Thai",
-   "b": "Guanqin Ma",
-   "team": "PickleRage Union County",
-   "n": 6,
-   "w": 1,
-   "l": 5,
-   "synergy": -0.7,
-   "avgActual": -5.5,
-   "avgExpected": -4.3,
-   "aId": "a78758b7-fe50-4865-b059-83a9d177e857",
-   "bId": "b8b05708-e9f0-4f12-aa4a-f4993f2551fb"
-  },
-  {
-   "a": "Sree Harsha Konduru",
-   "b": "Karan N",
-   "team": "Pickle House",
-   "n": 8,
-   "w": 6,
+   "a": "Michael Mazzola",
+   "b": "Eden Ksendzovsky",
+   "team": "Premiere",
+   "n": 4,
+   "w": 2,
    "l": 2,
    "synergy": -0.7,
-   "avgActual": 0.4,
-   "avgExpected": 1.5,
-   "aId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
-   "bId": "4c3b5a3a-2cbe-4287-a060-5b73d9fbf12b"
+   "avgActual": -1.5,
+   "avgExpected": -0.1,
+   "aId": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
+   "bId": "75496a80-8064-40ae-ba4b-36c156d70885"
   },
   {
-   "a": "Rahul Edla",
-   "b": "Uttam Purohit",
-   "team": "Monroe",
+   "a": "Hua Lin",
+   "b": "Danny Ruiz",
+   "team": "Dill Dinkers Freehold",
    "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": -0.7,
+   "avgActual": -2.7,
+   "avgExpected": -1,
+   "aId": "6b263caa-80f7-40d2-9248-559f91ffe71e",
+   "bId": "cf86f914-08ca-4df6-9cdb-74a23afc2478"
+  },
+  {
+   "a": "Karan N",
+   "b": "Ping Peng",
+   "team": "Pickle House",
+   "n": 4,
    "w": 0,
-   "l": 3,
+   "l": 4,
    "synergy": -0.7,
    "avgActual": -4.7,
-   "avgExpected": -3.1,
-   "aId": "26c05976-e276-4316-bf43-3ea1316de1e7",
-   "bId": "5bec8637-0324-4af8-8084-3779e0f43521"
+   "avgExpected": -3.3,
+   "aId": "4c3b5a3a-2cbe-4287-a060-5b73d9fbf12b",
+   "bId": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9"
+  },
+  {
+   "a": "Ren Macalalag",
+   "b": "Guanqin Ma",
+   "team": "PickleRage Union County",
+   "n": 4,
+   "w": 1,
+   "l": 3,
+   "synergy": -0.7,
+   "avgActual": -2.7,
+   "avgExpected": -1.4,
+   "aId": "24db47b3-dedc-418d-9210-3b5fea1952da",
+   "bId": "b8b05708-e9f0-4f12-aa4a-f4993f2551fb"
   },
   {
    "a": "Stephen Fredericksen",
@@ -19880,19 +19958,6 @@
    "bId": "e77a59ee-8653-4d89-903c-75109d3f17c8"
   },
   {
-   "a": "Gianni Roman",
-   "b": "Peter Chen",
-   "team": "Allstar Pickler",
-   "n": 3,
-   "w": 0,
-   "l": 3,
-   "synergy": -0.8,
-   "avgActual": -9,
-   "avgExpected": -7.2,
-   "aId": "22294f41-611f-4e8f-962e-377e43209945",
-   "bId": "8767c73e-fa5a-4e68-9ded-850b7ab50693"
-  },
-  {
    "a": "Michael Vincent",
    "b": "Marc Kunesch",
    "team": "Home Court",
@@ -19904,6 +19969,19 @@
    "avgExpected": 0.4,
    "aId": "7f44421c-476c-4857-99ed-3376b32289ca",
    "bId": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3"
+  },
+  {
+   "a": "Ayon Codner",
+   "b": "Michael Barndt",
+   "team": "Pickleball Kingdom Lehigh Valley",
+   "n": 6,
+   "w": 3,
+   "l": 3,
+   "synergy": -0.8,
+   "avgActual": 0,
+   "avgExpected": 1.3,
+   "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
+   "bId": "50853eee-28e0-4380-b379-35935eb2115a"
   },
   {
    "a": "Ayon Codner",
@@ -19958,6 +20036,45 @@
    "bId": "d4126276-6b83-42be-b943-9957df46992c"
   },
   {
+   "a": "Mathew Yang",
+   "b": "Steven Hummel",
+   "team": "Picklr Newtown",
+   "n": 4,
+   "w": 1,
+   "l": 3,
+   "synergy": -0.8,
+   "avgActual": -3.7,
+   "avgExpected": -2.1,
+   "aId": "12ec758b-f05d-40ec-b082-a76f07cbe792",
+   "bId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca"
+  },
+  {
+   "a": "Thomas Moran",
+   "b": "Jimmy Ramja",
+   "team": "Pickleball HQ",
+   "n": 5,
+   "w": 2,
+   "l": 3,
+   "synergy": -0.8,
+   "avgActual": 0.2,
+   "avgExpected": 1.7,
+   "aId": "9571d7b5-fc34-4c77-a51f-c99b286e4304",
+   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
+  },
+  {
+   "a": "Jimmy Ramja",
+   "b": "Luca Hendrickson",
+   "team": "Pickleball HQ",
+   "n": 6,
+   "w": 4,
+   "l": 2,
+   "synergy": -0.8,
+   "avgActual": 2.8,
+   "avgExpected": 4.1,
+   "aId": "ade57877-7c11-4a46-88bf-789a50906901",
+   "bId": "bd14255e-c654-49a4-99a1-26e02c67c7c7"
+  },
+  {
    "a": "Harsh Upadhyaya",
    "b": "Aaron Chan",
    "team": "Pickleball Kingdom Hamilton",
@@ -19992,48 +20109,22 @@
    "l": 1,
    "synergy": -0.8,
    "avgActual": 2,
-   "avgExpected": 3.9,
+   "avgExpected": 3.8,
    "aId": "20c15f19-5b27-4c9f-bc75-da3d516a015b",
    "bId": "20f3e907-41d8-40bb-8cef-cb6fed84a2aa"
   },
   {
-   "a": "Bruce Nguyen",
-   "b": "Yongzhe Tian",
-   "team": "APC Garden State",
-   "n": 5,
-   "w": 0,
-   "l": 5,
-   "synergy": -0.8,
-   "avgActual": -2.4,
-   "avgExpected": -0.9,
-   "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
-   "bId": "e1a924b8-3b3a-4780-8348-08a730ba61f2"
-  },
-  {
-   "a": "Kevin Lew",
-   "b": "Michael Vollmer",
-   "team": "Dill Dinkers Freehold",
-   "n": 3,
-   "w": 0,
-   "l": 3,
-   "synergy": -0.8,
-   "avgActual": -8.7,
-   "avgExpected": -6.9,
-   "aId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
-   "bId": "148387a8-f20a-44df-981d-0d9d2e7bf443"
-  },
-  {
-   "a": "David Brandolph",
-   "b": "Yong Kim",
-   "team": "Bounce Tempest",
+   "a": "John Pineda",
+   "b": "Craig Butler",
+   "team": "Flemington",
    "n": 6,
-   "w": 4,
-   "l": 2,
+   "w": 0,
+   "l": 6,
    "synergy": -0.8,
-   "avgActual": 3,
-   "avgExpected": 4.4,
-   "aId": "be10853a-1f2c-4b56-8fd7-902ddc686401",
-   "bId": "ca670ae8-0768-49d4-9984-f708cd52786c"
+   "avgActual": -6.5,
+   "avgExpected": -5.1,
+   "aId": "099e3831-88c1-4907-9869-f193db58b64b",
+   "bId": "b50c51e8-3ce3-44ec-98e7-6cc11a705f17"
   },
   {
    "a": "Jack Barry",
@@ -20044,9 +20135,22 @@
    "l": 4,
    "synergy": -0.8,
    "avgActual": -5.7,
-   "avgExpected": -4.1,
+   "avgExpected": -4,
    "aId": "763342e5-4d13-45b7-8630-9d840cb7b8b3",
    "bId": "fd8fa2a4-7f58-41d2-897e-e7df225c4ad0"
+  },
+  {
+   "a": "Ping Peng",
+   "b": "Aidan Fredericks",
+   "team": "Pickle House",
+   "n": 10,
+   "w": 4,
+   "l": 6,
+   "synergy": -0.8,
+   "avgActual": -2.7,
+   "avgExpected": -1.5,
+   "aId": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9",
+   "bId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce"
   },
   {
    "a": "Sree Harsha Konduru",
@@ -20057,7 +20161,7 @@
    "l": 1,
    "synergy": -0.8,
    "avgActual": 0.3,
-   "avgExpected": 2.2,
+   "avgExpected": 2.1,
    "aId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
    "bId": "6a2ea39b-8b67-4cdf-83f7-c16fb3224655"
   },
@@ -20070,7 +20174,7 @@
    "l": 7,
    "synergy": -0.8,
    "avgActual": -3.3,
-   "avgExpected": -2.1,
+   "avgExpected": -2.2,
    "aId": "741048e8-2c91-4466-bb1c-1a624d1dabd9",
    "bId": "b50c51e8-3ce3-44ec-98e7-6cc11a705f17"
   },
@@ -20083,61 +20187,9 @@
    "l": 1,
    "synergy": -0.8,
    "avgActual": -1.3,
-   "avgExpected": 0.5,
+   "avgExpected": 0.6,
    "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
    "bId": "6a2f3777-38b2-4f02-b550-ce38395914d2"
-  },
-  {
-   "a": "Michael Barndt",
-   "b": "Harlos Vizcarrondo",
-   "team": "Pickleball Kingdom Lehigh Valley",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": -0.8,
-   "avgActual": 0.5,
-   "avgExpected": 2.2,
-   "aId": "50853eee-28e0-4380-b379-35935eb2115a",
-   "bId": "9e348e82-13d0-4911-8efa-e5a2f7afded1"
-  },
-  {
-   "a": "Dion Brown",
-   "b": "Carlos Rincon",
-   "team": "Pickleball Kingdom Lehigh Valley",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": -0.8,
-   "avgActual": 3.3,
-   "avgExpected": 4.8,
-   "aId": "4c6d1b49-9a66-4e43-8a49-cf56c2901a3b",
-   "bId": "9886815c-3bf4-42b1-b650-1ec17ff2c167"
-  },
-  {
-   "a": "Matt Enz",
-   "b": "Sal Bwint",
-   "team": "Bounce Malvern",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": -0.8,
-   "avgActual": 1,
-   "avgExpected": 2.6,
-   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
-   "bId": "8db75058-7f84-48bc-9a6c-e15a8fa1a71e"
-  },
-  {
-   "a": "Jordan Demcher",
-   "b": "Matheus Korndoerfer",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": -0.8,
-   "avgActual": 2.7,
-   "avgExpected": 4.6,
-   "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
-   "bId": "e1f41428-436c-436e-b752-af9cead487be"
   },
   {
    "a": "Venu Yengala",
@@ -20153,19 +20205,6 @@
    "bId": "e9d967d2-d906-43e5-9ab9-afc93f17df03"
   },
   {
-   "a": "Hua Lin",
-   "b": "Danny Ruiz",
-   "team": "Dill Dinkers Freehold",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": -0.8,
-   "avgActual": -2.7,
-   "avgExpected": -0.9,
-   "aId": "6b263caa-80f7-40d2-9248-559f91ffe71e",
-   "bId": "cf86f914-08ca-4df6-9cdb-74a23afc2478"
-  },
-  {
    "a": "Larry Minsky",
    "b": "Jason Wu",
    "team": "Picklr Newtown",
@@ -20179,6 +20218,19 @@
    "bId": "5e42a5f7-22d1-4613-a829-b62121ddc704"
   },
   {
+   "a": "Francis Thai",
+   "b": "Guanqin Ma",
+   "team": "PickleRage Union County",
+   "n": 6,
+   "w": 1,
+   "l": 5,
+   "synergy": -0.8,
+   "avgActual": -5.5,
+   "avgExpected": -4.2,
+   "aId": "a78758b7-fe50-4865-b059-83a9d177e857",
+   "bId": "b8b05708-e9f0-4f12-aa4a-f4993f2551fb"
+  },
+  {
    "a": "Dennis Yap",
    "b": "Marc Kunesch",
    "team": "Home Court",
@@ -20187,22 +20239,9 @@
    "l": 2,
    "synergy": -0.8,
    "avgActual": 0.6,
-   "avgExpected": 2.1,
+   "avgExpected": 2,
    "aId": "45ea05c6-ef48-4b0a-9f71-a640be038d08",
    "bId": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3"
-  },
-  {
-   "a": "Karan N",
-   "b": "Ping Peng",
-   "team": "Pickle House",
-   "n": 4,
-   "w": 0,
-   "l": 4,
-   "synergy": -0.8,
-   "avgActual": -4.7,
-   "avgExpected": -3.2,
-   "aId": "4c3b5a3a-2cbe-4287-a060-5b73d9fbf12b",
-   "bId": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9"
   },
   {
    "a": "Franklin Yiu",
@@ -20226,7 +20265,7 @@
    "l": 3,
    "synergy": -0.9,
    "avgActual": -2,
-   "avgExpected": -0.5,
+   "avgExpected": -0.6,
    "aId": "4f34c672-f457-467f-98d8-7d5d6c8add16",
    "bId": "e41c0cda-fb97-4912-8e8a-fa99ff1725d0"
   },
@@ -20242,6 +20281,19 @@
    "avgExpected": -4,
    "aId": "1baee0ad-faae-4c61-894a-a347710fdfea",
    "bId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7"
+  },
+  {
+   "a": "Bennett Pereira",
+   "b": "Sushil Rijhwani",
+   "team": "Pickle House",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": -0.9,
+   "avgActual": -2,
+   "avgExpected": 0.2,
+   "aId": "6a2ea39b-8b67-4cdf-83f7-c16fb3224655",
+   "bId": "8fea334f-ad12-4c45-b67d-a127ec551f4e"
   },
   {
    "a": "Rohit Mankotia",
@@ -20270,17 +20322,17 @@
    "bId": "be19bf10-b8a5-4626-8c10-f13ac708231d"
   },
   {
-   "a": "Mathew Yang",
-   "b": "Steven Hummel",
-   "team": "Picklr Newtown",
-   "n": 4,
-   "w": 1,
-   "l": 3,
+   "a": "Matt Inzerillo",
+   "b": "Jimmy Shapiro",
+   "team": "APC Garden State",
+   "n": 7,
+   "w": 2,
+   "l": 5,
    "synergy": -0.9,
-   "avgActual": -3.7,
-   "avgExpected": -1.9,
-   "aId": "12ec758b-f05d-40ec-b082-a76f07cbe792",
-   "bId": "c5bf56d5-50a9-4a1f-a6f8-3f3f5af91cca"
+   "avgActual": 0.1,
+   "avgExpected": 1.6,
+   "aId": "51ceabf9-8258-4835-9835-c7d915220185",
+   "bId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74"
   },
   {
    "a": "Jesse Pettit",
@@ -20304,7 +20356,7 @@
    "l": 3,
    "synergy": -0.9,
    "avgActual": -0.2,
-   "avgExpected": 1.4,
+   "avgExpected": 1.5,
    "aId": "57666861-23d0-4809-9556-b646579f2fd6",
    "bId": "5df02573-21d4-40ea-8b41-f81372a474b3"
   },
@@ -20322,17 +20374,17 @@
    "bId": "96042156-2ff1-44d0-9b96-8448964b4981"
   },
   {
-   "a": "Harrison Bohrer",
-   "b": "Lincoln Jensen",
-   "team": "Bounce Malvern",
-   "n": 7,
-   "w": 5,
-   "l": 2,
+   "a": "Bruce Nguyen",
+   "b": "Yongzhe Tian",
+   "team": "APC Garden State",
+   "n": 5,
+   "w": 0,
+   "l": 5,
    "synergy": -0.9,
-   "avgActual": 0.3,
-   "avgExpected": 1.7,
-   "aId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42",
-   "bId": "98842749-0d7d-4b20-b78a-50c79d087699"
+   "avgActual": -2.4,
+   "avgExpected": -0.8,
+   "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
+   "bId": "e1a924b8-3b3a-4780-8348-08a730ba61f2"
   },
   {
    "a": "John Pineda",
@@ -20348,17 +20400,17 @@
    "bId": "2fda2042-6613-42f8-ad93-c3cff9a58f3e"
   },
   {
-   "a": "John Pineda",
-   "b": "Craig Butler",
-   "team": "Flemington",
+   "a": "David Brandolph",
+   "b": "Yong Kim",
+   "team": "Bounce Tempest",
    "n": 6,
-   "w": 0,
-   "l": 6,
+   "w": 4,
+   "l": 2,
    "synergy": -0.9,
-   "avgActual": -6.5,
-   "avgExpected": -5,
-   "aId": "099e3831-88c1-4907-9869-f193db58b64b",
-   "bId": "b50c51e8-3ce3-44ec-98e7-6cc11a705f17"
+   "avgActual": 3,
+   "avgExpected": 4.4,
+   "aId": "be10853a-1f2c-4b56-8fd7-902ddc686401",
+   "bId": "ca670ae8-0768-49d4-9984-f708cd52786c"
   },
   {
    "a": "Jimmy Duong",
@@ -20369,7 +20421,7 @@
    "l": 4,
    "synergy": -0.9,
    "avgActual": -7.2,
-   "avgExpected": -5.5,
+   "avgExpected": -5.4,
    "aId": "06a3741d-10e5-462b-ba95-aa997d4eb8ea",
    "bId": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb"
   },
@@ -20387,17 +20439,17 @@
    "bId": "b549a93c-acec-4419-9e30-5d8375518d2d"
   },
   {
-   "a": "Ping Peng",
-   "b": "Aidan Fredericks",
-   "team": "Pickle House",
-   "n": 10,
-   "w": 4,
-   "l": 6,
+   "a": "Jesse Pettit",
+   "b": "Aleks Mirkovic",
+   "team": "Dill Dinkers Newport",
+   "n": 4,
+   "w": 0,
+   "l": 4,
    "synergy": -0.9,
-   "avgActual": -2.7,
-   "avgExpected": -1.5,
-   "aId": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9",
-   "bId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce"
+   "avgActual": -4.7,
+   "avgExpected": -3,
+   "aId": "d6e30691-3b20-465b-8fa8-560017c20c15",
+   "bId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c"
   },
   {
    "a": "Leon Li",
@@ -20426,30 +20478,17 @@
    "bId": "a24bc2af-aca9-45dd-a827-12fb12f7b784"
   },
   {
-   "a": "Matheus Korndoerfer",
-   "b": "Charles Evans",
-   "team": "Bounce Malvern",
+   "a": "Michael Barndt",
+   "b": "Harlos Vizcarrondo",
+   "team": "Pickleball Kingdom Lehigh Valley",
    "n": 4,
    "w": 3,
    "l": 1,
    "synergy": -0.9,
-   "avgActual": -0.7,
-   "avgExpected": 1,
-   "aId": "e1f41428-436c-436e-b752-af9cead487be",
-   "bId": "ebc8788f-79c2-4204-a14a-47b6bc480d5d"
-  },
-  {
-   "a": "Carlos Idrovo",
-   "b": "Nesip Cengiz",
-   "team": "Pickleball HQ",
-   "n": 4,
-   "w": 1,
-   "l": 3,
-   "synergy": -0.9,
-   "avgActual": -4,
-   "avgExpected": -2.3,
-   "aId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d",
-   "bId": "c737d3dd-dfe2-4f58-a095-fb40fc601866"
+   "avgActual": 0.5,
+   "avgExpected": 2.3,
+   "aId": "50853eee-28e0-4380-b379-35935eb2115a",
+   "bId": "9e348e82-13d0-4911-8efa-e5a2f7afded1"
   },
   {
    "a": "Varun Kabaria",
@@ -20463,19 +20502,6 @@
    "avgExpected": 1.1,
    "aId": "49f9e3a4-2ae2-4335-ada3-28486b1a65d4",
    "bId": "5b619b72-b78a-49ba-872d-c64db6084a67"
-  },
-  {
-   "a": "Kapil Khanna",
-   "b": "Ashish Kumar",
-   "team": "Pickleball Kingdom Hamilton",
-   "n": 12,
-   "w": 10,
-   "l": 2,
-   "synergy": -0.9,
-   "avgActual": 4.2,
-   "avgExpected": 5.4,
-   "aId": "3c3bad12-ae4f-4bbc-8b16-31468717f50a",
-   "bId": "5df02573-21d4-40ea-8b41-f81372a474b3"
   },
   {
    "a": "Michael Mazzola",
@@ -20504,19 +20530,6 @@
    "bId": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2"
   },
   {
-   "a": "Kevin Sheehan",
-   "b": "Dennis Yap",
-   "team": "Home Court",
-   "n": 17,
-   "w": 8,
-   "l": 9,
-   "synergy": -1,
-   "avgActual": 0.9,
-   "avgExpected": 2.1,
-   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
-   "bId": "45ea05c6-ef48-4b0a-9f71-a640be038d08"
-  },
-  {
    "a": "Tom Kresky",
    "b": "Tim Bruno",
    "team": "Jersey Devil",
@@ -20528,19 +20541,6 @@
    "avgExpected": 0.2,
    "aId": "81875a5e-2b65-4152-bace-b4c96517579d",
    "bId": "ef5a4f7c-58d1-42fa-81c2-1f9f09a60a0f"
-  },
-  {
-   "a": "Bennett Pereira",
-   "b": "Sushil Rijhwani",
-   "team": "Pickle House",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": -1,
-   "avgActual": -2,
-   "avgExpected": 0.2,
-   "aId": "6a2ea39b-8b67-4cdf-83f7-c16fb3224655",
-   "bId": "8fea334f-ad12-4c45-b67d-a127ec551f4e"
   },
   {
    "a": "Ayon Codner",
@@ -20582,17 +20582,17 @@
    "bId": "8cebf901-66b9-41d0-963d-12dac7334c8f"
   },
   {
-   "a": "Matt Inzerillo",
-   "b": "Jimmy Shapiro",
-   "team": "APC Garden State",
-   "n": 7,
-   "w": 2,
-   "l": 5,
+   "a": "Carlos Idrovo",
+   "b": "Thomas Moran",
+   "team": "Pickleball HQ",
+   "n": 3,
+   "w": 1,
+   "l": 2,
    "synergy": -1,
-   "avgActual": 0.1,
-   "avgExpected": 1.7,
-   "aId": "51ceabf9-8258-4835-9835-c7d915220185",
-   "bId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74"
+   "avgActual": -4.3,
+   "avgExpected": -2,
+   "aId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d",
+   "bId": "9571d7b5-fc34-4c77-a51f-c99b286e4304"
   },
   {
    "a": "Siva Indupuru",
@@ -20608,58 +20608,6 @@
    "bId": "ef0e9803-0038-4cb9-ad16-a55c54f00339"
   },
   {
-   "a": "Anthony Simonetti",
-   "b": "Kyle Korman",
-   "team": "Pickleball HQ",
-   "n": 10,
-   "w": 7,
-   "l": 3,
-   "synergy": -1,
-   "avgActual": 1.9,
-   "avgExpected": 3.4,
-   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
-   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
-  },
-  {
-   "a": "Erik Reilly",
-   "b": "Siva Indupuru",
-   "team": "Dill Dinkers Freehold",
-   "n": 5,
-   "w": 1,
-   "l": 4,
-   "synergy": -1,
-   "avgActual": -2.2,
-   "avgExpected": -0.4,
-   "aId": "479815f2-1e14-4b96-9423-d99c15b2fe2b",
-   "bId": "5f264528-efdb-4bda-88ed-8003f98c1c9b"
-  },
-  {
-   "a": "Jesse Pettit",
-   "b": "Aleks Mirkovic",
-   "team": "Dill Dinkers Newport",
-   "n": 4,
-   "w": 0,
-   "l": 4,
-   "synergy": -1,
-   "avgActual": -4.7,
-   "avgExpected": -2.7,
-   "aId": "d6e30691-3b20-465b-8fa8-560017c20c15",
-   "bId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c"
-  },
-  {
-   "a": "Noah Ludwigsen",
-   "b": "Thomas Moran",
-   "team": "Pickleball HQ",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": -1,
-   "avgActual": -4.7,
-   "avgExpected": -2.4,
-   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
-   "bId": "9571d7b5-fc34-4c77-a51f-c99b286e4304"
-  },
-  {
    "a": "Jimmy Shapiro",
    "b": "Andrew Ferraro",
    "team": "APC Garden State",
@@ -20671,6 +20619,19 @@
    "avgExpected": 3.3,
    "aId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74",
    "bId": "d7bb9db3-39bc-4f9b-9c8c-f1415ef09a27"
+  },
+  {
+   "a": "Kapil Khanna",
+   "b": "Ashish Kumar",
+   "team": "Pickleball Kingdom Hamilton",
+   "n": 12,
+   "w": 10,
+   "l": 2,
+   "synergy": -1,
+   "avgActual": 4.2,
+   "avgExpected": 5.5,
+   "aId": "3c3bad12-ae4f-4bbc-8b16-31468717f50a",
+   "bId": "5df02573-21d4-40ea-8b41-f81372a474b3"
   },
   {
    "a": "Mike Leach",
@@ -20707,7 +20668,7 @@
    "l": 1,
    "synergy": -1,
    "avgActual": -1,
-   "avgExpected": 1.4,
+   "avgExpected": 1.3,
    "aId": "1448a485-6172-48af-96e0-f4876e9c5268",
    "bId": "4c3b5a3a-2cbe-4287-a060-5b73d9fbf12b"
   },
@@ -20751,17 +20712,30 @@
    "bId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd"
   },
   {
-   "a": "Graham Heavenrich",
-   "b": "Andrew Neave",
+   "a": "Jr Burrs",
+   "b": "Harvey Mitchell",
    "team": "Bounce Malvern",
-   "n": 4,
-   "w": 3,
-   "l": 1,
+   "n": 5,
+   "w": 2,
+   "l": 3,
    "synergy": -1.1,
-   "avgActual": -0.2,
-   "avgExpected": 2,
-   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
-   "bId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0"
+   "avgActual": 1,
+   "avgExpected": 2.9,
+   "aId": "870112b1-afc3-4ff6-b784-7f872210bf37",
+   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
+  },
+  {
+   "a": "Kevin Sheehan",
+   "b": "Dennis Yap",
+   "team": "Home Court",
+   "n": 17,
+   "w": 8,
+   "l": 9,
+   "synergy": -1.1,
+   "avgActual": 0.9,
+   "avgExpected": 2.2,
+   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
+   "bId": "45ea05c6-ef48-4b0a-9f71-a640be038d08"
   },
   {
    "a": "Allan Orchard",
@@ -20785,7 +20759,7 @@
    "l": 3,
    "synergy": -1.1,
    "avgActual": -4,
-   "avgExpected": -1.9,
+   "avgExpected": -2,
    "aId": "6a2ea39b-8b67-4cdf-83f7-c16fb3224655",
    "bId": "f0ac7d85-0e7b-4f28-80fe-3282c3c875ed"
   },
@@ -20824,22 +20798,9 @@
    "l": 4,
    "synergy": -1.1,
    "avgActual": -4.8,
-   "avgExpected": -2.8,
+   "avgExpected": -2.9,
    "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
    "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
-  },
-  {
-   "a": "Carlos Idrovo",
-   "b": "Thomas Moran",
-   "team": "Pickleball HQ",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": -1.1,
-   "avgActual": -4.3,
-   "avgExpected": -1.8,
-   "aId": "5c6366e8-1fad-44ee-bf38-4ba5d838769d",
-   "bId": "9571d7b5-fc34-4c77-a51f-c99b286e4304"
   },
   {
    "a": "Jared Rapoport",
@@ -20856,19 +20817,6 @@
   },
   {
    "a": "Daniel Hadley",
-   "b": "Frederick Cox",
-   "team": "Jersey Devil",
-   "n": 10,
-   "w": 1,
-   "l": 9,
-   "synergy": -1.1,
-   "avgActual": -5.7,
-   "avgExpected": -4.1,
-   "aId": "23adcd68-130d-4176-b367-d3cd31260d21",
-   "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
-  },
-  {
-   "a": "Daniel Hadley",
    "b": "Jonathan Carter",
    "team": "Jersey Devil",
    "n": 8,
@@ -20881,6 +20829,19 @@
    "bId": "33fe293d-5913-41af-8f89-4a431ed92ab7"
   },
   {
+   "a": "Harrison Bohrer",
+   "b": "Lincoln Jensen",
+   "team": "Bounce Malvern",
+   "n": 8,
+   "w": 5,
+   "l": 3,
+   "synergy": -1.1,
+   "avgActual": -0.7,
+   "avgExpected": 1,
+   "aId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42",
+   "bId": "98842749-0d7d-4b20-b78a-50c79d087699"
+  },
+  {
    "a": "Andrew Neave",
    "b": "Jamison Rowles",
    "team": "Bounce Malvern",
@@ -20889,9 +20850,22 @@
    "l": 2,
    "synergy": -1.1,
    "avgActual": -1.7,
-   "avgExpected": 0.9,
+   "avgExpected": 1,
    "aId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0",
    "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
+  },
+  {
+   "a": "Erik Reilly",
+   "b": "Siva Indupuru",
+   "team": "Dill Dinkers Freehold",
+   "n": 5,
+   "w": 1,
+   "l": 4,
+   "synergy": -1.1,
+   "avgActual": -2.2,
+   "avgExpected": -0.3,
+   "aId": "479815f2-1e14-4b96-9423-d99c15b2fe2b",
+   "bId": "5f264528-efdb-4bda-88ed-8003f98c1c9b"
   },
   {
    "a": "Josh Fink",
@@ -20920,6 +20894,19 @@
    "bId": "741048e8-2c91-4466-bb1c-1a624d1dabd9"
   },
   {
+   "a": "Noah Ludwigsen",
+   "b": "Thomas Moran",
+   "team": "Pickleball HQ",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": -1.1,
+   "avgActual": -4.7,
+   "avgExpected": -2.2,
+   "aId": "67f9503a-202f-4982-8e97-9b3383a35aee",
+   "bId": "9571d7b5-fc34-4c77-a51f-c99b286e4304"
+  },
+  {
    "a": "Matthew Rafaniello",
    "b": "Noah Ludwigsen",
    "team": "Pickleball HQ",
@@ -20931,6 +20918,19 @@
    "avgExpected": 0.7,
    "aId": "021fbd88-6b98-47eb-aa92-96ed959d8a4b",
    "bId": "67f9503a-202f-4982-8e97-9b3383a35aee"
+  },
+  {
+   "a": "Matthew Rafaniello",
+   "b": "Jimmy Ramja",
+   "team": "Pickleball HQ",
+   "n": 7,
+   "w": 5,
+   "l": 2,
+   "synergy": -1.1,
+   "avgActual": 0.9,
+   "avgExpected": 2.6,
+   "aId": "021fbd88-6b98-47eb-aa92-96ed959d8a4b",
+   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
   },
   {
    "a": "Elliott Albanese",
@@ -20946,6 +20946,19 @@
    "bId": "be19bf10-b8a5-4626-8c10-f13ac708231d"
   },
   {
+   "a": "Jordan Demcher",
+   "b": "Matheus Korndoerfer",
+   "team": "Bounce Malvern",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -1.1,
+   "avgActual": 1.3,
+   "avgExpected": 3.4,
+   "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
+   "bId": "e1f41428-436c-436e-b752-af9cead487be"
+  },
+  {
    "a": "Sean Diamond",
    "b": "Shreyas Suresh Hassan",
    "team": "PickleRage Union County",
@@ -20959,17 +20972,30 @@
    "bId": "e1d9f3bc-ec4e-4690-810c-a67452049768"
   },
   {
-   "a": "Yong Kim",
-   "b": "Nicholas Brow",
-   "team": "Bounce Tempest",
+   "a": "John Darrah",
+   "b": "Brandon Dejesus",
+   "team": "Jersey Devil",
    "n": 5,
    "w": 2,
    "l": 3,
    "synergy": -1.1,
-   "avgActual": -0.6,
-   "avgExpected": 1.4,
-   "aId": "ca670ae8-0768-49d4-9984-f708cd52786c",
-   "bId": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
+   "avgActual": -1.6,
+   "avgExpected": 0.4,
+   "aId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84",
+   "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
+  },
+  {
+   "a": "Graham Heavenrich",
+   "b": "Andrew Neave",
+   "team": "Bounce Malvern",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": -1.2,
+   "avgActual": -0.2,
+   "avgExpected": 2.2,
+   "aId": "27d8a10f-ee9b-467c-bf8c-4872ce63de90",
+   "bId": "2f7d6c14-4f06-470b-a4ba-f28199e823b0"
   },
   {
    "a": "Aaron Chan",
@@ -20993,7 +21019,7 @@
    "l": 5,
    "synergy": -1.2,
    "avgActual": -1.1,
-   "avgExpected": 0.6,
+   "avgExpected": 0.7,
    "aId": "9886815c-3bf4-42b1-b650-1ec17ff2c167",
    "bId": "adc043ce-7b2d-4ae9-87e0-c927f28c473a"
   },
@@ -21006,22 +21032,22 @@
    "l": 3,
    "synergy": -1.2,
    "avgActual": -6,
-   "avgExpected": -3.2,
+   "avgExpected": -3.3,
    "aId": "8f076d51-25ba-4203-97f8-12194ba5b001",
    "bId": "e83b9a6f-83c6-4b66-a470-a0cae4f462df"
   },
   {
-   "a": "Michael Vollmer",
-   "b": "Hua Lin",
-   "team": "Dill Dinkers Freehold",
-   "n": 7,
+   "a": "Aleks Mirkovic",
+   "b": "Ian Diamond",
+   "team": "Dill Dinkers Newport",
+   "n": 3,
    "w": 0,
-   "l": 7,
+   "l": 3,
    "synergy": -1.2,
-   "avgActual": -5.3,
-   "avgExpected": -3.4,
-   "aId": "148387a8-f20a-44df-981d-0d9d2e7bf443",
-   "bId": "6b263caa-80f7-40d2-9248-559f91ffe71e"
+   "avgActual": -8.3,
+   "avgExpected": -5.5,
+   "aId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c",
+   "bId": "f5a96445-7d1c-459b-8642-12a5d11554db"
   },
   {
    "a": "Ben CortéS",
@@ -21035,32 +21061,6 @@
    "avgExpected": -3.4,
    "aId": "4d89659f-a86c-4416-93f2-5c868fe0e984",
    "bId": "d11f5bc0-8b23-488d-86fb-13eebe9e2257"
-  },
-  {
-   "a": "Bing Zhu",
-   "b": "Saad Talat Siddiqui",
-   "team": "Allstar Pickler",
-   "n": 4,
-   "w": 0,
-   "l": 4,
-   "synergy": -1.2,
-   "avgActual": -8.5,
-   "avgExpected": -6,
-   "aId": "e6f1ad88-f91d-41ca-9771-833b1f38eff3",
-   "bId": "ebfeb773-e8cd-4b6a-aafd-ee2772540168"
-  },
-  {
-   "a": "Anthony Simonetti",
-   "b": "David Wheeler",
-   "team": "Pickleball HQ",
-   "n": 11,
-   "w": 5,
-   "l": 6,
-   "synergy": -1.2,
-   "avgActual": -1.2,
-   "avgExpected": 0.5,
-   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
-   "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
   },
   {
    "a": "Malay Kaity",
@@ -21089,6 +21089,19 @@
    "bId": "75496a80-8064-40ae-ba4b-36c156d70885"
   },
   {
+   "a": "Daniel Hadley",
+   "b": "Frederick Cox",
+   "team": "Jersey Devil",
+   "n": 10,
+   "w": 1,
+   "l": 9,
+   "synergy": -1.2,
+   "avgActual": -5.7,
+   "avgExpected": -4.1,
+   "aId": "23adcd68-130d-4176-b367-d3cd31260d21",
+   "bId": "e8aee14f-dbc4-4e5c-be4a-4f948e2e13fc"
+  },
+  {
    "a": "Leland Weinert",
    "b": "Jamison Rowles",
    "team": "Bounce Malvern",
@@ -21097,7 +21110,7 @@
    "l": 2,
    "synergy": -1.2,
    "avgActual": -2,
-   "avgExpected": 0.8,
+   "avgExpected": 0.9,
    "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
    "bId": "cae7c2db-b4d5-4927-9c44-ff92176b5507"
   },
@@ -21110,7 +21123,7 @@
    "l": 3,
    "synergy": -1.2,
    "avgActual": -6.3,
-   "avgExpected": -3.5,
+   "avgExpected": -3.4,
    "aId": "c737d3dd-dfe2-4f58-a095-fb40fc601866",
    "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
   },
@@ -21123,7 +21136,7 @@
    "l": 3,
    "synergy": -1.2,
    "avgActual": -8,
-   "avgExpected": -5.3,
+   "avgExpected": -5.2,
    "aId": "2d439cdc-347e-4beb-9975-1b31bc46f2df",
    "bId": "5c3659f9-08d3-4745-832b-f7dd3f8c5ae5"
   },
@@ -21180,19 +21193,6 @@
    "bId": "f008538f-037a-4850-ad1d-fd9108382a81"
   },
   {
-   "a": "Matthew Rafaniello",
-   "b": "Jimmy Ramja",
-   "team": "Pickleball HQ",
-   "n": 7,
-   "w": 5,
-   "l": 2,
-   "synergy": -1.2,
-   "avgActual": 0.9,
-   "avgExpected": 2.7,
-   "aId": "021fbd88-6b98-47eb-aa92-96ed959d8a4b",
-   "bId": "ade57877-7c11-4a46-88bf-789a50906901"
-  },
-  {
    "a": "Prashanth Koshy",
    "b": "George Vega Jr",
    "team": "Pickleball Kingdom Hillsborough",
@@ -21227,7 +21227,7 @@
    "l": 3,
    "synergy": -1.2,
    "avgActual": -6.7,
-   "avgExpected": -3.9,
+   "avgExpected": -4,
    "aId": "4c208ee3-c374-413b-8941-b1ad278acfb5",
    "bId": "f46a315a-aae5-44b5-ab45-6949706396fd"
   },
@@ -21253,7 +21253,7 @@
    "l": 5,
    "synergy": -1.2,
    "avgActual": -9.4,
-   "avgExpected": -7.2,
+   "avgExpected": -7.3,
    "aId": "741048e8-2c91-4466-bb1c-1a624d1dabd9",
    "bId": "c5d07eb6-d276-4503-a077-c092e89c2ae8"
   },
@@ -21271,43 +21271,30 @@
    "bId": "08530d21-2dc5-4f71-9d49-9191ec192860"
   },
   {
-   "a": "Eric Ruiz",
-   "b": "Rahul Desai",
-   "team": "Pickleball Kingdom Lehigh Valley",
+   "a": "Yong Kim",
+   "b": "Nicholas Brow",
+   "team": "Bounce Tempest",
    "n": 5,
    "w": 2,
    "l": 3,
    "synergy": -1.2,
-   "avgActual": -2.4,
-   "avgExpected": -0.2,
-   "aId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527",
-   "bId": "ccf688a3-76c8-4dfe-8fd0-19dfb8f0ccd9"
+   "avgActual": -0.6,
+   "avgExpected": 1.6,
+   "aId": "ca670ae8-0768-49d4-9984-f708cd52786c",
+   "bId": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
   },
   {
-   "a": "John Darrah",
-   "b": "Brandon Dejesus",
-   "team": "Jersey Devil",
-   "n": 5,
+   "a": "Matt Inzerillo",
+   "b": "Tyler Bayly",
+   "team": "APC Garden State",
+   "n": 7,
    "w": 2,
-   "l": 3,
-   "synergy": -1.2,
-   "avgActual": -1.6,
-   "avgExpected": 0.5,
-   "aId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84",
-   "bId": "d50feac2-f147-47d2-8930-99b21b2842ba"
-  },
-  {
-   "a": "Jr Burrs",
-   "b": "Harvey Mitchell",
-   "team": "Bounce Malvern",
-   "n": 5,
-   "w": 2,
-   "l": 3,
+   "l": 5,
    "synergy": -1.3,
-   "avgActual": 1,
-   "avgExpected": 3.4,
-   "aId": "870112b1-afc3-4ff6-b784-7f872210bf37",
-   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
+   "avgActual": -2.9,
+   "avgExpected": -0.7,
+   "aId": "51ceabf9-8258-4835-9835-c7d915220185",
+   "bId": "642b7fc5-f304-459a-889e-e726dc9edeab"
   },
   {
    "a": "Dilip Patel",
@@ -21318,9 +21305,22 @@
    "l": 11,
    "synergy": -1.3,
    "avgActual": -3.8,
-   "avgExpected": -2.2,
+   "avgExpected": -2.1,
    "aId": "7573445f-7dbd-4c2f-867a-ae95ae7ed168",
    "bId": "b4cbf5ad-5c2c-46bf-bf50-f50683964b46"
+  },
+  {
+   "a": "Anil Kumar Jakkaladki",
+   "b": "Sree Harsha Konduru",
+   "team": "Pickle House",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -1.3,
+   "avgActual": 0,
+   "avgExpected": 2.6,
+   "aId": "176df588-c3ff-4b50-a66a-4df99647254b",
+   "bId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd"
   },
   {
    "a": "Josh Rito",
@@ -21336,19 +21336,6 @@
    "bId": "b50c51e8-3ce3-44ec-98e7-6cc11a705f17"
   },
   {
-   "a": "Eric Ruiz",
-   "b": "Michael Barndt",
-   "team": "Pickleball Kingdom Lehigh Valley",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": -1.3,
-   "avgActual": 2.8,
-   "avgExpected": 5.4,
-   "aId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527",
-   "bId": "50853eee-28e0-4380-b379-35935eb2115a"
-  },
-  {
    "a": "Bill Violette",
    "b": "Aleks Mirkovic",
    "team": "Dill Dinkers Newport",
@@ -21357,22 +21344,22 @@
    "l": 3,
    "synergy": -1.3,
    "avgActual": -6.7,
-   "avgExpected": -3.5,
+   "avgExpected": -3.6,
    "aId": "63eeb91c-2c9c-4dbe-8662-58fbb1d95092",
    "bId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c"
   },
   {
-   "a": "Aleks Mirkovic",
-   "b": "Ian Diamond",
-   "team": "Dill Dinkers Newport",
-   "n": 3,
+   "a": "Michael Vollmer",
+   "b": "Hua Lin",
+   "team": "Dill Dinkers Freehold",
+   "n": 7,
    "w": 0,
-   "l": 3,
+   "l": 7,
    "synergy": -1.3,
-   "avgActual": -8.3,
-   "avgExpected": -5.4,
-   "aId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c",
-   "bId": "f5a96445-7d1c-459b-8642-12a5d11554db"
+   "avgActual": -5.3,
+   "avgExpected": -3.3,
+   "aId": "148387a8-f20a-44df-981d-0d9d2e7bf443",
+   "bId": "6b263caa-80f7-40d2-9248-559f91ffe71e"
   },
   {
    "a": "Bryan Mccourt",
@@ -21386,6 +21373,19 @@
    "avgExpected": -0.3,
    "aId": "74f9fe34-f8c5-49dd-b504-939d0b4f5aaa",
    "bId": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3"
+  },
+  {
+   "a": "Bing Zhu",
+   "b": "Saad Talat Siddiqui",
+   "team": "Allstar Pickler",
+   "n": 4,
+   "w": 0,
+   "l": 4,
+   "synergy": -1.3,
+   "avgActual": -8.5,
+   "avgExpected": -5.9,
+   "aId": "e6f1ad88-f91d-41ca-9771-833b1f38eff3",
+   "bId": "ebfeb773-e8cd-4b6a-aafd-ee2772540168"
   },
   {
    "a": "Uday Acham",
@@ -21427,30 +21427,30 @@
    "bId": "5bec8637-0324-4af8-8084-3779e0f43521"
   },
   {
-   "a": "Matt Inzerillo",
-   "b": "Tyler Bayly",
-   "team": "APC Garden State",
-   "n": 7,
+   "a": "Eric Ruiz",
+   "b": "Rahul Desai",
+   "team": "Pickleball Kingdom Lehigh Valley",
+   "n": 5,
    "w": 2,
-   "l": 5,
-   "synergy": -1.4,
-   "avgActual": -2.9,
-   "avgExpected": -0.7,
-   "aId": "51ceabf9-8258-4835-9835-c7d915220185",
-   "bId": "642b7fc5-f304-459a-889e-e726dc9edeab"
+   "l": 3,
+   "synergy": -1.3,
+   "avgActual": -2.4,
+   "avgExpected": -0.1,
+   "aId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527",
+   "bId": "ccf688a3-76c8-4dfe-8fd0-19dfb8f0ccd9"
   },
   {
-   "a": "Anil Kumar Jakkaladki",
-   "b": "Sree Harsha Konduru",
-   "team": "Pickle House",
+   "a": "Roberto Marcillo",
+   "b": "Craig Butler",
+   "team": "Flemington",
    "n": 4,
-   "w": 2,
-   "l": 2,
+   "w": 1,
+   "l": 3,
    "synergy": -1.4,
-   "avgActual": 0,
-   "avgExpected": 2.7,
-   "aId": "176df588-c3ff-4b50-a66a-4df99647254b",
-   "bId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd"
+   "avgActual": -2,
+   "avgExpected": 0.8,
+   "aId": "4516a66f-67b3-4981-a16d-036deb8db9bc",
+   "bId": "b50c51e8-3ce3-44ec-98e7-6cc11a705f17"
   },
   {
    "a": "Eric Ruiz",
@@ -21464,6 +21464,19 @@
    "avgExpected": 2.2,
    "aId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527",
    "bId": "e4a31aff-39d6-49b3-95c4-131421e956a0"
+  },
+  {
+   "a": "Eric Ruiz",
+   "b": "Michael Barndt",
+   "team": "Pickleball Kingdom Lehigh Valley",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": -1.4,
+   "avgActual": 2.8,
+   "avgExpected": 5.5,
+   "aId": "505e9bce-f386-4a4f-9a41-a1d7e0bb0527",
+   "bId": "50853eee-28e0-4380-b379-35935eb2115a"
   },
   {
    "a": "Gianni Roman",
@@ -21487,22 +21500,22 @@
    "l": 3,
    "synergy": -1.4,
    "avgActual": -9.7,
-   "avgExpected": -6.5,
+   "avgExpected": -6.4,
    "aId": "06a3741d-10e5-462b-ba95-aa997d4eb8ea",
    "bId": "a63211cf-31ed-448e-8c87-2aaaf8e84a7b"
   },
   {
-   "a": "Stephen Fredericksen",
-   "b": "Shawn Gold",
-   "team": "Monroe",
-   "n": 3,
-   "w": 0,
-   "l": 3,
+   "a": "Anthony Simonetti",
+   "b": "David Wheeler",
+   "team": "Pickleball HQ",
+   "n": 11,
+   "w": 5,
+   "l": 6,
    "synergy": -1.4,
-   "avgActual": -6.7,
-   "avgExpected": -3.3,
-   "aId": "622cb64f-dd0c-4bff-8c19-81d287977c53",
-   "bId": "e2d70cc7-b655-43d5-a059-063bfe722001"
+   "avgActual": -1.2,
+   "avgExpected": 0.7,
+   "aId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
+   "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
   },
   {
    "a": "John Fallone",
@@ -21531,17 +21544,17 @@
    "bId": "e4cb9932-d672-4089-a643-f2d16e3bd98a"
   },
   {
-   "a": "Joseph Lynskey",
-   "b": "Steven Santiago",
-   "team": "Premiere",
+   "a": "Michael Johnson",
+   "b": "Stephane Sabathier",
+   "team": "Picklr Newtown",
    "n": 3,
-   "w": 1,
-   "l": 2,
+   "w": 0,
+   "l": 3,
    "synergy": -1.4,
-   "avgActual": -2.3,
-   "avgExpected": 1,
-   "aId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
-   "bId": "add792d2-e174-42b1-8bf8-bc9e2c2aa354"
+   "avgActual": -6.3,
+   "avgExpected": -3,
+   "aId": "4f98756a-9726-48fe-a241-2579f96eee16",
+   "bId": "c45a1c4a-3aec-4920-ac7b-22142f13030f"
   },
   {
    "a": "Ren Macalalag",
@@ -21552,9 +21565,22 @@
    "l": 3,
    "synergy": -1.4,
    "avgActual": -6.3,
-   "avgExpected": -3,
+   "avgExpected": -3.1,
    "aId": "24db47b3-dedc-418d-9210-3b5fea1952da",
    "bId": "667a80aa-7b06-46b5-a4ae-6989224ab5f9"
+  },
+  {
+   "a": "Derek Livingston",
+   "b": "Steve Hong",
+   "team": "Jersey Devil",
+   "n": 4,
+   "w": 0,
+   "l": 4,
+   "synergy": -1.5,
+   "avgActual": -5.7,
+   "avgExpected": -2.6,
+   "aId": "593561e7-e873-4261-85ee-25b6ab524bfa",
+   "bId": "a861a127-253c-4cb2-a1d6-93a37558b93a"
   },
   {
    "a": "Ren Macalalag",
@@ -21570,19 +21596,6 @@
    "bId": "635ba257-e1ed-4db3-8303-5f241388437e"
   },
   {
-   "a": "Roberto Marcillo",
-   "b": "Craig Butler",
-   "team": "Flemington",
-   "n": 4,
-   "w": 1,
-   "l": 3,
-   "synergy": -1.5,
-   "avgActual": -2,
-   "avgExpected": 1,
-   "aId": "4516a66f-67b3-4981-a16d-036deb8db9bc",
-   "bId": "b50c51e8-3ce3-44ec-98e7-6cc11a705f17"
-  },
-  {
    "a": "David Tabacco",
    "b": "Josh Rito",
    "team": "Flemington",
@@ -21591,7 +21604,7 @@
    "l": 6,
    "synergy": -1.5,
    "avgActual": -8.5,
-   "avgExpected": -6,
+   "avgExpected": -6.1,
    "aId": "717d97f0-4f08-476f-9c53-7595605bc0b0",
    "bId": "a4c54a14-35b4-4b90-aabd-3d81ad719f4d"
   },
@@ -21604,35 +21617,22 @@
    "l": 3,
    "synergy": -1.5,
    "avgActual": -0.7,
-   "avgExpected": 2.2,
+   "avgExpected": 2.3,
    "aId": "50853eee-28e0-4380-b379-35935eb2115a",
    "bId": "541e3e2d-76eb-4cd3-9bfe-9f94c0b9cdeb"
   },
   {
-   "a": "Kevin Sheehan",
-   "b": "Jacob Yoo",
-   "team": "Home Court",
-   "n": 10,
-   "w": 3,
-   "l": 7,
+   "a": "Stephen Fredericksen",
+   "b": "Shawn Gold",
+   "team": "Monroe",
+   "n": 3,
+   "w": 0,
+   "l": 3,
    "synergy": -1.5,
-   "avgActual": -1.6,
-   "avgExpected": 0.6,
-   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
-   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
-  },
-  {
-   "a": "Larry Minsky",
-   "b": "Michael Johnson",
-   "team": "Picklr Newtown",
-   "n": 7,
-   "w": 2,
-   "l": 5,
-   "synergy": -1.5,
-   "avgActual": -3.3,
-   "avgExpected": -0.9,
-   "aId": "41f7a2a8-8fcd-4282-b501-cd5b83ec7440",
-   "bId": "4f98756a-9726-48fe-a241-2579f96eee16"
+   "avgActual": -6.7,
+   "avgExpected": -3.2,
+   "aId": "622cb64f-dd0c-4bff-8c19-81d287977c53",
+   "bId": "e2d70cc7-b655-43d5-a059-063bfe722001"
   },
   {
    "a": "Paul Chantler",
@@ -21643,7 +21643,7 @@
    "l": 3,
    "synergy": -1.5,
    "avgActual": -5.3,
-   "avgExpected": -1.8,
+   "avgExpected": -1.7,
    "aId": "b1f8fd31-d4ed-4824-9ae6-174e5e2f21c2",
    "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
   },
@@ -21656,22 +21656,9 @@
    "l": 6,
    "synergy": -1.5,
    "avgActual": -1,
-   "avgExpected": 0.9,
+   "avgExpected": 1,
    "aId": "75496a80-8064-40ae-ba4b-36c156d70885",
    "bId": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0"
-  },
-  {
-   "a": "Michael Johnson",
-   "b": "Stephane Sabathier",
-   "team": "Picklr Newtown",
-   "n": 3,
-   "w": 0,
-   "l": 3,
-   "synergy": -1.5,
-   "avgActual": -6.3,
-   "avgExpected": -2.9,
-   "aId": "4f98756a-9726-48fe-a241-2579f96eee16",
-   "bId": "c45a1c4a-3aec-4920-ac7b-22142f13030f"
   },
   {
    "a": "Alessio Muscara",
@@ -21682,7 +21669,7 @@
    "l": 2,
    "synergy": -1.5,
    "avgActual": -1,
-   "avgExpected": 2,
+   "avgExpected": 1.9,
    "aId": "4a5131e4-a912-4913-8ff5-9281e53c6974",
    "bId": "c45a1c4a-3aec-4920-ac7b-22142f13030f"
   },
@@ -21721,48 +21708,35 @@
    "l": 4,
    "synergy": -1.5,
    "avgActual": -8.2,
-   "avgExpected": -5.3,
+   "avgExpected": -5.2,
    "aId": "088a0cec-3f4c-4100-afd4-33d4462dc7e3",
    "bId": "32712f41-d770-4a6c-b536-d596bab73e13"
   },
   {
    "a": "Joseph Lynskey",
-   "b": "Rob Telles",
+   "b": "Steven Santiago",
    "team": "Premiere",
-   "n": 5,
+   "n": 3,
    "w": 1,
-   "l": 4,
+   "l": 2,
    "synergy": -1.5,
-   "avgActual": -3.6,
-   "avgExpected": -0.9,
+   "avgActual": -2.3,
+   "avgExpected": 1.1,
    "aId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
-   "bId": "d27652b4-447c-4563-b89f-19a8e1e79568"
+   "bId": "add792d2-e174-42b1-8bf8-bc9e2c2aa354"
   },
   {
-   "a": "Derek Livingston",
-   "b": "Steve Hong",
-   "team": "Jersey Devil",
-   "n": 4,
-   "w": 0,
-   "l": 4,
-   "synergy": -1.6,
-   "avgActual": -5.7,
-   "avgExpected": -2.6,
-   "aId": "593561e7-e873-4261-85ee-25b6ab524bfa",
-   "bId": "a861a127-253c-4cb2-a1d6-93a37558b93a"
-  },
-  {
-   "a": "Daniel Dechristopher",
-   "b": "Uzoma Nwankwo",
+   "a": "Jimmy Shapiro",
+   "b": "Chris Machuzak",
    "team": "APC Garden State",
-   "n": 13,
-   "w": 7,
-   "l": 6,
+   "n": 6,
+   "w": 1,
+   "l": 5,
    "synergy": -1.6,
-   "avgActual": -0.1,
-   "avgExpected": 2.1,
-   "aId": "899ba1d1-37e5-4ad6-8daa-f726376776e5",
-   "bId": "c6482905-6954-4241-a6c3-ba077c367846"
+   "avgActual": -3.3,
+   "avgExpected": -0.6,
+   "aId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74",
+   "bId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7"
   },
   {
    "a": "Kevin Lew",
@@ -21773,7 +21747,7 @@
    "l": 6,
    "synergy": -1.6,
    "avgActual": -4,
-   "avgExpected": -1.5,
+   "avgExpected": -1.6,
    "aId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
    "bId": "4d89659f-a86c-4416-93f2-5c868fe0e984"
   },
@@ -21799,9 +21773,22 @@
    "l": 6,
    "synergy": -1.6,
    "avgActual": -6.8,
-   "avgExpected": -4.1,
+   "avgExpected": -4.2,
    "aId": "6a70d918-9cd3-47d0-a40a-901a406452b6",
    "bId": "717d97f0-4f08-476f-9c53-7595605bc0b0"
+  },
+  {
+   "a": "Larry Minsky",
+   "b": "Michael Johnson",
+   "team": "Picklr Newtown",
+   "n": 7,
+   "w": 2,
+   "l": 5,
+   "synergy": -1.6,
+   "avgActual": -3.3,
+   "avgExpected": -0.8,
+   "aId": "41f7a2a8-8fcd-4282-b501-cd5b83ec7440",
+   "bId": "4f98756a-9726-48fe-a241-2579f96eee16"
   },
   {
    "a": "Bruce Nguyen",
@@ -21812,7 +21799,7 @@
    "l": 4,
    "synergy": -1.6,
    "avgActual": -1.5,
-   "avgExpected": 1.1,
+   "avgExpected": 1.2,
    "aId": "33233dc6-b78e-4deb-88d4-2742aacf5eb9",
    "bId": "bd958367-8cce-4f24-ba5a-208bac9b42b0"
   },
@@ -21825,7 +21812,7 @@
    "l": 5,
    "synergy": -1.6,
    "avgActual": -6.2,
-   "avgExpected": -3.4,
+   "avgExpected": -3.5,
    "aId": "51ceabf9-8258-4835-9835-c7d915220185",
    "bId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7"
   },
@@ -21843,19 +21830,6 @@
    "bId": "ca670ae8-0768-49d4-9984-f708cd52786c"
   },
   {
-   "a": "Russell Cripps",
-   "b": "Lincoln Jensen",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": -1.6,
-   "avgActual": -4.7,
-   "avgExpected": -0.9,
-   "aId": "43d2bf2c-e732-4ce8-adae-035d989fa792",
-   "bId": "98842749-0d7d-4b20-b78a-50c79d087699"
-  },
-  {
    "a": "Jimmy Ramja",
    "b": "Nesip Cengiz",
    "team": "Pickleball HQ",
@@ -21864,7 +21838,7 @@
    "l": 3,
    "synergy": -1.6,
    "avgActual": -3,
-   "avgExpected": -0.2,
+   "avgExpected": -0.1,
    "aId": "ade57877-7c11-4a46-88bf-789a50906901",
    "bId": "c737d3dd-dfe2-4f58-a095-fb40fc601866"
   },
@@ -21916,22 +21890,35 @@
    "l": 3,
    "synergy": -1.6,
    "avgActual": -9,
-   "avgExpected": -5.3,
+   "avgExpected": -5.4,
    "aId": "479815f2-1e14-4b96-9423-d99c15b2fe2b",
    "bId": "ef0e9803-0038-4cb9-ad16-a55c54f00339"
   },
   {
-   "a": "Jimmy Shapiro",
-   "b": "Chris Machuzak",
-   "team": "APC Garden State",
-   "n": 6,
+   "a": "Joseph Lynskey",
+   "b": "Rob Telles",
+   "team": "Premiere",
+   "n": 5,
    "w": 1,
-   "l": 5,
+   "l": 4,
+   "synergy": -1.6,
+   "avgActual": -3.6,
+   "avgExpected": -0.7,
+   "aId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
+   "bId": "d27652b4-447c-4563-b89f-19a8e1e79568"
+  },
+  {
+   "a": "Daniel Dechristopher",
+   "b": "Uzoma Nwankwo",
+   "team": "APC Garden State",
+   "n": 13,
+   "w": 7,
+   "l": 6,
    "synergy": -1.7,
-   "avgActual": -3.3,
-   "avgExpected": -0.6,
-   "aId": "7b57c36d-a6eb-470e-b132-26d1f2a47b74",
-   "bId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7"
+   "avgActual": -0.1,
+   "avgExpected": 2.1,
+   "aId": "899ba1d1-37e5-4ad6-8daa-f726376776e5",
+   "bId": "c6482905-6954-4241-a6c3-ba077c367846"
   },
   {
    "a": "Neale Smith",
@@ -21942,9 +21929,35 @@
    "l": 5,
    "synergy": -1.7,
    "avgActual": -4.1,
-   "avgExpected": -1.4,
+   "avgExpected": -1.5,
    "aId": "bd958367-8cce-4f24-ba5a-208bac9b42b0",
    "bId": "e9878f35-8a92-4887-834e-d8a76881ae41"
+  },
+  {
+   "a": "Jitendra Arora",
+   "b": "Avneesh Agarwal",
+   "team": "Pickle House",
+   "n": 4,
+   "w": 0,
+   "l": 4,
+   "synergy": -1.7,
+   "avgActual": -8.7,
+   "avgExpected": -5.2,
+   "aId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0",
+   "bId": "f0ac7d85-0e7b-4f28-80fe-3282c3c875ed"
+  },
+  {
+   "a": "Ayon Codner",
+   "b": "Samuel Kashefska",
+   "team": "Pickleball Kingdom Lehigh Valley",
+   "n": 12,
+   "w": 7,
+   "l": 5,
+   "synergy": -1.7,
+   "avgActual": 1.4,
+   "avgExpected": 3.7,
+   "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
+   "bId": "e4a31aff-39d6-49b3-95c4-131421e956a0"
   },
   {
    "a": "Ayon Codner",
@@ -21958,6 +21971,19 @@
    "avgExpected": 1,
    "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
    "bId": "adc043ce-7b2d-4ae9-87e0-c927f28c473a"
+  },
+  {
+   "a": "Kevin Sheehan",
+   "b": "Jacob Yoo",
+   "team": "Home Court",
+   "n": 10,
+   "w": 3,
+   "l": 7,
+   "synergy": -1.7,
+   "avgActual": -1.6,
+   "avgExpected": 0.7,
+   "aId": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
+   "bId": "df0934fe-e584-4b4f-a549-a90499016d33"
   },
   {
    "a": "Larry Minsky",
@@ -22025,43 +22051,17 @@
    "bId": "ebfeb773-e8cd-4b6a-aafd-ee2772540168"
   },
   {
-   "a": "Xavier Vazquez",
-   "b": "Cosme Tapia",
-   "team": "Dill Dinkers Newport",
-   "n": 4,
-   "w": 0,
-   "l": 4,
-   "synergy": -1.7,
-   "avgActual": -7.2,
-   "avgExpected": -3.7,
-   "aId": "24bfad4a-0221-485a-8550-c0bdd971484a",
-   "bId": "32712f41-d770-4a6c-b536-d596bab73e13"
-  },
-  {
-   "a": "Jitendra Arora",
-   "b": "Avneesh Agarwal",
-   "team": "Pickle House",
-   "n": 4,
-   "w": 0,
-   "l": 4,
+   "a": "Russell Cripps",
+   "b": "Lincoln Jensen",
+   "team": "Bounce Malvern",
+   "n": 3,
+   "w": 1,
+   "l": 2,
    "synergy": -1.8,
-   "avgActual": -8.7,
-   "avgExpected": -5.2,
-   "aId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0",
-   "bId": "f0ac7d85-0e7b-4f28-80fe-3282c3c875ed"
-  },
-  {
-   "a": "Ayon Codner",
-   "b": "Samuel Kashefska",
-   "team": "Pickleball Kingdom Lehigh Valley",
-   "n": 12,
-   "w": 7,
-   "l": 5,
-   "synergy": -1.8,
-   "avgActual": 1.4,
-   "avgExpected": 3.8,
-   "aId": "497b0077-b7ae-4025-ad32-94c9da47ab80",
-   "bId": "e4a31aff-39d6-49b3-95c4-131421e956a0"
+   "avgActual": -4.7,
+   "avgExpected": -0.5,
+   "aId": "43d2bf2c-e732-4ce8-adae-035d989fa792",
+   "bId": "98842749-0d7d-4b20-b78a-50c79d087699"
   },
   {
    "a": "Chaitanya Sharma",
@@ -22088,6 +22088,19 @@
    "avgExpected": -4.9,
    "aId": "099e3831-88c1-4907-9869-f193db58b64b",
    "bId": "741048e8-2c91-4466-bb1c-1a624d1dabd9"
+  },
+  {
+   "a": "Xavier Vazquez",
+   "b": "Cosme Tapia",
+   "team": "Dill Dinkers Newport",
+   "n": 4,
+   "w": 0,
+   "l": 4,
+   "synergy": -1.8,
+   "avgActual": -7.2,
+   "avgExpected": -3.7,
+   "aId": "24bfad4a-0221-485a-8550-c0bdd971484a",
+   "bId": "32712f41-d770-4a6c-b536-d596bab73e13"
   },
   {
    "a": "Mike Leach",
@@ -22129,17 +22142,17 @@
    "bId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd"
   },
   {
-   "a": "Dan Carpenter",
-   "b": "Christopher Uston",
-   "team": "Jersey Devil",
+   "a": "Dhruv Dobariya",
+   "b": "Samrat Sood",
+   "team": "Pickleball Kingdom Hamilton",
    "n": 3,
    "w": 0,
    "l": 3,
    "synergy": -1.9,
-   "avgActual": -5.7,
-   "avgExpected": -1.2,
-   "aId": "2811dd08-7b50-455b-bc23-46b064a912eb",
-   "bId": "e1f6c6fa-db86-4fed-9faa-dbc2fe29f373"
+   "avgActual": -8.7,
+   "avgExpected": -4.1,
+   "aId": "ac44fd3c-0c87-47aa-bf26-4333b632f524",
+   "bId": "da802117-fbc3-4b98-9653-9924387691cc"
   },
   {
    "a": "Rajeeth Nadig",
@@ -22168,19 +22181,6 @@
    "bId": "f2258c77-73cb-49de-991e-ed0cc4f3f9e2"
   },
   {
-   "a": "Harvey Mitchell",
-   "b": "Matheus Korndoerfer",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": -1.9,
-   "avgActual": 3.3,
-   "avgExpected": 7.8,
-   "aId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
-   "bId": "e1f41428-436c-436e-b752-af9cead487be"
-  },
-  {
    "a": "Daniel Borgia",
    "b": "Vincent Rigoglioso",
    "team": "Bounce Tempest",
@@ -22192,6 +22192,19 @@
    "avgExpected": 4.1,
    "aId": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2",
    "bId": "d0c9ae50-0cdc-4f72-9ece-0b996f323f73"
+  },
+  {
+   "a": "Tyler Bayly",
+   "b": "Daniel Dechristopher",
+   "team": "APC Garden State",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -2,
+   "avgActual": 1,
+   "avgExpected": 5,
+   "aId": "642b7fc5-f304-459a-889e-e726dc9edeab",
+   "bId": "899ba1d1-37e5-4ad6-8daa-f726376776e5"
   },
   {
    "a": "Steppan Konoplev",
@@ -22207,17 +22220,17 @@
    "bId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c"
   },
   {
-   "a": "Dhruv Dobariya",
-   "b": "Samrat Sood",
-   "team": "Pickleball Kingdom Hamilton",
+   "a": "Dan Carpenter",
+   "b": "Christopher Uston",
+   "team": "Jersey Devil",
    "n": 3,
    "w": 0,
    "l": 3,
    "synergy": -2,
-   "avgActual": -8.7,
-   "avgExpected": -4.1,
-   "aId": "ac44fd3c-0c87-47aa-bf26-4333b632f524",
-   "bId": "da802117-fbc3-4b98-9653-9924387691cc"
+   "avgActual": -5.7,
+   "avgExpected": -1,
+   "aId": "2811dd08-7b50-455b-bc23-46b064a912eb",
+   "bId": "e1f6c6fa-db86-4fed-9faa-dbc2fe29f373"
   },
   {
    "a": "Mario Contreras",
@@ -22228,7 +22241,7 @@
    "l": 3,
    "synergy": -2,
    "avgActual": -8.3,
-   "avgExpected": -3.8,
+   "avgExpected": -3.7,
    "aId": "323d96c3-4160-410b-96a5-87263e825f62",
    "bId": "6c1eeebb-15d3-4e98-81e6-e3d1a0ae8a84"
   },
@@ -22246,17 +22259,17 @@
    "bId": "f2c53e42-1eac-48dd-9c93-682ec5c1ac98"
   },
   {
-   "a": "Tyler Bayly",
-   "b": "Daniel Dechristopher",
-   "team": "APC Garden State",
-   "n": 4,
-   "w": 2,
+   "a": "Matt Enz",
+   "b": "Harrison Bohrer",
+   "team": "Bounce Malvern",
+   "n": 5,
+   "w": 3,
    "l": 2,
    "synergy": -2.1,
-   "avgActual": 1,
-   "avgExpected": 5.1,
-   "aId": "642b7fc5-f304-459a-889e-e726dc9edeab",
-   "bId": "899ba1d1-37e5-4ad6-8daa-f726376776e5"
+   "avgActual": 0.4,
+   "avgExpected": 4.1,
+   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
+   "bId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42"
   },
   {
    "a": "Kurt Skalamera",
@@ -22306,7 +22319,7 @@
    "l": 3,
    "synergy": -2.1,
    "avgActual": -3,
-   "avgExpected": 0.8,
+   "avgExpected": 0.7,
    "aId": "a24bc2af-aca9-45dd-a827-12fb12f7b784",
    "bId": "b5dec967-9e3a-49b4-b136-597711d099cc"
   },
@@ -22322,19 +22335,6 @@
    "avgExpected": 6.5,
    "aId": "49f9e3a4-2ae2-4335-ada3-28486b1a65d4",
    "bId": "d0e16b4b-7708-425d-ae9d-e3992c4e7fe2"
-  },
-  {
-   "a": "Matt Enz",
-   "b": "Harrison Bohrer",
-   "team": "Bounce Malvern",
-   "n": 5,
-   "w": 3,
-   "l": 2,
-   "synergy": -2.2,
-   "avgActual": 0.4,
-   "avgExpected": 4.4,
-   "aId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
-   "bId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42"
   },
   {
    "a": "Timothy Lynskey",
@@ -22358,7 +22358,7 @@
    "l": 3,
    "synergy": -2.2,
    "avgActual": -5.7,
-   "avgExpected": -0.6,
+   "avgExpected": -0.5,
    "aId": "40681083-620d-4293-829f-91121323135c",
    "bId": "d335be77-6a7a-4f96-91c6-0a5cbcc8ea9f"
   },
@@ -22371,7 +22371,7 @@
    "l": 5,
    "synergy": -2.2,
    "avgActual": -5,
-   "avgExpected": -1.4,
+   "avgExpected": -1.3,
    "aId": "cb2183c7-8c7b-4ebf-93da-66aeabe13d3b",
    "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
   },
@@ -22410,35 +22410,9 @@
    "l": 1,
    "synergy": -2.4,
    "avgActual": -0.7,
-   "avgExpected": 4,
+   "avgExpected": 4.1,
    "aId": "8f9be7cc-3ddf-436f-8727-02cbdd0d453f",
    "bId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc"
-  },
-  {
-   "a": "John Coyle",
-   "b": "Jacob Rosengarten",
-   "team": "Monroe",
-   "n": 3,
-   "w": 0,
-   "l": 3,
-   "synergy": -2.4,
-   "avgActual": -6.3,
-   "avgExpected": -0.7,
-   "aId": "54d78d2c-c0d7-42c0-aef4-567311f2e51e",
-   "bId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc"
-  },
-  {
-   "a": "Varun Gurram",
-   "b": "Aidan Fredericks",
-   "team": "Pickle House",
-   "n": 5,
-   "w": 1,
-   "l": 4,
-   "synergy": -2.4,
-   "avgActual": -3.8,
-   "avgExpected": 0.6,
-   "aId": "44864b51-f901-4470-a6bd-891495ffd132",
-   "bId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce"
   },
   {
    "a": "Jason Wu",
@@ -22449,22 +22423,22 @@
    "l": 5,
    "synergy": -2.4,
    "avgActual": -5,
-   "avgExpected": -1,
+   "avgExpected": -0.9,
    "aId": "5e42a5f7-22d1-4613-a829-b62121ddc704",
    "bId": "d4126276-6b83-42be-b943-9957df46992c"
   },
   {
-   "a": "Andrew Mclean",
-   "b": "Alessio Muscara",
-   "team": "Picklr Newtown",
+   "a": "Harvey Mitchell",
+   "b": "Matheus Korndoerfer",
+   "team": "Bounce Malvern",
    "n": 5,
    "w": 2,
    "l": 3,
    "synergy": -2.4,
-   "avgActual": -3.8,
-   "avgExpected": 0.6,
-   "aId": "2d439cdc-347e-4beb-9975-1b31bc46f2df",
-   "bId": "4a5131e4-a912-4913-8ff5-9281e53c6974"
+   "avgActual": 1,
+   "avgExpected": 5.3,
+   "aId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
+   "bId": "e1f41428-436c-436e-b752-af9cead487be"
   },
   {
    "a": "Sushil Rijhwani",
@@ -22478,6 +22452,45 @@
    "avgExpected": -0.7,
    "aId": "8fea334f-ad12-4c45-b67d-a127ec551f4e",
    "bId": "a117b66b-f319-4fc0-8ee2-feb3f17767d0"
+  },
+  {
+   "a": "John Coyle",
+   "b": "Jacob Rosengarten",
+   "team": "Monroe",
+   "n": 3,
+   "w": 0,
+   "l": 3,
+   "synergy": -2.5,
+   "avgActual": -6.3,
+   "avgExpected": -0.6,
+   "aId": "54d78d2c-c0d7-42c0-aef4-567311f2e51e",
+   "bId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc"
+  },
+  {
+   "a": "Varun Gurram",
+   "b": "Aidan Fredericks",
+   "team": "Pickle House",
+   "n": 5,
+   "w": 1,
+   "l": 4,
+   "synergy": -2.5,
+   "avgActual": -3.8,
+   "avgExpected": 0.6,
+   "aId": "44864b51-f901-4470-a6bd-891495ffd132",
+   "bId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce"
+  },
+  {
+   "a": "Andrew Mclean",
+   "b": "Alessio Muscara",
+   "team": "Picklr Newtown",
+   "n": 5,
+   "w": 2,
+   "l": 3,
+   "synergy": -2.5,
+   "avgActual": -3.8,
+   "avgExpected": 0.7,
+   "aId": "2d439cdc-347e-4beb-9975-1b31bc46f2df",
+   "bId": "4a5131e4-a912-4913-8ff5-9281e53c6974"
   },
   {
    "a": "Jacob Alpert",
@@ -22501,7 +22514,7 @@
    "l": 3,
    "synergy": -2.6,
    "avgActual": -4.7,
-   "avgExpected": 1.5,
+   "avgExpected": 1.3,
    "aId": "9adf9c4e-91c0-4483-af44-9ad4a86a81ce",
    "bId": "f7c4d103-d246-456d-8fd5-6418c6a0e002"
   },
@@ -22514,7 +22527,7 @@
    "l": 3,
    "synergy": -2.6,
    "avgActual": -5.3,
-   "avgExpected": 0.7,
+   "avgExpected": 0.6,
    "aId": "5acb8305-77d8-4089-88b6-9fbfa9400f6a",
    "bId": "7f44421c-476c-4857-99ed-3376b32289ca"
   },
@@ -22551,9 +22564,9 @@
    "n": 4,
    "w": 1,
    "l": 3,
-   "synergy": -3.2,
+   "synergy": -3.3,
    "avgActual": -3.5,
-   "avgExpected": 3,
+   "avgExpected": 3.1,
    "aId": "06d52e99-941a-4ced-9968-f56e6075105a",
    "bId": "93280d5d-b0c8-49cd-94fe-0350f3e2dac5"
   },
@@ -22579,7 +22592,7 @@
    "l": 6,
    "synergy": -3.6,
    "avgActual": -8.3,
-   "avgExpected": -2.3,
+   "avgExpected": -2.4,
    "aId": "6b263caa-80f7-40d2-9248-559f91ffe71e",
    "bId": "f75516ca-4ed9-4ca2-84d3-a6af16b16a27"
   }
@@ -78593,18 +78606,26 @@
    "subs": []
   },
   {
-   "result": null,
+   "result": "away",
    "round": 3,
    "home": "Bounce Malvern",
    "away": "Pickleball HQ",
    "time": "2026-12-01T19:30:00",
-   "complete": false,
+   "complete": true,
    "homeSeed": 1,
    "awaySeed": 2,
    "game": 1,
+   "provisional": true,
+   "homePoints": 506,
+   "awayPoints": 564,
+   "homeGW": 8,
+   "awayGW": 20,
    "games": [
     {
      "t": "male",
+     "ff": 0,
+     "hs": 20,
+     "as": 22,
      "h": [
       "Matt Enz",
       "Harvey Mitchell"
@@ -78616,6 +78637,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 18,
+     "as": 21,
      "h": [
       "Matheus Korndoerfer",
       "Jordan Demcher"
@@ -78627,6 +78651,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 11,
+     "as": 21,
      "h": [
       "Jr Burrs",
       "Andrew Neave"
@@ -78638,6 +78665,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 21,
+     "as": 15,
      "h": [
       "Graham Heavenrich",
       "Lincoln Jensen"
@@ -78649,6 +78679,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 20,
+     "as": 22,
      "h": [
       "Harvey Mitchell",
       "Graham Heavenrich"
@@ -78660,6 +78693,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 16,
+     "as": 21,
      "h": [
       "Jordan Demcher",
       "Jr Burrs"
@@ -78671,6 +78707,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 13,
+     "as": 21,
      "h": [
       "Harrison Bohrer",
       "Lincoln Jensen"
@@ -78682,6 +78721,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 21,
+     "as": 19,
      "h": [
       "Matheus Korndoerfer",
       "Andrew Neave"
@@ -78693,6 +78735,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 9,
+     "as": 21,
      "h": [
       "Graham Heavenrich",
       "Matt Enz"
@@ -78704,6 +78749,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 19,
+     "as": 21,
      "h": [
       "Jr Burrs",
       "Harrison Bohrer"
@@ -78715,6 +78763,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 19,
+     "as": 21,
      "h": [
       "Harvey Mitchell",
       "Matheus Korndoerfer"
@@ -78726,6 +78777,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 13,
+     "as": 21,
      "h": [
       "Jordan Demcher",
       "Andrew Neave"
@@ -78737,6 +78791,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 21,
+     "as": 23,
      "h": [
       "Harvey Mitchell",
       "Matt Enz"
@@ -78748,6 +78805,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 25,
+     "as": 23,
      "h": [
       "Lincoln Jensen",
       "Andrew Neave"
@@ -78759,6 +78819,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 17,
+     "as": 21,
      "h": [
       "Matheus Korndoerfer",
       "Harrison Bohrer"
@@ -78770,6 +78833,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 19,
+     "as": 21,
      "h": [
       "Jordan Demcher",
       "Jamison Rowles"
@@ -78781,6 +78847,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 18,
+     "as": 21,
      "h": [
       "Harvey Mitchell",
       "Matheus Korndoerfer"
@@ -78792,6 +78861,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 14,
+     "as": 21,
      "h": [
       "Jr Burrs",
       "Jamison Rowles"
@@ -78803,6 +78875,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 21,
+     "as": 11,
      "h": [
       "Graham Heavenrich",
       "Harrison Bohrer"
@@ -78814,6 +78889,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 22,
+     "as": 20,
      "h": [
       "Jordan Demcher",
       "Matt Enz"
@@ -78825,6 +78903,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 21,
+     "as": 23,
      "h": [
       "Graham Heavenrich",
       "Matheus Korndoerfer"
@@ -78836,6 +78917,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 13,
+     "as": 21,
      "h": [
       "Matt Enz",
       "Charles Evans"
@@ -78847,6 +78931,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 15,
+     "as": 21,
      "h": [
       "Jordan Demcher",
       "Jamison Rowles"
@@ -78858,6 +78945,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 22,
+     "as": 12,
      "h": [
       "Harvey Mitchell",
       "Lincoln Jensen"
@@ -78869,6 +78959,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 21,
+     "as": 14,
      "h": [
       "Harvey Mitchell",
       "Graham Heavenrich"
@@ -78880,6 +78973,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 24,
+     "as": 26,
      "h": [
       "Matheus Korndoerfer",
       "Harrison Bohrer"
@@ -78891,6 +78987,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 12,
+     "as": 21,
      "h": [
       "Jr Burrs",
       "Lincoln Jensen"
@@ -78902,6 +79001,9 @@
     },
     {
      "t": "male",
+     "ff": 0,
+     "hs": 21,
+     "as": 19,
      "h": [
       "Jordan Demcher",
       "Charles Evans"
@@ -78913,6 +79015,9 @@
     },
     {
      "t": "male",
+     "ns": 1,
+     "hs": null,
+     "as": null,
      "h": [
       "Graham Heavenrich",
       "Matheus Korndoerfer"
@@ -78924,6 +79029,9 @@
     },
     {
      "t": "male",
+     "ns": 1,
+     "hs": null,
+     "as": null,
      "h": [
       "Harvey Mitchell",
       "Charles Evans"
@@ -78935,6 +79043,9 @@
     },
     {
      "t": "male",
+     "ns": 1,
+     "hs": null,
+     "as": null,
      "h": [
       "Jordan Demcher",
       "Matt Enz"
@@ -78946,6 +79057,9 @@
     },
     {
      "t": "male",
+     "ns": 1,
+     "hs": null,
+     "as": null,
      "h": [
       "Harrison Bohrer",
       "Jr Burrs"
@@ -78955,7 +79069,8 @@
       "Matthew Rafaniello"
      ]
     }
-   ]
+   ],
+   "subs": []
   },
   {
    "result": null,
@@ -80135,6 +80250,11 @@
     "playoffRound": 2,
     "label": "P2",
     "seq": 15
+   },
+   {
+    "playoffRound": 3,
+    "label": "P3",
+    "seq": 16
    }
   ],
   "divisionSlug": "c118b8e9",
@@ -80217,7 +80337,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-11-30T21:50:21.400Z";
+  DATA.meta.asOf = "2026-12-02T02:47:59.019Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c118b8e9"] = DATA;

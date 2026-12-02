@@ -135157,8 +135157,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Lara Gedeon",
+      "Andrew Chester"
      ],
      "a": [
       "Leah Stup",
@@ -135168,8 +135168,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Leanna Coello",
+      "Mychal Villanueva"
      ],
      "a": [
       "Paige Rebeccah Smith",
@@ -135179,8 +135179,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ulyana Kitcmanuk",
+      "Piero Accinelli"
      ],
      "a": [
       "Maria Valencia",
@@ -135190,8 +135190,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Minette Tubo",
+      "Homer Abes"
      ],
      "a": [
       "Ayako Caravella",
@@ -135201,8 +135201,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ulyana Kitcmanuk",
+      "Binxin Cai"
      ],
      "a": [
       "Ayako Caravella",
@@ -135212,8 +135212,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Leanna Coello",
+      "Lara Gedeon"
      ],
      "a": [
       "Leah Stup",
@@ -135223,8 +135223,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Piero Accinelli",
+      "Mychal Villanueva"
      ],
      "a": [
       "Christopher Monzon",
@@ -135234,8 +135234,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Yosuke Kawai",
+      "Homer Abes"
      ],
      "a": [
       "Yashraj Kurani",
@@ -135245,8 +135245,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Binxin Cai",
+      "Homer Abes"
      ],
      "a": [
       "Maria Valencia",
@@ -135256,8 +135256,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Maricel Pineda",
+      "Yosuke Kawai"
      ],
      "a": [
       "Ayako Caravella",
@@ -135267,8 +135267,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ulyana Kitcmanuk",
+      "Piero Accinelli"
      ],
      "a": [
       "Paige Rebeccah Smith",
@@ -135278,8 +135278,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Leanna Coello",
+      "Mychal Villanueva"
      ],
      "a": [
       "Leah Stup",
@@ -135289,8 +135289,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lara Gedeon",
+      "Ulyana Kitcmanuk"
      ],
      "a": [
       "Leah Stup",
@@ -135300,8 +135300,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maricel Pineda",
+      "Minette Tubo"
      ],
      "a": [
       "Paige Rebeccah Smith",
@@ -135311,8 +135311,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joseph Gozon",
+      "Yosuke Kawai"
      ],
      "a": [
       "Christopher Monzon",
@@ -135322,8 +135322,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mychal Villanueva",
+      "Piero Accinelli"
      ],
      "a": [
       "Yashraj Kurani",
@@ -135333,8 +135333,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Maricel Pineda",
+      "Joseph Gozon"
      ],
      "a": [
       "Ayako Caravella",
@@ -135344,8 +135344,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Leanna Coello",
+      "Piero Accinelli"
      ],
      "a": [
       "Leah Stup",
@@ -135355,8 +135355,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Minette Tubo",
+      "Mychal Villanueva"
      ],
      "a": [
       "Maria Valencia",
@@ -135366,8 +135366,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Lara Gedeon",
+      "Andrew Chester"
      ],
      "a": [
       "Paige Rebeccah Smith",
@@ -135377,8 +135377,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Leanna Coello",
+      "Minette Tubo"
      ],
      "a": [
       "Paige Rebeccah Smith",
@@ -135388,8 +135388,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lara Gedeon",
+      "Binxin Cai"
      ],
      "a": [
       "Leah Stup",
@@ -135399,8 +135399,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Yosuke Kawai",
+      "Joseph Gozon"
      ],
      "a": [
       "Corey Chen",
@@ -135410,8 +135410,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mychal Villanueva",
+      "Andrew Chester"
      ],
      "a": [
       "George Vega Jr",
@@ -135421,8 +135421,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Binxin Cai",
+      "Andrew Chester"
      ],
      "a": [
       "Paige Rebeccah Smith",
@@ -135432,8 +135432,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Leanna Coello",
+      "Homer Abes"
      ],
      "a": [
       "Maria Valencia",
@@ -135443,8 +135443,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Maricel Pineda",
+      "Joseph Gozon"
      ],
      "a": [
       "Ayako Caravella",
@@ -135454,8 +135454,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Lara Gedeon",
+      "Yosuke Kawai"
      ],
      "a": [
       "Leah Stup",
@@ -135465,8 +135465,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Leanna Coello",
+      "Lara Gedeon"
      ],
      "a": [
       "Leah Stup",
@@ -135476,8 +135476,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ulyana Kitcmanuk",
+      "Binxin Cai"
      ],
      "a": [
       "Ayako Caravella",
@@ -135487,8 +135487,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Piero Accinelli",
+      "Joseph Gozon"
      ],
      "a": [
       "George Vega Jr",
@@ -135498,8 +135498,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Andrew Chester",
+      "Homer Abes"
      ],
      "a": [
       "Yashraj Kurani",
@@ -135522,8 +135522,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Carmina Lasam",
+      "Kamal D"
      ],
      "a": [
       "Diana Nguyen",
@@ -135533,8 +135533,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Addy Aquino",
+      "Brandon Tsang"
      ],
      "a": [
       "Dede Dolkar",
@@ -135544,8 +135544,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Alexandra Sierer",
+      "Todd Green"
      ],
      "a": [
       "Emily Su",
@@ -135555,8 +135555,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Law",
+      "Shalin Rawal"
      ],
      "a": [
       "Lisamarie Chinchilla",
@@ -135566,8 +135566,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alexandra Sierer",
+      "Carmina Lasam"
      ],
      "a": [
       "Emily Su",
@@ -135577,8 +135577,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarah Law",
+      "Addy Aquino"
      ],
      "a": [
       "Lisamarie Chinchilla",
@@ -135588,8 +135588,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Tsang",
+      "Sal Cocuzza"
      ],
      "a": [
       "Jason Kwan",
@@ -135599,8 +135599,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "Todd Green"
      ],
      "a": [
       "Ryan Soto",
@@ -135610,8 +135610,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jess Cox",
+      "Keith Parker"
      ],
      "a": [
       "Lisamarie Chinchilla",
@@ -135621,8 +135621,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Addy Aquino",
+      "Todd Green"
      ],
      "a": [
       "Dede Dolkar",
@@ -135632,8 +135632,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Alexandra Sierer",
+      "Brandon Tsang"
      ],
      "a": [
       "Diana Nguyen",
@@ -135643,8 +135643,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Law",
+      "Shalin Rawal"
      ],
      "a": [
       "Emily Su",
@@ -135654,8 +135654,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Carmina Lasam",
+      "Jess Cox"
      ],
      "a": [
       "Emily Su",
@@ -135665,8 +135665,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarah Law",
+      "Alexandra Sierer"
      ],
      "a": [
       "Dede Dolkar",
@@ -135676,8 +135676,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kamal D",
+      "Brandon Tsang"
      ],
      "a": [
       "Jason Kwan",
@@ -135687,8 +135687,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "Sal Cocuzza"
      ],
      "a": [
       "Ryan Soto",
@@ -135698,8 +135698,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jess Cox",
+      "Sal Cocuzza"
      ],
      "a": [
       "Emily Su",
@@ -135709,8 +135709,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Alexandra Sierer",
+      "Shalin Rawal"
      ],
      "a": [
       "Claire Fabito",
@@ -135720,8 +135720,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Law",
+      "Brandon Tsang"
      ],
      "a": [
       "Diana Nguyen",
@@ -135731,8 +135731,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Addy Aquino",
+      "Todd Green"
      ],
      "a": [
       "Khushi Shah",
@@ -135742,8 +135742,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alexandra Sierer",
+      "Carmina Lasam"
      ],
      "a": [
       "Emily Su",
@@ -135753,8 +135753,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarah Law",
+      "Addy Aquino"
      ],
      "a": [
       "Lisamarie Chinchilla",
@@ -135764,8 +135764,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kamal D",
+      "Todd Green"
      ],
      "a": [
       "Jason Kwan",
@@ -135775,8 +135775,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "Sal Cocuzza"
      ],
      "a": [
       "Winston Lian",
@@ -135786,8 +135786,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jess Cox",
+      "Keith Parker"
      ],
      "a": [
       "Emily Su",
@@ -135797,8 +135797,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Law",
+      "Todd Green"
      ],
      "a": [
       "Khushi Shah",
@@ -135808,8 +135808,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Addy Aquino",
+      "Shalin Rawal"
      ],
      "a": [
       "Dede Dolkar",
@@ -135819,8 +135819,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Alexandra Sierer",
+      "Brandon Tsang"
      ],
      "a": [
       "Claire Fabito",
@@ -135830,8 +135830,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Addy Aquino",
+      "Carmina Lasam"
      ],
      "a": [
       "Emily Su",
@@ -135841,8 +135841,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarah Law",
+      "Alexandra Sierer"
      ],
      "a": [
       "Claire Fabito",
@@ -135852,8 +135852,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Todd Green",
+      "Shalin Rawal"
      ],
      "a": [
       "Winston Lian",
@@ -135863,8 +135863,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Tsang",
+      "Kamal D"
      ],
      "a": [
       "Ryan Soto",
@@ -135887,8 +135887,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Victoria Rolon",
+      "Peter David"
      ],
      "a": [
       "Courtney Skolka",
@@ -135898,8 +135898,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Linda Liu",
+      "Xin Liu"
      ],
      "a": [
       "Gabby Frieder",
@@ -135909,8 +135909,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Olivia Schaller",
+      "Anthony Solares"
      ],
      "a": [
       "Natalia Koontz",
@@ -135920,8 +135920,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Katrina Maranan",
+      "Evan Sinclair"
      ],
      "a": [
       "Thania Padova",
@@ -135931,8 +135931,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Srilahari Kunchapu",
+      "Olivia Schaller"
      ],
      "a": [
       "Courtney Skolka",
@@ -135942,8 +135942,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Linda Liu",
+      "Victoria Rolon"
      ],
      "a": [
       "Vanessa Rhoades",
@@ -135953,8 +135953,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Benji Berry",
+      "Brandon Dejesus"
      ],
      "a": [
       "Andrew Son",
@@ -135964,8 +135964,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Peter David",
+      "Anthony Solares"
      ],
      "a": [
       "David Barth",
@@ -135975,8 +135975,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Olivia Schaller",
+      "Evan Sinclair"
      ],
      "a": [
       "Courtney Skolka",
@@ -135986,8 +135986,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Srilahari Kunchapu",
+      "Anthony Solares"
      ],
      "a": [
       "Gabby Frieder",
@@ -135997,8 +135997,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Linda Liu",
+      "Xin Liu"
      ],
      "a": [
       "Natalia Koontz",
@@ -136008,8 +136008,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Katrina Maranan",
+      "Brandon Dejesus"
      ],
      "a": [
       "Thania Padova",
@@ -136019,8 +136019,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Linda Liu",
+      "Victoria Rolon"
      ],
      "a": [
       "Courtney Skolka",
@@ -136030,8 +136030,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Srilahari Kunchapu",
+      "Katrina Maranan"
      ],
      "a": [
       "Vanessa Rhoades",
@@ -136041,8 +136041,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Evan Sinclair",
+      "Anthony Solares"
      ],
      "a": [
       "Andrew Son",
@@ -136052,8 +136052,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Peter David",
+      "Benji Berry"
      ],
      "a": [
       "Nick Lewis",
@@ -136063,8 +136063,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Victoria Rolon",
+      "Benji Berry"
      ],
      "a": [
       "Courtney Skolka",
@@ -136074,8 +136074,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Olivia Schaller",
+      "Evan Sinclair"
      ],
      "a": [
       "Natalia Koontz",
@@ -136085,8 +136085,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Srilahari Kunchapu",
+      "Xin Liu"
      ],
      "a": [
       "Vanessa Rhoades",
@@ -136096,8 +136096,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Linda Liu",
+      "Brandon Dejesus"
      ],
      "a": [
       "Gabby Frieder",
@@ -136107,8 +136107,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Olivia Schaller",
+      "Linda Liu"
      ],
      "a": [
       "Courtney Skolka",
@@ -136118,8 +136118,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Srilahari Kunchapu",
+      "Katrina Maranan"
      ],
      "a": [
       "Vanessa Rhoades",
@@ -136129,8 +136129,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Peter David",
+      "Anthony Solares"
      ],
      "a": [
       "David Barth",
@@ -136140,8 +136140,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Evan Sinclair",
+      "Brandon Dejesus"
      ],
      "a": [
       "Andrew Son",
@@ -136151,8 +136151,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Olivia Schaller",
+      "Anthony Solares"
      ],
      "a": [
       "Courtney Skolka",
@@ -136162,8 +136162,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Srilahari Kunchapu",
+      "Brandon Dejesus"
      ],
      "a": [
       "Thania Padova",
@@ -136173,8 +136173,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Victoria Rolon",
+      "Benji Berry"
      ],
      "a": [
       "Natalia Koontz",
@@ -136184,8 +136184,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Katrina Maranan",
+      "Evan Sinclair"
      ],
      "a": [
       "Gabby Frieder",
@@ -136195,8 +136195,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Srilahari Kunchapu",
+      "Olivia Schaller"
      ],
      "a": [
       "Courtney Skolka",
@@ -136206,8 +136206,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Linda Liu",
+      "Katrina Maranan"
      ],
      "a": [
       "Gabby Frieder",
@@ -136217,8 +136217,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Benji Berry",
+      "Brandon Dejesus"
      ],
      "a": [
       "David Barth",
@@ -136228,8 +136228,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Evan Sinclair",
+      "Anthony Solares"
      ],
      "a": [
       "Farhan Chowdhury",
@@ -136252,8 +136252,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Isabel Laroque",
+      "Mike Martellacci"
      ],
      "a": [
       "Gianna Medeiros",
@@ -136263,8 +136263,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Amanda Shannon",
+      "Matthew Crawford"
      ],
      "a": [
       "Maggie Malloy",
@@ -136274,8 +136274,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ava Pastore",
+      "Davis Kahl"
      ],
      "a": [
       "Sarina Manetta",
@@ -136285,8 +136285,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Lili Zebluim",
+      "Cole Neimetz"
      ],
      "a": [
       "Julia Manetta",
@@ -136296,8 +136296,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ava Pastore",
+      "Isabel Laroque"
      ],
      "a": [
       "Maggie Malloy",
@@ -136307,8 +136307,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ariane Abadi",
+      "Lili Zebluim"
      ],
      "a": [
       "Julia Manetta",
@@ -136318,8 +136318,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Davis Kahl",
+      "Mike Martellacci"
      ],
      "a": [
       "Andrew Martin",
@@ -136329,8 +136329,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cole Neimetz",
+      "Luc Legaspi"
      ],
      "a": [
       "Kyle Kelly",
@@ -136340,8 +136340,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ava Pastore",
+      "Luc Legaspi"
      ],
      "a": [
       "Gianna Medeiros",
@@ -136351,8 +136351,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ariane Abadi",
+      "Mike Martellacci"
      ],
      "a": [
       "Julia Manetta",
@@ -136362,8 +136362,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Isabel Laroque",
+      "Davis Kahl"
      ],
      "a": [
       "Maggie Malloy",
@@ -136373,8 +136373,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Lili Zebluim",
+      "Matthew Crawford"
      ],
      "a": [
       "Sarina Manetta",
@@ -136384,8 +136384,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ava Pastore",
+      "Lili Zebluim"
      ],
      "a": [
       "Sarina Manetta",
@@ -136395,8 +136395,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Isabel Laroque",
+      "Amanda Shannon"
      ],
      "a": [
       "Gianna Medeiros",
@@ -136406,8 +136406,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Davis Kahl",
+      "Luc Legaspi"
      ],
      "a": [
       "Andrew Martin",
@@ -136417,8 +136417,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Crawford",
+      "Cole Neimetz"
      ],
      "a": [
       "Joshua Kim",
@@ -136428,8 +136428,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ava Pastore",
+      "Matthew Crawford"
      ],
      "a": [
       "Gianna Medeiros",
@@ -136439,8 +136439,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ariane Abadi",
+      "Mike Martellacci"
      ],
      "a": [
       "Julia Manetta",
@@ -136450,8 +136450,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Isabel Laroque",
+      "Davis Kahl"
      ],
      "a": [
       "Maggie Malloy",
@@ -136461,8 +136461,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Lili Zebluim",
+      "Cole Neimetz"
      ],
      "a": [
       "Sarina Manetta",
@@ -136472,8 +136472,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Isabel Laroque",
+      "Ariane Abadi"
      ],
      "a": [
       "Gianna Medeiros",
@@ -136483,8 +136483,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ava Pastore",
+      "Amanda Shannon"
      ],
      "a": [
       "Maggie Malloy",
@@ -136494,8 +136494,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cole Neimetz",
+      "Mike Martellacci"
      ],
      "a": [
       "Andrew Martin",
@@ -136505,8 +136505,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Crawford",
+      "Luc Legaspi"
      ],
      "a": [
       "Joshua Kim",
@@ -136516,8 +136516,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ava Pastore",
+      "Davis Kahl"
      ],
      "a": [
       "Gianna Medeiros",
@@ -136527,8 +136527,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Amanda Shannon",
+      "Luc Legaspi"
      ],
      "a": [
       "Julia Manetta",
@@ -136538,8 +136538,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ariane Abadi",
+      "Cole Neimetz"
      ],
      "a": [
       "Maggie Malloy",
@@ -136549,8 +136549,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Isabel Laroque",
+      "Mike Martellacci"
      ],
      "a": [
       "Sarina Manetta",
@@ -136560,8 +136560,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Isabel Laroque",
+      "Ava Pastore"
      ],
      "a": [
       "Julia Manetta",
@@ -136571,8 +136571,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ariane Abadi",
+      "Lili Zebluim"
      ],
      "a": [
       "Maggie Malloy",
@@ -136582,8 +136582,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cole Neimetz",
+      "Davis Kahl"
      ],
      "a": [
       "Andrew Martin",
@@ -136593,8 +136593,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luc Legaspi",
+      "Mike Martellacci"
      ],
      "a": [
       "Kyle Kelly",
@@ -138231,7 +138231,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-01T20:43:42.501Z";
+  DATA.meta.asOf = "2026-12-02T02:44:25.532Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["b7ca04e4"] = DATA;

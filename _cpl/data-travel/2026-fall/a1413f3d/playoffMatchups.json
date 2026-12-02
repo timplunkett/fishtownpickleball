@@ -168,17 +168,17 @@
     {
       "matchupId": "ebcca816-2667-44c9-8a2d-e5cf0d23d2be",
       "weekNumber": 2,
-      "homeTeamId": "a6304256-b4c9-4e95-bd45-e33feeba6eb2",
-      "awayTeamId": "d66bdb04-03d3-4167-8b12-f2c57ecc9ca2",
+      "homeTeamId": "d66bdb04-03d3-4167-8b12-f2c57ecc9ca2",
+      "awayTeamId": "a6304256-b4c9-4e95-bd45-e33feeba6eb2",
       "homePoints": 0,
       "awayPoints": 0,
       "endResult": null,
       "scheduledTime": "2026-12-03T19:30:00",
-      "homeName": "Monroe",
-      "awayName": "Pickleball Kingdom Watchung",
+      "homeName": "Pickleball Kingdom Watchung",
+      "awayName": "Monroe",
       "playoffGame": 2,
-      "homePodRanking": 1,
-      "awayPodRanking": 2
+      "homePodRanking": 2,
+      "awayPodRanking": 1
     }
   ]
 }

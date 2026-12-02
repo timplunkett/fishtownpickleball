@@ -53822,8 +53822,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meghan Mediratta",
+      "Jason Makarevic"
      ],
      "a": [
       "Kerrin Maurer",
@@ -53833,8 +53833,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Gissel Escalante",
+      "James Cannizzaro"
      ],
      "a": [
       "Taylor Hartman",
@@ -53844,8 +53844,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ally Yan",
+      "Camrin Cronheim"
      ],
      "a": [
       "Emily Babinsky",
@@ -53855,8 +53855,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jenna Irwin",
+      "Chris Long"
      ],
      "a": [
       "Yoyo Shen",
@@ -53866,8 +53866,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Meghan Mediratta",
+      "Ally Yan"
      ],
      "a": [
       "Kerrin Maurer",
@@ -53877,8 +53877,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gissel Escalante",
+      "Jenna Irwin"
      ],
      "a": [
       "Taylor Hartman",
@@ -53888,8 +53888,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Camrin Cronheim",
+      "Jason Makarevic"
      ],
      "a": [
       "Michael Li",
@@ -53899,8 +53899,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Long",
+      "James Cannizzaro"
      ],
      "a": [
       "Nick Dehmer",
@@ -53910,8 +53910,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Gissel Escalante",
+      "James Cannizzaro"
      ],
      "a": [
       "Kerrin Maurer",
@@ -53921,8 +53921,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jenna Irwin",
+      "Chris Long"
      ],
      "a": [
       "Taylor Hartman",
@@ -53932,8 +53932,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ally Yan",
+      "Jason Makarevic"
      ],
      "a": [
       "Lissa Eagles",
@@ -53943,8 +53943,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Amy Yan",
+      "Camrin Cronheim"
      ],
      "a": [
       "Emily Babinsky",
@@ -53954,8 +53954,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gissel Escalante",
+      "Meghan Mediratta"
      ],
      "a": [
       "Kerrin Maurer",
@@ -53965,8 +53965,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ally Yan",
+      "Amy Yan"
      ],
      "a": [
       "Yoyo Shen",
@@ -53976,8 +53976,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Camrin Cronheim",
+      "Jason Makarevic"
      ],
      "a": [
       "Michael Li",
@@ -53987,8 +53987,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Long",
+      "James Cannizzaro"
      ],
      "a": [
       "Nick Dehmer",
@@ -53998,8 +53998,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Gissel Escalante",
+      "Chris Long"
      ],
      "a": [
       "Yoyo Shen",
@@ -54009,8 +54009,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jenna Irwin",
+      "Camrin Cronheim"
      ],
      "a": [
       "Taylor Hartman",
@@ -54020,8 +54020,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meghan Mediratta",
+      "James Cannizzaro"
      ],
      "a": [
       "Emily Babinsky",
@@ -54031,8 +54031,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Ally Yan",
+      "Jason Makarevic"
      ],
      "a": [
       "Lissa Eagles",
@@ -54042,8 +54042,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Meghan Mediratta",
+      "Amy Yan"
      ],
      "a": [
       "Taylor Hartman",
@@ -54053,8 +54053,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gissel Escalante",
+      "Jenna Irwin"
      ],
      "a": [
       "Kerrin Maurer",
@@ -54064,8 +54064,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Camrin Cronheim",
+      "James Cannizzaro"
      ],
      "a": [
       "Nick Dehmer",
@@ -54075,8 +54075,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Long",
+      "Jason Makarevic"
      ],
      "a": [
       "Chris Damato",
@@ -54086,8 +54086,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Gissel Escalante",
+      "Chris Long"
      ],
      "a": [
       "Kerrin Maurer",
@@ -54097,8 +54097,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Amy Yan",
+      "Jason Makarevic"
      ],
      "a": [
       "Taylor Hartman",
@@ -54108,8 +54108,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Meghan Mediratta",
+      "James Cannizzaro"
      ],
      "a": [
       "Yoyo Shen",
@@ -54119,8 +54119,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jenna Irwin",
+      "Camrin Cronheim"
      ],
      "a": [
       "Emily Babinsky",
@@ -54130,8 +54130,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jenna Irwin",
+      "Ally Yan"
      ],
      "a": [
       "Lissa Eagles",
@@ -54141,8 +54141,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gissel Escalante",
+      "Meghan Mediratta"
      ],
      "a": [
       "Kerrin Maurer",
@@ -54152,8 +54152,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Long",
+      "Jason Makarevic"
      ],
      "a": [
       "Nick Dehmer",
@@ -54163,8 +54163,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Camrin Cronheim",
+      "James Cannizzaro"
      ],
      "a": [
       "Chris Damato",
@@ -55384,7 +55384,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-01T20:44:24.990Z";
+  DATA.meta.asOf = "2026-12-02T02:44:58.296Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["6619816f"] = DATA;
