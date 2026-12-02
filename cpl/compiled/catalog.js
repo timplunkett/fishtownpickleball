@@ -31,11 +31,11 @@ window.CPL_CATALOG = {
       {"slug":"1e12eb3f","divisionName":"3.0 (50+)","asOf":"2026-11-29T02:43:07.376Z"},
       {"slug":"b7ca04e4","divisionName":"3.5","asOf":"2026-12-02T14:44:40.300Z"},
       {"slug":"c43b8608","divisionName":"3.5 (50+)","asOf":"2026-11-30T21:49:11.272Z"},
-      {"slug":"a1413f3d","divisionName":"4.0","asOf":"2026-12-02T02:42:42.073Z"},
+      {"slug":"a1413f3d","divisionName":"4.0","asOf":"2026-12-02T20:42:48.657Z"},
       {"slug":"2edc44e7","divisionName":"4.0 (50+)","asOf":"2026-11-24T13:28:28.367Z"},
       {"slug":"6619816f","divisionName":"4.5","asOf":"2026-12-02T02:44:58.296Z"},
       {"slug":"ad44e3bd","divisionName":"3.25 Womens","asOf":"2026-12-02T02:47:14.352Z"},
-      {"slug":"c118b8e9","divisionName":"3.75 Mens","asOf":"2026-12-02T08:47:09.688Z"},
+      {"slug":"c118b8e9","divisionName":"3.75 Mens","asOf":"2026-12-02T20:48:18.516Z"},
       {"slug":"cca69ab9","divisionName":"4.5 Mens","asOf":"2026-12-02T14:47:17.438Z"}
      ]
     },

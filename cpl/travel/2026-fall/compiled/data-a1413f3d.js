@@ -97600,8 +97600,8 @@
       ""
      ],
      "a": [
-      "Alin Piranian",
-      "Alexandra Smith"
+      "Sophy Siv",
+      "Jessica Hyman"
      ]
     },
     {
@@ -97611,19 +97611,8 @@
       ""
      ],
      "a": [
-      "Sophy Siv",
-      "Lindsey Allumbaugh"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Chase Thomas",
-      "Arjun Kumble"
+      "Alexandra Smith",
+      "Alin Piranian"
      ]
     },
     {
@@ -97634,6 +97623,17 @@
      ],
      "a": [
       "Raaj Singh",
+      "Matthew Mintz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Arjun Kumble",
       "Jj Pospiech"
      ]
     },
@@ -97776,8 +97776,8 @@
       ""
      ],
      "a": [
-      "Sophy Siv",
-      "Jessica Hyman"
+      "Alin Piranian",
+      "Alexandra Smith"
      ]
     },
     {
@@ -97787,8 +97787,19 @@
       ""
      ],
      "a": [
-      "Alexandra Smith",
-      "Alin Piranian"
+      "Sophy Siv",
+      "Lindsey Allumbaugh"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chase Thomas",
+      "Arjun Kumble"
      ]
     },
     {
@@ -97799,17 +97810,6 @@
      ],
      "a": [
       "Raaj Singh",
-      "Matthew Mintz"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Arjun Kumble",
       "Jj Pospiech"
      ]
     }
@@ -99767,7 +99767,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-02T02:42:42.073Z";
+  DATA.meta.asOf = "2026-12-02T20:42:48.657Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a1413f3d"] = DATA;

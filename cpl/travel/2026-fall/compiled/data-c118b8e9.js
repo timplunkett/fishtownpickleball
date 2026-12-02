@@ -79592,12 +79592,12 @@
   {
    "result": null,
    "round": 4,
-   "home": "Pickleball HQ",
-   "away": "Montville",
-   "time": "2026-12-08T19:30:00",
+   "home": "Montville",
+   "away": "Pickleball HQ",
+   "time": "2026-12-05T10:00:00",
    "complete": false,
-   "homeSeed": 2,
-   "awaySeed": 1,
+   "homeSeed": 1,
+   "awaySeed": 2,
    "game": 1
   }
  ],
@@ -80500,7 +80500,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-02T08:47:09.688Z";
+  DATA.meta.asOf = "2026-12-02T20:48:18.516Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c118b8e9"] = DATA;
