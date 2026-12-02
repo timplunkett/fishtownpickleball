@@ -54396,12 +54396,12 @@
   {
    "result": null,
    "round": 3,
-   "home": "Dill Dinkers Freehold",
-   "away": "Bounce Malvern",
-   "time": "2026-12-07T19:00:00",
+   "home": "Bounce Malvern",
+   "away": "Dill Dinkers Freehold",
+   "time": "2026-12-06T09:00:00",
    "complete": false,
-   "homeSeed": 4,
-   "awaySeed": 1,
+   "homeSeed": 1,
+   "awaySeed": 4,
    "game": 1
   }
  ],
@@ -55269,7 +55269,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-01T20:46:05.625Z";
+  DATA.meta.asOf = "2026-12-02T14:47:17.438Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["cca69ab9"] = DATA;

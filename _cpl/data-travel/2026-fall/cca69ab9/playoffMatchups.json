@@ -93,17 +93,17 @@
     {
       "matchupId": "f30af8ad-71c3-4070-8bf8-067ce17e326c",
       "weekNumber": 3,
-      "homeTeamId": "ebaf7ebf-f0c5-4618-a4e6-b231b3637a21",
-      "awayTeamId": "ce06a1b8-0a97-474c-ae78-6425313a0a7f",
+      "homeTeamId": "ce06a1b8-0a97-474c-ae78-6425313a0a7f",
+      "awayTeamId": "ebaf7ebf-f0c5-4618-a4e6-b231b3637a21",
       "homePoints": 0,
       "awayPoints": 0,
       "endResult": null,
-      "scheduledTime": "2026-12-07T19:00:00",
-      "homeName": "Dill Dinkers Freehold",
-      "awayName": "Bounce Malvern",
+      "scheduledTime": "2026-12-06T09:00:00",
+      "homeName": "Bounce Malvern",
+      "awayName": "Dill Dinkers Freehold",
       "playoffGame": 1,
-      "homePodRanking": 4,
-      "awayPodRanking": 1
+      "homePodRanking": 1,
+      "awayPodRanking": 4
     }
   ]
 }
