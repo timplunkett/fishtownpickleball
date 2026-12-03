@@ -67,7 +67,7 @@
       "mixedLosses": 8,
       "genderWins": 7,
       "genderLosses": 13,
-      "ranking": 199
+      "ranking": 200
     },
     {
       "playerId": "027988d5-1c42-4102-b21a-bfce0434d664",
@@ -1102,7 +1102,7 @@
       "mixedLosses": 12,
       "genderWins": 8,
       "genderLosses": 13,
-      "ranking": 200
+      "ranking": 201
     },
     {
       "playerId": "166a70de-d49c-4fa0-9dbe-703976f26267",
@@ -2091,7 +2091,7 @@
       "mixedLosses": 10,
       "genderWins": 11,
       "genderLosses": 11,
-      "ranking": 201
+      "ranking": 202
     },
     {
       "playerId": "2d602f38-7eda-4a7b-a3a2-98b40e443b79",
@@ -2643,7 +2643,7 @@
       "mixedLosses": 1,
       "genderWins": 4,
       "genderLosses": 4,
-      "ranking": 198
+      "ranking": 199
     },
     {
       "playerId": "38b77cba-a727-446f-a587-bf2e41412fe6",
@@ -2758,7 +2758,7 @@
       "mixedLosses": 11,
       "genderWins": 18,
       "genderLosses": 11,
-      "ranking": 80
+      "ranking": 79
     },
     {
       "playerId": "3b534150-ed7b-4312-98c4-7b4a67a1a637",
@@ -4851,7 +4851,7 @@
       "mixedLosses": 10,
       "genderWins": 9,
       "genderLosses": 10,
-      "ranking": 197
+      "ranking": 198
     },
     {
       "playerId": "6774a445-ef5d-478f-a7ca-d77c9217d1aa",
@@ -4932,14 +4932,14 @@
       "isSub": true,
       "teamId": "fa997f1f-1a5c-4e79-82ce-58281fc682f4",
       "teamName": "Dill Dinkers Hatboro The Factory",
-      "wins": 1,
+      "wins": 0,
       "losses": 0,
-      "gamesPlayed": 1,
-      "pointsWon": 21,
-      "totalPointsAgainst": 17,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
       "clutchWins": 0,
       "clutchLosses": 0,
-      "mixedWins": 1,
+      "mixedWins": 0,
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
@@ -5875,18 +5875,18 @@
       "isSub": false,
       "teamId": "fa997f1f-1a5c-4e79-82ce-58281fc682f4",
       "teamName": "Dill Dinkers Hatboro The Factory",
-      "wins": 36,
+      "wins": 37,
       "losses": 47,
-      "gamesPlayed": 83,
-      "pointsWon": 1510,
-      "totalPointsAgainst": 1602,
+      "gamesPlayed": 84,
+      "pointsWon": 1531,
+      "totalPointsAgainst": 1619,
       "clutchWins": 18,
       "clutchLosses": 18,
-      "mixedWins": 19,
+      "mixedWins": 20,
       "mixedLosses": 21,
       "genderWins": 17,
       "genderLosses": 26,
-      "ranking": 203
+      "ranking": 196
     },
     {
       "playerId": "78700a44-a5bd-4609-ac41-61b5c53a2c70",
@@ -6622,7 +6622,7 @@
       "mixedLosses": 25,
       "genderWins": 19,
       "genderLosses": 21,
-      "ranking": 202
+      "ranking": 203
     },
     {
       "playerId": "8b0ee775-d66b-4db5-9b14-f6dc0c8a2a33",
@@ -7933,7 +7933,7 @@
       "mixedLosses": 9,
       "genderWins": 7,
       "genderLosses": 2,
-      "ranking": 79
+      "ranking": 80
     },
     {
       "playerId": "ac412cd9-bd0a-4f98-8253-9c8c12911465",
@@ -8807,7 +8807,7 @@
       "mixedLosses": 16,
       "genderWins": 17,
       "genderLosses": 21,
-      "ranking": 196
+      "ranking": 197
     },
     {
       "playerId": "bd7c6356-bebd-43a3-85c7-e1f8e51abc5e",

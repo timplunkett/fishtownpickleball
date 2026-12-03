@@ -44106,8 +44106,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tammy Dragon",
+      "Julia Hollman"
      ],
      "a": [
       "Kelly Lopinto",
@@ -44117,8 +44117,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Janice Aliberti",
+      "Lynda Levan"
      ],
      "a": [
       "Sarah Law",
@@ -44128,8 +44128,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Elizabeth Biehl",
+      "Annette Marsh"
      ],
      "a": [
       "Vilayvanh Sysounthone",
@@ -44139,8 +44139,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sheila Curran",
+      "Jamie Levin"
      ],
      "a": [
       "Ani Stone",
@@ -44150,8 +44150,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lynda Levan",
+      "Annette Marsh"
      ],
      "a": [
       "Maria Borges",
@@ -44161,8 +44161,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Janice Aliberti",
+      "Jamie Levin"
      ],
      "a": [
       "Ronnie Kostak",
@@ -44172,8 +44172,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Julia Hollman",
+      "Elizabeth Biehl"
      ],
      "a": [
       "Ani Stone",
@@ -44183,8 +44183,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tammy Dragon",
+      "Grace Brennan"
      ],
      "a": [
       "Jess Cox",
@@ -44194,8 +44194,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Elizabeth Biehl",
+      "Jamie Levin"
      ],
      "a": [
       "Vilayvanh Sysounthone",
@@ -44205,8 +44205,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Annette Marsh",
+      "Sheila Curran"
      ],
      "a": [
       "Maria Borges",
@@ -44216,8 +44216,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Julia Hollman",
+      "Janice Aliberti"
      ],
      "a": [
       "Ly Kim",
@@ -44227,8 +44227,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tammy Dragon",
+      "Lynda Levan"
      ],
      "a": [
       "Ani Stone",
@@ -44238,8 +44238,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tammy Dragon",
+      "Julia Hollman"
      ],
      "a": [
       "Jess Cox",
@@ -44249,8 +44249,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sheila Curran",
+      "Grace Brennan"
      ],
      "a": [
       "Sarah Law",
@@ -44260,8 +44260,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lynda Levan",
+      "Jamie Levin"
      ],
      "a": [
       "Vilayvanh Sysounthone",
@@ -44271,8 +44271,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Janice Aliberti",
+      "Elizabeth Biehl"
      ],
      "a": [
       "Maria Borges",
@@ -44282,8 +44282,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tammy Dragon",
+      "Annette Marsh"
      ],
      "a": [
       "Joanne Rim",
@@ -44293,8 +44293,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Julia Hollman",
+      "Lynda Levan"
      ],
      "a": [
       "Jess Cox",
@@ -44304,8 +44304,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Janice Aliberti",
+      "Sheila Curran"
      ],
      "a": [
       "Cheryl Brodsky",
@@ -44315,8 +44315,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Elizabeth Biehl",
+      "Grace Brennan"
      ],
      "a": [
       "Sarah Law",
@@ -44326,8 +44326,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Julia Hollman",
+      "Jamie Levin"
      ],
      "a": [
       "Ani Stone",
@@ -44337,8 +44337,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Janice Aliberti",
+      "Annette Marsh"
      ],
      "a": [
       "Kelly Lopinto",
@@ -44348,8 +44348,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lynda Levan",
+      "Grace Brennan"
      ],
      "a": [
       "Vilayvanh Sysounthone",
@@ -44359,8 +44359,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tammy Dragon",
+      "Elizabeth Biehl"
      ],
      "a": [
       "Cheryl Brodsky",
@@ -44370,8 +44370,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Julia Hollman",
+      "Sheila Curran"
      ],
      "a": [
       "Sarah Law",
@@ -44381,8 +44381,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tammy Dragon",
+      "Janice Aliberti"
      ],
      "a": [
       "Vilayvanh Sysounthone",
@@ -44392,8 +44392,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Elizabeth Biehl",
+      "Lynda Levan"
      ],
      "a": [
       "Ani Stone",
@@ -44403,8 +44403,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Annette Marsh",
+      "Grace Brennan"
      ],
      "a": [
       "Joanne Rim",
@@ -44414,8 +44414,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Elizabeth Biehl",
+      "Sheila Curran"
      ],
      "a": [
       "Jess Cox",
@@ -44425,8 +44425,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lynda Levan",
+      "Jamie Levin"
      ],
      "a": [
       "Ani Stone",
@@ -44436,8 +44436,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tammy Dragon",
+      "Janice Aliberti"
      ],
      "a": [
       "Sarah Law",
@@ -44447,8 +44447,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Julia Hollman",
+      "Annette Marsh"
      ],
      "a": [
       "Vilayvanh Sysounthone",
@@ -44471,8 +44471,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Deborah Muschio",
+      "Darragh Odonnell"
      ],
      "a": [
       "Jerzie-Ann Coppola",
@@ -44482,8 +44482,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Sally Webb"
      ],
      "a": [
       "Gina Faccone",
@@ -44493,8 +44493,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kimberley Levins",
+      "Susana Palumbo"
      ],
      "a": [
       "Brittany Messing",
@@ -44504,8 +44504,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amy Wondrack",
+      "Wendi Wolanske"
      ],
      "a": [
       "Kathy Baker",
@@ -44515,8 +44515,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Corinne Palma",
+      "Darragh Odonnell"
      ],
      "a": [
       "Marian Kingston",
@@ -44526,8 +44526,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Deborah Muschio",
+      "Virginia Kenny"
      ],
      "a": [
       "Jerzie-Ann Coppola",
@@ -44537,8 +44537,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Amy Wondrack"
      ],
      "a": [
       "Kathy Baker",
@@ -44548,8 +44548,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sally Webb",
+      "Tina Cros"
      ],
      "a": [
       "Gina Faccone",
@@ -44559,8 +44559,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Tina Cros"
      ],
      "a": [
       "Brittany Messing",
@@ -44570,8 +44570,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amy Wondrack",
+      "Wendi Wolanske"
      ],
      "a": [
       "Kathleen Nitti",
@@ -44581,8 +44581,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sally Webb",
+      "Kimberley Levins"
      ],
      "a": [
       "Gina Faccone",
@@ -44592,8 +44592,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susana Palumbo",
+      "Virginia Kenny"
      ],
      "a": [
       "Caroline Kinlin",
@@ -44603,8 +44603,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Kimberley Levins"
      ],
      "a": [
       "Jackie Coneeny",
@@ -44614,8 +44614,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tina Cros",
+      "Corinne Palma"
      ],
      "a": [
       "Marie Walsh Mccarty",
@@ -44625,8 +44625,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amy Wondrack",
+      "Sally Webb"
      ],
      "a": [
       "Kathy Baker",
@@ -44636,8 +44636,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Deborah Muschio",
+      "Darragh Odonnell"
      ],
      "a": [
       "Gina Faccone",
@@ -44647,8 +44647,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amy Wondrack",
+      "Virginia Kenny"
      ],
      "a": [
       "Marian Kingston",
@@ -44658,8 +44658,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Wendi Wolanske",
+      "Tina Cros"
      ],
      "a": [
       "Jerzie-Ann Coppola",
@@ -44669,8 +44669,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sally Webb",
+      "Kimberley Levins"
      ],
      "a": [
       "Gina Faccone",
@@ -44680,8 +44680,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susana Palumbo",
+      "Darragh Odonnell"
      ],
      "a": [
       "Kathleen Nitti",
@@ -44691,8 +44691,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Corinne Palma"
      ],
      "a": [
       "Marian Kingston",
@@ -44702,8 +44702,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sally Webb",
+      "Deborah Muschio"
      ],
      "a": [
       "Jackie Coneeny",
@@ -44713,8 +44713,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kimberley Levins",
+      "Susana Palumbo"
      ],
      "a": [
       "Brittany Messing",
@@ -44724,8 +44724,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Wendi Wolanske",
+      "Virginia Kenny"
      ],
      "a": [
       "Kathleen Nitti",
@@ -44735,8 +44735,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tina Cros",
+      "Darragh Odonnell"
      ],
      "a": [
       "Caroline Kinlin",
@@ -44746,8 +44746,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sally Webb",
+      "Wendi Wolanske"
      ],
      "a": [
       "Brittany Messing",
@@ -44757,8 +44757,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Amy Wondrack"
      ],
      "a": [
       "Rachel Levkov",
@@ -44768,8 +44768,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Deborah Muschio",
+      "Corinne Palma"
      ],
      "a": [
       "Jerzie-Ann Coppola",
@@ -44779,8 +44779,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Wendi Wolanske",
+      "Darragh Odonnell"
      ],
      "a": [
       "Marie Walsh Mccarty",
@@ -44790,8 +44790,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Sally Webb"
      ],
      "a": [
       "Kathy Baker",
@@ -44801,8 +44801,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kimberley Levins",
+      "Amy Wondrack"
      ],
      "a": [
       "Kathleen Nitti",
@@ -44812,8 +44812,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susana Palumbo",
+      "Virginia Kenny"
      ],
      "a": [
       "Marian Kingston",
@@ -45405,7 +45405,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-02T02:47:14.352Z";
+  DATA.meta.asOf = "2026-12-03T02:48:01.473Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["ad44e3bd"] = DATA;
