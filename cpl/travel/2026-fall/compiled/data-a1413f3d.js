@@ -12811,7 +12811,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 494,
+   "leagueRank": 495,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -12840,7 +12840,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 501,
+   "leagueRank": 502,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -12869,7 +12869,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 503,
+   "leagueRank": 504,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -12898,7 +12898,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 495,
+   "leagueRank": 496,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -12927,7 +12927,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 481,
+   "leagueRank": 482,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -12957,7 +12957,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 479,
+   "leagueRank": 480,
    "rating": 1.1,
    "ratingGames": 8,
    "confidence": 62,
@@ -12986,7 +12986,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 478,
+   "leagueRank": 479,
    "rating": -3.7,
    "ratingGames": 8,
    "confidence": 61,
@@ -13015,7 +13015,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 489,
+   "leagueRank": 490,
    "rating": -0.9,
    "ratingGames": 7,
    "confidence": 59,
@@ -13044,7 +13044,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 497,
+   "leagueRank": 498,
    "rating": -2,
    "ratingGames": 5,
    "confidence": 51,
@@ -97836,8 +97836,12 @@
       "Iassen Christov"
      ],
      "a": [
-      "Sara Wiggert",
+      "Ayako Caravella",
       "Kevin Sun"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -97859,7 +97863,11 @@
      ],
      "a": [
       "Sharon Mathison",
-      "Sara Wiggert"
+      "Ayako Caravella"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -97902,8 +97910,12 @@
       "Neel Goyal"
      ],
      "a": [
-      "Sara Wiggert",
+      "Ayako Caravella",
       "Joseph Albanese"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -97936,7 +97948,11 @@
      ],
      "a": [
       "Maria Valencia",
-      "Sara Wiggert"
+      "Ayako Caravella"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -98012,8 +98028,12 @@
       "Aadhar Rohila"
      ],
      "a": [
-      "Sara Wiggert",
+      "Ayako Caravella",
       "Kevin Sun"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -98023,8 +98043,12 @@
       "Jill Delpozzo"
      ],
      "a": [
-      "Sara Wiggert",
+      "Ayako Caravella",
       "Sharon Mathison"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -98078,8 +98102,12 @@
       "Matthew Marletta"
      ],
      "a": [
-      "Sara Wiggert",
+      "Ayako Caravella",
       "Tristan Lane"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -98123,7 +98151,11 @@
      ],
      "a": [
       "Maria Valencia",
-      "Sara Wiggert"
+      "Ayako Caravella"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -98520,6 +98552,7 @@
   "Courtney Skolka": "04e63587-956f-4c32-8ee3-4f255aad446c",
   "Luiza Scarlatti": "12db11ed-c342-47ec-8fed-44745a35dbdb",
   "Kelly Walker": "13c6962e-5a72-4d69-a262-5010f8390ddd",
+  "Ayako Caravella": "2a302d21-a60a-4e90-b1e2-c2d1d9036eda",
   "Jr Oyefeso": "2cab6942-59d2-474e-b0e3-a550c256a3a1",
   "Umang Pathak": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
   "Nicholas Howcumfu": "31ce4087-c3ba-4db5-878a-c4c19a52f2a3",
@@ -98698,6 +98731,14 @@
    "playerId": "26337037-9e6a-4007-93ee-e2b083f30a03",
    "gender": "Female",
    "team": "Pickleball Kingdom Watchung",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Ayako Caravella",
+   "playerId": "2a302d21-a60a-4e90-b1e2-c2d1d9036eda",
+   "gender": "Female",
+   "team": "Pickleball Kingdom Hillsborough",
    "isCaptain": false,
    "outsideSub": true
   },
@@ -99738,7 +99779,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-03T02:43:14.260Z";
+  DATA.meta.asOf = "2026-12-03T20:43:05.852Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a1413f3d"] = DATA;

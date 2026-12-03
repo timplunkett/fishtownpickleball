@@ -3685,7 +3685,7 @@
    "playerId": "abc4de4c-a9af-4b75-8e57-5b7374af96c2"
   },
   {
-   "name": "Tinglan Zhao",
+   "name": "Tina Zhao",
    "gender": "Female",
    "team": "ACE Moorestown",
    "matches": 0,
@@ -35564,7 +35564,7 @@
      "hs": 15,
      "as": 21,
      "h": [
-      "Tinglan Zhao",
+      "Tina Zhao",
       "Dawn Gordon"
      ],
      "a": [
@@ -35662,7 +35662,7 @@
      "hs": 19,
      "as": 21,
      "h": [
-      "Tinglan Zhao",
+      "Tina Zhao",
       "Scott Auty"
      ],
      "a": [
@@ -35802,7 +35802,7 @@
      "hs": 21,
      "as": 17,
      "h": [
-      "Tinglan Zhao",
+      "Tina Zhao",
       "Dawn Gordon"
      ],
      "a": [
@@ -35952,7 +35952,7 @@
     }
    ],
    "subs": [
-    "Tinglan Zhao"
+    "Tina Zhao"
    ]
   },
   {
@@ -53269,7 +53269,7 @@
       "Jill Mundenar"
      ],
      "a": [
-      "Tinglan Zhao",
+      "Tina Zhao",
       "Kelley Batejan"
      ]
     },
@@ -53396,7 +53396,7 @@
      ],
      "a": [
       "Kelley Batejan",
-      "Tinglan Zhao"
+      "Tina Zhao"
      ]
     },
     {
@@ -53451,7 +53451,7 @@
       "Leonard Procaccino"
      ],
      "a": [
-      "Tinglan Zhao",
+      "Tina Zhao",
       "Pete Dunn"
      ]
     },
@@ -53508,7 +53508,7 @@
      ],
      "a": [
       "Barb Mulckhuyse",
-      "Tinglan Zhao"
+      "Tina Zhao"
      ]
     },
     {
@@ -53591,7 +53591,7 @@
       "Gennadiy Sterin"
      ],
      "a": [
-      "Tinglan Zhao",
+      "Tina Zhao",
       "Pete Dunn"
      ]
     },
@@ -53653,7 +53653,7 @@
     }
    ],
    "subs": [
-    "Tinglan Zhao"
+    "Tina Zhao"
    ]
   },
   {
@@ -90269,7 +90269,361 @@
    "complete": false,
    "homeSeed": 1,
    "awaySeed": 2,
-   "game": 2
+   "game": 2,
+   "games": [
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jen Carara",
+      "Vilmantas Latvys"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Fabricio Pazmino"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Liane Feyas",
+      "Nirav Solanki"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Liane Feyas"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jen Carara",
+      "Christina Rothman-Iliff"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Fabricio Pazmino",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Vilmantas Latvys",
+      "Jeffrey Kowalski"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jen Carara",
+      "Fabricio Pazmino"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Liane Feyas",
+      "Vilmantas Latvys"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Nirav Solanki"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jen Carara",
+      "Liane Feyas"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Jocelyn Carney"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Fabricio Pazmino",
+      "Jeffrey Kowalski"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Vilmantas Latvys",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jen Carara",
+      "Fabricio Pazmino"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Nirav Solanki"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Vilmantas Latvys"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Liane Feyas",
+      "Jeffrey Kowalski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Jocelyn Carney"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jen Carara",
+      "Liane Feyas"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Fabricio Pazmino",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Vilmantas Latvys",
+      "Jeffrey Kowalski"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jen Carara",
+      "Vilmantas Latvys"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Fabricio Pazmino"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Nirav Solanki"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Liane Feyas",
+      "Jeffrey Kowalski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jen Carara",
+      "Christina Rothman-Iliff"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Liane Feyas"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Vilmantas Latvys",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Fabricio Pazmino",
+      "Nirav Solanki"
+     ]
+    }
+   ]
   }
  ],
  "extraPlayerIds": {
@@ -90773,7 +91127,7 @@
    "outsideSub": true
   },
   {
-   "name": "Tinglan Zhao",
+   "name": "Tina Zhao",
    "playerId": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
    "gender": "Female",
    "team": "ACE Moorestown",
@@ -91832,7 +92186,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-11-30T21:49:11.272Z";
+  DATA.meta.asOf = "2026-12-03T20:47:32.439Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c43b8608"] = DATA;

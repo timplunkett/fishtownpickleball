@@ -135348,7 +135348,6 @@
    "homeSeed": 2,
    "awaySeed": 4,
    "game": 2,
-   "provisional": true,
    "homePoints": 608,
    "awayPoints": 586,
    "homeGW": 18,
@@ -137213,6 +137212,17 @@
    "homeSeed": 1,
    "awaySeed": 1,
    "game": 2
+  },
+  {
+   "result": null,
+   "round": 3,
+   "home": "Picklr Fair Lawn",
+   "away": "Pickleball Kingdom Watchung",
+   "time": "2026-12-05T15:00:00",
+   "complete": false,
+   "homeSeed": 2,
+   "awaySeed": 3,
+   "game": 1
   }
  ],
  "extraPlayerIds": {
@@ -138847,7 +138857,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-03T07:56:09.146Z";
+  DATA.meta.asOf = "2026-12-03T20:45:18.721Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["b7ca04e4"] = DATA;
