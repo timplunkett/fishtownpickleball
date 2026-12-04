@@ -53126,8 +53126,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Katherine Maruyama",
+      "Derek Le"
      ],
      "a": [
       "Susan Ackley",
@@ -53137,8 +53137,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Harriet Levin",
+      "Keith Goldberg"
      ],
      "a": [
       "Chanda Mccoy",
@@ -53148,8 +53148,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Vicki Main",
+      "Michael Finkelstein"
      ],
      "a": [
       "Chaoxia Cheng",
@@ -53159,8 +53159,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Stephanie Woomer",
+      "Jingwei Wu"
      ],
      "a": [
       "Ceil Gomez",
@@ -53170,8 +53170,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Harriet Levin",
+      "Stephanie Woomer"
      ],
      "a": [
       "Susan Ackley",
@@ -53181,8 +53181,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Katherine Maruyama",
+      "Vicki Main"
      ],
      "a": [
       "Chanda Mccoy",
@@ -53192,8 +53192,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jingwei Wu",
+      "Keith Goldberg"
      ],
      "a": [
       "Simon Perry",
@@ -53203,8 +53203,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Derek Le",
+      "Michael Dieterle"
      ],
      "a": [
       "Bill Brandt",
@@ -53214,8 +53214,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Harriet Levin",
+      "John Morabito"
      ],
      "a": [
       "Chanda Mccoy",
@@ -53225,8 +53225,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Erika Simone",
+      "Michael Dieterle"
      ],
      "a": [
       "Susan Ackley",
@@ -53236,8 +53236,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Stephanie Woomer",
+      "Michael Finkelstein"
      ],
      "a": [
       "Ceil Gomez",
@@ -53247,8 +53247,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Katherine Maruyama",
+      "Jingwei Wu"
      ],
      "a": [
       "Chaoxia Cheng",
@@ -53258,8 +53258,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Erika Simone",
+      "Vicki Main"
      ],
      "a": [
       "Chanda Mccoy",
@@ -53269,8 +53269,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Stephanie Woomer",
+      "Harriet Levin"
      ],
      "a": [
       "Susan Ackley",
@@ -53280,8 +53280,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jingwei Wu",
+      "Derek Le"
      ],
      "a": [
       "Simon Perry",
@@ -53291,8 +53291,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Keith Goldberg",
+      "John Morabito"
      ],
      "a": [
       "Jorge Diaz",
@@ -53302,8 +53302,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Erika Simone",
+      "Derek Le"
      ],
      "a": [
       "Chanda Mccoy",
@@ -53313,8 +53313,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Vicki Main",
+      "Jingwei Wu"
      ],
      "a": [
       "Susan Ackley",
@@ -53324,8 +53324,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Harriet Levin",
+      "Keith Goldberg"
      ],
      "a": [
       "Chaoxia Cheng",
@@ -53335,8 +53335,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Stephanie Woomer",
+      "Michael Dieterle"
      ],
      "a": [
       "Ceil Gomez",
@@ -53346,8 +53346,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Harriet Levin",
+      "Katherine Maruyama"
      ],
      "a": [
       "Chanda Mccoy",
@@ -53357,8 +53357,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Vicki Main",
+      "Erika Simone"
      ],
      "a": [
       "Susan Ackley",
@@ -53368,8 +53368,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jingwei Wu",
+      "John Morabito"
      ],
      "a": [
       "Jorge Diaz",
@@ -53379,8 +53379,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Dieterle",
+      "Michael Finkelstein"
      ],
      "a": [
       "Steven Gregov",
@@ -53390,8 +53390,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Harriet Levin",
+      "Jingwei Wu"
      ],
      "a": [
       "Susan Ackley",
@@ -53401,8 +53401,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Erika Simone",
+      "Keith Goldberg"
      ],
      "a": [
       "Chanda Mccoy",
@@ -53412,8 +53412,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Stephanie Woomer",
+      "Michael Finkelstein"
      ],
      "a": [
       "Chaoxia Cheng",
@@ -53423,8 +53423,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Katherine Maruyama",
+      "John Morabito"
      ],
      "a": [
       "Ceil Gomez",
@@ -53434,8 +53434,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Katherine Maruyama",
+      "Harriet Levin"
      ],
      "a": [
       "Susan Ackley",
@@ -53445,8 +53445,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Stephanie Woomer",
+      "Vicki Main"
      ],
      "a": [
       "Chaoxia Cheng",
@@ -53456,8 +53456,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jingwei Wu",
+      "Keith Goldberg"
      ],
      "a": [
       "Bill Brandt",
@@ -53467,8 +53467,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Finkelstein",
+      "John Morabito"
      ],
      "a": [
       "Jorge Diaz",
@@ -54470,7 +54470,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-04T02:42:12.794Z";
+  DATA.meta.asOf = "2026-12-04T14:42:18.992Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["2edc44e7"] = DATA;
