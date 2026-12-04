@@ -45198,7 +45198,7 @@
    "round": 3,
    "home": "Montville",
    "away": "Life Time Red Bank",
-   "time": null,
+   "time": "2026-12-05T11:00:00",
    "complete": false,
    "homeSeed": 2,
    "awaySeed": 2,
@@ -45792,7 +45792,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-04T14:50:41.587Z";
+  DATA.meta.asOf = "2026-12-04T20:49:54.578Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["ad44e3bd"] = DATA;

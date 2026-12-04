@@ -137207,7 +137207,7 @@
    "round": 3,
    "home": "Jersey Devil Green",
    "away": "Forward",
-   "time": "2026-12-05T11:00:00",
+   "time": "2026-12-05T12:00:00",
    "complete": false,
    "homeSeed": 1,
    "awaySeed": 1,
@@ -139565,7 +139565,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-04T02:47:12.329Z";
+  DATA.meta.asOf = "2026-12-04T20:47:03.825Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["b7ca04e4"] = DATA;

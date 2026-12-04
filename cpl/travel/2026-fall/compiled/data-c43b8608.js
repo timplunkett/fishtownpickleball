@@ -90252,9 +90252,374 @@
   {
    "result": null,
    "round": 3,
+   "home": "Pickleball Kingdom Tinton Falls",
+   "away": "Monroe",
+   "time": "2026-12-05T14:00:00",
+   "complete": false,
+   "homeSeed": 1,
+   "awaySeed": 2,
+   "game": 2,
+   "games": [
+    {
+     "t": "mixed",
+     "h": [
+      "Cindy Darcy",
+      "Glenn Gelband"
+     ],
+     "a": [
+      "Jen Carara",
+      "Vilmantas Latvys"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Janet Bellaran",
+      "Nate Brochin"
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Fabricio Pazmino"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Jody Scarano",
+      "Robert Toledo"
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Christine Clark",
+      "Luis Perez"
+     ],
+     "a": [
+      "Liane Feyas",
+      "Nirav Solanki"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Janet Bellaran",
+      "Kirsten Hinds"
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Liane Feyas"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Christine Clark",
+      "Cindy Darcy"
+     ],
+     "a": [
+      "Jen Carara",
+      "Christina Rothman-Iliff"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Nate Brochin",
+      "Robert Toledo"
+     ],
+     "a": [
+      "Fabricio Pazmino",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Glenn Gelband",
+      "Stephen Arleth"
+     ],
+     "a": [
+      "Vilmantas Latvys",
+      "Jeffrey Kowalski"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Jody Scarano",
+      "Robert Toledo"
+     ],
+     "a": [
+      "Jen Carara",
+      "Fabricio Pazmino"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Cindy Darcy",
+      "Glenn Gelband"
+     ],
+     "a": [
+      "Liane Feyas",
+      "Vilmantas Latvys"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Kirsten Hinds",
+      "Luis Perez"
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Janet Bellaran",
+      "Stephen Arleth"
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Nirav Solanki"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Cindy Darcy",
+      "Christine Clark"
+     ],
+     "a": [
+      "Jen Carara",
+      "Liane Feyas"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Kirsten Hinds",
+      "Jody Scarano"
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Jocelyn Carney"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Nate Brochin",
+      "Glenn Gelband"
+     ],
+     "a": [
+      "Fabricio Pazmino",
+      "Jeffrey Kowalski"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Stephen Arleth",
+      "Luis Perez"
+     ],
+     "a": [
+      "Vilmantas Latvys",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Janet Bellaran",
+      "Robert Toledo"
+     ],
+     "a": [
+      "Jen Carara",
+      "Fabricio Pazmino"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Jody Scarano",
+      "Stephen Arleth"
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Nirav Solanki"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Christine Clark",
+      "Luis Perez"
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Vilmantas Latvys"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Kirsten Hinds",
+      "Nate Brochin"
+     ],
+     "a": [
+      "Liane Feyas",
+      "Jeffrey Kowalski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Janet Bellaran",
+      "Kirsten Hinds"
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Jocelyn Carney"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Cindy Darcy",
+      "Jody Scarano"
+     ],
+     "a": [
+      "Jen Carara",
+      "Liane Feyas"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Glenn Gelband",
+      "Nate Brochin"
+     ],
+     "a": [
+      "Fabricio Pazmino",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Luis Perez",
+      "Robert Toledo"
+     ],
+     "a": [
+      "Vilmantas Latvys",
+      "Jeffrey Kowalski"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Cindy Darcy",
+      "Stephen Arleth"
+     ],
+     "a": [
+      "Jen Carara",
+      "Vilmantas Latvys"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Janet Bellaran",
+      "Robert Toledo"
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Fabricio Pazmino"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Christine Clark",
+      "Nate Brochin"
+     ],
+     "a": [
+      "Christina Rothman-Iliff",
+      "Nirav Solanki"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Jody Scarano",
+      "Glenn Gelband"
+     ],
+     "a": [
+      "Liane Feyas",
+      "Jeffrey Kowalski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Jody Scarano",
+      "Cindy Darcy"
+     ],
+     "a": [
+      "Jen Carara",
+      "Christina Rothman-Iliff"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Janet Bellaran",
+      "Christine Clark"
+     ],
+     "a": [
+      "Jocelyn Carney",
+      "Liane Feyas"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Glenn Gelband",
+      "Stephen Arleth"
+     ],
+     "a": [
+      "Vilmantas Latvys",
+      "Mike Hardy"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Robert Toledo",
+      "Nate Brochin"
+     ],
+     "a": [
+      "Fabricio Pazmino",
+      "Nirav Solanki"
+     ]
+    }
+   ]
+  },
+  {
+   "result": null,
+   "round": 3,
    "home": "Montville Rocks",
    "away": "Home Court",
-   "time": "2026-12-05T14:00:00",
+   "time": "2026-12-05T16:00:00",
    "complete": false,
    "homeSeed": 1,
    "awaySeed": 1,
@@ -90610,371 +90975,6 @@
      "a": [
       "Michael Gilbert",
       "Peter Kuehne"
-     ]
-    }
-   ]
-  },
-  {
-   "result": null,
-   "round": 3,
-   "home": "Pickleball Kingdom Tinton Falls",
-   "away": "Monroe",
-   "time": "2026-12-05T14:00:00",
-   "complete": false,
-   "homeSeed": 1,
-   "awaySeed": 2,
-   "game": 2,
-   "games": [
-    {
-     "t": "mixed",
-     "h": [
-      "Cindy Darcy",
-      "Glenn Gelband"
-     ],
-     "a": [
-      "Jen Carara",
-      "Vilmantas Latvys"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "Kirsten Hinds",
-      "Nate Brochin"
-     ],
-     "a": [
-      "Jocelyn Carney",
-      "Fabricio Pazmino"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "Janet Bellaran",
-      "Robert Toledo"
-     ],
-     "a": [
-      "Christina Rothman-Iliff",
-      "Mike Hardy"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "Christine Clark",
-      "Luis Perez"
-     ],
-     "a": [
-      "Liane Feyas",
-      "Nirav Solanki"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Janet Bellaran",
-      "Jody Scarano"
-     ],
-     "a": [
-      "Jocelyn Carney",
-      "Liane Feyas"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Christine Clark",
-      "Cindy Darcy"
-     ],
-     "a": [
-      "Jen Carara",
-      "Christina Rothman-Iliff"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "Nate Brochin",
-      "Robert Toledo"
-     ],
-     "a": [
-      "Fabricio Pazmino",
-      "Mike Hardy"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "Glenn Gelband",
-      "Stephen Arleth"
-     ],
-     "a": [
-      "Vilmantas Latvys",
-      "Jeffrey Kowalski"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "Jody Scarano",
-      "Robert Toledo"
-     ],
-     "a": [
-      "Jen Carara",
-      "Fabricio Pazmino"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "Cindy Darcy",
-      "Glenn Gelband"
-     ],
-     "a": [
-      "Liane Feyas",
-      "Vilmantas Latvys"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "Janet Bellaran",
-      "Luis Perez"
-     ],
-     "a": [
-      "Christina Rothman-Iliff",
-      "Mike Hardy"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "Kirsten Hinds",
-      "Stephen Arleth"
-     ],
-     "a": [
-      "Jocelyn Carney",
-      "Nirav Solanki"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Cindy Darcy",
-      "Christine Clark"
-     ],
-     "a": [
-      "Jen Carara",
-      "Liane Feyas"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Kirsten Hinds",
-      "Jody Scarano"
-     ],
-     "a": [
-      "Christina Rothman-Iliff",
-      "Jocelyn Carney"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "Nate Brochin",
-      "Glenn Gelband"
-     ],
-     "a": [
-      "Fabricio Pazmino",
-      "Jeffrey Kowalski"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "Stephen Arleth",
-      "Luis Perez"
-     ],
-     "a": [
-      "Vilmantas Latvys",
-      "Mike Hardy"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "Jody Scarano",
-      "Robert Toledo"
-     ],
-     "a": [
-      "Jen Carara",
-      "Fabricio Pazmino"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "Kirsten Hinds",
-      ""
-     ],
-     "a": [
-      "Christina Rothman-Iliff",
-      "Nirav Solanki"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "Christine Clark",
-      "Nate Brochin"
-     ],
-     "a": [
-      "Jocelyn Carney",
-      "Vilmantas Latvys"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Liane Feyas",
-      "Jeffrey Kowalski"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Christina Rothman-Iliff",
-      "Jocelyn Carney"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Jen Carara",
-      "Liane Feyas"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Fabricio Pazmino",
-      "Mike Hardy"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Vilmantas Latvys",
-      "Jeffrey Kowalski"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Jen Carara",
-      "Vilmantas Latvys"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Jocelyn Carney",
-      "Fabricio Pazmino"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Christina Rothman-Iliff",
-      "Nirav Solanki"
-     ]
-    },
-    {
-     "t": "mixed",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Liane Feyas",
-      "Jeffrey Kowalski"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Jen Carara",
-      "Christina Rothman-Iliff"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Jocelyn Carney",
-      "Liane Feyas"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Vilmantas Latvys",
-      "Mike Hardy"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Fabricio Pazmino",
-      "Nirav Solanki"
      ]
     }
    ]
@@ -92540,7 +92540,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-04T02:48:59.486Z";
+  DATA.meta.asOf = "2026-12-04T20:48:51.144Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c43b8608"] = DATA;
