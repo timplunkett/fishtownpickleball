@@ -65,9 +65,9 @@
       "weekNumber": 2,
       "homeTeamId": "9ecdbb3d-9d38-4eb0-8b09-787201cc9f00",
       "awayTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
+      "homePoints": 494,
+      "awayPoints": 660,
+      "endResult": "away",
       "scheduledTime": "2026-12-03T11:00:00",
       "homeName": "Flemington Green",
       "awayName": "Montville",
@@ -88,6 +88,21 @@
       "awayName": "Life Time Red Bank",
       "playoffGame": 1,
       "homePodRanking": 1,
+      "awayPodRanking": 2
+    },
+    {
+      "matchupId": "12056bf9-8006-41b5-a261-cf1a07a4f8b9",
+      "weekNumber": 3,
+      "homeTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
+      "awayTeamId": "8f9b56d4-6dae-4286-8270-052626bda5ba",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": null,
+      "homeName": "Montville",
+      "awayName": "Life Time Red Bank",
+      "playoffGame": 1,
+      "homePodRanking": 2,
       "awayPodRanking": 2
     }
   ]

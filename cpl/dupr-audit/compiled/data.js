@@ -18899,17 +18899,17 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Tina Zhao",
+   "playerId": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
+   "team": "ACE Moorestown",
+   "slug": "1e12eb3f",
+   "gender": "Female"
+  },
+  {
    "name": "Ting Chen",
    "playerId": "9642a1bd-ed0a-4d65-9c6e-8f0c04721c75",
    "team": "Pickleball Kingdom Watchung",
    "slug": "c43b8608",
-   "gender": "Female"
-  },
-  {
-   "name": "Tinglan Zhao",
-   "playerId": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
-   "team": "ACE Moorestown",
-   "slug": "1e12eb3f",
    "gender": "Female"
   },
   {

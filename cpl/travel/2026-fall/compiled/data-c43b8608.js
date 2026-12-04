@@ -90258,7 +90258,361 @@
    "complete": false,
    "homeSeed": 1,
    "awaySeed": 1,
-   "game": 1
+   "game": 1,
+   "games": [
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Susan M Fett",
+      "Peter Kuehne"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sue Agneli",
+      "Keith Bloom"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Andrea Smith",
+      "Robert Huntley"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sharon Streit",
+      "Michael Gilbert"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Susan M Fett",
+      "Andrea Smith"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sue Agneli",
+      "Sharon Streit"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Robert Huntley",
+      "Peter Kuehne"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Gilbert",
+      "Keith Bloom"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Susan M Fett",
+      "Michael Gilbert"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Melissa Engel",
+      "Keith Bloom"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Andrea Smith",
+      "Robert Huntley"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sharon Streit",
+      "Gustavo Ramos"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Susan M Fett",
+      "Sharon Streit"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sue Agneli",
+      "Melissa Engel"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Robert Huntley",
+      "Peter Kuehne"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Gilbert",
+      "Gustavo Ramos"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Melissa Engel",
+      "Keith Bloom"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sue Agneli",
+      "Michael Gilbert"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Susan M Fett",
+      "Robert Huntley"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Andrea Smith",
+      "Gustavo Ramos"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Melissa Engel",
+      "Sharon Streit"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sue Agneli",
+      "Susan M Fett"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gustavo Ramos",
+      "Robert Huntley"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Gilbert",
+      "Peter Kuehne"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Andrea Smith",
+      "Keith Bloom"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sue Agneli",
+      "Peter Kuehne"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Susan M Fett",
+      "Robert Huntley"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sharon Streit",
+      "Michael Gilbert"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Susan M Fett",
+      "Sharon Streit"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Andrea Smith",
+      "Sue Agneli"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Robert Huntley",
+      "Keith Bloom"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Gilbert",
+      "Peter Kuehne"
+     ]
+    }
+   ]
   },
   {
    "result": null,
@@ -90274,8 +90628,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Cindy Darcy",
+      "Glenn Gelband"
      ],
      "a": [
       "Jen Carara",
@@ -90285,8 +90639,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kirsten Hinds",
+      "Nate Brochin"
      ],
      "a": [
       "Jocelyn Carney",
@@ -90296,8 +90650,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Janet Bellaran",
+      "Robert Toledo"
      ],
      "a": [
       "Christina Rothman-Iliff",
@@ -90307,8 +90661,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Christine Clark",
+      "Luis Perez"
      ],
      "a": [
       "Liane Feyas",
@@ -90318,8 +90672,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Janet Bellaran",
+      "Jody Scarano"
      ],
      "a": [
       "Jocelyn Carney",
@@ -90329,8 +90683,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Christine Clark",
+      "Cindy Darcy"
      ],
      "a": [
       "Jen Carara",
@@ -90340,8 +90694,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nate Brochin",
+      "Robert Toledo"
      ],
      "a": [
       "Fabricio Pazmino",
@@ -90351,8 +90705,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Glenn Gelband",
+      "Stephen Arleth"
      ],
      "a": [
       "Vilmantas Latvys",
@@ -90362,8 +90716,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jody Scarano",
+      "Robert Toledo"
      ],
      "a": [
       "Jen Carara",
@@ -90373,8 +90727,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Cindy Darcy",
+      "Glenn Gelband"
      ],
      "a": [
       "Liane Feyas",
@@ -90384,8 +90738,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Janet Bellaran",
+      "Luis Perez"
      ],
      "a": [
       "Christina Rothman-Iliff",
@@ -90395,8 +90749,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kirsten Hinds",
+      "Stephen Arleth"
      ],
      "a": [
       "Jocelyn Carney",
@@ -90406,8 +90760,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cindy Darcy",
+      "Christine Clark"
      ],
      "a": [
       "Jen Carara",
@@ -90417,8 +90771,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kirsten Hinds",
+      "Jody Scarano"
      ],
      "a": [
       "Christina Rothman-Iliff",
@@ -90428,8 +90782,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nate Brochin",
+      "Glenn Gelband"
      ],
      "a": [
       "Fabricio Pazmino",
@@ -90439,8 +90793,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Stephen Arleth",
+      "Luis Perez"
      ],
      "a": [
       "Vilmantas Latvys",
@@ -90450,8 +90804,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jody Scarano",
+      "Robert Toledo"
      ],
      "a": [
       "Jen Carara",
@@ -90461,7 +90815,7 @@
     {
      "t": "mixed",
      "h": [
-      "",
+      "Kirsten Hinds",
       ""
      ],
      "a": [
@@ -90472,8 +90826,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Christine Clark",
+      "Nate Brochin"
      ],
      "a": [
       "Jocelyn Carney",
@@ -92186,7 +92540,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-03T20:47:32.439Z";
+  DATA.meta.asOf = "2026-12-04T02:48:59.486Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c43b8608"] = DATA;

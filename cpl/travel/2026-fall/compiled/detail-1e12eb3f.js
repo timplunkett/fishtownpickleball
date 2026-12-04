@@ -3214,7 +3214,7 @@
    },
    {
     "pid": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
-    "name": "Tinglan Zhao",
+    "name": "Tina Zhao",
     "n": 5,
     "synergy": -0.3
    },
@@ -6790,7 +6790,7 @@
    },
    {
     "pid": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
-    "name": "Tinglan Zhao",
+    "name": "Tina Zhao",
     "n": 4,
     "synergy": -2.7
    }
@@ -25495,7 +25495,7 @@
    },
    {
     "pid": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
-    "name": "Tinglan Zhao",
+    "name": "Tina Zhao",
     "n": 7,
     "synergy": -0.7
    },
@@ -28800,7 +28800,7 @@
    },
    {
     "pid": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
-    "name": "Tinglan Zhao",
+    "name": "Tina Zhao",
     "n": 5,
     "synergy": 1.8
    },
@@ -55151,7 +55151,7 @@
    },
    {
     "pid": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
-    "name": "Tinglan Zhao",
+    "name": "Tina Zhao",
     "n": 7,
     "synergy": 1.1
    },
@@ -82919,7 +82919,7 @@
    },
    {
     "pid": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
-    "name": "Tinglan Zhao",
+    "name": "Tina Zhao",
     "n": 7,
     "synergy": 0.7
    },
@@ -117182,7 +117182,7 @@
   "partners": [
    {
     "pid": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
-    "name": "Tinglan Zhao",
+    "name": "Tina Zhao",
     "n": 8,
     "synergy": 1.1
    },
@@ -164535,7 +164535,7 @@
    },
    {
     "pid": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
-    "name": "Tinglan Zhao",
+    "name": "Tina Zhao",
     "n": 4,
     "synergy": -0.5
    }
