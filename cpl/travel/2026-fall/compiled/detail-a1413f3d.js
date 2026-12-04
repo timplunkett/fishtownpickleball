@@ -109,9 +109,9 @@
     "strengthOfOpponents": 1.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 5.5,
     "confidence": 61,
     "rank": 1,
@@ -233,6 +233,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 5,
+    "l": 0,
+    "gp": 5,
+    "pf": 105,
+    "pa": 63,
+    "mx": [
+     2,
+     0
+    ],
+    "gn": [
+     3,
+     0
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -290,26 +317,43 @@
     "ratingGames": 23,
     "strengthOfPartners": 1.8,
     "strengthOfOpponents": -0.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.7,
+    "confidence": 86,
+    "rank": 34,
+    "ratingGames": 28,
+    "strengthOfPartners": 1.9,
+    "strengthOfOpponents": -0.7
    }
   ],
   "partners": [
    {
+    "pid": "4c0a6c7a-30fa-4f4b-9494-a54534b88be8",
+    "name": "Maria Franco",
+    "n": 4,
+    "synergy": 2.4
+   },
+   {
     "pid": "c3c6b787-5356-467d-8268-08e5f3cbc450",
     "name": "Matthew Marletta",
     "n": 4,
-    "synergy": 0.8
+    "synergy": 0.6
    },
    {
     "pid": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
     "name": "Kaleigh Tierney",
     "n": 4,
-    "synergy": 0.1
+    "synergy": -0.3
    },
    {
     "pid": "f07038ef-9bd8-4959-8ffd-cc939d3488ee",
     "name": "Iassen Christov",
     "n": 5,
-    "synergy": -1.3
+    "synergy": -1.5
    }
   ]
  },
@@ -471,12 +515,12 @@
     "strengthOfOpponents": -1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.1,
     "confidence": 64,
-    "rank": 262,
+    "rank": 251,
     "ratingGames": 9,
     "strengthOfPartners": 1.4,
     "strengthOfOpponents": -0.9
@@ -493,7 +537,7 @@
     "pid": "027988d5-1c42-4102-b21a-bfce0434d664",
     "name": "Emily Su",
     "n": 4,
-    "synergy": -0.2
+    "synergy": -0.3
    }
   ]
  },
@@ -888,6 +932,17 @@
     "ratingGames": 63,
     "strengthOfPartners": 1.5,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.9,
+    "confidence": 92,
+    "rank": 7,
+    "ratingGames": 63,
+    "strengthOfPartners": 1.5,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -895,18 +950,18 @@
     "pid": "1406ff1f-3597-4128-a629-7dfd1dfe1323",
     "name": "Anthony Ursino",
     "n": 4,
-    "synergy": 1.3
-   },
-   {
-    "pid": "b19effeb-3b70-4f48-b8d9-781026933e86",
-    "name": "Rahul Purwah",
-    "n": 3,
-    "synergy": 1
+    "synergy": 1.2
    },
    {
     "pid": "6b80047c-ca16-4506-a2a4-ed894dc0c37f",
     "name": "Richa Shah",
     "n": 4,
+    "synergy": 0.9
+   },
+   {
+    "pid": "b19effeb-3b70-4f48-b8d9-781026933e86",
+    "name": "Rahul Purwah",
+    "n": 3,
     "synergy": 0.9
    },
    {
@@ -925,7 +980,7 @@
     "pid": "0cb538a5-0d5d-47a7-b854-38394ac9652f",
     "name": "Angela Luo",
     "n": 4,
-    "synergy": 0.6
+    "synergy": 0.5
    },
    {
     "pid": "d33c58eb-55e5-4040-ba7a-2d79d463eecd",
@@ -1118,6 +1173,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Jersey Devil",
+    "homeAway": "A",
+    "w": 2,
+    "l": 6,
+    "gp": 8,
+    "pf": 148,
+    "pa": 156,
+    "mx": [
+     0,
+     4
+    ],
+    "gn": [
+     2,
+     2
+    ],
+    "cl": [
+     0,
+     3
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -1241,38 +1323,55 @@
     "ratingGames": 37,
     "strengthOfPartners": 2.6,
     "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.2,
+    "confidence": 90,
+    "rank": 65,
+    "ratingGames": 45,
+    "strengthOfPartners": 2.7,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
    {
-    "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
-    "name": "Paige Metzler",
+    "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
+    "name": "Michael Velez",
     "n": 3,
-    "synergy": 0.6
+    "synergy": 0.9
    },
    {
     "pid": "98c341d7-59e6-4f63-abf0-8bebd5644186",
     "name": "Melody Grohotolski",
     "n": 8,
-    "synergy": 0.5
+    "synergy": 0.7
    },
    {
     "pid": "7d836ecc-e553-4966-9c12-2dc698a545d0",
     "name": "Adam Beck",
     "n": 7,
-    "synergy": 0.3
+    "synergy": 0.6
+   },
+   {
+    "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
+    "name": "Paige Metzler",
+    "n": 4,
+    "synergy": 0
    },
    {
     "pid": "5c9816a6-756b-4d45-803c-e38339915b28",
     "name": "Daisy Zhang",
-    "n": 7,
+    "n": 9,
     "synergy": -0.7
    },
    {
     "pid": "1a851b17-0445-4807-b476-575fd261f774",
     "name": "Anushk Gupta",
-    "n": 6,
-    "synergy": -1.1
+    "n": 7,
+    "synergy": -1.2
    }
   ]
  },
@@ -1494,14 +1593,14 @@
     "strengthOfOpponents": -1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.7,
     "confidence": 75,
-    "rank": 97,
+    "rank": 96,
     "ratingGames": 15,
-    "strengthOfPartners": 1.2,
+    "strengthOfPartners": 1.3,
     "strengthOfOpponents": -1
    }
   ],
@@ -1510,7 +1609,7 @@
     "pid": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
     "name": "Kaleigh Tierney",
     "n": 5,
-    "synergy": 0.7
+    "synergy": 0.6
    },
    {
     "pid": "05dac392-82dc-4f06-bfea-39887b921722",
@@ -1640,12 +1739,12 @@
     "strengthOfOpponents": -0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1.8,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.9,
     "confidence": 60,
-    "rank": 89,
+    "rank": 81,
     "ratingGames": 7,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": -0.3
@@ -1740,14 +1839,14 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.3,
     "confidence": 58,
-    "rank": 214,
+    "rank": 213,
     "ratingGames": 6,
-    "strengthOfPartners": 2.3,
+    "strengthOfPartners": 2.4,
     "strengthOfOpponents": 0
    }
   ],
@@ -2063,6 +2162,17 @@
     "ratingGames": 41,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": -0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.3,
+    "confidence": 89,
+    "rank": 16,
+    "ratingGames": 41,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": [
@@ -2076,7 +2186,7 @@
     "pid": "5ccee070-0af8-4363-9ddb-6ce8ebce098f",
     "name": "Morgan Fishman",
     "n": 4,
-    "synergy": 0.6
+    "synergy": 0.5
    },
    {
     "pid": "37acfc18-a8d1-4ea0-8c21-0d830c9f4f90",
@@ -2094,7 +2204,7 @@
     "pid": "b19effeb-3b70-4f48-b8d9-781026933e86",
     "name": "Rahul Purwah",
     "n": 6,
-    "synergy": -0.1
+    "synergy": -0.2
    },
    {
     "pid": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc",
@@ -2420,6 +2530,17 @@
     "ratingGames": 43,
     "strengthOfPartners": 1.9,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.5,
+    "confidence": 90,
+    "rank": 11,
+    "ratingGames": 43,
+    "strengthOfPartners": 1.9,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -2427,19 +2548,19 @@
     "pid": "1406ff1f-3597-4128-a629-7dfd1dfe1323",
     "name": "Anthony Ursino",
     "n": 3,
-    "synergy": 1.9
-   },
-   {
-    "pid": "37acfc18-a8d1-4ea0-8c21-0d830c9f4f90",
-    "name": "Sara Synn",
-    "n": 3,
-    "synergy": 1.1
+    "synergy": 1.8
    },
    {
     "pid": "6b80047c-ca16-4506-a2a4-ed894dc0c37f",
     "name": "Richa Shah",
     "n": 4,
     "synergy": 1.1
+   },
+   {
+    "pid": "37acfc18-a8d1-4ea0-8c21-0d830c9f4f90",
+    "name": "Sara Synn",
+    "n": 3,
+    "synergy": 1
    },
    {
     "pid": "2138af89-34bc-4ee2-9955-ff16f0997031",
@@ -2463,7 +2584,7 @@
     "pid": "455edf3d-7568-49ab-b20b-4b66591ed544",
     "name": "Meet Patel",
     "n": 4,
-    "synergy": -0.7
+    "synergy": -0.8
    },
    {
     "pid": "5ccee070-0af8-4363-9ddb-6ce8ebce098f",
@@ -2773,6 +2894,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 5,
+    "l": 3,
+    "gp": 8,
+    "pf": 158,
+    "pa": 148,
+    "mx": [
+     1,
+     3
+    ],
+    "gn": [
+     4,
+     0
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -2951,44 +3099,55 @@
     "ratingGames": 76,
     "strengthOfPartners": 1.9,
     "strengthOfOpponents": -0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3,
+    "confidence": 93,
+    "rank": 22,
+    "ratingGames": 84,
+    "strengthOfPartners": 1.9,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
    {
-    "pid": "f07038ef-9bd8-4959-8ffd-cc939d3488ee",
-    "name": "Iassen Christov",
-    "n": 6,
-    "synergy": 1.9
-   },
-   {
     "pid": "05dac392-82dc-4f06-bfea-39887b921722",
     "name": "Aadhar Rohila",
     "n": 4,
-    "synergy": 1.3
+    "synergy": 1.4
    },
    {
     "pid": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
     "name": "Kaleigh Tierney",
-    "n": 12,
-    "synergy": 1
+    "n": 14,
+    "synergy": 1.1
+   },
+   {
+    "pid": "f07038ef-9bd8-4959-8ffd-cc939d3488ee",
+    "name": "Iassen Christov",
+    "n": 8,
+    "synergy": 0.9
    },
    {
     "pid": "5da3615e-9cd4-44f9-9e7d-637e270153ce",
     "name": "Alexa Laniado",
     "n": 15,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "5b9ba9c8-d131-49ea-b846-8138b5b47659",
     "name": "Brittany Anghel",
-    "n": 6,
+    "n": 8,
     "synergy": 0.1
    },
    {
     "pid": "dae921b5-d9da-47cb-9f22-0b6863940dd5",
     "name": "Jake Maske",
-    "n": 21,
-    "synergy": -0.3
+    "n": 23,
+    "synergy": -0.4
    },
    {
     "pid": "77e3724e-9979-440b-ba68-dcc41c6db7e7",
@@ -3298,6 +3457,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 5,
+    "l": 1,
+    "gp": 6,
+    "pf": 120,
+    "pa": 113,
+    "mx": [
+     2,
+     1
+    ],
+    "gn": [
+     3,
+     0
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -3476,26 +3662,37 @@
     "ratingGames": 63,
     "strengthOfPartners": 2.4,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2,
+    "confidence": 92,
+    "rank": 72,
+    "ratingGames": 69,
+    "strengthOfPartners": 2.5,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
    {
     "pid": "8cfc8650-92ac-4ed4-9b57-2692526abd19",
     "name": "Neel Goyal",
-    "n": 6,
+    "n": 8,
     "synergy": 1.2
    },
    {
     "pid": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
     "name": "Pranav Tailor",
     "n": 18,
-    "synergy": 0.6
+    "synergy": 0.8
    },
    {
     "pid": "4c7145a7-915b-43f7-8c65-c2752a9077eb",
     "name": "Mackenzi Furlong",
-    "n": 21,
-    "synergy": -0.3
+    "n": 23,
+    "synergy": -0.4
    },
    {
     "pid": "5da3615e-9cd4-44f9-9e7d-637e270153ce",
@@ -3506,8 +3703,8 @@
    {
     "pid": "77e3724e-9979-440b-ba68-dcc41c6db7e7",
     "name": "Jill Delpozzo",
-    "n": 6,
-    "synergy": -0.8
+    "n": 7,
+    "synergy": -1
    }
   ]
  },
@@ -3902,14 +4099,14 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2,
     "confidence": 90,
-    "rank": 74,
+    "rank": 75,
     "ratingGames": 50,
-    "strengthOfPartners": 1.7,
+    "strengthOfPartners": 1.8,
     "strengthOfOpponents": 0
    }
   ],
@@ -3924,18 +4121,18 @@
     "pid": "e5f01707-981e-4780-8468-116c5e15f873",
     "name": "Kurt Henson",
     "n": 12,
-    "synergy": 1.3
-   },
-   {
-    "pid": "b84a9d3a-0868-49f6-9762-9d5a9429b798",
-    "name": "Sydney Kuo",
-    "n": 4,
-    "synergy": 1.1
+    "synergy": 1.2
    },
    {
     "pid": "afe42b67-1af8-4977-8bfa-893c9543536d",
     "name": "Kelly Sacchetti",
     "n": 5,
+    "synergy": 1.2
+   },
+   {
+    "pid": "b84a9d3a-0868-49f6-9762-9d5a9429b798",
+    "name": "Sydney Kuo",
+    "n": 4,
     "synergy": 1.1
    },
    {
@@ -3951,16 +4148,16 @@
     "synergy": -0.3
    },
    {
+    "pid": "31194d9a-69bf-4949-92b6-d5376144b8c5",
+    "name": "Nathaniel Flores",
+    "n": 4,
+    "synergy": -1.4
+   },
+   {
     "pid": "0b0cfa10-d723-406b-8466-abc0998636ba",
     "name": "An Nguyen",
     "n": 3,
     "synergy": -1.4
-   },
-   {
-    "pid": "31194d9a-69bf-4949-92b6-d5376144b8c5",
-    "name": "Nathaniel Flores",
-    "n": 4,
-    "synergy": -1.5
    }
   ]
  },
@@ -4129,6 +4326,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Bounce Malvern",
+    "homeAway": "A",
+    "w": 1,
+    "l": 4,
+    "gp": 5,
+    "pf": 81,
+    "pa": 100,
+    "mx": [
+     0,
+     2
+    ],
+    "gn": [
+     1,
+     2
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -4274,6 +4498,17 @@
     "ratingGames": 34,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.2,
+    "confidence": 89,
+    "rank": 18,
+    "ratingGames": 39,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
@@ -4281,31 +4516,43 @@
     "pid": "a6be8670-4787-48dd-83ff-b2157062cb84",
     "name": "Jake Cohen",
     "n": 4,
-    "synergy": 1.2
+    "synergy": 1.3
    },
    {
     "pid": "936fd285-0e07-4c08-94b0-57b3c19ac59e",
     "name": "Kelly Feng",
     "n": 3,
-    "synergy": 1.1
+    "synergy": 1.2
    },
    {
     "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
     "name": "Matthew Mintz",
     "n": 6,
-    "synergy": 1
+    "synergy": 1.1
    },
    {
     "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
     "name": "Sophy Siv",
     "n": 5,
+    "synergy": 0.7
+   },
+   {
+    "pid": "76874590-6501-40f8-ab24-7df0fb631c71",
+    "name": "Chase Thomas",
+    "n": 3,
     "synergy": 0.6
+   },
+   {
+    "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
+    "name": "Lindsey Allumbaugh",
+    "n": 3,
+    "synergy": -1.3
    },
    {
     "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
     "name": "Jessica Hyman",
     "n": 6,
-    "synergy": -2.2
+    "synergy": -2
    }
   ]
  },
@@ -4684,6 +4931,17 @@
     "ratingGames": 56,
     "strengthOfPartners": 2.5,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.7,
+    "confidence": 91,
+    "rank": 32,
+    "ratingGames": 56,
+    "strengthOfPartners": 2.4,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -4691,7 +4949,7 @@
     "pid": "5b9ba9c8-d131-49ea-b846-8138b5b47659",
     "name": "Brittany Anghel",
     "n": 8,
-    "synergy": 1
+    "synergy": 1.1
    },
    {
     "pid": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
@@ -4703,19 +4961,19 @@
     "pid": "c3c6b787-5356-467d-8268-08e5f3cbc450",
     "name": "Matthew Marletta",
     "n": 15,
-    "synergy": 0.4
+    "synergy": 0.5
    },
    {
     "pid": "4c7145a7-915b-43f7-8c65-c2752a9077eb",
     "name": "Mackenzi Furlong",
     "n": 15,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
     "name": "Kaleigh Tierney",
     "n": 6,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "dae921b5-d9da-47cb-9f22-0b6863940dd5",
@@ -5062,6 +5320,17 @@
     "ratingGames": 43,
     "strengthOfPartners": 2.5,
     "strengthOfOpponents": -0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.6,
+    "confidence": 89,
+    "rank": 98,
+    "ratingGames": 43,
+    "strengthOfPartners": 2.5,
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": [
@@ -5075,7 +5344,7 @@
     "pid": "1a851b17-0445-4807-b476-575fd261f774",
     "name": "Anushk Gupta",
     "n": 4,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "53929301-6ce2-40b9-b161-9ca68e3d4eaf",
@@ -5099,7 +5368,7 @@
     "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
     "name": "Claudya Elefante",
     "n": 8,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "7d836ecc-e553-4966-9c12-2dc698a545d0",
@@ -5111,7 +5380,7 @@
     "pid": "ae67e054-e777-4b4f-aee6-3575b47c5cdc",
     "name": "Mike Ceron",
     "n": 3,
-    "synergy": -1.7
+    "synergy": -1.6
    }
   ]
  },
@@ -5442,6 +5711,33 @@
     "teamGL": 6,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Ballers Philly",
+    "homeAway": "H",
+    "w": 4,
+    "l": 4,
+    "gp": 8,
+    "pf": 155,
+    "pa": 135,
+    "mx": [
+     2,
+     2
+    ],
+    "gn": [
+     2,
+     2
+    ],
+    "cl": [
+     0,
+     3
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -5587,26 +5883,37 @@
     "ratingGames": 85,
     "strengthOfPartners": 1.8,
     "strengthOfOpponents": 1.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 4.6,
+    "confidence": 94,
+    "rank": 3,
+    "ratingGames": 93,
+    "strengthOfPartners": 1.9,
+    "strengthOfOpponents": 1.3
    }
   ],
   "partners": [
    {
     "pid": "4d576bb5-e9e5-4ad1-a18f-022508c6a161",
     "name": "Megan Harvey",
-    "n": 9,
-    "synergy": 1.3
+    "n": 11,
+    "synergy": 1.2
    },
    {
     "pid": "2c32e081-24bc-4910-93a2-fd247ded68fd",
     "name": "Andrew Mavraganis",
-    "n": 11,
-    "synergy": 0.7
+    "n": 12,
+    "synergy": 1
    },
    {
-    "pid": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
-    "name": "Harvey Mitchell",
-    "n": 12,
-    "synergy": 0.4
+    "pid": "c586ef6f-ad9c-4a4d-b16b-499622349707",
+    "name": "Jacinth Chikkala",
+    "n": 4,
+    "synergy": 1
    },
    {
     "pid": "99779531-e32b-47d5-b580-171a74844d91",
@@ -5617,32 +5924,32 @@
    {
     "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
     "name": "Taina Wesner",
-    "n": 22,
+    "n": 24,
     "synergy": 0.2
    },
    {
-    "pid": "c586ef6f-ad9c-4a4d-b16b-499622349707",
-    "name": "Jacinth Chikkala",
-    "n": 3,
-    "synergy": 0
+    "pid": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
+    "name": "Harvey Mitchell",
+    "n": 14,
+    "synergy": -0.1
    },
    {
     "pid": "fa43af77-3cd1-4e61-a8dc-bd714b65d517",
     "name": "Nam Barsh",
     "n": 9,
-    "synergy": -0.6
+    "synergy": -0.8
    },
    {
     "pid": "23871699-a12b-4eb6-89cb-62fec790e3fb",
     "name": "Michael Taylor",
     "n": 8,
-    "synergy": -0.9
+    "synergy": -1.1
    },
    {
     "pid": "ca490492-2de9-4f43-a01d-e340d9f34788",
     "name": "Priya Narahari",
     "n": 3,
-    "synergy": -1.2
+    "synergy": -1.3
    }
   ]
  },
@@ -5946,6 +6253,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 114,
+    "pa": 112,
+    "mx": [
+     1,
+     2
+    ],
+    "gn": [
+     2,
+     1
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -6124,56 +6458,73 @@
     "ratingGames": 67,
     "strengthOfPartners": 2.1,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.9,
+    "confidence": 93,
+    "rank": 28,
+    "ratingGames": 73,
+    "strengthOfPartners": 2.2,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
    {
     "pid": "77e3724e-9979-440b-ba68-dcc41c6db7e7",
     "name": "Jill Delpozzo",
-    "n": 6,
-    "synergy": 1.3
+    "n": 7,
+    "synergy": 1.5
+   },
+   {
+    "pid": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
+    "name": "Kaleigh Tierney",
+    "n": 3,
+    "synergy": 0.9
    },
    {
     "pid": "08530d21-2dc5-4f71-9d49-9191ec192860",
     "name": "Shalin Rawal",
     "n": 4,
-    "synergy": 0.8
-   },
-   {
-    "pid": "4c0a6c7a-30fa-4f4b-9494-a54534b88be8",
-    "name": "Maria Franco",
-    "n": 4,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "5da3615e-9cd4-44f9-9e7d-637e270153ce",
     "name": "Alexa Laniado",
     "n": 15,
-    "synergy": 0.4
+    "synergy": 0.5
    },
    {
     "pid": "05dac392-82dc-4f06-bfea-39887b921722",
     "name": "Aadhar Rohila",
-    "n": 12,
-    "synergy": 0.4
+    "n": 14,
+    "synergy": 0.5
    },
    {
     "pid": "8cfc8650-92ac-4ed4-9b57-2692526abd19",
     "name": "Neel Goyal",
     "n": 3,
-    "synergy": 0.3
+    "synergy": 0.2
+   },
+   {
+    "pid": "4c0a6c7a-30fa-4f4b-9494-a54534b88be8",
+    "name": "Maria Franco",
+    "n": 5,
+    "synergy": -0.2
    },
    {
     "pid": "f07038ef-9bd8-4959-8ffd-cc939d3488ee",
     "name": "Iassen Christov",
-    "n": 12,
-    "synergy": -0.9
+    "n": 13,
+    "synergy": -0.7
    },
    {
     "pid": "5b9ba9c8-d131-49ea-b846-8138b5b47659",
     "name": "Brittany Anghel",
     "n": 4,
-    "synergy": -1.7
+    "synergy": -1.5
    }
   ]
  },
@@ -6423,6 +6774,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 3,
+    "l": 2,
+    "gp": 5,
+    "pf": 101,
+    "pa": 84,
+    "mx": [
+     2,
+     2
+    ],
+    "gn": [
+     1,
+     0
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -6546,15 +6924,20 @@
     "ratingGames": 50,
     "strengthOfPartners": 2.5,
     "strengthOfOpponents": -0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.9,
+    "confidence": 91,
+    "rank": 78,
+    "ratingGames": 55,
+    "strengthOfPartners": 2.6,
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": [
-   {
-    "pid": "4c7145a7-915b-43f7-8c65-c2752a9077eb",
-    "name": "Mackenzi Furlong",
-    "n": 6,
-    "synergy": 1.9
-   },
    {
     "pid": "05dac392-82dc-4f06-bfea-39887b921722",
     "name": "Aadhar Rohila",
@@ -6562,22 +6945,28 @@
     "synergy": 1
    },
    {
+    "pid": "4c7145a7-915b-43f7-8c65-c2752a9077eb",
+    "name": "Mackenzi Furlong",
+    "n": 8,
+    "synergy": 0.9
+   },
+   {
     "pid": "77e3724e-9979-440b-ba68-dcc41c6db7e7",
     "name": "Jill Delpozzo",
-    "n": 17,
-    "synergy": -0.3
+    "n": 19,
+    "synergy": 0
    },
    {
     "pid": "c3c6b787-5356-467d-8268-08e5f3cbc450",
     "name": "Matthew Marletta",
-    "n": 12,
-    "synergy": -0.9
+    "n": 13,
+    "synergy": -0.7
    },
    {
     "pid": "08530d21-2dc5-4f71-9d49-9191ec192860",
     "name": "Shalin Rawal",
     "n": 5,
-    "synergy": -1.3
+    "synergy": -1.5
    }
   ]
  },
@@ -6854,6 +7243,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Jersey Devil",
+    "homeAway": "A",
+    "w": 2,
+    "l": 3,
+    "gp": 5,
+    "pf": 92,
+    "pa": 93,
+    "mx": [
+     1,
+     3
+    ],
+    "gn": [
+     1,
+     0
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -6999,6 +7415,17 @@
     "ratingGames": 61,
     "strengthOfPartners": 2.4,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.8,
+    "confidence": 93,
+    "rank": 31,
+    "ratingGames": 67,
+    "strengthOfPartners": 2.4,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
@@ -7006,55 +7433,55 @@
     "pid": "cf0c0485-fa6d-4f0a-9ec1-cd5ed9da8e8e",
     "name": "Stephanie George",
     "n": 3,
-    "synergy": 1.5
+    "synergy": 1.6
    },
    {
     "pid": "5c9816a6-756b-4d45-803c-e38339915b28",
     "name": "Daisy Zhang",
-    "n": 11,
-    "synergy": 0.7
-   },
-   {
-    "pid": "a242cd39-8574-444a-99dc-95967faad87b",
-    "name": "Will Delaney",
-    "n": 3,
-    "synergy": 0.6
+    "n": 13,
+    "synergy": 0.8
    },
    {
     "pid": "53929301-6ce2-40b9-b161-9ca68e3d4eaf",
     "name": "Tejas Goculdas",
     "n": 4,
-    "synergy": 0.4
-   },
-   {
-    "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
-    "name": "Michael Velez",
-    "n": 8,
-    "synergy": 0.3
+    "synergy": 0.5
    },
    {
     "pid": "065e606f-3722-4434-8848-28e4d10ccabd",
     "name": "Erika Richards",
     "n": 8,
-    "synergy": 0.3
+    "synergy": 0.4
+   },
+   {
+    "pid": "a242cd39-8574-444a-99dc-95967faad87b",
+    "name": "Will Delaney",
+    "n": 4,
+    "synergy": 0
    },
    {
     "pid": "1a851b17-0445-4807-b476-575fd261f774",
     "name": "Anushk Gupta",
-    "n": 14,
+    "n": 16,
     "synergy": -0.1
+   },
+   {
+    "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
+    "name": "Michael Velez",
+    "n": 9,
+    "synergy": -0.2
    },
    {
     "pid": "98c341d7-59e6-4f63-abf0-8bebd5644186",
     "name": "Melody Grohotolski",
     "n": 4,
-    "synergy": -0.8
+    "synergy": -0.7
    },
    {
     "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
     "name": "Claudya Elefante",
     "n": 3,
-    "synergy": -1.7
+    "synergy": -1.6
    }
   ]
  },
@@ -7304,6 +7731,35 @@
     "subFor": null
    }
   ],
+  "playoffLog": [
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 3,
+    "l": 2,
+    "gp": 5,
+    "pf": 101,
+    "pa": 87,
+    "mx": [
+     1,
+     1
+    ],
+    "gn": [
+     2,
+     1
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
   "ratingHistory": [
    {
     "week": 1,
@@ -7471,15 +7927,15 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1.9,
-    "confidence": 90,
-    "rank": 81,
-    "ratingGames": 50,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2,
+    "confidence": 91,
+    "rank": 74,
+    "ratingGames": 55,
     "strengthOfPartners": 2.2,
-    "strengthOfOpponents": 0
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
@@ -7487,7 +7943,7 @@
     "pid": "4c7145a7-915b-43f7-8c65-c2752a9077eb",
     "name": "Mackenzi Furlong",
     "n": 4,
-    "synergy": 1.3
+    "synergy": 1.4
    },
    {
     "pid": "f07038ef-9bd8-4959-8ffd-cc939d3488ee",
@@ -7496,14 +7952,14 @@
     "synergy": 1
    },
    {
-    "pid": "5b9ba9c8-d131-49ea-b846-8138b5b47659",
-    "name": "Brittany Anghel",
-    "n": 10,
-    "synergy": 0.8
-   },
-   {
     "pid": "c3c6b787-5356-467d-8268-08e5f3cbc450",
     "name": "Matthew Marletta",
+    "n": 14,
+    "synergy": 0.5
+   },
+   {
+    "pid": "5b9ba9c8-d131-49ea-b846-8138b5b47659",
+    "name": "Brittany Anghel",
     "n": 12,
     "synergy": 0.4
    },
@@ -7523,7 +7979,7 @@
     "pid": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
     "name": "Kaleigh Tierney",
     "n": 7,
-    "synergy": -0.9
+    "synergy": -1.1
    }
   ]
  },
@@ -7603,15 +8059,15 @@
     "strengthOfOpponents": -2.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.1,
     "confidence": 51,
-    "rank": 152,
+    "rank": 143,
     "ratingGames": 5,
-    "strengthOfPartners": 1.9,
-    "strengthOfOpponents": -2.7
+    "strengthOfPartners": 1.8,
+    "strengthOfOpponents": -2.6
    }
   ],
   "partners": []
@@ -7780,14 +8236,14 @@
     "strengthOfOpponents": -0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.7,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.8,
     "confidence": 53,
-    "rank": 184,
+    "rank": 173,
     "ratingGames": 5,
-    "strengthOfPartners": 2.7,
+    "strengthOfPartners": 2.5,
     "strengthOfOpponents": -0.6
    }
   ],
@@ -7891,9 +8347,9 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2.4,
     "confidence": 52,
     "rank": 50,
@@ -8177,6 +8633,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 4,
+    "l": 4,
+    "gp": 8,
+    "pf": 155,
+    "pa": 150,
+    "mx": [
+     3,
+     1
+    ],
+    "gn": [
+     1,
+     3
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 7,
+    "teamGL": 25,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -8322,6 +8805,17 @@
     "ratingGames": 76,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 4.2,
+    "confidence": 94,
+    "rank": 5,
+    "ratingGames": 84,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": [
@@ -8335,37 +8829,37 @@
     "pid": "1cb920b0-3fa7-418b-8240-daa87652e592",
     "name": "Ashley Hyde",
     "n": 5,
-    "synergy": 1.5
+    "synergy": 1.6
    },
    {
     "pid": "f7f8bedd-22d4-48dc-92cc-de4f17eed580",
     "name": "Leah Stup",
-    "n": 18,
-    "synergy": 0.5
-   },
-   {
-    "pid": "6af88387-5e2b-4ea7-b732-22885e4931a8",
-    "name": "Elliott Albanese",
-    "n": 13,
-    "synergy": 0.5
+    "n": 20,
+    "synergy": 0.7
    },
    {
     "pid": "4a188481-bbb3-4d7b-b507-89f74d58af12",
     "name": "Paige Rebeccah Smith",
     "n": 8,
-    "synergy": 0.4
+    "synergy": 0.5
+   },
+   {
+    "pid": "6af88387-5e2b-4ea7-b732-22885e4931a8",
+    "name": "Elliott Albanese",
+    "n": 15,
+    "synergy": 0.3
    },
    {
     "pid": "ef0d1425-3573-439e-a197-69a837d1b27d",
     "name": "Joseph Albanese",
     "n": 5,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
     "name": "Kevin Sun",
-    "n": 10,
-    "synergy": -1.1
+    "n": 12,
+    "synergy": -1.2
    },
    {
     "pid": "d6b1f30d-fc49-4927-9868-73955559d98a",
@@ -8609,15 +9103,15 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 3.9,
-    "confidence": 82,
-    "rank": 7,
+    "confidence": 83,
+    "rank": 8,
     "ratingGames": 24,
     "strengthOfPartners": 1.5,
-    "strengthOfOpponents": 0.4
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -8947,6 +9441,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 7,
+    "l": 0,
+    "gp": 7,
+    "pf": 147,
+    "pa": 100,
+    "mx": [
+     4,
+     0
+    ],
+    "gn": [
+     3,
+     0
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -9125,38 +9646,49 @@
     "ratingGames": 64,
     "strengthOfPartners": 2.2,
     "strengthOfOpponents": -0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.6,
+    "confidence": 92,
+    "rank": 39,
+    "ratingGames": 71,
+    "strengthOfPartners": 2.2,
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": [
    {
     "pid": "c3c6b787-5356-467d-8268-08e5f3cbc450",
     "name": "Matthew Marletta",
-    "n": 6,
-    "synergy": 1.3
+    "n": 7,
+    "synergy": 1.5
    },
    {
     "pid": "5b9ba9c8-d131-49ea-b846-8138b5b47659",
     "name": "Brittany Anghel",
-    "n": 16,
+    "n": 18,
     "synergy": 1.1
    },
    {
     "pid": "4c0a6c7a-30fa-4f4b-9494-a54534b88be8",
     "name": "Maria Franco",
-    "n": 4,
-    "synergy": 0.6
+    "n": 5,
+    "synergy": 0.2
    },
    {
     "pid": "f07038ef-9bd8-4959-8ffd-cc939d3488ee",
     "name": "Iassen Christov",
-    "n": 17,
-    "synergy": -0.3
+    "n": 19,
+    "synergy": 0
    },
    {
     "pid": "dae921b5-d9da-47cb-9f22-0b6863940dd5",
     "name": "Jake Maske",
-    "n": 6,
-    "synergy": -0.8
+    "n": 7,
+    "synergy": -1
    },
    {
     "pid": "4c7145a7-915b-43f7-8c65-c2752a9077eb",
@@ -9324,14 +9856,14 @@
     "strengthOfOpponents": -0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.8,
     "confidence": 74,
-    "rank": 172,
+    "rank": 170,
     "ratingGames": 14,
-    "strengthOfPartners": 0.2,
+    "strengthOfPartners": 0.3,
     "strengthOfOpponents": -0.6
    }
   ],
@@ -9446,6 +9978,33 @@
     "teamRes": "W",
     "teamGW": 17,
     "teamGL": 15,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Bounce Malvern",
+    "homeAway": "A",
+    "w": 7,
+    "l": 1,
+    "gp": 8,
+    "pf": 161,
+    "pa": 124,
+    "mx": [
+     4,
+     0
+    ],
+    "gn": [
+     3,
+     1
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
     "sub": 0,
     "subFor": null
    }
@@ -9571,38 +10130,49 @@
     "ratingGames": 31,
     "strengthOfPartners": 1.8,
     "strengthOfOpponents": 1.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 4.8,
+    "confidence": 89,
+    "rank": 2,
+    "ratingGames": 39,
+    "strengthOfPartners": 1.8,
+    "strengthOfOpponents": 1.8
    }
   ],
   "partners": [
    {
-    "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
-    "name": "Lindsey Allumbaugh",
-    "n": 5,
-    "synergy": 1
+    "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
+    "name": "Jessica Hyman",
+    "n": 4,
+    "synergy": 1.4
    },
    {
     "pid": "6658ab78-4eee-48fb-aa13-0b6f14398a76",
     "name": "Jj Pospiech",
-    "n": 4,
-    "synergy": 0.9
+    "n": 5,
+    "synergy": 1.2
    },
    {
-    "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
-    "name": "Jessica Hyman",
-    "n": 3,
-    "synergy": 0.5
+    "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
+    "name": "Lindsey Allumbaugh",
+    "n": 6,
+    "synergy": 1.1
    },
    {
     "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
     "name": "Matthew Mintz",
-    "n": 8,
-    "synergy": 0.1
+    "n": 10,
+    "synergy": -0.2
    },
    {
     "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
     "name": "Sophy Siv",
-    "n": 6,
-    "synergy": -0.7
+    "n": 8,
+    "synergy": -0.4
    }
   ]
  },
@@ -9905,15 +10475,15 @@
     "strengthOfOpponents": -0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.8,
     "confidence": 89,
-    "rank": 170,
+    "rank": 168,
     "ratingGames": 41,
     "strengthOfPartners": 1.7,
-    "strengthOfOpponents": -0.6
+    "strengthOfOpponents": -0.7
    }
   ],
   "partners": [
@@ -9933,7 +10503,7 @@
     "pid": "09d614ca-a9b2-44b6-a402-51046c6883af",
     "name": "Ali Husain",
     "n": 3,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "2138af89-34bc-4ee2-9955-ff16f0997031",
@@ -10300,6 +10870,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Jersey Devil",
+    "homeAway": "A",
+    "w": 4,
+    "l": 2,
+    "gp": 6,
+    "pf": 122,
+    "pa": 103,
+    "mx": [
+     1,
+     2
+    ],
+    "gn": [
+     3,
+     0
+    ],
+    "cl": [
+     2,
+     2
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -10434,6 +11031,17 @@
     "ratingGames": 75,
     "strengthOfPartners": 2.9,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.1,
+    "confidence": 94,
+    "rank": 19,
+    "ratingGames": 82,
+    "strengthOfPartners": 2.9,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -10441,7 +11049,13 @@
     "pid": "cf0c0485-fa6d-4f0a-9ec1-cd5ed9da8e8e",
     "name": "Stephanie George",
     "n": 8,
-    "synergy": 1.2
+    "synergy": 1
+   },
+   {
+    "pid": "98c341d7-59e6-4f63-abf0-8bebd5644186",
+    "name": "Melody Grohotolski",
+    "n": 9,
+    "synergy": 1
    },
    {
     "pid": "7d836ecc-e553-4966-9c12-2dc698a545d0",
@@ -10450,16 +11064,10 @@
     "synergy": 0.9
    },
    {
-    "pid": "98c341d7-59e6-4f63-abf0-8bebd5644186",
-    "name": "Melody Grohotolski",
-    "n": 8,
-    "synergy": 0.7
-   },
-   {
     "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
     "name": "Paige Metzler",
-    "n": 11,
-    "synergy": 0.7
+    "n": 13,
+    "synergy": 0.8
    },
    {
     "pid": "9563cc4a-b081-44cf-9b85-7e13bb2859be",
@@ -10470,26 +11078,26 @@
    {
     "pid": "53929301-6ce2-40b9-b161-9ca68e3d4eaf",
     "name": "Tejas Goculdas",
-    "n": 13,
-    "synergy": 0.2
+    "n": 14,
+    "synergy": 0
    },
    {
     "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
     "name": "Claudya Elefante",
-    "n": 7,
-    "synergy": -0.2
+    "n": 8,
+    "synergy": -0.3
    },
    {
     "pid": "a242cd39-8574-444a-99dc-95967faad87b",
     "name": "Will Delaney",
-    "n": 7,
+    "n": 9,
     "synergy": -0.7
    },
    {
     "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
     "name": "Michael Velez",
     "n": 10,
-    "synergy": -1.6
+    "synergy": -1.7
    }
   ]
  },
@@ -10640,14 +11248,14 @@
     "strengthOfOpponents": -1.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.1,
     "confidence": 65,
-    "rank": 334,
+    "rank": 332,
     "ratingGames": 9,
-    "strengthOfPartners": 2,
+    "strengthOfPartners": 2.1,
     "strengthOfOpponents": -1.7
    }
   ],
@@ -10656,7 +11264,7 @@
     "pid": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
     "name": "Pranav Tailor",
     "n": 3,
-    "synergy": -0.5
+    "synergy": -0.4
    }
   ]
  },
@@ -11111,6 +11719,17 @@
     "ratingGames": 53,
     "strengthOfPartners": 1.6,
     "strengthOfOpponents": -0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.8,
+    "confidence": 90,
+    "rank": 84,
+    "ratingGames": 53,
+    "strengthOfPartners": 1.7,
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": [
@@ -11124,7 +11743,7 @@
     "pid": "dae921b5-d9da-47cb-9f22-0b6863940dd5",
     "name": "Jake Maske",
     "n": 18,
-    "synergy": 0.6
+    "synergy": 0.8
    },
    {
     "pid": "05dac392-82dc-4f06-bfea-39887b921722",
@@ -11136,19 +11755,19 @@
     "pid": "5b9ba9c8-d131-49ea-b846-8138b5b47659",
     "name": "Brittany Anghel",
     "n": 6,
+    "synergy": -0.3
+   },
+   {
+    "pid": "15beb650-644a-4445-ae84-86c0cdeaa1bc",
+    "name": "Natalie Ruiz",
+    "n": 3,
     "synergy": -0.4
    },
    {
     "pid": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
     "name": "Kaleigh Tierney",
     "n": 14,
-    "synergy": -0.5
-   },
-   {
-    "pid": "15beb650-644a-4445-ae84-86c0cdeaa1bc",
-    "name": "Natalie Ruiz",
-    "n": 3,
-    "synergy": -0.5
+    "synergy": -0.6
    }
   ]
  },
@@ -11425,6 +12044,35 @@
     "subFor": null
    }
   ],
+  "playoffLog": [
+   {
+    "round": 2,
+    "opp": "Jersey Devil",
+    "homeAway": "A",
+    "w": 7,
+    "l": 0,
+    "gp": 7,
+    "pf": 147,
+    "pa": 105,
+    "mx": [
+     3,
+     0
+    ],
+    "gn": [
+     4,
+     0
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
   "ratingHistory": [
    {
     "week": 1,
@@ -11559,15 +12207,15 @@
     "strengthOfOpponents": 0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 4.5,
-    "confidence": 92,
-    "rank": 3,
-    "ratingGames": 62,
-    "strengthOfPartners": 2,
-    "strengthOfOpponents": 0.9
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 4.6,
+    "confidence": 93,
+    "rank": 4,
+    "ratingGames": 69,
+    "strengthOfPartners": 2.1,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": [
@@ -11575,37 +12223,37 @@
     "pid": "ae67e054-e777-4b4f-aee6-3575b47c5cdc",
     "name": "Mike Ceron",
     "n": 8,
-    "synergy": 1.9
+    "synergy": 1.8
    },
    {
     "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
     "name": "Paige Metzler",
     "n": 3,
-    "synergy": 1.5
+    "synergy": 1.6
    },
    {
     "pid": "5c9816a6-756b-4d45-803c-e38339915b28",
     "name": "Daisy Zhang",
     "n": 8,
-    "synergy": 1.2
+    "synergy": 1
    },
    {
     "pid": "98c341d7-59e6-4f63-abf0-8bebd5644186",
     "name": "Melody Grohotolski",
-    "n": 13,
-    "synergy": 0.3
+    "n": 15,
+    "synergy": 0.1
    },
    {
     "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
     "name": "Claudya Elefante",
-    "n": 6,
-    "synergy": -0.4
+    "n": 8,
+    "synergy": -0.2
    },
    {
     "pid": "53929301-6ce2-40b9-b161-9ca68e3d4eaf",
     "name": "Tejas Goculdas",
-    "n": 12,
-    "synergy": -0.8
+    "n": 14,
+    "synergy": -0.6
    },
    {
     "pid": "261d14c5-288e-4349-a3ed-50bad4b620c1",
@@ -11806,12 +12454,12 @@
     "strengthOfOpponents": -0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2.5,
     "confidence": 74,
-    "rank": 46,
+    "rank": 45,
     "ratingGames": 13,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": -0.8
@@ -12275,6 +12923,17 @@
     "ratingGames": 75,
     "strengthOfPartners": 1.6,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.9,
+    "confidence": 92,
+    "rank": 29,
+    "ratingGames": 75,
+    "strengthOfPartners": 1.7,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -12282,18 +12941,18 @@
     "pid": "5462046e-e901-4462-aa41-9f306459f627",
     "name": "Jonathan Dong",
     "n": 12,
-    "synergy": 1.3
-   },
-   {
-    "pid": "7db392f5-b7ff-4a11-8d57-cf10c8a335e7",
-    "name": "Kevin Ha",
-    "n": 11,
-    "synergy": 0.8
+    "synergy": 1.2
    },
    {
     "pid": "e27ad64a-8a8e-472b-967b-22c2667a1084",
     "name": "Amita Gupta",
     "n": 4,
+    "synergy": 0.7
+   },
+   {
+    "pid": "7db392f5-b7ff-4a11-8d57-cf10c8a335e7",
+    "name": "Kevin Ha",
+    "n": 11,
     "synergy": 0.7
    },
    {
@@ -12306,7 +12965,7 @@
     "pid": "027988d5-1c42-4102-b21a-bfce0434d664",
     "name": "Emily Su",
     "n": 18,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "3ab32a59-dfce-4029-b24e-15ccba22a150",
@@ -12552,14 +13211,14 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 3,
     "confidence": 82,
     "rank": 25,
     "ratingGames": 21,
-    "strengthOfPartners": 0.1,
+    "strengthOfPartners": 0,
     "strengthOfOpponents": 0.5
    }
   ],
@@ -12580,7 +13239,7 @@
     "pid": "6035850e-af27-40db-bb81-f5787f344871",
     "name": "Joey Angelson",
     "n": 3,
-    "synergy": 0
+    "synergy": 0.1
    },
    {
     "pid": "6e92db16-8465-411e-bc3f-935badc74f47",
@@ -12890,6 +13549,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Jersey Devil",
+    "homeAway": "A",
+    "w": 5,
+    "l": 3,
+    "gp": 8,
+    "pf": 162,
+    "pa": 134,
+    "mx": [
+     4,
+     0
+    ],
+    "gn": [
+     1,
+     3
+    ],
+    "cl": [
+     1,
+     3
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -13035,6 +13721,17 @@
     "ratingGames": 72,
     "strengthOfPartners": 2.5,
     "strengthOfOpponents": 0.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.9,
+    "confidence": 94,
+    "rank": 26,
+    "ratingGames": 80,
+    "strengthOfPartners": 2.6,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
@@ -13043,12 +13740,6 @@
     "name": "Mike Ceron",
     "n": 6,
     "synergy": 0.8
-   },
-   {
-    "pid": "7d836ecc-e553-4966-9c12-2dc698a545d0",
-    "name": "Adam Beck",
-    "n": 7,
-    "synergy": 0.6
    },
    {
     "pid": "9563cc4a-b081-44cf-9b85-7e13bb2859be",
@@ -13060,7 +13751,13 @@
     "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
     "name": "Paige Metzler",
     "n": 4,
-    "synergy": 0.4
+    "synergy": 0.5
+   },
+   {
+    "pid": "7d836ecc-e553-4966-9c12-2dc698a545d0",
+    "name": "Adam Beck",
+    "n": 7,
+    "synergy": 0.5
    },
    {
     "pid": "261d14c5-288e-4349-a3ed-50bad4b620c1",
@@ -13069,34 +13766,34 @@
     "synergy": 0.2
    },
    {
-    "pid": "5c9816a6-756b-4d45-803c-e38339915b28",
-    "name": "Daisy Zhang",
-    "n": 13,
-    "synergy": 0.2
+    "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
+    "name": "Claudya Elefante",
+    "n": 4,
+    "synergy": 0.1
    },
    {
-    "pid": "1a851b17-0445-4807-b476-575fd261f774",
-    "name": "Anushk Gupta",
-    "n": 6,
-    "synergy": -0.3
+    "pid": "5c9816a6-756b-4d45-803c-e38339915b28",
+    "name": "Daisy Zhang",
+    "n": 14,
+    "synergy": 0
    },
    {
     "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
     "name": "Michael Velez",
-    "n": 7,
-    "synergy": -0.7
-   },
-   {
-    "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
-    "name": "Claudya Elefante",
-    "n": 3,
-    "synergy": -0.7
+    "n": 8,
+    "synergy": -0.4
    },
    {
     "pid": "cf0c0485-fa6d-4f0a-9ec1-cd5ed9da8e8e",
     "name": "Stephanie George",
-    "n": 12,
-    "synergy": -0.8
+    "n": 14,
+    "synergy": -0.6
+   },
+   {
+    "pid": "1a851b17-0445-4807-b476-575fd261f774",
+    "name": "Anushk Gupta",
+    "n": 8,
+    "synergy": -0.6
    }
   ]
  },
@@ -13373,6 +14070,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 5,
+    "l": 1,
+    "gp": 6,
+    "pf": 124,
+    "pa": 95,
+    "mx": [
+     1,
+     1
+    ],
+    "gn": [
+     4,
+     0
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -13551,50 +14275,61 @@
     "ratingGames": 59,
     "strengthOfPartners": 2.3,
     "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.2,
+    "confidence": 92,
+    "rank": 63,
+    "ratingGames": 65,
+    "strengthOfPartners": 2.4,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
    {
-    "pid": "77e3724e-9979-440b-ba68-dcc41c6db7e7",
-    "name": "Jill Delpozzo",
-    "n": 16,
-    "synergy": 1.1
-   },
-   {
     "pid": "5da3615e-9cd4-44f9-9e7d-637e270153ce",
     "name": "Alexa Laniado",
     "n": 8,
-    "synergy": 1
+    "synergy": 1.1
+   },
+   {
+    "pid": "77e3724e-9979-440b-ba68-dcc41c6db7e7",
+    "name": "Jill Delpozzo",
+    "n": 18,
+    "synergy": 1.1
    },
    {
     "pid": "05dac392-82dc-4f06-bfea-39887b921722",
     "name": "Aadhar Rohila",
-    "n": 10,
-    "synergy": 0.8
+    "n": 12,
+    "synergy": 0.4
    },
    {
     "pid": "4c7145a7-915b-43f7-8c65-c2752a9077eb",
     "name": "Mackenzi Furlong",
-    "n": 6,
+    "n": 8,
     "synergy": 0.1
    },
    {
     "pid": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
     "name": "Pranav Tailor",
     "n": 6,
-    "synergy": -0.4
+    "synergy": -0.3
    },
    {
     "pid": "4c0a6c7a-30fa-4f4b-9494-a54534b88be8",
     "name": "Maria Franco",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.8
    },
    {
     "pid": "c3c6b787-5356-467d-8268-08e5f3cbc450",
     "name": "Matthew Marletta",
     "n": 4,
-    "synergy": -1.7
+    "synergy": -1.5
    }
   ]
  },
@@ -13925,6 +14660,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 4,
+    "l": 3,
+    "gp": 7,
+    "pf": 135,
+    "pa": 133,
+    "mx": [
+     4,
+     0
+    ],
+    "gn": [
+     0,
+     3
+    ],
+    "cl": [
+     2,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -14070,50 +14832,61 @@
     "ratingGames": 72,
     "strengthOfPartners": 1.6,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.6,
+    "confidence": 93,
+    "rank": 10,
+    "ratingGames": 80,
+    "strengthOfPartners": 1.5,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
    {
     "pid": "08d8b68a-9fe1-42c5-a8cf-9a92eaa0535f",
     "name": "Matt Jump",
-    "n": 20,
+    "n": 22,
     "synergy": 1.3
    },
    {
     "pid": "85b62c8d-b3e4-4f75-93ec-cf7b5097a2ac",
     "name": "Kushal Thapa",
-    "n": 21,
+    "n": 23,
     "synergy": 0.8
+   },
+   {
+    "pid": "38b77cba-a727-446f-a587-bf2e41412fe6",
+    "name": "Kristin Hui",
+    "n": 8,
+    "synergy": -0.1
    },
    {
     "pid": "f64b8044-4d67-413e-8d34-c1b9de570fcb",
     "name": "Mary Shaila Mendoza",
     "n": 7,
-    "synergy": 0
-   },
-   {
-    "pid": "38b77cba-a727-446f-a587-bf2e41412fe6",
-    "name": "Kristin Hui",
-    "n": 6,
-    "synergy": -0.1
-   },
-   {
-    "pid": "ccc68505-7ec7-474a-a96f-891b618d657e",
-    "name": "Kaleigh Hadley",
-    "n": 3,
-    "synergy": -0.7
+    "synergy": -0.2
    },
    {
     "pid": "4e12c5c9-dcc8-48c8-96da-c0070a03583b",
     "name": "Evan Woerner",
+    "n": 3,
+    "synergy": -0.8
+   },
+   {
+    "pid": "ccc68505-7ec7-474a-a96f-891b618d657e",
+    "name": "Kaleigh Hadley",
     "n": 3,
     "synergy": -0.9
    },
    {
     "pid": "9b4b88bf-1f87-46cd-829a-84b82a424b82",
     "name": "Kylie Lupica",
-    "n": 9,
-    "synergy": -1.5
+    "n": 11,
+    "synergy": -1.3
    }
   ]
  },
@@ -14444,6 +15217,33 @@
     "teamGL": 6,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Ballers Philly",
+    "homeAway": "H",
+    "w": 5,
+    "l": 3,
+    "gp": 8,
+    "pf": 148,
+    "pa": 150,
+    "mx": [
+     2,
+     2
+    ],
+    "gn": [
+     3,
+     1
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -14589,62 +15389,73 @@
     "ratingGames": 79,
     "strengthOfPartners": 2.4,
     "strengthOfOpponents": 1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.9,
+    "confidence": 94,
+    "rank": 77,
+    "ratingGames": 87,
+    "strengthOfPartners": 2.5,
+    "strengthOfOpponents": 1.1
    }
   ],
   "partners": [
    {
     "pid": "fa43af77-3cd1-4e61-a8dc-bd714b65d517",
     "name": "Nam Barsh",
-    "n": 5,
-    "synergy": 1.2
+    "n": 7,
+    "synergy": 1.4
    },
    {
     "pid": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
     "name": "Harvey Mitchell",
     "n": 6,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "c586ef6f-ad9c-4a4d-b16b-499622349707",
     "name": "Jacinth Chikkala",
-    "n": 7,
-    "synergy": 0.8
+    "n": 9,
+    "synergy": 0.6
    },
    {
     "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
     "name": "Jeff Zamorski",
     "n": 3,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
     "name": "Emily Ocasio",
-    "n": 22,
+    "n": 24,
     "synergy": 0.2
    },
    {
     "pid": "99779531-e32b-47d5-b580-171a74844d91",
     "name": "Chris Fratinardo",
     "n": 14,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "75a01ddc-a43e-4853-bff8-5f88628c2204",
     "name": "Mara Boast",
     "n": 5,
-    "synergy": -0.5
-   },
-   {
-    "pid": "2c32e081-24bc-4910-93a2-fd247ded68fd",
-    "name": "Andrew Mavraganis",
-    "n": 7,
-    "synergy": -1
+    "synergy": -0.4
    },
    {
     "pid": "ca490492-2de9-4f43-a01d-e340d9f34788",
     "name": "Priya Narahari",
     "n": 4,
     "synergy": -1.4
+   },
+   {
+    "pid": "2c32e081-24bc-4910-93a2-fd247ded68fd",
+    "name": "Andrew Mavraganis",
+    "n": 9,
+    "synergy": -1.7
    }
   ]
  },
@@ -14843,6 +15654,17 @@
     "ratingGames": 35,
     "strengthOfPartners": 1.6,
     "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.7,
+    "confidence": 88,
+    "rank": 33,
+    "ratingGames": 35,
+    "strengthOfPartners": 1.6,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
@@ -15020,9 +15842,9 @@
     "strengthOfOpponents": -2.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.8,
     "confidence": 63,
     "rank": 306,
@@ -15109,12 +15931,12 @@
     "strengthOfOpponents": -2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.2,
     "confidence": 63,
-    "rank": 348,
+    "rank": 346,
     "ratingGames": 8,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": -2
@@ -15205,14 +16027,14 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.1,
     "confidence": 61,
-    "rank": 151,
+    "rank": 142,
     "ratingGames": 8,
-    "strengthOfPartners": 0.7,
+    "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.2
    }
   ],
@@ -15491,6 +16313,33 @@
     "teamGL": 6,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Ballers Philly",
+    "homeAway": "H",
+    "w": 6,
+    "l": 2,
+    "gp": 8,
+    "pf": 159,
+    "pa": 140,
+    "mx": [
+     3,
+     1
+    ],
+    "gn": [
+     3,
+     1
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -15636,26 +16485,43 @@
     "ratingGames": 71,
     "strengthOfPartners": 2.1,
     "strengthOfOpponents": 1.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.6,
+    "confidence": 94,
+    "rank": 9,
+    "ratingGames": 79,
+    "strengthOfPartners": 2,
+    "strengthOfOpponents": 1.3
    }
   ],
   "partners": [
    {
     "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
     "name": "Taina Wesner",
-    "n": 5,
-    "synergy": 1.2
+    "n": 7,
+    "synergy": 1.4
    },
    {
     "pid": "f2cb8ea7-ed55-42cc-be8e-9f8352a330e8",
     "name": "Matthew Kraft",
-    "n": 9,
-    "synergy": 0.4
+    "n": 11,
+    "synergy": 0.6
+   },
+   {
+    "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
+    "name": "Jeff Zamorski",
+    "n": 7,
+    "synergy": 0.6
    },
    {
     "pid": "4d576bb5-e9e5-4ad1-a18f-022508c6a161",
     "name": "Megan Harvey",
-    "n": 14,
-    "synergy": 0.3
+    "n": 16,
+    "synergy": 0.2
    },
    {
     "pid": "75a01ddc-a43e-4853-bff8-5f88628c2204",
@@ -15664,28 +16530,22 @@
     "synergy": 0.1
    },
    {
-    "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
-    "name": "Jeff Zamorski",
-    "n": 5,
-    "synergy": 0
+    "pid": "2c32e081-24bc-4910-93a2-fd247ded68fd",
+    "name": "Andrew Mavraganis",
+    "n": 6,
+    "synergy": -0.8
    },
    {
     "pid": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
     "name": "Emily Ocasio",
     "n": 9,
-    "synergy": -0.6
+    "synergy": -0.8
    },
    {
     "pid": "99779531-e32b-47d5-b580-171a74844d91",
     "name": "Chris Fratinardo",
     "n": 9,
-    "synergy": -0.7
-   },
-   {
-    "pid": "2c32e081-24bc-4910-93a2-fd247ded68fd",
-    "name": "Andrew Mavraganis",
-    "n": 6,
-    "synergy": -0.7
+    "synergy": -0.9
    }
   ]
  },
@@ -15989,6 +16849,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Jersey Devil",
+    "homeAway": "A",
+    "w": 6,
+    "l": 2,
+    "gp": 8,
+    "pf": 161,
+    "pa": 128,
+    "mx": [
+     3,
+     1
+    ],
+    "gn": [
+     3,
+     1
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -16134,9 +17021,26 @@
     "ratingGames": 68,
     "strengthOfPartners": 2.2,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.9,
+    "confidence": 94,
+    "rank": 27,
+    "ratingGames": 76,
+    "strengthOfPartners": 2.2,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
+   {
+    "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
+    "name": "Claudya Elefante",
+    "n": 6,
+    "synergy": 2
+   },
    {
     "pid": "9563cc4a-b081-44cf-9b85-7e13bb2859be",
     "name": "Dominic Ferraro",
@@ -16144,16 +17048,16 @@
     "synergy": 1.9
    },
    {
-    "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
-    "name": "Claudya Elefante",
-    "n": 4,
-    "synergy": 1.5
-   },
-   {
     "pid": "7d836ecc-e553-4966-9c12-2dc698a545d0",
     "name": "Adam Beck",
     "n": 8,
-    "synergy": 1.4
+    "synergy": 1.3
+   },
+   {
+    "pid": "a242cd39-8574-444a-99dc-95967faad87b",
+    "name": "Will Delaney",
+    "n": 3,
+    "synergy": 0.9
    },
    {
     "pid": "261d14c5-288e-4349-a3ed-50bad4b620c1",
@@ -16162,40 +17066,40 @@
     "synergy": 0.5
    },
    {
-    "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
-    "name": "Paige Metzler",
-    "n": 8,
-    "synergy": 0.3
-   },
-   {
     "pid": "ae67e054-e777-4b4f-aee6-3575b47c5cdc",
     "name": "Mike Ceron",
     "n": 10,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
-    "pid": "1a851b17-0445-4807-b476-575fd261f774",
-    "name": "Anushk Gupta",
-    "n": 4,
-    "synergy": -0.3
+    "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
+    "name": "Paige Metzler",
+    "n": 9,
+    "synergy": -0.2
    },
    {
     "pid": "53929301-6ce2-40b9-b161-9ca68e3d4eaf",
     "name": "Tejas Goculdas",
-    "n": 7,
-    "synergy": -0.7
+    "n": 8,
+    "synergy": -0.4
+   },
+   {
+    "pid": "1a851b17-0445-4807-b476-575fd261f774",
+    "name": "Anushk Gupta",
+    "n": 5,
+    "synergy": -0.8
    },
    {
     "pid": "98c341d7-59e6-4f63-abf0-8bebd5644186",
     "name": "Melody Grohotolski",
-    "n": 7,
-    "synergy": -0.9
+    "n": 8,
+    "synergy": -1.1
    },
    {
     "pid": "5c9816a6-756b-4d45-803c-e38339915b28",
     "name": "Daisy Zhang",
     "n": 10,
-    "synergy": -1.6
+    "synergy": -1.7
    }
   ]
  },
@@ -16526,6 +17430,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 4,
+    "l": 2,
+    "gp": 6,
+    "pf": 117,
+    "pa": 113,
+    "mx": [
+     2,
+     0
+    ],
+    "gn": [
+     2,
+     2
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -16671,32 +17602,43 @@
     "ratingGames": 69,
     "strengthOfPartners": 1.9,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.4,
+    "confidence": 93,
+    "rank": 46,
+    "ratingGames": 75,
+    "strengthOfPartners": 2.1,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
    {
     "pid": "4e12c5c9-dcc8-48c8-96da-c0070a03583b",
     "name": "Evan Woerner",
-    "n": 9,
-    "synergy": 1.5
+    "n": 10,
+    "synergy": 1.4
    },
    {
     "pid": "5f0dcbe9-bb0e-496d-99d2-06f01ff2c77b",
     "name": "Michelle Quach",
-    "n": 21,
+    "n": 23,
     "synergy": 0.8
    },
    {
     "pid": "a89121dd-192b-486d-b39d-18ee8447d641",
     "name": "Ryan Furman",
-    "n": 11,
-    "synergy": 0
+    "n": 13,
+    "synergy": 0.2
    },
    {
     "pid": "ac97d2bc-5ee7-4285-8eb3-e5650a0f6f6e",
     "name": "Christian Lupica",
     "n": 10,
-    "synergy": -0.3
+    "synergy": -0.1
    },
    {
     "pid": "166a70de-d49c-4fa0-9dbe-703976f26267",
@@ -16707,7 +17649,7 @@
    {
     "pid": "08d8b68a-9fe1-42c5-a8cf-9a92eaa0535f",
     "name": "Matt Jump",
-    "n": 12,
+    "n": 13,
     "synergy": -1.1
    }
   ]
@@ -16823,6 +17765,35 @@
     "subFor": null
    }
   ],
+  "playoffLog": [
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 4,
+    "l": 1,
+    "gp": 5,
+    "pf": 99,
+    "pa": 71,
+    "mx": [
+     2,
+     1
+    ],
+    "gn": [
+     2,
+     0
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
   "ratingHistory": [
    {
     "week": 9,
@@ -16880,35 +17851,41 @@
     "strengthOfOpponents": -0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1.1,
-    "confidence": 82,
-    "rank": 140,
-    "ratingGames": 22,
-    "strengthOfPartners": 2.4,
-    "strengthOfOpponents": -0.3
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.5,
+    "confidence": 85,
+    "rank": 109,
+    "ratingGames": 27,
+    "strengthOfPartners": 2.5,
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": [
    {
+    "pid": "08530d21-2dc5-4f71-9d49-9191ec192860",
+    "name": "Shalin Rawal",
+    "n": 4,
+    "synergy": 2.4
+   },
+   {
     "pid": "77e3724e-9979-440b-ba68-dcc41c6db7e7",
     "name": "Jill Delpozzo",
-    "n": 4,
-    "synergy": 0.6
+    "n": 5,
+    "synergy": 0.2
    },
    {
     "pid": "c3c6b787-5356-467d-8268-08e5f3cbc450",
     "name": "Matthew Marletta",
-    "n": 4,
-    "synergy": 0.5
+    "n": 5,
+    "synergy": -0.2
    },
    {
     "pid": "5b9ba9c8-d131-49ea-b846-8138b5b47659",
     "name": "Brittany Anghel",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.8
    }
   ]
  },
@@ -17292,6 +18269,17 @@
     "ratingGames": 57,
     "strengthOfPartners": 1.5,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.2,
+    "confidence": 91,
+    "rank": 64,
+    "ratingGames": 57,
+    "strengthOfPartners": 1.6,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -17299,7 +18287,7 @@
     "pid": "3ab32a59-dfce-4029-b24e-15ccba22a150",
     "name": "Bhushan Gupta",
     "n": 5,
-    "synergy": 1.8
+    "synergy": 1.7
    },
    {
     "pid": "0b0cfa10-d723-406b-8466-abc0998636ba",
@@ -17311,25 +18299,25 @@
     "pid": "e5f01707-981e-4780-8468-116c5e15f873",
     "name": "Kurt Henson",
     "n": 18,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "e3265662-58db-492d-a542-f44dd689cd34",
     "name": "Erin Cheng",
     "n": 7,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "26337037-9e6a-4007-93ee-e2b083f30a03",
     "name": "Diana Nguyen",
     "n": 4,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "b84a9d3a-0868-49f6-9762-9d5a9429b798",
     "name": "Sydney Kuo",
     "n": 5,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "afe42b67-1af8-4977-8bfa-893c9543536d",
@@ -17504,6 +18492,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 5,
+    "l": 0,
+    "gp": 5,
+    "pf": 105,
+    "pa": 67,
+    "mx": [
+     2,
+     0
+    ],
+    "gn": [
+     3,
+     0
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -17638,26 +18653,37 @@
     "ratingGames": 34,
     "strengthOfPartners": 1.5,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3,
+    "confidence": 89,
+    "rank": 23,
+    "ratingGames": 39,
+    "strengthOfPartners": 1.6,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
    {
     "pid": "dae921b5-d9da-47cb-9f22-0b6863940dd5",
     "name": "Jake Maske",
-    "n": 6,
+    "n": 8,
     "synergy": 1.2
    },
    {
     "pid": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
     "name": "Kaleigh Tierney",
-    "n": 7,
-    "synergy": 0.3
+    "n": 9,
+    "synergy": 0.7
    },
    {
     "pid": "c3c6b787-5356-467d-8268-08e5f3cbc450",
     "name": "Matthew Marletta",
     "n": 3,
-    "synergy": 0.3
+    "synergy": 0.2
    }
   ]
  },
@@ -18079,6 +19105,17 @@
     "ratingGames": 72,
     "strengthOfPartners": 1.4,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.2,
+    "confidence": 93,
+    "rank": 60,
+    "ratingGames": 72,
+    "strengthOfPartners": 1.4,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -18134,7 +19171,7 @@
     "pid": "1406ff1f-3597-4128-a629-7dfd1dfe1323",
     "name": "Anthony Ursino",
     "n": 4,
-    "synergy": -0.3
+    "synergy": -0.4
    },
    {
     "pid": "32ac3308-4ddd-496b-8942-ca2422322c06",
@@ -18483,6 +19520,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Bounce Malvern",
+    "homeAway": "A",
+    "w": 5,
+    "l": 2,
+    "gp": 7,
+    "pf": 137,
+    "pa": 130,
+    "mx": [
+     3,
+     0
+    ],
+    "gn": [
+     2,
+     2
+    ],
+    "cl": [
+     3,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -18628,32 +19692,43 @@
     "ratingGames": 87,
     "strengthOfPartners": 1,
     "strengthOfOpponents": 0.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.9,
+    "confidence": 95,
+    "rank": 6,
+    "ratingGames": 94,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": [
    {
-    "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
-    "name": "Jessica Hyman",
-    "n": 5,
-    "synergy": 1.4
+    "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
+    "name": "Lindsey Allumbaugh",
+    "n": 14,
+    "synergy": 0.8
    },
    {
-    "pid": "548c8320-7e09-4649-bd1f-78fb770ead6f",
-    "name": "Alin Piranian",
-    "n": 10,
-    "synergy": 1.1
+    "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
+    "name": "Jessica Hyman",
+    "n": 6,
+    "synergy": 0.8
    },
    {
     "pid": "3c9a8ef2-1e8c-45d0-9564-bd4618b5e29a",
     "name": "Alexandra Smith",
     "n": 5,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
-    "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
-    "name": "Lindsey Allumbaugh",
-    "n": 12,
-    "synergy": 0.5
+    "pid": "548c8320-7e09-4649-bd1f-78fb770ead6f",
+    "name": "Alin Piranian",
+    "n": 11,
+    "synergy": 0.6
    },
    {
     "pid": "b07b7480-a964-459c-b47e-5c0f4a8774e9",
@@ -18670,19 +19745,19 @@
    {
     "pid": "6658ab78-4eee-48fb-aa13-0b6f14398a76",
     "name": "Jj Pospiech",
-    "n": 13,
-    "synergy": -0.3
+    "n": 14,
+    "synergy": -0.1
+   },
+   {
+    "pid": "accc50ff-13a1-4349-9c6f-b725f2486931",
+    "name": "Raaj Singh",
+    "n": 8,
+    "synergy": -0.4
    },
    {
     "pid": "936fd285-0e07-4c08-94b0-57b3c19ac59e",
     "name": "Kelly Feng",
     "n": 8,
-    "synergy": -0.6
-   },
-   {
-    "pid": "accc50ff-13a1-4349-9c6f-b725f2486931",
-    "name": "Raaj Singh",
-    "n": 6,
     "synergy": -0.7
    },
    {
@@ -18695,7 +19770,7 @@
     "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
     "name": "Matthew Mintz",
     "n": 3,
-    "synergy": -1.6
+    "synergy": -1.8
    }
   ]
  },
@@ -19144,6 +20219,17 @@
     "ratingGames": 74,
     "strengthOfPartners": 2.1,
     "strengthOfOpponents": 0.7
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.3,
+    "confidence": 93,
+    "rank": 15,
+    "ratingGames": 74,
+    "strengthOfPartners": 2.1,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -19151,13 +20237,13 @@
     "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
     "name": "Michael Velez",
     "n": 8,
-    "synergy": 1.4
+    "synergy": 1.3
    },
    {
     "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
     "name": "Claudya Elefante",
     "n": 20,
-    "synergy": 1.3
+    "synergy": 1.2
    },
    {
     "pid": "5c9816a6-756b-4d45-803c-e38339915b28",
@@ -19166,16 +20252,16 @@
     "synergy": 0.9
    },
    {
-    "pid": "53929301-6ce2-40b9-b161-9ca68e3d4eaf",
-    "name": "Tejas Goculdas",
+    "pid": "a242cd39-8574-444a-99dc-95967faad87b",
+    "name": "Will Delaney",
     "n": 7,
     "synergy": 0.6
    },
    {
-    "pid": "a242cd39-8574-444a-99dc-95967faad87b",
-    "name": "Will Delaney",
+    "pid": "53929301-6ce2-40b9-b161-9ca68e3d4eaf",
+    "name": "Tejas Goculdas",
     "n": 7,
-    "synergy": 0.3
+    "synergy": 0.5
    },
    {
     "pid": "9563cc4a-b081-44cf-9b85-7e13bb2859be",
@@ -19187,7 +20273,7 @@
     "pid": "065e606f-3722-4434-8848-28e4d10ccabd",
     "name": "Erika Richards",
     "n": 9,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "ae67e054-e777-4b4f-aee6-3575b47c5cdc",
@@ -19604,12 +20690,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 3.1,
     "confidence": 91,
-    "rank": 22,
+    "rank": 20,
     "ratingGames": 57,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.2
@@ -19626,25 +20712,19 @@
     "pid": "ccc68505-7ec7-474a-a96f-891b618d657e",
     "name": "Kaleigh Hadley",
     "n": 10,
-    "synergy": 0.8
+    "synergy": 0.7
    },
    {
     "pid": "166a70de-d49c-4fa0-9dbe-703976f26267",
     "name": "Tyler Fung",
     "n": 4,
-    "synergy": 0.5
-   },
-   {
-    "pid": "5f0dcbe9-bb0e-496d-99d2-06f01ff2c77b",
-    "name": "Michelle Quach",
-    "n": 7,
-    "synergy": 0
+    "synergy": 0.4
    },
    {
     "pid": "9b4b88bf-1f87-46cd-829a-84b82a424b82",
     "name": "Kylie Lupica",
     "n": 10,
-    "synergy": 0
+    "synergy": 0.2
    },
    {
     "pid": "38b77cba-a727-446f-a587-bf2e41412fe6",
@@ -19653,10 +20733,16 @@
     "synergy": -0.1
    },
    {
+    "pid": "5f0dcbe9-bb0e-496d-99d2-06f01ff2c77b",
+    "name": "Michelle Quach",
+    "n": 7,
+    "synergy": -0.2
+   },
+   {
     "pid": "56cf07d5-e5fe-42b9-a6ab-c30b2d4fe2c5",
     "name": "Heather Conger",
     "n": 4,
-    "synergy": -1
+    "synergy": -0.9
    }
   ]
  },
@@ -19906,6 +20992,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 0,
+    "l": 7,
+    "gp": 7,
+    "pf": 98,
+    "pa": 147,
+    "mx": [
+     0,
+     3
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -20051,14 +21164,25 @@
     "ratingGames": 48,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": -0.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.5,
+    "confidence": 91,
+    "rank": 105,
+    "ratingGames": 55,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
    {
     "pid": "166a70de-d49c-4fa0-9dbe-703976f26267",
     "name": "Tyler Fung",
-    "n": 13,
-    "synergy": 2
+    "n": 15,
+    "synergy": 1.8
    },
    {
     "pid": "a89121dd-192b-486d-b39d-18ee8447d641",
@@ -20069,32 +21193,32 @@
    {
     "pid": "9b4b88bf-1f87-46cd-829a-84b82a424b82",
     "name": "Kylie Lupica",
-    "n": 4,
-    "synergy": 0.5
+    "n": 6,
+    "synergy": 0.2
    },
    {
     "pid": "38b77cba-a727-446f-a587-bf2e41412fe6",
     "name": "Kristin Hui",
-    "n": 11,
-    "synergy": -0.1
+    "n": 13,
+    "synergy": -0.2
    },
    {
     "pid": "ccc68505-7ec7-474a-a96f-891b618d657e",
     "name": "Kaleigh Hadley",
     "n": 7,
-    "synergy": -0.6
+    "synergy": -0.4
    },
    {
     "pid": "56cf07d5-e5fe-42b9-a6ab-c30b2d4fe2c5",
     "name": "Heather Conger",
     "n": 5,
-    "synergy": -1.5
+    "synergy": -1.2
    },
    {
     "pid": "4e12c5c9-dcc8-48c8-96da-c0070a03583b",
     "name": "Evan Woerner",
-    "n": 3,
-    "synergy": -1.8
+    "n": 4,
+    "synergy": -2
    }
   ]
  },
@@ -20371,6 +21495,33 @@
     "teamGL": 6,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Ballers Philly",
+    "homeAway": "H",
+    "w": 2,
+    "l": 4,
+    "gp": 6,
+    "pf": 108,
+    "pa": 117,
+    "mx": [
+     1,
+     2
+    ],
+    "gn": [
+     1,
+     2
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -20516,6 +21667,17 @@
     "ratingGames": 62,
     "strengthOfPartners": 2.3,
     "strengthOfOpponents": 1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.8,
+    "confidence": 93,
+    "rank": 83,
+    "ratingGames": 68,
+    "strengthOfPartners": 2.4,
+    "strengthOfOpponents": 1.1
    }
   ],
   "partners": [
@@ -20523,13 +21685,13 @@
     "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
     "name": "Taina Wesner",
     "n": 6,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "99779531-e32b-47d5-b580-171a74844d91",
     "name": "Chris Fratinardo",
     "n": 11,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
     "pid": "23871699-a12b-4eb6-89cb-62fec790e3fb",
@@ -20538,33 +21700,33 @@
     "synergy": 0.6
    },
    {
-    "pid": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
-    "name": "Emily Ocasio",
-    "n": 12,
-    "synergy": 0.4
-   },
-   {
     "pid": "4d576bb5-e9e5-4ad1-a18f-022508c6a161",
     "name": "Megan Harvey",
-    "n": 7,
+    "n": 8,
+    "synergy": 0
+   },
+   {
+    "pid": "c586ef6f-ad9c-4a4d-b16b-499622349707",
+    "name": "Jacinth Chikkala",
+    "n": 8,
+    "synergy": 0
+   },
+   {
+    "pid": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
+    "name": "Emily Ocasio",
+    "n": 14,
     "synergy": -0.1
    },
    {
     "pid": "f2cb8ea7-ed55-42cc-be8e-9f8352a330e8",
     "name": "Matthew Kraft",
     "n": 7,
-    "synergy": -0.4
-   },
-   {
-    "pid": "c586ef6f-ad9c-4a4d-b16b-499622349707",
-    "name": "Jacinth Chikkala",
-    "n": 7,
-    "synergy": -0.6
+    "synergy": -0.3
    },
    {
     "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
     "name": "Jeff Zamorski",
-    "n": 3,
+    "n": 5,
     "synergy": -1.4
    }
   ]
@@ -20814,9 +21976,9 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 3,
     "confidence": 84,
     "rank": 24,
@@ -20827,16 +21989,16 @@
   ],
   "partners": [
    {
-    "pid": "b84a9d3a-0868-49f6-9762-9d5a9429b798",
-    "name": "Sydney Kuo",
-    "n": 4,
-    "synergy": 0.8
-   },
-   {
     "pid": "7dcd9e34-fb5f-42ca-b990-40589f7602af",
     "name": "Rebecca Chow",
     "n": 3,
     "synergy": 0.8
+   },
+   {
+    "pid": "b84a9d3a-0868-49f6-9762-9d5a9429b798",
+    "name": "Sydney Kuo",
+    "n": 4,
+    "synergy": 0.7
    },
    {
     "pid": "e5f01707-981e-4780-8468-116c5e15f873",
@@ -20848,7 +22010,7 @@
     "pid": "3ab32a59-dfce-4029-b24e-15ccba22a150",
     "name": "Bhushan Gupta",
     "n": 6,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "afe42b67-1af8-4977-8bfa-893c9543536d",
@@ -21038,9 +22200,9 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.9,
     "confidence": 59,
     "rank": 163,
@@ -21222,12 +22384,12 @@
     "strengthOfOpponents": -2.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.1,
     "confidence": 60,
-    "rank": 335,
+    "rank": 333,
     "ratingGames": 7,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": -2.2
@@ -21561,6 +22723,17 @@
     "ratingGames": 44,
     "strengthOfPartners": 2,
     "strengthOfOpponents": 0.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.1,
+    "confidence": 89,
+    "rank": 70,
+    "ratingGames": 44,
+    "strengthOfPartners": 2.1,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
@@ -21574,13 +22747,13 @@
     "pid": "027988d5-1c42-4102-b21a-bfce0434d664",
     "name": "Emily Su",
     "n": 5,
-    "synergy": 1.8
+    "synergy": 1.7
    },
    {
     "pid": "e27ad64a-8a8e-472b-967b-22c2667a1084",
     "name": "Amita Gupta",
     "n": 6,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "e5f01707-981e-4780-8468-116c5e15f873",
@@ -21923,6 +23096,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Jersey Devil",
+    "homeAway": "A",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 143,
+    "pa": 102,
+    "mx": [
+     3,
+     1
+    ],
+    "gn": [
+     3,
+     0
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -22068,62 +23268,73 @@
     "ratingGames": 78,
     "strengthOfPartners": 2.3,
     "strengthOfOpponents": 0.7
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.4,
+    "confidence": 94,
+    "rank": 13,
+    "ratingGames": 85,
+    "strengthOfPartners": 2.4,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
    {
     "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
     "name": "Michael Velez",
-    "n": 4,
-    "synergy": 1.5
+    "n": 6,
+    "synergy": 2
    },
    {
     "pid": "7d836ecc-e553-4966-9c12-2dc698a545d0",
     "name": "Adam Beck",
     "n": 20,
-    "synergy": 1.3
+    "synergy": 1.2
    },
    {
     "pid": "261d14c5-288e-4349-a3ed-50bad4b620c1",
     "name": "Sarah Ross",
     "n": 8,
-    "synergy": 1.2
+    "synergy": 1.1
+   },
+   {
+    "pid": "53929301-6ce2-40b9-b161-9ca68e3d4eaf",
+    "name": "Tejas Goculdas",
+    "n": 4,
+    "synergy": 0.1
+   },
+   {
+    "pid": "cf0c0485-fa6d-4f0a-9ec1-cd5ed9da8e8e",
+    "name": "Stephanie George",
+    "n": 8,
+    "synergy": -0.2
    },
    {
     "pid": "9563cc4a-b081-44cf-9b85-7e13bb2859be",
     "name": "Dominic Ferraro",
     "n": 8,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "5c9816a6-756b-4d45-803c-e38339915b28",
     "name": "Daisy Zhang",
-    "n": 7,
-    "synergy": -0.2
-   },
-   {
-    "pid": "cf0c0485-fa6d-4f0a-9ec1-cd5ed9da8e8e",
-    "name": "Stephanie George",
-    "n": 6,
-    "synergy": -0.4
-   },
-   {
-    "pid": "53929301-6ce2-40b9-b161-9ca68e3d4eaf",
-    "name": "Tejas Goculdas",
-    "n": 3,
-    "synergy": -0.7
+    "n": 8,
+    "synergy": -0.3
    },
    {
     "pid": "065e606f-3722-4434-8848-28e4d10ccabd",
     "name": "Erika Richards",
     "n": 13,
-    "synergy": -1.3
+    "synergy": -1.5
    },
    {
     "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
     "name": "Paige Metzler",
     "n": 3,
-    "synergy": -1.7
+    "synergy": -1.6
    }
   ]
  },
@@ -22334,12 +23545,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2.5,
     "confidence": 83,
-    "rank": 45,
+    "rank": 44,
     "ratingGames": 24,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.8
@@ -22350,25 +23561,25 @@
     "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
     "name": "Kevin Sun",
     "n": 4,
-    "synergy": 0.6
+    "synergy": 0.7
+   },
+   {
+    "pid": "6af88387-5e2b-4ea7-b732-22885e4931a8",
+    "name": "Elliott Albanese",
+    "n": 6,
+    "synergy": -0.2
    },
    {
     "pid": "f7f8bedd-22d4-48dc-92cc-de4f17eed580",
     "name": "Leah Stup",
     "n": 4,
-    "synergy": -0.1
+    "synergy": -0.2
    },
    {
     "pid": "d6b1f30d-fc49-4927-9868-73955559d98a",
     "name": "Joreen Sun",
     "n": 3,
     "synergy": -0.2
-   },
-   {
-    "pid": "6af88387-5e2b-4ea7-b732-22885e4931a8",
-    "name": "Elliott Albanese",
-    "n": 6,
-    "synergy": -0.3
    },
    {
     "pid": "4a188481-bbb3-4d7b-b507-89f74d58af12",
@@ -22651,6 +23862,35 @@
     "subFor": null
    }
   ],
+  "playoffLog": [
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 1,
+    "l": 4,
+    "gp": 5,
+    "pf": 79,
+    "pa": 103,
+    "mx": [
+     1,
+     1
+    ],
+    "gn": [
+     0,
+     3
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
   "ratingHistory": [
    {
     "week": 1,
@@ -22785,28 +24025,28 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.4,
-    "confidence": 90,
-    "rank": 203,
-    "ratingGames": 51,
-    "strengthOfPartners": 1.5,
-    "strengthOfOpponents": -0.2
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.5,
+    "confidence": 91,
+    "rank": 192,
+    "ratingGames": 57,
+    "strengthOfPartners": 1.6,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
    {
     "pid": "ac97d2bc-5ee7-4285-8eb3-e5650a0f6f6e",
     "name": "Christian Lupica",
-    "n": 7,
+    "n": 8,
     "synergy": 2.7
    },
    {
     "pid": "5f0dcbe9-bb0e-496d-99d2-06f01ff2c77b",
     "name": "Michelle Quach",
-    "n": 6,
+    "n": 8,
     "synergy": -0.1
    },
    {
@@ -22816,28 +24056,28 @@
     "synergy": -0.1
    },
    {
-    "pid": "f23a564b-06a9-455a-ad50-357e1b195991",
-    "name": "Angela Tung",
-    "n": 11,
-    "synergy": -0.1
-   },
-   {
     "pid": "9b4b88bf-1f87-46cd-829a-84b82a424b82",
     "name": "Kylie Lupica",
     "n": 4,
+    "synergy": -0.1
+   },
+   {
+    "pid": "f23a564b-06a9-455a-ad50-357e1b195991",
+    "name": "Angela Tung",
+    "n": 13,
     "synergy": -0.2
    },
    {
     "pid": "166a70de-d49c-4fa0-9dbe-703976f26267",
     "name": "Tyler Fung",
-    "n": 14,
-    "synergy": -0.3
+    "n": 15,
+    "synergy": -0.2
    },
    {
     "pid": "08d8b68a-9fe1-42c5-a8cf-9a92eaa0535f",
     "name": "Matt Jump",
     "n": 4,
-    "synergy": -0.9
+    "synergy": -1
    }
   ]
  },
@@ -23097,6 +24337,17 @@
     "ratingGames": 28,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 1.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.4,
+    "confidence": 85,
+    "rank": 14,
+    "ratingGames": 28,
+    "strengthOfPartners": -0.3,
+    "strengthOfOpponents": 1.2
    }
   ],
   "partners": [
@@ -23104,7 +24355,7 @@
     "pid": "4c9897dc-1d71-46b0-bf05-e21d2f3efcb0",
     "name": "Cally Kerrigan",
     "n": 4,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "77234c18-83ca-4180-8a45-181f7d347542",
@@ -23441,6 +24692,17 @@
     "ratingGames": 39,
     "strengthOfPartners": 1.4,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.9,
+    "confidence": 88,
+    "rank": 160,
+    "ratingGames": 39,
+    "strengthOfPartners": 1.5,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -23668,6 +24930,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 5,
+    "l": 1,
+    "gp": 6,
+    "pf": 124,
+    "pa": 108,
+    "mx": [
+     1,
+     1
+    ],
+    "gn": [
+     4,
+     0
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -23813,14 +25102,25 @@
     "ratingGames": 42,
     "strengthOfPartners": 1.5,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.1,
+    "confidence": 90,
+    "rank": 21,
+    "ratingGames": 48,
+    "strengthOfPartners": 1.4,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
    {
     "pid": "166a70de-d49c-4fa0-9dbe-703976f26267",
     "name": "Tyler Fung",
-    "n": 5,
-    "synergy": 1.1
+    "n": 6,
+    "synergy": 1
    },
    {
     "pid": "f23a564b-06a9-455a-ad50-357e1b195991",
@@ -23831,26 +25131,26 @@
    {
     "pid": "9b4b88bf-1f87-46cd-829a-84b82a424b82",
     "name": "Kylie Lupica",
-    "n": 11,
-    "synergy": 0.5
+    "n": 13,
+    "synergy": 0.6
    },
    {
     "pid": "ac97d2bc-5ee7-4285-8eb3-e5650a0f6f6e",
     "name": "Christian Lupica",
-    "n": 5,
-    "synergy": 0.3
+    "n": 6,
+    "synergy": 0.5
    },
    {
     "pid": "85b62c8d-b3e4-4f75-93ec-cf7b5097a2ac",
     "name": "Kushal Thapa",
-    "n": 11,
-    "synergy": 0
+    "n": 13,
+    "synergy": 0.2
    },
    {
     "pid": "4e12c5c9-dcc8-48c8-96da-c0070a03583b",
     "name": "Evan Woerner",
     "n": 4,
-    "synergy": -1
+    "synergy": -1.1
    }
   ]
  },
@@ -24208,6 +25508,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 2,
+    "l": 6,
+    "gp": 8,
+    "pf": 136,
+    "pa": 164,
+    "mx": [
+     1,
+     3
+    ],
+    "gn": [
+     1,
+     3
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 7,
+    "teamGL": 25,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -24353,6 +25680,17 @@
     "ratingGames": 96,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.3,
+    "confidence": 95,
+    "rank": 51,
+    "ratingGames": 104,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -24360,19 +25698,25 @@
     "pid": "4a188481-bbb3-4d7b-b507-89f74d58af12",
     "name": "Paige Rebeccah Smith",
     "n": 14,
-    "synergy": 1.8
+    "synergy": 1.9
    },
    {
     "pid": "e97c7621-b35b-43f9-ad74-30ef1c365a59",
     "name": "Sharon Mathison",
-    "n": 11,
-    "synergy": 1.3
+    "n": 13,
+    "synergy": 1.1
    },
    {
     "pid": "d99428a2-b91c-460f-b2d4-cf3ce96f0643",
     "name": "Jake Laifer",
     "n": 4,
-    "synergy": 0.6
+    "synergy": 0.7
+   },
+   {
+    "pid": "e7f278dd-8790-4223-9d89-074a9da7b0a1",
+    "name": "Maria Valencia",
+    "n": 3,
+    "synergy": 0.4
    },
    {
     "pid": "1cb920b0-3fa7-418b-8240-daa87652e592",
@@ -24381,16 +25725,10 @@
     "synergy": 0.1
    },
    {
-    "pid": "e7f278dd-8790-4223-9d89-074a9da7b0a1",
-    "name": "Maria Valencia",
-    "n": 3,
-    "synergy": 0.1
-   },
-   {
     "pid": "a131a707-f20e-4838-9dcf-7cecb40c2705",
     "name": "Marc Padre",
     "n": 4,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "6cf82c92-fdfb-46bc-bad1-beec6ab96691",
@@ -24401,7 +25739,7 @@
    {
     "pid": "ef0d1425-3573-439e-a197-69a837d1b27d",
     "name": "Joseph Albanese",
-    "n": 16,
+    "n": 18,
     "synergy": -0.4
    },
    {
@@ -24411,16 +25749,16 @@
     "synergy": -0.7
    },
    {
-    "pid": "a44398f7-39fd-4373-8499-d4cfd364055c",
-    "name": "Tristan Lane",
-    "n": 10,
-    "synergy": -1.1
-   },
-   {
     "pid": "b549a93c-acec-4419-9e30-5d8375518d2d",
     "name": "Corey Chen",
     "n": 3,
     "synergy": -1.1
+   },
+   {
+    "pid": "a44398f7-39fd-4373-8499-d4cfd364055c",
+    "name": "Tristan Lane",
+    "n": 12,
+    "synergy": -1.2
    },
    {
     "pid": "d22f8b69-76a6-41e0-8b04-c5dae68d9f69",
@@ -24676,6 +26014,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Jersey Devil",
+    "homeAway": "A",
+    "w": 5,
+    "l": 0,
+    "gp": 5,
+    "pf": 105,
+    "pa": 81,
+    "mx": [
+     2,
+     0
+    ],
+    "gn": [
+     3,
+     0
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -24821,44 +26186,61 @@
     "ratingGames": 53,
     "strengthOfPartners": 2.9,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.1,
+    "confidence": 92,
+    "rank": 68,
+    "ratingGames": 58,
+    "strengthOfPartners": 2.9,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
    {
+    "pid": "1a851b17-0445-4807-b476-575fd261f774",
+    "name": "Anushk Gupta",
+    "n": 3,
+    "synergy": 2
+   },
+   {
     "pid": "5c9816a6-756b-4d45-803c-e38339915b28",
     "name": "Daisy Zhang",
-    "n": 8,
-    "synergy": 0.7
+    "n": 9,
+    "synergy": 1
    },
    {
     "pid": "a242cd39-8574-444a-99dc-95967faad87b",
     "name": "Will Delaney",
     "n": 8,
-    "synergy": 0.5
+    "synergy": 0.7
    },
    {
     "pid": "cf0c0485-fa6d-4f0a-9ec1-cd5ed9da8e8e",
     "name": "Stephanie George",
-    "n": 13,
-    "synergy": 0.3
+    "n": 15,
+    "synergy": 0.1
    },
    {
     "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
     "name": "Paige Metzler",
     "n": 4,
-    "synergy": -0.8
+    "synergy": -0.7
    },
    {
     "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
     "name": "Michael Velez",
-    "n": 7,
-    "synergy": -0.9
+    "n": 8,
+    "synergy": -1.1
    },
    {
     "pid": "ae67e054-e777-4b4f-aee6-3575b47c5cdc",
     "name": "Mike Ceron",
     "n": 4,
-    "synergy": -1.3
+    "synergy": -1.4
    }
   ]
  },
@@ -24976,15 +26358,15 @@
     "strengthOfOpponents": -0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.6,
     "confidence": 77,
-    "rank": 99,
+    "rank": 100,
     "ratingGames": 16,
     "strengthOfPartners": -0.3,
-    "strengthOfOpponents": -0.5
+    "strengthOfOpponents": -0.6
    }
   ],
   "partners": [
@@ -25437,6 +26819,17 @@
     "ratingGames": 57,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.2,
+    "confidence": 91,
+    "rank": 17,
+    "ratingGames": 57,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
@@ -25790,6 +27183,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "H",
+    "w": 5,
+    "l": 1,
+    "gp": 6,
+    "pf": 122,
+    "pa": 84,
+    "mx": [
+     2,
+     1
+    ],
+    "gn": [
+     3,
+     0
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 25,
+    "teamGL": 7,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -25968,50 +27388,67 @@
     "ratingGames": 61,
     "strengthOfPartners": 2.3,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.1,
+    "confidence": 92,
+    "rank": 136,
+    "ratingGames": 67,
+    "strengthOfPartners": 2.4,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
    {
     "pid": "4c7145a7-915b-43f7-8c65-c2752a9077eb",
     "name": "Mackenzi Furlong",
-    "n": 12,
-    "synergy": 1
+    "n": 14,
+    "synergy": 1.1
+   },
+   {
+    "pid": "c3c6b787-5356-467d-8268-08e5f3cbc450",
+    "name": "Matthew Marletta",
+    "n": 3,
+    "synergy": 0.9
+   },
+   {
+    "pid": "8cfc8650-92ac-4ed4-9b57-2692526abd19",
+    "name": "Neel Goyal",
+    "n": 9,
+    "synergy": 0.7
    },
    {
     "pid": "765b48a2-1800-4796-9b6e-39f78b3dfe8c",
     "name": "Xhulio Kola",
     "n": 5,
-    "synergy": 0.7
-   },
-   {
-    "pid": "8cfc8650-92ac-4ed4-9b57-2692526abd19",
-    "name": "Neel Goyal",
-    "n": 7,
-    "synergy": 0.3
-   },
-   {
-    "pid": "08530d21-2dc5-4f71-9d49-9191ec192860",
-    "name": "Shalin Rawal",
-    "n": 4,
-    "synergy": 0.1
+    "synergy": 0.6
    },
    {
     "pid": "5da3615e-9cd4-44f9-9e7d-637e270153ce",
     "name": "Alexa Laniado",
     "n": 6,
-    "synergy": -0.2
+    "synergy": -0.3
+   },
+   {
+    "pid": "08530d21-2dc5-4f71-9d49-9191ec192860",
+    "name": "Shalin Rawal",
+    "n": 4,
+    "synergy": -0.3
    },
    {
     "pid": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
     "name": "Pranav Tailor",
     "n": 14,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "05dac392-82dc-4f06-bfea-39887b921722",
     "name": "Aadhar Rohila",
     "n": 7,
-    "synergy": -0.9
+    "synergy": -1.1
    }
   ]
  },
@@ -26260,6 +27697,17 @@
     "ratingGames": 25,
     "strengthOfPartners": 1.9,
     "strengthOfOpponents": 0.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 3.5,
+    "confidence": 83,
+    "rank": 12,
+    "ratingGames": 25,
+    "strengthOfPartners": 2,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
@@ -26273,7 +27721,7 @@
     "pid": "e27ad64a-8a8e-472b-967b-22c2667a1084",
     "name": "Amita Gupta",
     "n": 4,
-    "synergy": 0.8
+    "synergy": 0.7
    },
    {
     "pid": "31194d9a-69bf-4949-92b6-d5376144b8c5",
@@ -26285,7 +27733,7 @@
     "pid": "027988d5-1c42-4102-b21a-bfce0434d664",
     "name": "Emily Su",
     "n": 5,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "8ca35ad2-5720-477e-b2a2-21a4c9e34e2a",
@@ -26621,6 +28069,17 @@
     "ratingGames": 45,
     "strengthOfPartners": 1,
     "strengthOfOpponents": -0.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.3,
+    "confidence": 90,
+    "rank": 265,
+    "ratingGames": 45,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": [
@@ -26646,7 +28105,7 @@
     "pid": "31194d9a-69bf-4949-92b6-d5376144b8c5",
     "name": "Nathaniel Flores",
     "n": 6,
-    "synergy": -1
+    "synergy": -0.9
    },
    {
     "pid": "e3265662-58db-492d-a542-f44dd689cd34",
@@ -26658,13 +28117,13 @@
     "pid": "cd517d33-e0ab-476c-b039-8e43ff0993ea",
     "name": "Ella Ly",
     "n": 3,
-    "synergy": -1.5
+    "synergy": -1.4
    },
    {
     "pid": "d0db1fca-1182-4e0e-8d5c-980be84ac87f",
     "name": "Christopher Natividad",
     "n": 3,
-    "synergy": -1.8
+    "synergy": -1.7
    }
   ]
  },
@@ -27086,6 +28545,17 @@
     "ratingGames": 62,
     "strengthOfPartners": 1.3,
     "strengthOfOpponents": -0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.7,
+    "confidence": 92,
+    "rank": 179,
+    "ratingGames": 62,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": [
@@ -27105,7 +28575,7 @@
     "pid": "5462046e-e901-4462-aa41-9f306459f627",
     "name": "Jonathan Dong",
     "n": 5,
-    "synergy": 1.1
+    "synergy": 1.2
    },
    {
     "pid": "d0db1fca-1182-4e0e-8d5c-980be84ac87f",
@@ -27123,7 +28593,7 @@
     "pid": "31194d9a-69bf-4949-92b6-d5376144b8c5",
     "name": "Nathaniel Flores",
     "n": 6,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "e27ad64a-8a8e-472b-967b-22c2667a1084",
@@ -27439,12 +28909,12 @@
     "strengthOfOpponents": -0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0,
     "confidence": 86,
-    "rank": 248,
+    "rank": 240,
     "ratingGames": 34,
     "strengthOfPartners": 0.9,
     "strengthOfOpponents": -0.7
@@ -27455,7 +28925,7 @@
     "pid": "e5f01707-981e-4780-8468-116c5e15f873",
     "name": "Kurt Henson",
     "n": 11,
-    "synergy": 0.8
+    "synergy": 0.7
    },
    {
     "pid": "dfc18c0e-5fa5-48ae-8b62-2a8f13904ed0",
@@ -27464,14 +28934,14 @@
     "synergy": 0.3
    },
    {
-    "pid": "e3265662-58db-492d-a542-f44dd689cd34",
-    "name": "Erin Cheng",
-    "n": 4,
-    "synergy": 0.1
-   },
-   {
     "pid": "5462046e-e901-4462-aa41-9f306459f627",
     "name": "Jonathan Dong",
+    "n": 4,
+    "synergy": 0
+   },
+   {
+    "pid": "e3265662-58db-492d-a542-f44dd689cd34",
+    "name": "Erin Cheng",
     "n": 4,
     "synergy": 0
    },
@@ -27479,7 +28949,7 @@
     "pid": "7dcd9e34-fb5f-42ca-b990-40589f7602af",
     "name": "Rebecca Chow",
     "n": 6,
-    "synergy": -0.4
+    "synergy": -0.5
    }
   ]
  },
@@ -27782,12 +29252,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.3,
     "confidence": 89,
-    "rank": 122,
+    "rank": 121,
     "ratingGames": 40,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.2
@@ -27810,7 +29280,7 @@
     "pid": "6e92db16-8465-411e-bc3f-935badc74f47",
     "name": "Abhishekh Mehra",
     "n": 5,
-    "synergy": 0.6
+    "synergy": 0.5
    },
    {
     "pid": "87358255-41e8-42ed-a7bd-97cf151f43c8",
@@ -28202,6 +29672,17 @@
     "ratingGames": 53,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.1,
+    "confidence": 91,
+    "rank": 69,
+    "ratingGames": 53,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
@@ -28215,13 +29696,13 @@
     "pid": "e3265662-58db-492d-a542-f44dd689cd34",
     "name": "Erin Cheng",
     "n": 7,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
     "pid": "afe42b67-1af8-4977-8bfa-893c9543536d",
     "name": "Kelly Sacchetti",
     "n": 6,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "b84a9d3a-0868-49f6-9762-9d5a9429b798",
@@ -28233,7 +29714,7 @@
     "pid": "d0db1fca-1182-4e0e-8d5c-980be84ac87f",
     "name": "Christopher Natividad",
     "n": 9,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "0b0cfa10-d723-406b-8466-abc0998636ba",
@@ -28245,13 +29726,13 @@
     "pid": "dfc18c0e-5fa5-48ae-8b62-2a8f13904ed0",
     "name": "Jane Lin",
     "n": 6,
-    "synergy": -1
+    "synergy": -0.9
    },
    {
     "pid": "5462046e-e901-4462-aa41-9f306459f627",
     "name": "Jonathan Dong",
     "n": 4,
-    "synergy": -1.5
+    "synergy": -1.4
    }
   ]
  },
@@ -28447,6 +29928,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Bounce Malvern",
+    "homeAway": "A",
+    "w": 3,
+    "l": 4,
+    "gp": 7,
+    "pf": 131,
+    "pa": 135,
+    "mx": [
+     2,
+     1
+    ],
+    "gn": [
+     1,
+     3
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -28526,26 +30034,43 @@
     "ratingGames": 54,
     "strengthOfPartners": 0.9,
     "strengthOfOpponents": 0.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.4,
+    "confidence": 93,
+    "rank": 48,
+    "ratingGames": 61,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": 1.1
    }
   ],
   "partners": [
    {
     "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
     "name": "Jessica Hyman",
-    "n": 8,
-    "synergy": 1.4
-   },
-   {
-    "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
-    "name": "Sophy Siv",
-    "n": 10,
-    "synergy": 1.1
+    "n": 9,
+    "synergy": 1.2
    },
    {
     "pid": "2781e45d-77e0-4ec8-9796-1f54400fe031",
     "name": "Arjun Kumble",
-    "n": 7,
-    "synergy": 1
+    "n": 8,
+    "synergy": 0.9
+   },
+   {
+    "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
+    "name": "Sophy Siv",
+    "n": 11,
+    "synergy": 0.6
+   },
+   {
+    "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
+    "name": "Matthew Mintz",
+    "n": 8,
+    "synergy": 0
    },
    {
     "pid": "b933475f-e6a9-4716-a60a-acfbd36ec14c",
@@ -28558,12 +30083,6 @@
     "name": "Kelly Feng",
     "n": 3,
     "synergy": -0.2
-   },
-   {
-    "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
-    "name": "Matthew Mintz",
-    "n": 6,
-    "synergy": -0.5
    },
    {
     "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
@@ -28959,6 +30478,17 @@
     "ratingGames": 46,
     "strengthOfPartners": 1.8,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0,
+    "confidence": 90,
+    "rank": 239,
+    "ratingGames": 46,
+    "strengthOfPartners": 1.6,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -28966,37 +30496,37 @@
     "pid": "56cf07d5-e5fe-42b9-a6ab-c30b2d4fe2c5",
     "name": "Heather Conger",
     "n": 6,
-    "synergy": 2.1
+    "synergy": 2
    },
    {
     "pid": "f64b8044-4d67-413e-8d34-c1b9de570fcb",
     "name": "Mary Shaila Mendoza",
     "n": 10,
-    "synergy": 0.8
+    "synergy": 0.7
    },
    {
     "pid": "4e12c5c9-dcc8-48c8-96da-c0070a03583b",
     "name": "Evan Woerner",
     "n": 13,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "f23a564b-06a9-455a-ad50-357e1b195991",
     "name": "Angela Tung",
     "n": 7,
-    "synergy": -0.6
+    "synergy": -0.4
    },
    {
     "pid": "5f0dcbe9-bb0e-496d-99d2-06f01ff2c77b",
     "name": "Michelle Quach",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.9
    },
    {
     "pid": "33e099cc-4164-43df-8b34-32fd7a5d9a46",
     "name": "Srilahari Kunchapu",
     "n": 4,
-    "synergy": -1.1
+    "synergy": -1.2
    }
   ]
  },
@@ -29353,12 +30883,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.9,
     "confidence": 92,
-    "rank": 156,
+    "rank": 158,
     "ratingGames": 55,
     "strengthOfPartners": 1.4,
     "strengthOfOpponents": -0.1
@@ -29384,16 +30914,16 @@
     "synergy": 1
    },
    {
-    "pid": "1406ff1f-3597-4128-a629-7dfd1dfe1323",
-    "name": "Anthony Ursino",
-    "n": 4,
-    "synergy": 0.3
-   },
-   {
     "pid": "2138af89-34bc-4ee2-9955-ff16f0997031",
     "name": "Amanda Kahriman",
     "n": 3,
     "synergy": 0.3
+   },
+   {
+    "pid": "1406ff1f-3597-4128-a629-7dfd1dfe1323",
+    "name": "Anthony Ursino",
+    "n": 4,
+    "synergy": 0.2
    },
    {
     "pid": "0cb538a5-0d5d-47a7-b854-38394ac9652f",
@@ -29411,7 +30941,7 @@
     "pid": "09d614ca-a9b2-44b6-a402-51046c6883af",
     "name": "Ali Husain",
     "n": 4,
-    "synergy": -0.7
+    "synergy": -0.8
    },
    {
     "pid": "6b80047c-ca16-4506-a2a4-ed894dc0c37f",
@@ -29706,6 +31236,33 @@
     "teamGL": 6,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Ballers Philly",
+    "homeAway": "H",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 110,
+    "pa": 117,
+    "mx": [
+     2,
+     1
+    ],
+    "gn": [
+     1,
+     2
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -29851,6 +31408,17 @@
     "ratingGames": 63,
     "strengthOfPartners": 1.9,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.7,
+    "confidence": 93,
+    "rank": 176,
+    "ratingGames": 69,
+    "strengthOfPartners": 1.9,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -29858,31 +31426,31 @@
     "pid": "75a01ddc-a43e-4853-bff8-5f88628c2204",
     "name": "Mara Boast",
     "n": 12,
-    "synergy": 2.5
+    "synergy": 2.6
    },
    {
     "pid": "fa43af77-3cd1-4e61-a8dc-bd714b65d517",
     "name": "Nam Barsh",
-    "n": 9,
-    "synergy": 0.4
+    "n": 11,
+    "synergy": 0.6
    },
    {
     "pid": "2c32e081-24bc-4910-93a2-fd247ded68fd",
     "name": "Andrew Mavraganis",
-    "n": 8,
-    "synergy": 0.3
-   },
-   {
-    "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
-    "name": "Jeff Zamorski",
-    "n": 11,
-    "synergy": -0.3
+    "n": 10,
+    "synergy": 0.4
    },
    {
     "pid": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
     "name": "Harvey Mitchell",
     "n": 7,
-    "synergy": -0.4
+    "synergy": -0.3
+   },
+   {
+    "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
+    "name": "Jeff Zamorski",
+    "n": 12,
+    "synergy": -0.5
    },
    {
     "pid": "23871699-a12b-4eb6-89cb-62fec790e3fb",
@@ -29893,8 +31461,8 @@
    {
     "pid": "4d576bb5-e9e5-4ad1-a18f-022508c6a161",
     "name": "Megan Harvey",
-    "n": 7,
-    "synergy": -2.4
+    "n": 8,
+    "synergy": -2.2
    }
   ]
  },
@@ -30278,15 +31846,15 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.2,
     "confidence": 91,
     "rank": 127,
     "ratingGames": 51,
     "strengthOfPartners": 1,
-    "strengthOfOpponents": 0.2
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": [
@@ -30306,13 +31874,13 @@
     "pid": "2095ce62-211d-400f-b2a1-b7d03eecb270",
     "name": "Jessica Zook",
     "n": 3,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "02ac193a-6e5d-4859-80bf-c8c25a89c1c8",
     "name": "Adriene Khon",
     "n": 6,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "b0b23784-946d-4ba9-bfc9-e3a81d6ead7c",
@@ -30448,14 +32016,14 @@
     "strengthOfOpponents": -1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.4,
     "confidence": 77,
-    "rank": 283,
+    "rank": 282,
     "ratingGames": 15,
-    "strengthOfPartners": 0.3,
+    "strengthOfPartners": 0.2,
     "strengthOfOpponents": -1.1
    }
   ],
@@ -30533,14 +32101,14 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.8,
     "confidence": 57,
-    "rank": 175,
+    "rank": 172,
     "ratingGames": 6,
-    "strengthOfPartners": 1,
+    "strengthOfPartners": 0.9,
     "strengthOfOpponents": 0.5
    }
   ],
@@ -30649,6 +32217,17 @@
     "ratingGames": 10,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": -0.7
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.7,
+    "confidence": 66,
+    "rank": 184,
+    "ratingGames": 10,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": -0.7
    }
   ],
   "partners": [
@@ -30656,7 +32235,7 @@
     "pid": "ccc68505-7ec7-474a-a96f-891b618d657e",
     "name": "Kaleigh Hadley",
     "n": 4,
-    "synergy": -1.1
+    "synergy": -1.2
    }
   ]
  },
@@ -30725,12 +32304,12 @@
     "strengthOfOpponents": -0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.4,
     "confidence": 57,
-    "rank": 285,
+    "rank": 284,
     "ratingGames": 6,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": -0.4
@@ -30930,6 +32509,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Jersey Devil",
+    "homeAway": "A",
+    "w": 3,
+    "l": 5,
+    "gp": 8,
+    "pf": 150,
+    "pa": 150,
+    "mx": [
+     3,
+     1
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -31031,38 +32637,55 @@
     "ratingGames": 43,
     "strengthOfPartners": 2.7,
     "strengthOfOpponents": 1.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.6,
+    "confidence": 91,
+    "rank": 41,
+    "ratingGames": 51,
+    "strengthOfPartners": 2.6,
+    "strengthOfOpponents": 1.4
    }
   ],
   "partners": [
    {
+    "pid": "98c341d7-59e6-4f63-abf0-8bebd5644186",
+    "name": "Melody Grohotolski",
+    "n": 3,
+    "synergy": 2
+   },
+   {
     "pid": "9563cc4a-b081-44cf-9b85-7e13bb2859be",
     "name": "Dominic Ferraro",
     "n": 4,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
     "name": "Paige Metzler",
-    "n": 14,
+    "n": 16,
     "synergy": -0.1
    },
    {
     "pid": "53929301-6ce2-40b9-b161-9ca68e3d4eaf",
     "name": "Tejas Goculdas",
-    "n": 6,
-    "synergy": -0.3
+    "n": 8,
+    "synergy": -0.6
    },
    {
     "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
     "name": "Michael Velez",
-    "n": 4,
-    "synergy": -0.3
+    "n": 5,
+    "synergy": -0.8
    },
    {
     "pid": "a242cd39-8574-444a-99dc-95967faad87b",
     "name": "Will Delaney",
-    "n": 6,
-    "synergy": -1.1
+    "n": 7,
+    "synergy": -1.2
    }
   ]
  },
@@ -31420,6 +33043,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 0,
+    "l": 5,
+    "gp": 5,
+    "pf": 66,
+    "pa": 105,
+    "mx": [
+     0,
+     3
+    ],
+    "gn": [
+     0,
+     2
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -31565,62 +33215,73 @@
     "ratingGames": 71,
     "strengthOfPartners": 1,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.1,
+    "confidence": 93,
+    "rank": 131,
+    "ratingGames": 76,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
    {
-    "pid": "85b62c8d-b3e4-4f75-93ec-cf7b5097a2ac",
-    "name": "Kushal Thapa",
-    "n": 9,
-    "synergy": 1.5
-   },
-   {
     "pid": "56cf07d5-e5fe-42b9-a6ab-c30b2d4fe2c5",
     "name": "Heather Conger",
-    "n": 16,
+    "n": 18,
+    "synergy": 1.4
+   },
+   {
+    "pid": "85b62c8d-b3e4-4f75-93ec-cf7b5097a2ac",
+    "name": "Kushal Thapa",
+    "n": 10,
     "synergy": 1.4
    },
    {
     "pid": "ccc68505-7ec7-474a-a96f-891b618d657e",
     "name": "Kaleigh Hadley",
     "n": 13,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "08d8b68a-9fe1-42c5-a8cf-9a92eaa0535f",
     "name": "Matt Jump",
-    "n": 13,
-    "synergy": -0.2
+    "n": 14,
+    "synergy": -0.4
    },
    {
     "pid": "9b4b88bf-1f87-46cd-829a-84b82a424b82",
     "name": "Kylie Lupica",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.5
    },
    {
     "pid": "5f0dcbe9-bb0e-496d-99d2-06f01ff2c77b",
     "name": "Michelle Quach",
     "n": 3,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "a89121dd-192b-486d-b39d-18ee8447d641",
     "name": "Ryan Furman",
     "n": 4,
-    "synergy": -1
+    "synergy": -1.1
    },
    {
     "pid": "ac97d2bc-5ee7-4285-8eb3-e5650a0f6f6e",
     "name": "Christian Lupica",
     "n": 3,
-    "synergy": -1.3
+    "synergy": -1.1
    },
    {
     "pid": "f23a564b-06a9-455a-ad50-357e1b195991",
     "name": "Angela Tung",
-    "n": 3,
-    "synergy": -1.8
+    "n": 4,
+    "synergy": -2
    }
   ]
  },
@@ -32015,14 +33676,14 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.5,
     "confidence": 90,
-    "rank": 196,
+    "rank": 195,
     "ratingGames": 46,
-    "strengthOfPartners": 1.8,
+    "strengthOfPartners": 1.7,
     "strengthOfOpponents": 0.5
    }
   ],
@@ -32061,7 +33722,7 @@
     "pid": "17ae7f68-32f9-4610-8c29-4ffcad3ff0d8",
     "name": "Anuj Mehta",
     "n": 5,
-    "synergy": -1.9
+    "synergy": -2
    }
   ]
  },
@@ -32385,6 +34046,17 @@
     "playoffRound": 1,
     "seq": 20,
     "label": "P1",
+    "rating": 1.3,
+    "confidence": 91,
+    "rank": 120,
+    "ratingGames": 49,
+    "strengthOfPartners": 1.8,
+    "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.3,
     "confidence": 91,
     "rank": 120,
@@ -32782,6 +34454,17 @@
     "ratingGames": 50,
     "strengthOfPartners": 1.3,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.5,
+    "confidence": 91,
+    "rank": 106,
+    "ratingGames": 50,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -32789,13 +34472,13 @@
     "pid": "09d614ca-a9b2-44b6-a402-51046c6883af",
     "name": "Ali Husain",
     "n": 3,
-    "synergy": 1.9
+    "synergy": 1.8
    },
    {
     "pid": "5ccee070-0af8-4363-9ddb-6ce8ebce098f",
     "name": "Morgan Fishman",
     "n": 4,
-    "synergy": 1.3
+    "synergy": 1.2
    },
    {
     "pid": "0cb538a5-0d5d-47a7-b854-38394ac9652f",
@@ -32819,31 +34502,31 @@
     "pid": "455edf3d-7568-49ab-b20b-4b66591ed544",
     "name": "Meet Patel",
     "n": 4,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "b19effeb-3b70-4f48-b8d9-781026933e86",
     "name": "Rahul Purwah",
     "n": 6,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "2138af89-34bc-4ee2-9955-ff16f0997031",
     "name": "Amanda Kahriman",
     "n": 4,
-    "synergy": -0.3
+    "synergy": -0.4
    },
    {
     "pid": "1ea6675e-89bb-4917-bcb4-0c02a3be8416",
     "name": "Parth Patel",
     "n": 3,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "e3d7c7c2-6222-4f4d-b6b3-37931f24274b",
     "name": "Samuel Levinson",
     "n": 3,
-    "synergy": -1.3
+    "synergy": -1.4
    }
   ]
  },
@@ -33174,6 +34857,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 3,
+    "l": 2,
+    "gp": 5,
+    "pf": 94,
+    "pa": 99,
+    "mx": [
+     1,
+     2
+    ],
+    "gn": [
+     2,
+     0
+    ],
+    "cl": [
+     3,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -33308,38 +35018,49 @@
     "ratingGames": 68,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.8,
+    "confidence": 93,
+    "rank": 164,
+    "ratingGames": 73,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
    {
     "pid": "f23a564b-06a9-455a-ad50-357e1b195991",
     "name": "Angela Tung",
-    "n": 13,
-    "synergy": 2
+    "n": 15,
+    "synergy": 1.8
    },
    {
     "pid": "a89121dd-192b-486d-b39d-18ee8447d641",
     "name": "Ryan Furman",
-    "n": 5,
-    "synergy": 1.1
+    "n": 6,
+    "synergy": 1
    },
    {
     "pid": "f64b8044-4d67-413e-8d34-c1b9de570fcb",
     "name": "Mary Shaila Mendoza",
     "n": 4,
-    "synergy": 0.5
+    "synergy": 0.4
    },
    {
     "pid": "08d8b68a-9fe1-42c5-a8cf-9a92eaa0535f",
     "name": "Matt Jump",
-    "n": 11,
+    "n": 12,
     "synergy": 0.3
    },
    {
     "pid": "38b77cba-a727-446f-a587-bf2e41412fe6",
     "name": "Kristin Hui",
-    "n": 14,
-    "synergy": -0.3
+    "n": 15,
+    "synergy": -0.2
    },
    {
     "pid": "85b62c8d-b3e4-4f75-93ec-cf7b5097a2ac",
@@ -33351,18 +35072,18 @@
     "pid": "a4158a62-4d71-4657-b206-81d4af239b16",
     "name": "Matthew Reyes",
     "n": 8,
-    "synergy": -0.7
-   },
-   {
-    "pid": "9b4b88bf-1f87-46cd-829a-84b82a424b82",
-    "name": "Kylie Lupica",
-    "n": 3,
-    "synergy": -1.3
+    "synergy": -0.9
    },
    {
     "pid": "ac97d2bc-5ee7-4285-8eb3-e5650a0f6f6e",
     "name": "Christian Lupica",
     "n": 4,
+    "synergy": -1.4
+   },
+   {
+    "pid": "9b4b88bf-1f87-46cd-829a-84b82a424b82",
+    "name": "Kylie Lupica",
+    "n": 3,
     "synergy": -1.4
    }
   ]
@@ -33586,6 +35307,35 @@
     "subFor": null
    }
   ],
+  "playoffLog": [
+   {
+    "round": 2,
+    "opp": "Bounce Malvern",
+    "homeAway": "A",
+    "w": 3,
+    "l": 4,
+    "gp": 7,
+    "pf": 127,
+    "pa": 136,
+    "mx": [
+     1,
+     3
+    ],
+    "gn": [
+     2,
+     1
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
   "ratingHistory": [
    {
     "week": 2,
@@ -33720,15 +35470,15 @@
     "strengthOfOpponents": 1.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 2.6,
-    "confidence": 92,
-    "rank": 36,
-    "ratingGames": 60,
-    "strengthOfPartners": 1.6,
-    "strengthOfOpponents": 1.2
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.4,
+    "confidence": 93,
+    "rank": 47,
+    "ratingGames": 67,
+    "strengthOfPartners": 1.8,
+    "strengthOfOpponents": 1.3
    }
   ],
   "partners": [
@@ -33739,40 +35489,40 @@
     "synergy": 1.4
    },
    {
-    "pid": "6658ab78-4eee-48fb-aa13-0b6f14398a76",
-    "name": "Jj Pospiech",
-    "n": 3,
-    "synergy": 1.2
-   },
-   {
     "pid": "accc50ff-13a1-4349-9c6f-b725f2486931",
     "name": "Raaj Singh",
-    "n": 5,
-    "synergy": 1
-   },
-   {
-    "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
-    "name": "Matthew Mintz",
-    "n": 16,
-    "synergy": 0.6
+    "n": 6,
+    "synergy": 1.1
    },
    {
     "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
     "name": "Sophy Siv",
-    "n": 12,
+    "n": 14,
+    "synergy": 0.8
+   },
+   {
+    "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
+    "name": "Matthew Mintz",
+    "n": 17,
     "synergy": 0.5
+   },
+   {
+    "pid": "6658ab78-4eee-48fb-aa13-0b6f14398a76",
+    "name": "Jj Pospiech",
+    "n": 4,
+    "synergy": 0.3
    },
    {
     "pid": "a6be8670-4787-48dd-83ff-b2157062cb84",
     "name": "Jake Cohen",
     "n": 3,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "936fd285-0e07-4c08-94b0-57b3c19ac59e",
     "name": "Kelly Feng",
     "n": 3,
-    "synergy": -0.5
+    "synergy": -0.4
    },
    {
     "pid": "548c8320-7e09-4649-bd1f-78fb770ead6f",
@@ -33784,7 +35534,13 @@
     "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
     "name": "Jessica Hyman",
     "n": 5,
-    "synergy": -1.4
+    "synergy": -1.3
+   },
+   {
+    "pid": "3c9a8ef2-1e8c-45d0-9564-bd4618b5e29a",
+    "name": "Alexandra Smith",
+    "n": 3,
+    "synergy": -1.3
    }
   ]
  },
@@ -34098,6 +35854,17 @@
     "ratingGames": 41,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.2,
+    "confidence": 89,
+    "rank": 222,
+    "ratingGames": 41,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": [
@@ -34126,16 +35893,16 @@
     "synergy": 0.4
    },
    {
-    "pid": "7db392f5-b7ff-4a11-8d57-cf10c8a335e7",
-    "name": "Kevin Ha",
-    "n": 6,
-    "synergy": -0.4
-   },
-   {
     "pid": "e5f01707-981e-4780-8468-116c5e15f873",
     "name": "Kurt Henson",
     "n": 4,
     "synergy": -0.4
+   },
+   {
+    "pid": "7db392f5-b7ff-4a11-8d57-cf10c8a335e7",
+    "name": "Kevin Ha",
+    "n": 6,
+    "synergy": -0.5
    },
    {
     "pid": "3ab32a59-dfce-4029-b24e-15ccba22a150",
@@ -34369,14 +36136,14 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2.3,
     "confidence": 79,
-    "rank": 57,
+    "rank": 56,
     "ratingGames": 17,
-    "strengthOfPartners": 0.6,
+    "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.6
    }
   ],
@@ -34385,7 +36152,7 @@
     "pid": "02ac193a-6e5d-4859-80bf-c8c25a89c1c8",
     "name": "Adriene Khon",
     "n": 4,
-    "synergy": 1.6
+    "synergy": 1.7
    },
    {
     "pid": "4713d707-405c-4342-be20-dc4e2b47b544",
@@ -34802,12 +36569,12 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.1,
     "confidence": 92,
-    "rank": 71,
+    "rank": 67,
     "ratingGames": 62,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.8
@@ -34818,7 +36585,7 @@
     "pid": "2095ce62-211d-400f-b2a1-b7d03eecb270",
     "name": "Jessica Zook",
     "n": 15,
-    "synergy": 2
+    "synergy": 1.9
    },
    {
     "pid": "3478a097-ab58-413c-b90e-aef96e00fbfa",
@@ -34830,7 +36597,7 @@
     "pid": "d64db065-87c9-4e7f-989b-6f0ec53240c9",
     "name": "Jordan Clever",
     "n": 7,
-    "synergy": 0.2
+    "synergy": 0.1
    },
    {
     "pid": "02ac193a-6e5d-4859-80bf-c8c25a89c1c8",
@@ -34960,12 +36727,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1,
     "confidence": 75,
-    "rank": 149,
+    "rank": 153,
     "ratingGames": 14,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.5
@@ -35171,15 +36938,15 @@
     "strengthOfOpponents": -0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.2,
     "confidence": 75,
-    "rank": 347,
+    "rank": 345,
     "ratingGames": 14,
     "strengthOfPartners": 0.6,
-    "strengthOfOpponents": -0.9
+    "strengthOfOpponents": -1
    }
   ],
   "partners": [
@@ -35187,7 +36954,7 @@
     "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
     "name": "Kevin Sun",
     "n": 4,
-    "synergy": -0.1
+    "synergy": 0
    }
   ]
  },
@@ -35464,6 +37231,33 @@
     "teamGL": 6,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Ballers Philly",
+    "homeAway": "H",
+    "w": 2,
+    "l": 6,
+    "gp": 8,
+    "pf": 138,
+    "pa": 156,
+    "mx": [
+     2,
+     2
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -35598,6 +37392,17 @@
     "ratingGames": 71,
     "strengthOfPartners": 1.7,
     "strengthOfOpponents": 0.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.5,
+    "confidence": 94,
+    "rank": 102,
+    "ratingGames": 79,
+    "strengthOfPartners": 1.8,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": [
@@ -35605,43 +37410,43 @@
     "pid": "ca490492-2de9-4f43-a01d-e340d9f34788",
     "name": "Priya Narahari",
     "n": 5,
-    "synergy": 1.6
+    "synergy": 1.8
    },
    {
     "pid": "4d576bb5-e9e5-4ad1-a18f-022508c6a161",
     "name": "Megan Harvey",
-    "n": 15,
-    "synergy": 1
+    "n": 17,
+    "synergy": 0.9
    },
    {
-    "pid": "c586ef6f-ad9c-4a4d-b16b-499622349707",
-    "name": "Jacinth Chikkala",
-    "n": 11,
-    "synergy": 0.5
+    "pid": "fa43af77-3cd1-4e61-a8dc-bd714b65d517",
+    "name": "Nam Barsh",
+    "n": 7,
+    "synergy": 0.6
    },
    {
     "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
     "name": "Taina Wesner",
     "n": 3,
-    "synergy": 0.5
-   },
-   {
-    "pid": "fa43af77-3cd1-4e61-a8dc-bd714b65d517",
-    "name": "Nam Barsh",
-    "n": 5,
-    "synergy": 0
+    "synergy": 0.6
    },
    {
     "pid": "99779531-e32b-47d5-b580-171a74844d91",
     "name": "Chris Fratinardo",
     "n": 10,
-    "synergy": -0.3
+    "synergy": 0
+   },
+   {
+    "pid": "c586ef6f-ad9c-4a4d-b16b-499622349707",
+    "name": "Jacinth Chikkala",
+    "n": 12,
+    "synergy": 0
    },
    {
     "pid": "f2cb8ea7-ed55-42cc-be8e-9f8352a330e8",
     "name": "Matthew Kraft",
-    "n": 11,
-    "synergy": -0.3
+    "n": 12,
+    "synergy": -0.5
    },
    {
     "pid": "23871699-a12b-4eb6-89cb-62fec790e3fb",
@@ -35653,12 +37458,12 @@
     "pid": "75a01ddc-a43e-4853-bff8-5f88628c2204",
     "name": "Mara Boast",
     "n": 4,
-    "synergy": -1
+    "synergy": -0.9
    },
    {
     "pid": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
     "name": "Harvey Mitchell",
-    "n": 3,
+    "n": 5,
     "synergy": -1.4
    }
   ]
@@ -35951,15 +37756,15 @@
     "strengthOfOpponents": -1.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.4,
     "confidence": 88,
-    "rank": 365,
+    "rank": 366,
     "ratingGames": 39,
     "strengthOfPartners": 0.9,
-    "strengthOfOpponents": -1.4
+    "strengthOfOpponents": -1.3
    }
   ],
   "partners": [
@@ -35967,7 +37772,7 @@
     "pid": "31194d9a-69bf-4949-92b6-d5376144b8c5",
     "name": "Nathaniel Flores",
     "n": 7,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
     "pid": "afe42b67-1af8-4977-8bfa-893c9543536d",
@@ -35985,19 +37790,19 @@
     "pid": "d0db1fca-1182-4e0e-8d5c-980be84ac87f",
     "name": "Christopher Natividad",
     "n": 3,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "7db392f5-b7ff-4a11-8d57-cf10c8a335e7",
     "name": "Kevin Ha",
     "n": 4,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "027988d5-1c42-4102-b21a-bfce0434d664",
     "name": "Emily Su",
     "n": 7,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "fdb06ae5-2465-4c24-ad6c-ea21b86e2e0c",
@@ -36340,6 +38145,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 3,
+    "l": 2,
+    "gp": 5,
+    "pf": 93,
+    "pa": 95,
+    "mx": [
+     2,
+     0
+    ],
+    "gn": [
+     1,
+     2
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -36485,37 +38317,48 @@
     "ratingGames": 63,
     "strengthOfPartners": 2,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.1,
+    "confidence": 92,
+    "rank": 135,
+    "ratingGames": 68,
+    "strengthOfPartners": 2.1,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
    {
     "pid": "5f0dcbe9-bb0e-496d-99d2-06f01ff2c77b",
     "name": "Michelle Quach",
-    "n": 20,
+    "n": 22,
     "synergy": 1.3
    },
    {
     "pid": "166a70de-d49c-4fa0-9dbe-703976f26267",
     "name": "Tyler Fung",
-    "n": 11,
+    "n": 12,
     "synergy": 0.3
    },
    {
     "pid": "4e12c5c9-dcc8-48c8-96da-c0070a03583b",
     "name": "Evan Woerner",
-    "n": 13,
-    "synergy": -0.2
+    "n": 14,
+    "synergy": -0.4
    },
    {
     "pid": "38b77cba-a727-446f-a587-bf2e41412fe6",
     "name": "Kristin Hui",
     "n": 4,
-    "synergy": -0.9
+    "synergy": -1
    },
    {
     "pid": "85b62c8d-b3e4-4f75-93ec-cf7b5097a2ac",
     "name": "Kushal Thapa",
-    "n": 12,
+    "n": 13,
     "synergy": -1.1
    }
   ]
@@ -37003,6 +38846,17 @@
     "ratingGames": 88,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.7,
+    "confidence": 94,
+    "rank": 88,
+    "ratingGames": 88,
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -37016,19 +38870,19 @@
     "pid": "a4176c65-8252-4eee-b2cb-28b8b7f1f036",
     "name": "Jordan Brochin",
     "n": 17,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "981135da-5a2e-412e-8027-db5a4fdf09c0",
     "name": "Chelsea Convissar",
     "n": 15,
-    "synergy": -0.1
+    "synergy": -0.2
    },
    {
     "pid": "6aa4b196-23d0-4070-8825-2b1d4b80395d",
     "name": "Joseph Mizrahi",
     "n": 18,
-    "synergy": -0.3
+    "synergy": -0.2
    },
    {
     "pid": "f902ef24-02e2-46ed-a636-7b347d91e387",
@@ -37262,14 +39116,14 @@
     "strengthOfOpponents": -1.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.6,
     "confidence": 79,
     "rank": 296,
     "ratingGames": 22,
-    "strengthOfPartners": -0.3,
+    "strengthOfPartners": -0.4,
     "strengthOfOpponents": -1.4
    }
   ],
@@ -37278,7 +39132,7 @@
     "pid": "e61c60c8-6141-4d98-af74-740d4d849655",
     "name": "Kerry Shannon",
     "n": 4,
-    "synergy": 0.4
+    "synergy": 0.3
    },
    {
     "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
@@ -37641,6 +39495,17 @@
     "ratingGames": 47,
     "strengthOfPartners": 2.3,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.1,
+    "confidence": 90,
+    "rank": 228,
+    "ratingGames": 47,
+    "strengthOfPartners": 2.3,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -37654,7 +39519,7 @@
     "pid": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
     "name": "Paige Metzler",
     "n": 8,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "9563cc4a-b081-44cf-9b85-7e13bb2859be",
@@ -37666,13 +39531,13 @@
     "pid": "7d836ecc-e553-4966-9c12-2dc698a545d0",
     "name": "Adam Beck",
     "n": 9,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
     "name": "Claudya Elefante",
     "n": 13,
-    "synergy": -1.3
+    "synergy": -1.5
    }
   ]
  },
@@ -37942,12 +39807,12 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1.5,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.6,
     "confidence": 85,
-    "rank": 106,
+    "rank": 99,
     "ratingGames": 30,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.6
@@ -37958,25 +39823,25 @@
     "pid": "e0e0f273-d022-414b-bc6a-e32641effa86",
     "name": "Laura Kwasnoski",
     "n": 6,
-    "synergy": 1.9
+    "synergy": 1.8
    },
    {
     "pid": "cd92a1fd-5dd0-418c-8d0a-827936881713",
     "name": "Dylan Rice",
     "n": 11,
-    "synergy": 0.6
+    "synergy": 0.5
    },
    {
     "pid": "1591fbbb-7191-49bc-bc26-e936af3f947c",
     "name": "Vinay Shankar Galla",
     "n": 3,
-    "synergy": -0.9
+    "synergy": -1
    },
    {
     "pid": "eb8acf3f-de43-4af8-80b0-fd9d5887d80d",
     "name": "Jeremy Buckley",
     "n": 4,
-    "synergy": -0.9
+    "synergy": -1
    }
   ]
  },
@@ -38252,6 +40117,17 @@
     "ratingGames": 37,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1,
+    "confidence": 88,
+    "rank": 151,
+    "ratingGames": 37,
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -38265,7 +40141,7 @@
     "pid": "81aa351b-a41c-4bed-9678-59a55c35b0a4",
     "name": "Kristin Rinaldi",
     "n": 4,
-    "synergy": 0.5
+    "synergy": 0.4
    },
    {
     "pid": "709f64c3-318a-4615-8026-34fff221d79a",
@@ -38277,7 +40153,7 @@
     "pid": "55816295-00f5-4b9b-bec7-6192da7c66c2",
     "name": "Kevin Lo",
     "n": 5,
-    "synergy": -0.4
+    "synergy": -0.5
    }
   ]
  },
@@ -38726,6 +40602,17 @@
     "ratingGames": 77,
     "strengthOfPartners": 2.1,
     "strengthOfOpponents": 1.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.3,
+    "confidence": 94,
+    "rank": 52,
+    "ratingGames": 77,
+    "strengthOfPartners": 2.1,
+    "strengthOfOpponents": 1.2
    }
   ],
   "partners": [
@@ -38739,13 +40626,13 @@
     "pid": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
     "name": "Harvey Mitchell",
     "n": 11,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
     "pid": "ca490492-2de9-4f43-a01d-e340d9f34788",
     "name": "Priya Narahari",
     "n": 4,
-    "synergy": 0.5
+    "synergy": 0.4
    },
    {
     "pid": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
@@ -38760,28 +40647,28 @@
     "synergy": 0.1
    },
    {
+    "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
+    "name": "Jeff Zamorski",
+    "n": 10,
+    "synergy": 0
+   },
+   {
     "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
     "name": "Taina Wesner",
     "n": 14,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "23871699-a12b-4eb6-89cb-62fec790e3fb",
     "name": "Michael Taylor",
     "n": 4,
-    "synergy": -0.2
-   },
-   {
-    "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
-    "name": "Jeff Zamorski",
-    "n": 10,
-    "synergy": -0.3
+    "synergy": -0.1
    },
    {
     "pid": "fa43af77-3cd1-4e61-a8dc-bd714b65d517",
     "name": "Nam Barsh",
     "n": 9,
-    "synergy": -0.7
+    "synergy": -0.9
    }
   ]
  },
@@ -39111,6 +40998,17 @@
     "ratingGames": 50,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.4,
+    "confidence": 90,
+    "rank": 114,
+    "ratingGames": 50,
+    "strengthOfPartners": -0.3,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -39148,7 +41046,7 @@
     "pid": "31d46bdc-ddd7-4a47-b2e6-1fc98e1785b2",
     "name": "Oscar Montoya",
     "n": 3,
-    "synergy": -0.6
+    "synergy": -0.7
    },
    {
     "pid": "81aa351b-a41c-4bed-9678-59a55c35b0a4",
@@ -39630,6 +41528,17 @@
     "ratingGames": 70,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.3,
+    "confidence": 93,
+    "rank": 117,
+    "ratingGames": 70,
+    "strengthOfPartners": 0.8,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -39643,13 +41552,13 @@
     "pid": "3d7e1245-6f10-41b4-97e2-e3488ff364e3",
     "name": "Michelle Sciarillo",
     "n": 6,
-    "synergy": 1.2
+    "synergy": 1.1
    },
    {
     "pid": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0",
     "name": "Daniel Antonelli",
     "n": 16,
-    "synergy": 0.7
+    "synergy": 0.6
    },
    {
     "pid": "1dc544a2-42b1-41ed-b06d-d53cb2068d2f",
@@ -39932,12 +41841,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.3,
     "confidence": 87,
-    "rank": 123,
+    "rank": 122,
     "ratingGames": 33,
     "strengthOfPartners": 1.5,
     "strengthOfOpponents": 0.2
@@ -40254,6 +42163,17 @@
     "ratingGames": 30,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 1.7
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.3,
+    "confidence": 86,
+    "rank": 55,
+    "ratingGames": 30,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 1.7
    }
   ],
   "partners": [
@@ -40279,13 +42199,13 @@
     "pid": "2ee28d63-2f38-468f-b824-9b17aa938413",
     "name": "Daniel Ehala",
     "n": 4,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "efe3ef0c-82f8-4370-89cc-ec41bd6719cc",
     "name": "Christopher Yang",
     "n": 4,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "0e35b16c-8027-4994-b04f-fd146d6d1709",
@@ -40437,15 +42357,15 @@
     "strengthOfOpponents": -2.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.6,
     "confidence": 63,
     "rank": 298,
     "ratingGames": 8,
     "strengthOfPartners": -1.1,
-    "strengthOfOpponents": -2.1
+    "strengthOfOpponents": -2
    }
   ],
   "partners": []
@@ -40493,15 +42413,15 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.6,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.5,
     "confidence": 63,
-    "rank": 188,
+    "rank": 198,
     "ratingGames": 8,
     "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -0.1
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": []
@@ -40833,6 +42753,33 @@
     "teamGL": 6,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Ballers Philly",
+    "homeAway": "H",
+    "w": 4,
+    "l": 4,
+    "gp": 8,
+    "pf": 154,
+    "pa": 150,
+    "mx": [
+     2,
+     2
+    ],
+    "gn": [
+     2,
+     2
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -40978,20 +42925,31 @@
     "ratingGames": 84,
     "strengthOfPartners": 2.1,
     "strengthOfOpponents": 1.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.8,
+    "confidence": 94,
+    "rank": 30,
+    "ratingGames": 92,
+    "strengthOfPartners": 2.2,
+    "strengthOfOpponents": 1.4
    }
   ],
   "partners": [
    {
     "pid": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
     "name": "Emily Ocasio",
-    "n": 9,
-    "synergy": 1.3
+    "n": 11,
+    "synergy": 1.2
    },
    {
     "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
     "name": "Jeff Zamorski",
-    "n": 15,
-    "synergy": 1
+    "n": 17,
+    "synergy": 0.9
    },
    {
     "pid": "99779531-e32b-47d5-b580-171a74844d91",
@@ -41002,14 +42960,14 @@
    {
     "pid": "fa43af77-3cd1-4e61-a8dc-bd714b65d517",
     "name": "Nam Barsh",
-    "n": 14,
-    "synergy": 0.3
+    "n": 16,
+    "synergy": 0.2
    },
    {
     "pid": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
     "name": "Harvey Mitchell",
-    "n": 7,
-    "synergy": -0.1
+    "n": 8,
+    "synergy": 0
    },
    {
     "pid": "2c32e081-24bc-4910-93a2-fd247ded68fd",
@@ -41026,8 +42984,8 @@
    {
     "pid": "f2cb8ea7-ed55-42cc-be8e-9f8352a330e8",
     "name": "Matthew Kraft",
-    "n": 7,
-    "synergy": -2.4
+    "n": 8,
+    "synergy": -2.2
    }
   ]
  },
@@ -41541,6 +43499,17 @@
     "ratingGames": 84,
     "strengthOfPartners": 1.4,
     "strengthOfOpponents": 1.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.1,
+    "confidence": 94,
+    "rank": 66,
+    "ratingGames": 84,
+    "strengthOfPartners": 1.4,
+    "strengthOfOpponents": 1.3
    }
   ],
   "partners": [
@@ -41557,22 +43526,22 @@
     "synergy": 0.9
    },
    {
-    "pid": "b312fbd5-22d1-4445-bff8-9bf18d762438",
-    "name": "Jingru Du",
-    "n": 11,
-    "synergy": 0.8
-   },
-   {
     "pid": "eea6a616-e242-4a3c-9a46-098432e0ab91",
     "name": "Elliott Bauer",
     "n": 15,
     "synergy": 0.8
    },
    {
+    "pid": "b312fbd5-22d1-4445-bff8-9bf18d762438",
+    "name": "Jingru Du",
+    "n": 11,
+    "synergy": 0.7
+   },
+   {
     "pid": "78c6db04-57fc-4d21-ada7-80390f74e5c4",
     "name": "Nicolas Ha",
     "n": 3,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "0f8e4988-5c5f-4023-bb2f-a9452618ce52",
@@ -41590,7 +43559,7 @@
     "pid": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc",
     "name": "Tessa Arendt",
     "n": 19,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "26bb625f-1de2-4b78-95d6-de6e7b81fe6a",
@@ -41792,6 +43761,33 @@
     "teamGL": 6,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Ballers Philly",
+    "homeAway": "H",
+    "w": 5,
+    "l": 1,
+    "gp": 6,
+    "pf": 122,
+    "pa": 90,
+    "mx": [
+     3,
+     0
+    ],
+    "gn": [
+     2,
+     1
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -41926,38 +43922,55 @@
     "ratingGames": 43,
     "strengthOfPartners": 1.8,
     "strengthOfOpponents": 0.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.7,
+    "confidence": 90,
+    "rank": 94,
+    "ratingGames": 49,
+    "strengthOfPartners": 1.7,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
    {
-    "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
-    "name": "Taina Wesner",
-    "n": 7,
-    "synergy": 0.8
-   },
-   {
-    "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
-    "name": "Jeff Zamorski",
-    "n": 11,
-    "synergy": 0.5
-   },
-   {
     "pid": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
     "name": "Emily Ocasio",
-    "n": 3,
-    "synergy": 0
+    "n": 4,
+    "synergy": 1
+   },
+   {
+    "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
+    "name": "Taina Wesner",
+    "n": 9,
+    "synergy": 0.6
    },
    {
     "pid": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
     "name": "Harvey Mitchell",
-    "n": 7,
-    "synergy": -0.6
+    "n": 8,
+    "synergy": 0
+   },
+   {
+    "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
+    "name": "Jeff Zamorski",
+    "n": 12,
+    "synergy": 0
+   },
+   {
+    "pid": "2c32e081-24bc-4910-93a2-fd247ded68fd",
+    "name": "Andrew Mavraganis",
+    "n": 3,
+    "synergy": 0
    },
    {
     "pid": "75a01ddc-a43e-4853-bff8-5f88628c2204",
     "name": "Mara Boast",
     "n": 6,
-    "synergy": -1.6
+    "synergy": -1.7
    }
   ]
  },
@@ -42341,6 +44354,17 @@
     "ratingGames": 52,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 1.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.5,
+    "confidence": 91,
+    "rank": 42,
+    "ratingGames": 52,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 1.2
    }
   ],
   "partners": [
@@ -42378,7 +44402,7 @@
     "pid": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2",
     "name": "Daniel Borgia",
     "n": 5,
-    "synergy": -1.9
+    "synergy": -2
    }
   ]
  },
@@ -42708,6 +44732,17 @@
     "ratingGames": 50,
     "strengthOfPartners": 1,
     "strengthOfOpponents": 0.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.6,
+    "confidence": 91,
+    "rank": 186,
+    "ratingGames": 50,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
@@ -42745,7 +44780,7 @@
     "pid": "30b75fd5-95cf-4a1a-b296-10e7e381166e",
     "name": "Shayne Clowar",
     "n": 5,
-    "synergy": -1.3
+    "synergy": -1.4
    },
    {
     "pid": "17cc768d-f6c8-484c-814e-063d17cec72f",
@@ -43055,6 +45090,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 4,
+    "l": 4,
+    "gp": 8,
+    "pf": 149,
+    "pa": 152,
+    "mx": [
+     4,
+     0
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 7,
+    "teamGL": 25,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -43200,6 +45262,17 @@
     "ratingGames": 84,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.6,
+    "confidence": 94,
+    "rank": 97,
+    "ratingGames": 92,
+    "strengthOfPartners": 0.8,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -43207,49 +45280,49 @@
     "pid": "1cb920b0-3fa7-418b-8240-daa87652e592",
     "name": "Ashley Hyde",
     "n": 5,
-    "synergy": 1.9
+    "synergy": 1.8
    },
    {
     "pid": "d6b1f30d-fc49-4927-9868-73955559d98a",
     "name": "Joreen Sun",
     "n": 3,
-    "synergy": 0.9
+    "synergy": 0.8
    },
    {
     "pid": "a44398f7-39fd-4373-8499-d4cfd364055c",
     "name": "Tristan Lane",
-    "n": 18,
-    "synergy": 0.5
+    "n": 20,
+    "synergy": 0.7
    },
    {
     "pid": "4a188481-bbb3-4d7b-b507-89f74d58af12",
     "name": "Paige Rebeccah Smith",
     "n": 20,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "d99428a2-b91c-460f-b2d4-cf3ce96f0643",
     "name": "Jake Laifer",
     "n": 4,
-    "synergy": -0.1
+    "synergy": -0.2
    },
    {
     "pid": "e97c7621-b35b-43f9-ad74-30ef1c365a59",
     "name": "Sharon Mathison",
-    "n": 3,
-    "synergy": -1
+    "n": 5,
+    "synergy": -0.5
    },
    {
     "pid": "6af88387-5e2b-4ea7-b732-22885e4931a8",
     "name": "Elliott Albanese",
-    "n": 14,
-    "synergy": -1.2
+    "n": 16,
+    "synergy": -0.7
    },
    {
     "pid": "e7f278dd-8790-4223-9d89-074a9da7b0a1",
     "name": "Maria Valencia",
-    "n": 5,
-    "synergy": -1.4
+    "n": 7,
+    "synergy": -1.6
    }
   ]
  },
@@ -43649,12 +45722,12 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 2.4,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.3,
     "confidence": 93,
-    "rank": 48,
+    "rank": 53,
     "ratingGames": 76,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.7
@@ -43665,13 +45738,13 @@
     "pid": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
     "name": "Sree Harsha Konduru",
     "n": 4,
-    "synergy": 1.2
+    "synergy": 1.3
    },
    {
     "pid": "462f3a15-22ed-4fa3-b698-78678a5d6966",
     "name": "Natasha De Carvalho",
     "n": 8,
-    "synergy": 1
+    "synergy": 1.1
    },
    {
     "pid": "6e92db16-8465-411e-bc3f-935badc74f47",
@@ -43689,19 +45762,19 @@
     "pid": "87358255-41e8-42ed-a7bd-97cf151f43c8",
     "name": "Danielle Mironova",
     "n": 11,
-    "synergy": 0.2
+    "synergy": 0.3
+   },
+   {
+    "pid": "5fd7e152-10cf-4669-bcf2-09a067870bf0",
+    "name": "Stephanie Moniz",
+    "n": 3,
+    "synergy": 0.1
    },
    {
     "pid": "d56483b8-a5b8-4c1f-8437-39fcf90a5030",
     "name": "Alice Napolitano",
     "n": 3,
     "synergy": 0.1
-   },
-   {
-    "pid": "5fd7e152-10cf-4669-bcf2-09a067870bf0",
-    "name": "Stephanie Moniz",
-    "n": 3,
-    "synergy": 0
    },
    {
     "pid": "7f80a6cd-0daa-4c81-b9ff-7c0b863a24ae",
@@ -44227,6 +46300,17 @@
     "ratingGames": 93,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.9,
+    "confidence": 94,
+    "rank": 155,
+    "ratingGames": 93,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": [
@@ -44234,7 +46318,7 @@
     "pid": "0d66e1a1-34a2-49cb-90c2-2fc6345552e4",
     "name": "Rich Pacailler",
     "n": 14,
-    "synergy": 1.8
+    "synergy": 1.7
    },
    {
     "pid": "957ef2de-1e80-4ec9-b5cd-96d11bef6383",
@@ -44246,7 +46330,7 @@
     "pid": "dae9f061-a8d1-4c21-97b1-cf7cd9e60322",
     "name": "Ethan Rosen",
     "n": 17,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "a82d98f2-cb23-4bd2-95fe-11731dfd2749",
@@ -44264,7 +46348,7 @@
     "pid": "981135da-5a2e-412e-8027-db5a4fdf09c0",
     "name": "Chelsea Convissar",
     "n": 4,
-    "synergy": -1.3
+    "synergy": -1.4
    },
    {
     "pid": "4f18852d-92e3-4be7-8e3c-b65f093d9b33",
@@ -44273,15 +46357,15 @@
     "synergy": -1.6
    },
    {
-    "pid": "f902ef24-02e2-46ed-a636-7b347d91e387",
-    "name": "Eugene Yudelson",
-    "n": 9,
-    "synergy": -1.9
-   },
-   {
     "pid": "baebeba7-cf9d-47cb-b73b-03849bc01a04",
     "name": "Rodney Sanchez",
     "n": 5,
+    "synergy": -2
+   },
+   {
+    "pid": "f902ef24-02e2-46ed-a636-7b347d91e387",
+    "name": "Eugene Yudelson",
+    "n": 9,
     "synergy": -2
    }
   ]
@@ -44514,6 +46598,17 @@
     "ratingGames": 31,
     "strengthOfPartners": 2.1,
     "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.3,
+    "confidence": 87,
+    "rank": 267,
+    "ratingGames": 31,
+    "strengthOfPartners": 2.1,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
@@ -44545,7 +46640,7 @@
     "pid": "1406ff1f-3597-4128-a629-7dfd1dfe1323",
     "name": "Anthony Ursino",
     "n": 3,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "5ccee070-0af8-4363-9ddb-6ce8ebce098f",
@@ -44724,9 +46819,9 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.3,
     "confidence": 74,
     "rank": 124,
@@ -45162,12 +47257,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.1,
     "confidence": 93,
-    "rank": 241,
+    "rank": 243,
     "ratingGames": 70,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0
@@ -45178,7 +47273,7 @@
     "pid": "c314fe29-19de-4c08-956b-ae10493edcc8",
     "name": "Perri Goldstein",
     "n": 4,
-    "synergy": 1.3
+    "synergy": 1.2
    },
    {
     "pid": "a4176c65-8252-4eee-b2cb-28b8b7f1f036",
@@ -45190,13 +47285,13 @@
     "pid": "957ef2de-1e80-4ec9-b5cd-96d11bef6383",
     "name": "Gabby Gonzalez",
     "n": 12,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "981135da-5a2e-412e-8027-db5a4fdf09c0",
     "name": "Chelsea Convissar",
     "n": 7,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "ac5e76e4-8200-438e-b915-ee397f9af45c",
@@ -45479,12 +47574,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.5,
     "confidence": 88,
-    "rank": 197,
+    "rank": 196,
     "ratingGames": 36,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.2
@@ -45513,7 +47608,7 @@
     "pid": "be10853a-1f2c-4b56-8fd7-902ddc686401",
     "name": "David Brandolph",
     "n": 3,
-    "synergy": 0.8
+    "synergy": 0.9
    },
    {
     "pid": "714331ee-d124-483d-a89e-11d1431a7fca",
@@ -45838,14 +47933,14 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 2.6,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.5,
     "confidence": 90,
-    "rank": 39,
+    "rank": 43,
     "ratingGames": 43,
-    "strengthOfPartners": 0.6,
+    "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.8
    }
   ],
@@ -45854,31 +47949,31 @@
     "pid": "ee3f2c63-99d9-48cf-9fdf-ccd732f638bc",
     "name": "Rachel Neuman",
     "n": 7,
-    "synergy": 1.1
+    "synergy": 1.3
    },
    {
     "pid": "e8036546-eecf-466f-8b07-52272a291104",
     "name": "Kylie Moulin",
     "n": 10,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "cd92a1fd-5dd0-418c-8d0a-827936881713",
     "name": "Dylan Rice",
     "n": 6,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "97a33ff9-4337-4782-8906-226561b07c72",
     "name": "Caitlyn Suchanic",
     "n": 4,
-    "synergy": 0.2
+    "synergy": 0.3
    },
    {
     "pid": "eb8acf3f-de43-4af8-80b0-fd9d5887d80d",
     "name": "Jeremy Buckley",
     "n": 5,
-    "synergy": -1.7
+    "synergy": -1.6
    }
   ]
  },
@@ -46262,6 +48357,17 @@
     "ratingGames": 53,
     "strengthOfPartners": 1.7,
     "strengthOfOpponents": 1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.3,
+    "confidence": 91,
+    "rank": 119,
+    "ratingGames": 53,
+    "strengthOfPartners": 1.7,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": [
@@ -46269,13 +48375,19 @@
     "pid": "f2cb8ea7-ed55-42cc-be8e-9f8352a330e8",
     "name": "Matthew Kraft",
     "n": 12,
-    "synergy": 2.5
+    "synergy": 2.6
    },
    {
     "pid": "fa43af77-3cd1-4e61-a8dc-bd714b65d517",
     "name": "Nam Barsh",
     "n": 6,
     "synergy": 0.1
+   },
+   {
+    "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
+    "name": "Taina Wesner",
+    "n": 5,
+    "synergy": -0.4
    },
    {
     "pid": "4d576bb5-e9e5-4ad1-a18f-022508c6a161",
@@ -46290,22 +48402,16 @@
     "synergy": -0.5
    },
    {
-    "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
-    "name": "Taina Wesner",
-    "n": 5,
-    "synergy": -0.5
-   },
-   {
     "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
     "name": "Jeff Zamorski",
     "n": 4,
-    "synergy": -1
+    "synergy": -0.9
    },
    {
     "pid": "c586ef6f-ad9c-4a4d-b16b-499622349707",
     "name": "Jacinth Chikkala",
     "n": 6,
-    "synergy": -1.6
+    "synergy": -1.7
    }
   ]
  },
@@ -46663,6 +48769,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Bounce Malvern",
+    "homeAway": "A",
+    "w": 5,
+    "l": 2,
+    "gp": 7,
+    "pf": 143,
+    "pa": 124,
+    "mx": [
+     2,
+     2
+    ],
+    "gn": [
+     3,
+     0
+    ],
+    "cl": [
+     2,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -46808,6 +48941,17 @@
     "ratingGames": 92,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.2,
+    "confidence": 95,
+    "rank": 59,
+    "ratingGames": 99,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": [
@@ -46815,61 +48959,61 @@
     "pid": "3c9a8ef2-1e8c-45d0-9564-bd4618b5e29a",
     "name": "Alexandra Smith",
     "n": 6,
-    "synergy": 1
+    "synergy": 1.1
+   },
+   {
+    "pid": "76874590-6501-40f8-ab24-7df0fb631c71",
+    "name": "Chase Thomas",
+    "n": 12,
+    "synergy": 0.7
    },
    {
     "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
     "name": "Lindsey Allumbaugh",
-    "n": 16,
-    "synergy": 0.6
+    "n": 17,
+    "synergy": 0.5
    },
    {
     "pid": "a6be8670-4787-48dd-83ff-b2157062cb84",
     "name": "Jake Cohen",
     "n": 5,
-    "synergy": 0.5
-   },
-   {
-    "pid": "accc50ff-13a1-4349-9c6f-b725f2486931",
-    "name": "Raaj Singh",
-    "n": 8,
-    "synergy": 0.1
-   },
-   {
-    "pid": "76874590-6501-40f8-ab24-7df0fb631c71",
-    "name": "Chase Thomas",
-    "n": 11,
-    "synergy": 0.1
+    "synergy": 0.4
    },
    {
     "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
     "name": "Jessica Hyman",
-    "n": 14,
+    "n": 15,
     "synergy": 0.1
+   },
+   {
+    "pid": "548c8320-7e09-4649-bd1f-78fb770ead6f",
+    "name": "Alin Piranian",
+    "n": 8,
+    "synergy": 0
+   },
+   {
+    "pid": "accc50ff-13a1-4349-9c6f-b725f2486931",
+    "name": "Raaj Singh",
+    "n": 10,
+    "synergy": -0.2
    },
    {
     "pid": "b933475f-e6a9-4716-a60a-acfbd36ec14c",
     "name": "Se Jun Kim",
     "n": 8,
-    "synergy": -0.2
-   },
-   {
-    "pid": "548c8320-7e09-4649-bd1f-78fb770ead6f",
-    "name": "Alin Piranian",
-    "n": 6,
-    "synergy": -0.5
-   },
-   {
-    "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
-    "name": "Sophy Siv",
-    "n": 3,
-    "synergy": -1.6
+    "synergy": -0.3
    },
    {
     "pid": "2781e45d-77e0-4ec8-9796-1f54400fe031",
     "name": "Arjun Kumble",
     "n": 4,
     "synergy": -1.7
+   },
+   {
+    "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
+    "name": "Sophy Siv",
+    "n": 3,
+    "synergy": -1.8
    }
   ]
  },
@@ -47329,6 +49473,17 @@
     "ratingGames": 61,
     "strengthOfPartners": 1.5,
     "strengthOfOpponents": 0.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.3,
+    "confidence": 92,
+    "rank": 118,
+    "ratingGames": 61,
+    "strengthOfPartners": 1.5,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
@@ -47372,7 +49527,7 @@
     "pid": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc",
     "name": "Tessa Arendt",
     "n": 7,
-    "synergy": -1.5
+    "synergy": -1.4
    },
    {
     "pid": "b312fbd5-22d1-4445-bff8-9bf18d762438",
@@ -47827,20 +49982,31 @@
     "ratingGames": 67,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.6,
+    "confidence": 93,
+    "rank": 38,
+    "ratingGames": 67,
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": [
+   {
+    "pid": "515009fd-ac6a-4124-a871-dff85a118781",
+    "name": "Hiep Pham",
+    "n": 4,
+    "synergy": 1.7
+   },
    {
     "pid": "0534f11f-c60b-49bf-8407-3d2ce0f1b7a0",
     "name": "Chuang Li",
     "n": 6,
     "synergy": 1.7
-   },
-   {
-    "pid": "515009fd-ac6a-4124-a871-dff85a118781",
-    "name": "Hiep Pham",
-    "n": 4,
-    "synergy": 1.6
    },
    {
     "pid": "3478a097-ab58-413c-b90e-aef96e00fbfa",
@@ -47858,7 +50024,7 @@
     "pid": "4713d707-405c-4342-be20-dc4e2b47b544",
     "name": "Amy Ly",
     "n": 3,
-    "synergy": 0.5
+    "synergy": 0.4
    },
    {
     "pid": "714331ee-d124-483d-a89e-11d1431a7fca",
@@ -47870,7 +50036,7 @@
     "pid": "e6c25e67-a12c-4e07-b519-8c22579dbeaa",
     "name": "Danny Vazquez",
     "n": 6,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "6a68ba8e-9700-4e5a-b54e-07160dac5c68",
@@ -47894,7 +50060,7 @@
     "pid": "2095ce62-211d-400f-b2a1-b7d03eecb270",
     "name": "Jessica Zook",
     "n": 4,
-    "synergy": -1.7
+    "synergy": -1.8
    }
   ]
  },
@@ -48224,6 +50390,17 @@
     "ratingGames": 47,
     "strengthOfPartners": 1.5,
     "strengthOfOpponents": 0.7
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2,
+    "confidence": 90,
+    "rank": 76,
+    "ratingGames": 47,
+    "strengthOfPartners": 1.5,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
@@ -48255,7 +50432,7 @@
     "pid": "e3d7c7c2-6222-4f4d-b6b3-37931f24274b",
     "name": "Samuel Levinson",
     "n": 3,
-    "synergy": 0
+    "synergy": 0.1
    },
    {
     "pid": "455edf3d-7568-49ab-b20b-4b66591ed544",
@@ -48466,12 +50643,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.8,
     "confidence": 88,
-    "rank": 88,
+    "rank": 87,
     "ratingGames": 35,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.4
@@ -48479,16 +50656,16 @@
   ],
   "partners": [
    {
-    "pid": "d031a0dc-141e-4181-8d4c-bb3fd9b70383",
-    "name": "Joyce Yu",
-    "n": 4,
-    "synergy": 1.4
-   },
-   {
     "pid": "19d10737-b8cb-4106-9b6d-1c9aced87b19",
     "name": "Christopher Venuto",
     "n": 4,
     "synergy": 1.4
+   },
+   {
+    "pid": "d031a0dc-141e-4181-8d4c-bb3fd9b70383",
+    "name": "Joyce Yu",
+    "n": 4,
+    "synergy": 1.3
    },
    {
     "pid": "6774a445-ef5d-478f-a7ca-d77c9217d1aa",
@@ -48657,9 +50834,9 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.7,
     "confidence": 75,
     "rank": 183,
@@ -48679,7 +50856,7 @@
     "pid": "c6482905-6954-4241-a6c3-ba077c367846",
     "name": "Uzoma Nwankwo",
     "n": 3,
-    "synergy": 0
+    "synergy": 0.1
    }
   ]
  },
@@ -48737,12 +50914,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.4,
     "confidence": 43,
-    "rank": 286,
+    "rank": 285,
     "ratingGames": 5,
     "strengthOfPartners": 2.5,
     "strengthOfOpponents": -0.1
@@ -48848,14 +51025,14 @@
     "strengthOfOpponents": 1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2.7,
     "confidence": 52,
-    "rank": 34,
+    "rank": 37,
     "ratingGames": 5,
-    "strengthOfPartners": -0.8,
+    "strengthOfPartners": -0.7,
     "strengthOfOpponents": 1.1
    }
   ],
@@ -49161,6 +51338,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Bounce Malvern",
+    "homeAway": "A",
+    "w": 1,
+    "l": 5,
+    "gp": 6,
+    "pf": 99,
+    "pa": 115,
+    "mx": [
+     1,
+     3
+    ],
+    "gn": [
+     0,
+     2
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -49306,20 +51510,43 @@
     "ratingGames": 76,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.7,
+    "confidence": 94,
+    "rank": 174,
+    "ratingGames": 82,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
    {
-    "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
-    "name": "Sophy Siv",
-    "n": 5,
+    "pid": "accc50ff-13a1-4349-9c6f-b725f2486931",
+    "name": "Raaj Singh",
+    "n": 4,
     "synergy": 1.4
    },
    {
     "pid": "548c8320-7e09-4649-bd1f-78fb770ead6f",
     "name": "Alin Piranian",
-    "n": 8,
-    "synergy": 1.4
+    "n": 9,
+    "synergy": 1.2
+   },
+   {
+    "pid": "2781e45d-77e0-4ec8-9796-1f54400fe031",
+    "name": "Arjun Kumble",
+    "n": 11,
+    "synergy": 0.8
+   },
+   {
+    "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
+    "name": "Sophy Siv",
+    "n": 6,
+    "synergy": 0.8
    },
    {
     "pid": "936fd285-0e07-4c08-94b0-57b3c19ac59e",
@@ -49328,28 +51555,22 @@
     "synergy": 0.7
    },
    {
-    "pid": "2781e45d-77e0-4ec8-9796-1f54400fe031",
-    "name": "Arjun Kumble",
-    "n": 10,
-    "synergy": 0.6
-   },
-   {
-    "pid": "accc50ff-13a1-4349-9c6f-b725f2486931",
-    "name": "Raaj Singh",
-    "n": 3,
-    "synergy": 0.5
-   },
-   {
     "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
     "name": "Matthew Mintz",
-    "n": 14,
+    "n": 15,
     "synergy": 0.1
    },
    {
     "pid": "76874590-6501-40f8-ab24-7df0fb631c71",
     "name": "Chase Thomas",
     "n": 3,
-    "synergy": -0.1
+    "synergy": 0
+   },
+   {
+    "pid": "6658ab78-4eee-48fb-aa13-0b6f14398a76",
+    "name": "Jj Pospiech",
+    "n": 3,
+    "synergy": -0.3
    },
    {
     "pid": "b07b7480-a964-459c-b47e-5c0f4a8774e9",
@@ -49361,13 +51582,13 @@
     "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
     "name": "Lindsey Allumbaugh",
     "n": 5,
-    "synergy": -1.4
+    "synergy": -1.3
    },
    {
     "pid": "3c9a8ef2-1e8c-45d0-9564-bd4618b5e29a",
     "name": "Alexandra Smith",
     "n": 6,
-    "synergy": -2.2
+    "synergy": -2
    }
   ]
  },
@@ -49681,6 +51902,17 @@
     "ratingGames": 39,
     "strengthOfPartners": 1.3,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1,
+    "confidence": 89,
+    "rank": 150,
+    "ratingGames": 39,
+    "strengthOfPartners": 1.4,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -49706,13 +51938,13 @@
     "pid": "e3265662-58db-492d-a542-f44dd689cd34",
     "name": "Erin Cheng",
     "n": 3,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "31194d9a-69bf-4949-92b6-d5376144b8c5",
     "name": "Nathaniel Flores",
     "n": 9,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "7dcd9e34-fb5f-42ca-b990-40589f7602af",
@@ -49724,7 +51956,7 @@
     "pid": "dfc18c0e-5fa5-48ae-8b62-2a8f13904ed0",
     "name": "Jane Lin",
     "n": 3,
-    "synergy": -1.8
+    "synergy": -1.7
    }
   ]
  },
@@ -50082,6 +52314,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 1,
+    "l": 6,
+    "gp": 7,
+    "pf": 117,
+    "pa": 142,
+    "mx": [
+     1,
+     2
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     0,
+     3
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -50227,6 +52486,17 @@
     "ratingGames": 77,
     "strengthOfPartners": 1.4,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1,
+    "confidence": 94,
+    "rank": 144,
+    "ratingGames": 84,
+    "strengthOfPartners": 1.5,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
@@ -50234,55 +52504,55 @@
     "pid": "a4158a62-4d71-4657-b206-81d4af239b16",
     "name": "Matthew Reyes",
     "n": 10,
-    "synergy": 1
+    "synergy": 1.1
    },
    {
     "pid": "ac97d2bc-5ee7-4285-8eb3-e5650a0f6f6e",
     "name": "Christian Lupica",
-    "n": 18,
-    "synergy": 0.8
+    "n": 19,
+    "synergy": 0.7
    },
    {
     "pid": "a89121dd-192b-486d-b39d-18ee8447d641",
     "name": "Ryan Furman",
-    "n": 11,
-    "synergy": 0.5
-   },
-   {
-    "pid": "f23a564b-06a9-455a-ad50-357e1b195991",
-    "name": "Angela Tung",
-    "n": 4,
-    "synergy": 0.5
+    "n": 13,
+    "synergy": 0.6
    },
    {
     "pid": "f64b8044-4d67-413e-8d34-c1b9de570fcb",
     "name": "Mary Shaila Mendoza",
     "n": 10,
-    "synergy": 0
+    "synergy": 0.2
+   },
+   {
+    "pid": "f23a564b-06a9-455a-ad50-357e1b195991",
+    "name": "Angela Tung",
+    "n": 6,
+    "synergy": 0.2
    },
    {
     "pid": "38b77cba-a727-446f-a587-bf2e41412fe6",
     "name": "Kristin Hui",
     "n": 4,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "4e12c5c9-dcc8-48c8-96da-c0070a03583b",
     "name": "Evan Woerner",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.5
+   },
+   {
+    "pid": "5f0dcbe9-bb0e-496d-99d2-06f01ff2c77b",
+    "name": "Michelle Quach",
+    "n": 11,
+    "synergy": -1.3
    },
    {
     "pid": "166a70de-d49c-4fa0-9dbe-703976f26267",
     "name": "Tyler Fung",
     "n": 3,
-    "synergy": -1.3
-   },
-   {
-    "pid": "5f0dcbe9-bb0e-496d-99d2-06f01ff2c77b",
-    "name": "Michelle Quach",
-    "n": 9,
-    "synergy": -1.5
+    "synergy": -1.4
    }
   ]
  },
@@ -50547,12 +52817,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.9,
     "confidence": 86,
-    "rank": 84,
+    "rank": 80,
     "ratingGames": 34,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.5
@@ -50563,7 +52833,7 @@
     "pid": "7546dac7-6513-4003-8a89-a7d3e10f804b",
     "name": "Arnaldo Pacheco",
     "n": 4,
-    "synergy": 1.3
+    "synergy": 1.2
    },
    {
     "pid": "fd8d97f4-ff3e-46e2-aa8f-e5408a6a9e9c",
@@ -50581,7 +52851,7 @@
     "pid": "387e74d4-66ee-4a52-a4ac-aae3dbe1d21b",
     "name": "Carly Pfeffer",
     "n": 7,
-    "synergy": -0.8
+    "synergy": -0.7
    }
   ]
  },
@@ -51057,6 +53327,17 @@
     "ratingGames": 68,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.9,
+    "confidence": 93,
+    "rank": 157,
+    "ratingGames": 68,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -51094,7 +53375,7 @@
     "pid": "7a1c361f-c7d3-4c22-b956-97042b883e96",
     "name": "Ernest Kinkel",
     "n": 4,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "30b75fd5-95cf-4a1a-b296-10e7e381166e",
@@ -51124,7 +53405,7 @@
     "pid": "2ee28d63-2f38-468f-b824-9b17aa938413",
     "name": "Daniel Ehala",
     "n": 12,
-    "synergy": -0.7
+    "synergy": -0.8
    },
    {
     "pid": "2e70afa6-2efb-4f99-aa57-388b45aa31cb",
@@ -51487,12 +53768,12 @@
     "strengthOfOpponents": -0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.6,
     "confidence": 89,
-    "rank": 375,
+    "rank": 373,
     "ratingGames": 41,
     "strengthOfPartners": 1.7,
     "strengthOfOpponents": -0.4
@@ -51503,7 +53784,7 @@
     "pid": "9b4b88bf-1f87-46cd-829a-84b82a424b82",
     "name": "Kylie Lupica",
     "n": 10,
-    "synergy": 1
+    "synergy": 1.1
    },
    {
     "pid": "f64b8044-4d67-413e-8d34-c1b9de570fcb",
@@ -51515,7 +53796,7 @@
     "pid": "166a70de-d49c-4fa0-9dbe-703976f26267",
     "name": "Tyler Fung",
     "n": 8,
-    "synergy": -0.7
+    "synergy": -0.9
    },
    {
     "pid": "56cf07d5-e5fe-42b9-a6ab-c30b2d4fe2c5",
@@ -51852,6 +54133,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 2,
+    "l": 6,
+    "gp": 8,
+    "pf": 133,
+    "pa": 164,
+    "mx": [
+     2,
+     2
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     2,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 7,
+    "teamGL": 25,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -51997,20 +54305,31 @@
     "ratingGames": 87,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": -0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0,
+    "confidence": 95,
+    "rank": 233,
+    "ratingGames": 95,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": [
-   {
-    "pid": "e7f278dd-8790-4223-9d89-074a9da7b0a1",
-    "name": "Maria Valencia",
-    "n": 8,
-    "synergy": 1.2
-   },
    {
     "pid": "d6b1f30d-fc49-4927-9868-73955559d98a",
     "name": "Joreen Sun",
     "n": 5,
     "synergy": 1
+   },
+   {
+    "pid": "e7f278dd-8790-4223-9d89-074a9da7b0a1",
+    "name": "Maria Valencia",
+    "n": 10,
+    "synergy": 0.8
    },
    {
     "pid": "4a188481-bbb3-4d7b-b507-89f74d58af12",
@@ -52021,14 +54340,14 @@
    {
     "pid": "ef0d1425-3573-439e-a197-69a837d1b27d",
     "name": "Joseph Albanese",
-    "n": 15,
-    "synergy": 0.5
+    "n": 17,
+    "synergy": 0.4
    },
    {
     "pid": "a44398f7-39fd-4373-8499-d4cfd364055c",
     "name": "Tristan Lane",
-    "n": 13,
-    "synergy": 0.5
+    "n": 15,
+    "synergy": 0.3
    },
    {
     "pid": "67f9503a-202f-4982-8e97-9b3383a35aee",
@@ -52040,13 +54359,13 @@
     "pid": "d99428a2-b91c-460f-b2d4-cf3ce96f0643",
     "name": "Jake Laifer",
     "n": 6,
-    "synergy": -0.3
+    "synergy": -0.2
    },
    {
     "pid": "f7f8bedd-22d4-48dc-92cc-de4f17eed580",
     "name": "Leah Stup",
-    "n": 14,
-    "synergy": -1.2
+    "n": 16,
+    "synergy": -0.7
    }
   ]
  },
@@ -52549,6 +54868,17 @@
     "ratingGames": 76,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.4,
+    "confidence": 93,
+    "rank": 112,
+    "ratingGames": 76,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -52562,25 +54892,25 @@
     "pid": "b4c834a7-feed-4d26-8cef-2ae27c643ec4",
     "name": "Olivia Iacono",
     "n": 5,
-    "synergy": 1.1
+    "synergy": 1.2
    },
    {
     "pid": "7a8e232f-7cb0-409f-ab0a-75c274ad2727",
     "name": "Alyssa Krenek",
     "n": 9,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "97afd4ef-139b-43d3-bc43-1e8f4a50ef89",
     "name": "Kaylee Ritchie",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.8
    },
    {
     "pid": "9a26eab9-96be-45e1-b380-2845a0e8e668",
     "name": "Gary White",
     "n": 4,
-    "synergy": 0.4
+    "synergy": 0.5
    },
    {
     "pid": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0",
@@ -52604,7 +54934,7 @@
     "pid": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
     "name": "Michael Mazzola",
     "n": 10,
-    "synergy": -1.9
+    "synergy": -1.8
    }
   ]
  },
@@ -53091,6 +55421,17 @@
     "ratingGames": 70,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.4,
+    "confidence": 93,
+    "rank": 113,
+    "ratingGames": 70,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -53107,12 +55448,6 @@
     "synergy": 0.4
    },
    {
-    "pid": "a82d98f2-cb23-4bd2-95fe-11731dfd2749",
-    "name": "Alexis Milak",
-    "n": 12,
-    "synergy": 0
-   },
-   {
     "pid": "ac5e76e4-8200-438e-b915-ee397f9af45c",
     "name": "Cj Pineda",
     "n": 5,
@@ -53123,6 +55458,12 @@
     "name": "Chelsea Convissar",
     "n": 10,
     "synergy": 0
+   },
+   {
+    "pid": "a82d98f2-cb23-4bd2-95fe-11731dfd2749",
+    "name": "Alexis Milak",
+    "n": 12,
+    "synergy": -0.1
    }
   ]
  },
@@ -53598,6 +55939,17 @@
     "ratingGames": 81,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.7,
+    "confidence": 94,
+    "rank": 90,
+    "ratingGames": 81,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -53605,7 +55957,7 @@
     "pid": "768c88bd-683d-4204-8124-a589c8028b6e",
     "name": "Stacey Frank",
     "n": 13,
-    "synergy": 2.2
+    "synergy": 2.1
    },
    {
     "pid": "0e35b16c-8027-4994-b04f-fd146d6d1709",
@@ -53617,7 +55969,7 @@
     "pid": "17cc768d-f6c8-484c-814e-063d17cec72f",
     "name": "Brittany Hall",
     "n": 4,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "30b75fd5-95cf-4a1a-b296-10e7e381166e",
@@ -53629,25 +55981,25 @@
     "pid": "8decf039-f1e5-4182-b3cf-6756789ae87a",
     "name": "Kate Siedell",
     "n": 13,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "79f8f03e-72ee-4c5e-a4d4-cd1c381fb302",
     "name": "Allison Cavicchio",
     "n": 12,
-    "synergy": -0.7
+    "synergy": -0.8
    },
    {
     "pid": "7a1c361f-c7d3-4c22-b956-97042b883e96",
     "name": "Ernest Kinkel",
     "n": 11,
-    "synergy": -0.9
+    "synergy": -1
    },
    {
     "pid": "6f9ffba3-cda6-43a2-a2bd-8a6233debdb8",
     "name": "David Gambone",
     "n": 5,
-    "synergy": -1.5
+    "synergy": -1.6
    }
   ]
  },
@@ -54161,15 +56513,20 @@
     "ratingGames": 88,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.9,
+    "confidence": 94,
+    "rank": 156,
+    "ratingGames": 88,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
-   {
-    "pid": "4f18852d-92e3-4be7-8e3c-b65f093d9b33",
-    "name": "Florence Doueck",
-    "n": 10,
-    "synergy": 1.3
-   },
    {
     "pid": "6aa4b196-23d0-4070-8825-2b1d4b80395d",
     "name": "Joseph Mizrahi",
@@ -54177,16 +56534,16 @@
     "synergy": 1.3
    },
    {
+    "pid": "4f18852d-92e3-4be7-8e3c-b65f093d9b33",
+    "name": "Florence Doueck",
+    "n": 10,
+    "synergy": 1.2
+   },
+   {
     "pid": "f902ef24-02e2-46ed-a636-7b347d91e387",
     "name": "Eugene Yudelson",
     "n": 6,
-    "synergy": 0.2
-   },
-   {
-    "pid": "a82d98f2-cb23-4bd2-95fe-11731dfd2749",
-    "name": "Alexis Milak",
-    "n": 7,
-    "synergy": 0
+    "synergy": 0.1
    },
    {
     "pid": "957ef2de-1e80-4ec9-b5cd-96d11bef6383",
@@ -54195,10 +56552,16 @@
     "synergy": 0
    },
    {
+    "pid": "a82d98f2-cb23-4bd2-95fe-11731dfd2749",
+    "name": "Alexis Milak",
+    "n": 7,
+    "synergy": -0.1
+   },
+   {
     "pid": "dae9f061-a8d1-4c21-97b1-cf7cd9e60322",
     "name": "Ethan Rosen",
     "n": 15,
-    "synergy": -0.1
+    "synergy": -0.2
    },
    {
     "pid": "c314fe29-19de-4c08-956b-ae10493edcc8",
@@ -54222,7 +56585,7 @@
     "pid": "a4176c65-8252-4eee-b2cb-28b8b7f1f036",
     "name": "Jordan Brochin",
     "n": 4,
-    "synergy": -1.3
+    "synergy": -1.4
    },
    {
     "pid": "be531df0-e305-4ae2-b203-becfa490f719",
@@ -54569,6 +56932,17 @@
     "ratingGames": 45,
     "strengthOfPartners": 1.6,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.3,
+    "confidence": 90,
+    "rank": 266,
+    "ratingGames": 45,
+    "strengthOfPartners": 1.6,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -54588,19 +56962,19 @@
     "pid": "5ccee070-0af8-4363-9ddb-6ce8ebce098f",
     "name": "Morgan Fishman",
     "n": 3,
-    "synergy": 1
+    "synergy": 0.9
    },
    {
     "pid": "1406ff1f-3597-4128-a629-7dfd1dfe1323",
     "name": "Anthony Ursino",
     "n": 6,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "0cb538a5-0d5d-47a7-b854-38394ac9652f",
     "name": "Angela Luo",
     "n": 6,
-    "synergy": -0.1
+    "synergy": -0.2
    },
    {
     "pid": "2138af89-34bc-4ee2-9955-ff16f0997031",
@@ -55062,12 +57436,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.5,
     "confidence": 94,
-    "rank": 190,
+    "rank": 189,
     "ratingGames": 80,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.3
@@ -55093,22 +57467,22 @@
     "synergy": 0.7
    },
    {
-    "pid": "7f80a6cd-0daa-4c81-b9ff-7c0b863a24ae",
-    "name": "Eva Danieli",
-    "n": 5,
-    "synergy": 0.6
-   },
-   {
     "pid": "6035850e-af27-40db-bb81-f5787f344871",
     "name": "Joey Angelson",
     "n": 18,
     "synergy": 0.5
    },
    {
+    "pid": "7f80a6cd-0daa-4c81-b9ff-7c0b863a24ae",
+    "name": "Eva Danieli",
+    "n": 5,
+    "synergy": 0.5
+   },
+   {
     "pid": "d56483b8-a5b8-4c1f-8437-39fcf90a5030",
     "name": "Alice Napolitano",
     "n": 4,
-    "synergy": 0.3
+    "synergy": 0.1
    },
    {
     "pid": "87358255-41e8-42ed-a7bd-97cf151f43c8",
@@ -55126,7 +57500,7 @@
     "pid": "23ca50f5-32fa-4908-80e3-dffec547bd9c",
     "name": "Nicholas Estephan",
     "n": 3,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "5d13288d-69fe-4d0b-bf69-51c1d24e3409",
@@ -55495,12 +57869,12 @@
     "strengthOfOpponents": 1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.5,
     "confidence": 90,
-    "rank": 105,
+    "rank": 108,
     "ratingGames": 47,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 1
@@ -55529,7 +57903,7 @@
     "pid": "566cf2a3-fa1a-4cbb-a4ee-598d50b075a7",
     "name": "Evan Rubin",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.6
    },
    {
     "pid": "7ed1c503-4fef-4347-87c6-f8ca1a4acdd0",
@@ -55541,7 +57915,7 @@
     "pid": "fc1635e6-5a59-4980-ab24-745263f1dab4",
     "name": "William Ye",
     "n": 5,
-    "synergy": -3
+    "synergy": -3.1
    }
   ]
  },
@@ -56055,6 +58429,17 @@
     "ratingGames": 88,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.2,
+    "confidence": 94,
+    "rank": 214,
+    "ratingGames": 88,
+    "strengthOfPartners": 0.8,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -56080,7 +58465,7 @@
     "pid": "f902ef24-02e2-46ed-a636-7b347d91e387",
     "name": "Eugene Yudelson",
     "n": 4,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "c314fe29-19de-4c08-956b-ae10493edcc8",
@@ -56089,15 +58474,15 @@
     "synergy": -0.1
    },
    {
-    "pid": "baebeba7-cf9d-47cb-b73b-03849bc01a04",
-    "name": "Rodney Sanchez",
-    "n": 6,
-    "synergy": -0.3
-   },
-   {
     "pid": "dae9f061-a8d1-4c21-97b1-cf7cd9e60322",
     "name": "Ethan Rosen",
     "n": 18,
+    "synergy": -0.2
+   },
+   {
+    "pid": "baebeba7-cf9d-47cb-b73b-03849bc01a04",
+    "name": "Rodney Sanchez",
+    "n": 6,
     "synergy": -0.3
    }
   ]
@@ -56205,9 +58590,9 @@
     "strengthOfOpponents": -1.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.6,
     "confidence": 73,
     "rank": 378,
@@ -56227,7 +58612,7 @@
     "pid": "7ed1c503-4fef-4347-87c6-f8ca1a4acdd0",
     "name": "Mary Callaghan",
     "n": 3,
-    "synergy": -1
+    "synergy": -1.1
    }
   ]
  },
@@ -56477,6 +58862,35 @@
     "subFor": null
    }
   ],
+  "playoffLog": [
+   {
+    "round": 2,
+    "opp": "Ballers Philly",
+    "homeAway": "H",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 102,
+    "pa": 105,
+    "mx": [
+     1,
+     2
+    ],
+    "gn": [
+     2,
+     1
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
   "ratingHistory": [
    {
     "week": 1,
@@ -56611,15 +59025,15 @@
     "strengthOfOpponents": 1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.1,
-    "confidence": 92,
-    "rank": 136,
-    "ratingGames": 58,
+    "confidence": 93,
+    "rank": 133,
+    "ratingGames": 64,
     "strengthOfPartners": 2.3,
-    "strengthOfOpponents": 1
+    "strengthOfOpponents": 1.1
    }
   ],
   "partners": [
@@ -56627,25 +59041,31 @@
     "pid": "23871699-a12b-4eb6-89cb-62fec790e3fb",
     "name": "Michael Taylor",
     "n": 7,
-    "synergy": 2.1
+    "synergy": 2.2
    },
    {
     "pid": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
     "name": "Emily Ocasio",
-    "n": 11,
-    "synergy": 0.7
+    "n": 12,
+    "synergy": 1
    },
    {
     "pid": "f2cb8ea7-ed55-42cc-be8e-9f8352a330e8",
     "name": "Matthew Kraft",
-    "n": 8,
-    "synergy": 0.3
+    "n": 10,
+    "synergy": 0.4
    },
    {
     "pid": "99779531-e32b-47d5-b580-171a74844d91",
     "name": "Chris Fratinardo",
     "n": 8,
     "synergy": 0.1
+   },
+   {
+    "pid": "c586ef6f-ad9c-4a4d-b16b-499622349707",
+    "name": "Jacinth Chikkala",
+    "n": 3,
+    "synergy": 0
    },
    {
     "pid": "4d576bb5-e9e5-4ad1-a18f-022508c6a161",
@@ -56657,13 +59077,13 @@
     "pid": "fa43af77-3cd1-4e61-a8dc-bd714b65d517",
     "name": "Nam Barsh",
     "n": 6,
-    "synergy": -0.7
+    "synergy": -0.8
    },
    {
     "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
     "name": "Taina Wesner",
-    "n": 7,
-    "synergy": -1
+    "n": 9,
+    "synergy": -1.7
    }
   ]
  },
@@ -56993,12 +59413,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.1,
     "confidence": 90,
-    "rank": 247,
+    "rank": 249,
     "ratingGames": 44,
     "strengthOfPartners": 1.4,
     "strengthOfOpponents": -0.1
@@ -57479,6 +59899,17 @@
     "ratingGames": 76,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 0.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.4,
+    "confidence": 93,
+    "rank": 199,
+    "ratingGames": 76,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -57486,7 +59917,7 @@
     "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
     "name": "Kevin Sun",
     "n": 14,
-    "synergy": 1.8
+    "synergy": 1.9
    },
    {
     "pid": "ef0d1425-3573-439e-a197-69a837d1b27d",
@@ -57510,13 +59941,13 @@
     "pid": "a44398f7-39fd-4373-8499-d4cfd364055c",
     "name": "Tristan Lane",
     "n": 8,
-    "synergy": 0.4
+    "synergy": 0.5
    },
    {
     "pid": "f7f8bedd-22d4-48dc-92cc-de4f17eed580",
     "name": "Leah Stup",
     "n": 20,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "d99428a2-b91c-460f-b2d4-cf3ce96f0643",
@@ -57528,7 +59959,7 @@
     "pid": "e7f278dd-8790-4223-9d89-074a9da7b0a1",
     "name": "Maria Valencia",
     "n": 5,
-    "synergy": -1.2
+    "synergy": -0.9
    },
    {
     "pid": "1cb920b0-3fa7-418b-8240-daa87652e592",
@@ -57540,7 +59971,7 @@
     "pid": "e97c7621-b35b-43f9-ad74-30ef1c365a59",
     "name": "Sharon Mathison",
     "n": 3,
-    "synergy": -2.2
+    "synergy": -2.1
    }
   ]
  },
@@ -57817,6 +60248,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 0,
+    "l": 8,
+    "gp": 8,
+    "pf": 102,
+    "pa": 168,
+    "mx": [
+     0,
+     4
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 7,
+    "teamGL": 25,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -57962,14 +60420,25 @@
     "ratingGames": 70,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": -0.7
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.4,
+    "confidence": 93,
+    "rank": 358,
+    "ratingGames": 78,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": [
    {
     "pid": "e97c7621-b35b-43f9-ad74-30ef1c365a59",
     "name": "Sharon Mathison",
-    "n": 3,
-    "synergy": 1.5
+    "n": 4,
+    "synergy": 1.4
    },
    {
     "pid": "4a188481-bbb3-4d7b-b507-89f74d58af12",
@@ -57980,19 +60449,19 @@
    {
     "pid": "6af88387-5e2b-4ea7-b732-22885e4931a8",
     "name": "Elliott Albanese",
-    "n": 15,
-    "synergy": 0.5
+    "n": 17,
+    "synergy": 0.4
    },
    {
     "pid": "e7f278dd-8790-4223-9d89-074a9da7b0a1",
     "name": "Maria Valencia",
-    "n": 9,
+    "n": 11,
     "synergy": -0.2
    },
    {
     "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
     "name": "Kevin Sun",
-    "n": 16,
+    "n": 18,
     "synergy": -0.4
    },
    {
@@ -58005,7 +60474,7 @@
     "pid": "a44398f7-39fd-4373-8499-d4cfd364055c",
     "name": "Tristan Lane",
     "n": 5,
-    "synergy": -0.9
+    "synergy": -0.8
    }
   ]
  },
@@ -58309,6 +60778,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 1,
+    "l": 4,
+    "gp": 5,
+    "pf": 74,
+    "pa": 101,
+    "mx": [
+     0,
+     4
+    ],
+    "gn": [
+     1,
+     0
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -58454,44 +60950,55 @@
     "ratingGames": 62,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.7,
+    "confidence": 93,
+    "rank": 178,
+    "ratingGames": 67,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
    {
     "pid": "38b77cba-a727-446f-a587-bf2e41412fe6",
     "name": "Kristin Hui",
-    "n": 7,
+    "n": 8,
     "synergy": 2.7
    },
    {
     "pid": "9b4b88bf-1f87-46cd-829a-84b82a424b82",
     "name": "Kylie Lupica",
-    "n": 18,
-    "synergy": 0.8
-   },
-   {
-    "pid": "56cf07d5-e5fe-42b9-a6ab-c30b2d4fe2c5",
-    "name": "Heather Conger",
-    "n": 9,
-    "synergy": 0.4
+    "n": 19,
+    "synergy": 0.7
    },
    {
     "pid": "a89121dd-192b-486d-b39d-18ee8447d641",
     "name": "Ryan Furman",
-    "n": 5,
-    "synergy": 0.3
+    "n": 6,
+    "synergy": 0.5
+   },
+   {
+    "pid": "56cf07d5-e5fe-42b9-a6ab-c30b2d4fe2c5",
+    "name": "Heather Conger",
+    "n": 11,
+    "synergy": 0
    },
    {
     "pid": "85b62c8d-b3e4-4f75-93ec-cf7b5097a2ac",
     "name": "Kushal Thapa",
     "n": 10,
-    "synergy": -0.3
+    "synergy": -0.1
    },
    {
     "pid": "4e12c5c9-dcc8-48c8-96da-c0070a03583b",
     "name": "Evan Woerner",
     "n": 3,
-    "synergy": -1.3
+    "synergy": -1.1
    },
    {
     "pid": "166a70de-d49c-4fa0-9dbe-703976f26267",
@@ -58800,12 +61307,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.2,
     "confidence": 87,
-    "rank": 259,
+    "rank": 258,
     "ratingGames": 34,
     "strengthOfPartners": 1.7,
     "strengthOfOpponents": -0.1
@@ -59060,12 +61567,12 @@
     "strengthOfOpponents": -0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.5,
     "confidence": 87,
-    "rank": 198,
+    "rank": 197,
     "ratingGames": 34,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": -0.5
@@ -59088,7 +61595,7 @@
     "pid": "3efad314-83fb-4441-a7bf-510228cea1f8",
     "name": "Steven Gregov",
     "n": 3,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "dae62b8e-5f8e-4721-8f41-3218518d1e30",
@@ -59100,7 +61607,7 @@
     "pid": "cae7c2db-b4d5-4927-9c44-ff92176b5507",
     "name": "Jamison Rowles",
     "n": 4,
-    "synergy": -1.2
+    "synergy": -1.1
    },
    {
     "pid": "e76985fb-efd1-4180-a340-e4f36abbc8b4",
@@ -59517,12 +62024,12 @@
     "strengthOfOpponents": -0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.4,
     "confidence": 91,
-    "rank": 279,
+    "rank": 278,
     "ratingGames": 52,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": -0.3
@@ -59757,14 +62264,14 @@
     "strengthOfOpponents": -0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.2,
-    "confidence": 79,
-    "rank": 346,
+    "confidence": 80,
+    "rank": 344,
     "ratingGames": 18,
-    "strengthOfPartners": 0.9,
+    "strengthOfPartners": 0.8,
     "strengthOfOpponents": -0.7
    }
   ],
@@ -59782,15 +62289,15 @@
     "synergy": 0
    },
    {
-    "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
-    "name": "Kevin Sun",
-    "n": 3,
-    "synergy": -0.7
-   },
-   {
     "pid": "e97c7621-b35b-43f9-ad74-30ef1c365a59",
     "name": "Sharon Mathison",
     "n": 5,
+    "synergy": -0.6
+   },
+   {
+    "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
+    "name": "Kevin Sun",
+    "n": 3,
     "synergy": -0.7
    }
   ]
@@ -60267,6 +62774,17 @@
     "ratingGames": 72,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1,
+    "confidence": 93,
+    "rank": 145,
+    "ratingGames": 72,
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -60280,7 +62798,7 @@
     "pid": "1dc544a2-42b1-41ed-b06d-d53cb2068d2f",
     "name": "Gabrielle Padilla",
     "n": 5,
-    "synergy": 1.1
+    "synergy": 1.2
    },
    {
     "pid": "3d7e1245-6f10-41b4-97e2-e3488ff364e3",
@@ -60646,12 +63164,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.1,
     "confidence": 90,
-    "rank": 145,
+    "rank": 139,
     "ratingGames": 47,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.6
@@ -60680,13 +63198,13 @@
     "pid": "5d13288d-69fe-4d0b-bf69-51c1d24e3409",
     "name": "Lance Brown",
     "n": 4,
-    "synergy": 0.5
+    "synergy": 0.4
    },
    {
     "pid": "6e92db16-8465-411e-bc3f-935badc74f47",
     "name": "Abhishekh Mehra",
     "n": 4,
-    "synergy": 0.3
+    "synergy": 0.1
    },
    {
     "pid": "6035850e-af27-40db-bb81-f5787f344871",
@@ -60710,7 +63228,7 @@
     "pid": "2db0eb6d-a738-4daa-9be3-8e7a535330ba",
     "name": "Serena Martz",
     "n": 4,
-    "synergy": -1.8
+    "synergy": -1.9
    },
    {
     "pid": "5807a1c8-ca44-48d1-9dec-ee621a2817c2",
@@ -61230,6 +63748,17 @@
     "ratingGames": 73,
     "strengthOfPartners": 1,
     "strengthOfOpponents": 0.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.1,
+    "confidence": 93,
+    "rank": 132,
+    "ratingGames": 73,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
@@ -61255,7 +63784,7 @@
     "pid": "9d3d247f-e4a6-4cdb-89f8-ddfdc2264aa8",
     "name": "Jesse Martinez",
     "n": 3,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "5cd6231d-1bb7-4228-8d90-4a7c90a41d15",
@@ -61570,12 +64099,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.8,
     "confidence": 89,
-    "rank": 171,
+    "rank": 169,
     "ratingGames": 40,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": 0.3
@@ -61604,7 +64133,7 @@
     "pid": "44f258b0-52df-4c16-8d1e-a9f2d65b439e",
     "name": "Sophia Kaufmann",
     "n": 3,
-    "synergy": 0
+    "synergy": 0.1
    },
    {
     "pid": "09d614ca-a9b2-44b6-a402-51046c6883af",
@@ -61628,7 +64157,7 @@
     "pid": "1406ff1f-3597-4128-a629-7dfd1dfe1323",
     "name": "Anthony Ursino",
     "n": 3,
-    "synergy": -1.3
+    "synergy": -1.4
    }
   ]
  },
@@ -62066,12 +64595,12 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2.3,
     "confidence": 93,
-    "rank": 52,
+    "rank": 54,
     "ratingGames": 71,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.6
@@ -62106,7 +64635,7 @@
     "pid": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0",
     "name": "Daniel Antonelli",
     "n": 6,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "97afd4ef-139b-43d3-bc43-1e8f4a50ef89",
@@ -62118,7 +64647,7 @@
     "pid": "9a26eab9-96be-45e1-b380-2845a0e8e668",
     "name": "Gary White",
     "n": 10,
-    "synergy": -1.5
+    "synergy": -1.6
    },
    {
     "pid": "1fc2dd51-135b-46d6-91ef-9291b573e78a",
@@ -62421,6 +64950,17 @@
     "ratingGames": 50,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.5,
+    "confidence": 91,
+    "rank": 107,
+    "ratingGames": 50,
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -62458,7 +64998,7 @@
     "pid": "dae62b8e-5f8e-4721-8f41-3218518d1e30",
     "name": "Tara Kramer",
     "n": 3,
-    "synergy": -0.6
+    "synergy": -0.5
    },
    {
     "pid": "4c9897dc-1d71-46b0-bf05-e21d2f3efcb0",
@@ -62919,6 +65459,17 @@
     "ratingGames": 60,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1,
+    "confidence": 92,
+    "rank": 148,
+    "ratingGames": 60,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -62932,7 +65483,7 @@
     "pid": "3478a097-ab58-413c-b90e-aef96e00fbfa",
     "name": "Anh Nguyen",
     "n": 3,
-    "synergy": 0.8
+    "synergy": 0.9
    },
    {
     "pid": "02ac193a-6e5d-4859-80bf-c8c25a89c1c8",
@@ -62944,7 +65495,7 @@
     "pid": "0534f11f-c60b-49bf-8407-3d2ce0f1b7a0",
     "name": "Chuang Li",
     "n": 7,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
     "pid": "da53bfc3-c4c3-4746-b5b6-4f4af796cf0f",
@@ -62968,7 +65519,7 @@
     "pid": "4713d707-405c-4342-be20-dc4e2b47b544",
     "name": "Amy Ly",
     "n": 5,
-    "synergy": -0.7
+    "synergy": -0.5
    },
    {
     "pid": "7fac835a-1e97-49c1-af56-43607cc830ef",
@@ -63251,12 +65802,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.4,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.5,
     "confidence": 87,
-    "rank": 282,
+    "rank": 291,
     "ratingGames": 33,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -0.1
@@ -63273,7 +65824,7 @@
     "pid": "6035850e-af27-40db-bb81-f5787f344871",
     "name": "Joey Angelson",
     "n": 8,
-    "synergy": 1
+    "synergy": 1.1
    },
    {
     "pid": "38d82d4c-1321-4c6b-8b93-bfbd8439fcac",
@@ -63648,12 +66199,12 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1.9,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.8,
     "confidence": 90,
-    "rank": 82,
+    "rank": 86,
     "ratingGames": 46,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.6
@@ -63664,7 +66215,7 @@
     "pid": "b0b23784-946d-4ba9-bfc9-e3a81d6ead7c",
     "name": "Doug Horton",
     "n": 9,
-    "synergy": 2
+    "synergy": 2.1
    },
    {
     "pid": "ac412cd9-bd0a-4f98-8253-9c8c12911465",
@@ -63676,7 +66227,7 @@
     "pid": "3b266168-bee9-42c0-96d0-93ade18a2448",
     "name": "Julia Evernham",
     "n": 7,
-    "synergy": 0.2
+    "synergy": 0.1
    },
    {
     "pid": "be10853a-1f2c-4b56-8fd7-902ddc686401",
@@ -64137,12 +66688,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.8,
     "confidence": 94,
-    "rank": 85,
+    "rank": 82,
     "ratingGames": 80,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.5
@@ -64159,19 +66710,13 @@
     "pid": "fe8af1d3-ff62-430d-90af-32794cc7b912",
     "name": "Dipen Bhatt",
     "n": 4,
-    "synergy": 1.4
+    "synergy": 1.3
    },
    {
     "pid": "4572bf15-1066-42b7-ae74-94d6175b1b96",
     "name": "Gage Cvijic",
     "n": 10,
     "synergy": 0.8
-   },
-   {
-    "pid": "4d33c53f-a066-4543-b2cf-313c11165227",
-    "name": "Nicholas Vanderveer",
-    "n": 5,
-    "synergy": 0.3
    },
    {
     "pid": "6774a445-ef5d-478f-a7ca-d77c9217d1aa",
@@ -64184,6 +66729,12 @@
     "name": "Felipe Cruz",
     "n": 5,
     "synergy": 0.3
+   },
+   {
+    "pid": "4d33c53f-a066-4543-b2cf-313c11165227",
+    "name": "Nicholas Vanderveer",
+    "n": 5,
+    "synergy": 0.2
    },
    {
     "pid": "a7de14f0-a8da-402c-9340-c57389b6736a",
@@ -64213,7 +66764,7 @@
     "pid": "871e077e-f25b-4c8d-8a7b-871d22ebc3b5",
     "name": "Julie Randall",
     "n": 3,
-    "synergy": -1.5
+    "synergy": -1.4
    }
   ]
  },
@@ -64331,12 +66882,12 @@
     "strengthOfOpponents": 1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2.7,
     "confidence": 73,
-    "rank": 33,
+    "rank": 36,
     "ratingGames": 13,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": 1.1
@@ -64347,7 +66898,7 @@
     "pid": "df0934fe-e584-4b4f-a549-a90499016d33",
     "name": "Jacob Yoo",
     "n": 4,
-    "synergy": 1.2
+    "synergy": 1.1
    },
    {
     "pid": "4fd249ba-ff70-4e34-a92c-0ea979aa608b",
@@ -64716,12 +67267,12 @@
     "strengthOfOpponents": 1.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2.6,
     "confidence": 91,
-    "rank": 38,
+    "rank": 40,
     "ratingGames": 53,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 1.2
@@ -64732,13 +67283,13 @@
     "pid": "768ab04d-45af-4d4e-9026-596464473477",
     "name": "Matthew Hopkins",
     "n": 4,
-    "synergy": 1.3
+    "synergy": 1.4
    },
    {
     "pid": "f76a584d-94cf-4bb7-8c34-90e6c491ac10",
     "name": "Leah Oneill",
     "n": 5,
-    "synergy": 1.3
+    "synergy": 1.4
    },
    {
     "pid": "e8036546-eecf-466f-8b07-52272a291104",
@@ -64756,7 +67307,7 @@
     "pid": "1591fbbb-7191-49bc-bc26-e936af3f947c",
     "name": "Vinay Shankar Galla",
     "n": 5,
-    "synergy": 0.8
+    "synergy": 0.7
    },
    {
     "pid": "5da3638e-c042-456f-9150-310bfcf0c6db",
@@ -64768,19 +67319,19 @@
     "pid": "3bd44a9f-5b56-4f17-bf82-071ea5041a66",
     "name": "Andres Cardona",
     "n": 3,
-    "synergy": -0.6
+    "synergy": -0.7
    },
    {
     "pid": "ab54bed3-c38f-47df-bec3-f1d9d24ba1d7",
     "name": "Samantha Muntzer",
     "n": 4,
-    "synergy": -0.9
+    "synergy": -1
    },
    {
     "pid": "74202229-7c29-44eb-9574-de687495a1a6",
     "name": "Alain Hwang",
     "n": 5,
-    "synergy": -1.7
+    "synergy": -1.6
    }
   ]
  },
@@ -65229,12 +67780,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2.2,
     "confidence": 93,
-    "rank": 60,
+    "rank": 62,
     "ratingGames": 69,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.7
@@ -65263,7 +67814,7 @@
     "pid": "fc1635e6-5a59-4980-ab24-745263f1dab4",
     "name": "William Ye",
     "n": 8,
-    "synergy": 0.2
+    "synergy": 0.3
    },
    {
     "pid": "5a15e437-7769-4d60-bd0c-b6c48176289c",
@@ -65554,12 +68105,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 2.7,
     "confidence": 85,
-    "rank": 32,
+    "rank": 35,
     "ratingGames": 28,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": 0.3
@@ -65576,7 +68127,7 @@
     "pid": "df0934fe-e584-4b4f-a549-a90499016d33",
     "name": "Jacob Yoo",
     "n": 5,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
@@ -66004,6 +68555,17 @@
     "ratingGames": 64,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.5,
+    "confidence": 92,
+    "rank": 190,
+    "ratingGames": 64,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -66026,28 +68588,28 @@
     "synergy": 0.6
    },
    {
+    "pid": "9a26eab9-96be-45e1-b380-2845a0e8e668",
+    "name": "Gary White",
+    "n": 3,
+    "synergy": 0.1
+   },
+   {
+    "pid": "3d7e1245-6f10-41b4-97e2-e3488ff364e3",
+    "name": "Michelle Sciarillo",
+    "n": 14,
+    "synergy": 0
+   },
+   {
     "pid": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0",
     "name": "Daniel Antonelli",
     "n": 4,
     "synergy": 0
    },
    {
-    "pid": "3d7e1245-6f10-41b4-97e2-e3488ff364e3",
-    "name": "Michelle Sciarillo",
-    "n": 14,
-    "synergy": -0.1
-   },
-   {
-    "pid": "9a26eab9-96be-45e1-b380-2845a0e8e668",
-    "name": "Gary White",
-    "n": 3,
-    "synergy": -0.1
-   },
-   {
     "pid": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f",
     "name": "Matthew Schwartz",
     "n": 5,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "50c55e9f-2b0a-49f0-bbf8-6b8e3eab9c82",
@@ -66309,6 +68871,33 @@
     "teamGL": 3,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Dill Dinkers Hatboro Aces",
+    "homeAway": "H",
+    "w": 0,
+    "l": 4,
+    "gp": 4,
+    "pf": 55,
+    "pa": 84,
+    "mx": [
+     0,
+     4
+    ],
+    "gn": [
+     0,
+     0
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -66454,6 +69043,17 @@
     "ratingGames": 47,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.2,
+    "confidence": 91,
+    "rank": 253,
+    "ratingGames": 51,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -66461,31 +69061,31 @@
     "pid": "ccc68505-7ec7-474a-a96f-891b618d657e",
     "name": "Kaleigh Hadley",
     "n": 6,
-    "synergy": 2.1
+    "synergy": 2
    },
    {
     "pid": "4e12c5c9-dcc8-48c8-96da-c0070a03583b",
     "name": "Evan Woerner",
-    "n": 16,
+    "n": 18,
     "synergy": 1.4
    },
    {
     "pid": "ac97d2bc-5ee7-4285-8eb3-e5650a0f6f6e",
     "name": "Christian Lupica",
-    "n": 9,
-    "synergy": 0.4
+    "n": 11,
+    "synergy": 0
    },
    {
     "pid": "f64b8044-4d67-413e-8d34-c1b9de570fcb",
     "name": "Mary Shaila Mendoza",
     "n": 4,
-    "synergy": -1
+    "synergy": -0.9
    },
    {
     "pid": "f23a564b-06a9-455a-ad50-357e1b195991",
     "name": "Angela Tung",
     "n": 5,
-    "synergy": -1.5
+    "synergy": -1.2
    },
    {
     "pid": "a4158a62-4d71-4657-b206-81d4af239b16",
@@ -66642,12 +69242,12 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 2.4,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.3,
     "confidence": 74,
-    "rank": 49,
+    "rank": 58,
     "ratingGames": 15,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.4
@@ -66839,6 +69439,35 @@
     "subFor": null
    }
   ],
+  "playoffLog": [
+   {
+    "round": 2,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 0,
+    "l": 8,
+    "gp": 8,
+    "pf": 113,
+    "pa": 168,
+    "mx": [
+     0,
+     4
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 7,
+    "teamGL": 25,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
   "ratingHistory": [
    {
     "week": 3,
@@ -66951,59 +69580,59 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.7,
-    "confidence": 90,
-    "rank": 181,
-    "ratingGames": 47,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.2,
+    "confidence": 92,
+    "rank": 219,
+    "ratingGames": 55,
     "strengthOfPartners": -0.2,
-    "strengthOfOpponents": 0
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": [
    {
-    "pid": "6af88387-5e2b-4ea7-b732-22885e4931a8",
-    "name": "Elliott Albanese",
-    "n": 8,
-    "synergy": 1.2
-   },
-   {
     "pid": "e97c7621-b35b-43f9-ad74-30ef1c365a59",
     "name": "Sharon Mathison",
     "n": 4,
-    "synergy": 0.8
+    "synergy": 1.1
    },
    {
     "pid": "1cb920b0-3fa7-418b-8240-daa87652e592",
     "name": "Ashley Hyde",
     "n": 7,
-    "synergy": 0.7
+    "synergy": 0.9
+   },
+   {
+    "pid": "6af88387-5e2b-4ea7-b732-22885e4931a8",
+    "name": "Elliott Albanese",
+    "n": 10,
+    "synergy": 0.8
    },
    {
     "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
     "name": "Kevin Sun",
     "n": 3,
-    "synergy": 0.1
+    "synergy": 0.4
    },
    {
     "pid": "ef0d1425-3573-439e-a197-69a837d1b27d",
     "name": "Joseph Albanese",
-    "n": 9,
+    "n": 11,
     "synergy": -0.2
    },
    {
     "pid": "4a188481-bbb3-4d7b-b507-89f74d58af12",
     "name": "Paige Rebeccah Smith",
     "n": 5,
-    "synergy": -1.2
+    "synergy": -0.9
    },
    {
     "pid": "f7f8bedd-22d4-48dc-92cc-de4f17eed580",
     "name": "Leah Stup",
-    "n": 5,
-    "synergy": -1.4
+    "n": 7,
+    "synergy": -1.6
    }
   ]
  },
@@ -67463,6 +70092,17 @@
     "ratingGames": 69,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 1.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2,
+    "confidence": 93,
+    "rank": 71,
+    "ratingGames": 69,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 1.5
    }
   ],
   "partners": [
@@ -67500,7 +70140,7 @@
     "pid": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc",
     "name": "Tessa Arendt",
     "n": 4,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "78c6db04-57fc-4d21-ada7-80390f74e5c4",
@@ -67918,15 +70558,15 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.5,
     "confidence": 93,
-    "rank": 102,
+    "rank": 103,
     "ratingGames": 72,
     "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 0.6
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -67943,15 +70583,15 @@
     "synergy": 0.6
    },
    {
-    "pid": "d031a0dc-141e-4181-8d4c-bb3fd9b70383",
-    "name": "Joyce Yu",
-    "n": 18,
-    "synergy": 0.3
-   },
-   {
     "pid": "bdf67f01-a772-481e-976a-0c44364c6f34",
     "name": "Angelique Gallucci",
     "n": 8,
+    "synergy": 0.4
+   },
+   {
+    "pid": "d031a0dc-141e-4181-8d4c-bb3fd9b70383",
+    "name": "Joyce Yu",
+    "n": 18,
     "synergy": 0.3
    },
    {
@@ -67988,7 +70628,7 @@
     "pid": "19d10737-b8cb-4106-9b6d-1c9aced87b19",
     "name": "Christopher Venuto",
     "n": 4,
-    "synergy": -1.2
+    "synergy": -1.3
    }
   ]
  },
@@ -68318,14 +70958,14 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.1,
     "confidence": 88,
-    "rank": 139,
+    "rank": 140,
     "ratingGames": 36,
-    "strengthOfPartners": 1.3,
+    "strengthOfPartners": 1.2,
     "strengthOfOpponents": 0.8
    }
   ],
@@ -68727,6 +71367,17 @@
     "ratingGames": 42,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.2,
+    "confidence": 90,
+    "rank": 255,
+    "ratingGames": 42,
+    "strengthOfPartners": -0.2,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -69121,6 +71772,17 @@
     "ratingGames": 60,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": -0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.6,
+    "confidence": 92,
+    "rank": 185,
+    "ratingGames": 60,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -69128,7 +71790,7 @@
     "pid": "5caeeba5-ffc7-4042-ad05-eb4c910a3baa",
     "name": "Danielle Stein",
     "n": 5,
-    "synergy": 1.3
+    "synergy": 1.2
    },
    {
     "pid": "709f64c3-318a-4615-8026-34fff221d79a",
@@ -69140,7 +71802,7 @@
     "pid": "8b0ee775-d66b-4db5-9b14-f6dc0c8a2a33",
     "name": "Dan Kaytes",
     "n": 3,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "55816295-00f5-4b9b-bec7-6192da7c66c2",
@@ -69152,7 +71814,7 @@
     "pid": "164bf044-d118-4bee-8bd6-d0bad38b79ea",
     "name": "Todd Mitchell",
     "n": 7,
-    "synergy": -0.1
+    "synergy": -0.2
    },
    {
     "pid": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8",
@@ -69164,13 +71826,13 @@
     "pid": "cb324481-3d73-47c2-9cc0-a1e1650dd87f",
     "name": "Rebecca Lederman",
     "n": 7,
-    "synergy": -0.8
+    "synergy": -0.7
    },
    {
     "pid": "670bca7b-680e-426c-835d-5677a6a46605",
     "name": "Martyna Dudek",
     "n": 5,
-    "synergy": -1.1
+    "synergy": -1.2
    }
   ]
  },
@@ -69527,12 +72189,12 @@
     "strengthOfOpponents": 1.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.7,
     "confidence": 91,
-    "rank": 94,
+    "rank": 93,
     "ratingGames": 53,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 1.3
@@ -69573,7 +72235,7 @@
     "pid": "7ed1c503-4fef-4347-87c6-f8ca1a4acdd0",
     "name": "Mary Callaghan",
     "n": 5,
-    "synergy": -1.2
+    "synergy": -1.1
    },
    {
     "pid": "c1c58200-c49c-4797-9c4a-cee408744794",
@@ -69817,18 +72479,29 @@
     "ratingGames": 27,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 1.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.4,
+    "confidence": 85,
+    "rank": 115,
+    "ratingGames": 27,
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": 1.5
    }
   ],
   "partners": [
    {
-    "pid": "77234c18-83ca-4180-8a45-181f7d347542",
-    "name": "Layla Darian",
-    "n": 3,
-    "synergy": 0.9
-   },
-   {
     "pid": "b7555b30-f1b5-4d44-9eff-dffd3e1b1b28",
     "name": "Tim Dowd",
+    "n": 3,
+    "synergy": 1
+   },
+   {
+    "pid": "77234c18-83ca-4180-8a45-181f7d347542",
+    "name": "Layla Darian",
     "n": 3,
     "synergy": 0.9
    },
@@ -70189,6 +72862,17 @@
     "ratingGames": 48,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.7,
+    "confidence": 90,
+    "rank": 181,
+    "ratingGames": 48,
+    "strengthOfPartners": -0.3,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -70232,7 +72916,7 @@
     "pid": "dae62b8e-5f8e-4721-8f41-3218518d1e30",
     "name": "Tara Kramer",
     "n": 4,
-    "synergy": -0.4
+    "synergy": -0.3
    },
    {
     "pid": "e76985fb-efd1-4180-a340-e4f36abbc8b4",
@@ -70574,9 +73258,9 @@
     "strengthOfOpponents": 0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.6,
     "confidence": 90,
     "rank": 187,
@@ -70590,7 +73274,7 @@
     "pid": "2c32e081-24bc-4910-93a2-fd247ded68fd",
     "name": "Andrew Mavraganis",
     "n": 7,
-    "synergy": 2.1
+    "synergy": 2.2
    },
    {
     "pid": "ca490492-2de9-4f43-a01d-e340d9f34788",
@@ -70608,7 +73292,7 @@
     "pid": "99779531-e32b-47d5-b580-171a74844d91",
     "name": "Chris Fratinardo",
     "n": 4,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
@@ -70620,7 +73304,7 @@
     "pid": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
     "name": "Emily Ocasio",
     "n": 8,
-    "synergy": -0.9
+    "synergy": -1.1
    },
    {
     "pid": "f2cb8ea7-ed55-42cc-be8e-9f8352a330e8",
@@ -71021,6 +73705,17 @@
     "ratingGames": 51,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": -0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.2,
+    "confidence": 91,
+    "rank": 220,
+    "ratingGames": 51,
+    "strengthOfPartners": -0.2,
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": [
@@ -71028,7 +73723,7 @@
     "pid": "a82d98f2-cb23-4bd2-95fe-11731dfd2749",
     "name": "Alexis Milak",
     "n": 4,
-    "synergy": 1.3
+    "synergy": 1.2
    },
    {
     "pid": "baebeba7-cf9d-47cb-b73b-03849bc01a04",
@@ -71064,7 +73759,7 @@
     "pid": "4f18852d-92e3-4be7-8e3c-b65f093d9b33",
     "name": "Florence Doueck",
     "n": 3,
-    "synergy": -0.3
+    "synergy": -0.4
    },
    {
     "pid": "c190d722-7f9c-49a7-88ae-cbba5f19e7d0",
@@ -71488,6 +74183,17 @@
     "ratingGames": 51,
     "strengthOfPartners": 1.7,
     "strengthOfOpponents": 1.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.8,
+    "confidence": 91,
+    "rank": 166,
+    "ratingGames": 51,
+    "strengthOfPartners": 1.7,
+    "strengthOfOpponents": 1.6
    }
   ],
   "partners": [
@@ -71519,7 +74225,7 @@
     "pid": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc",
     "name": "Tessa Arendt",
     "n": 6,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "78c6db04-57fc-4d21-ada7-80390f74e5c4",
@@ -72028,6 +74734,17 @@
     "ratingGames": 73,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.7,
+    "confidence": 93,
+    "rank": 175,
+    "ratingGames": 73,
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -72038,28 +74755,28 @@
     "synergy": 2.1
    },
    {
+    "pid": "0834d1b4-cca5-4633-9ed9-41b158ee8132",
+    "name": "Leonard Krenek",
+    "n": 4,
+    "synergy": 1.7
+   },
+   {
     "pid": "1fc2dd51-135b-46d6-91ef-9291b573e78a",
     "name": "Hayley Yandoli",
     "n": 9,
     "synergy": 1.7
    },
    {
-    "pid": "0834d1b4-cca5-4633-9ed9-41b158ee8132",
-    "name": "Leonard Krenek",
-    "n": 4,
-    "synergy": 1.6
-   },
-   {
     "pid": "1dc544a2-42b1-41ed-b06d-d53cb2068d2f",
     "name": "Gabrielle Padilla",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.8
    },
    {
     "pid": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
     "name": "Michael Mazzola",
     "n": 10,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "b4c834a7-feed-4d26-8cef-2ae27c643ec4",
@@ -72538,6 +75255,17 @@
     "ratingGames": 56,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.3,
+    "confidence": 92,
+    "rank": 263,
+    "ratingGames": 56,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -72545,7 +75273,7 @@
     "pid": "50c55e9f-2b0a-49f0-bbf8-6b8e3eab9c82",
     "name": "Taylor Regenwether",
     "n": 6,
-    "synergy": 1.2
+    "synergy": 1.1
    },
    {
     "pid": "b4c834a7-feed-4d26-8cef-2ae27c643ec4",
@@ -72569,7 +75297,7 @@
     "pid": "259fc7aa-7e69-4830-87d8-b9a758ec7fda",
     "name": "Matthew Friedman",
     "n": 14,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0",
@@ -72938,14 +75666,14 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.3,
     "confidence": 91,
-    "rank": 265,
+    "rank": 264,
     "ratingGames": 52,
-    "strengthOfPartners": 2.1,
+    "strengthOfPartners": 2.2,
     "strengthOfOpponents": 0.4
    }
   ],
@@ -72954,7 +75682,7 @@
     "pid": "cf0c0485-fa6d-4f0a-9ec1-cd5ed9da8e8e",
     "name": "Stephanie George",
     "n": 8,
-    "synergy": 1.9
+    "synergy": 1.8
    },
    {
     "pid": "065e606f-3722-4434-8848-28e4d10ccabd",
@@ -72972,7 +75700,7 @@
     "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
     "name": "Michael Velez",
     "n": 10,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "61b8b9a9-e07a-43f4-9eb6-9f3ac8eb3857",
@@ -72990,13 +75718,13 @@
     "pid": "98c341d7-59e6-4f63-abf0-8bebd5644186",
     "name": "Melody Grohotolski",
     "n": 4,
-    "synergy": -1.3
+    "synergy": -1.4
    },
    {
     "pid": "9563cc4a-b081-44cf-9b85-7e13bb2859be",
     "name": "Dominic Ferraro",
     "n": 3,
-    "synergy": -1.7
+    "synergy": -1.6
    },
    {
     "pid": "7d836ecc-e553-4966-9c12-2dc698a545d0",
@@ -73413,15 +76141,15 @@
     "strengthOfOpponents": 1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 2.3,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.4,
     "confidence": 92,
-    "rank": 54,
+    "rank": 49,
     "ratingGames": 58,
     "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 1.1
+    "strengthOfOpponents": 1.2
    }
   ],
   "partners": [
@@ -73429,7 +76157,7 @@
     "pid": "ab54bed3-c38f-47df-bec3-f1d9d24ba1d7",
     "name": "Samantha Muntzer",
     "n": 6,
-    "synergy": 1.9
+    "synergy": 1.8
    },
    {
     "pid": "5da3638e-c042-456f-9150-310bfcf0c6db",
@@ -73450,22 +76178,22 @@
     "synergy": 0
    },
    {
-    "pid": "df50b777-55ba-476a-bff9-12f1f19a539b",
-    "name": "Alex Bey",
-    "n": 4,
-    "synergy": -0.1
-   },
-   {
     "pid": "9ef81f5d-1061-40b3-8d42-9ccc0c2c5c79",
     "name": "Carly Cebek",
     "n": 3,
     "synergy": -0.2
    },
    {
+    "pid": "df50b777-55ba-476a-bff9-12f1f19a539b",
+    "name": "Alex Bey",
+    "n": 4,
+    "synergy": -0.2
+   },
+   {
     "pid": "e8036546-eecf-466f-8b07-52272a291104",
     "name": "Kylie Moulin",
     "n": 11,
-    "synergy": -0.5
+    "synergy": -0.4
    },
    {
     "pid": "cd92a1fd-5dd0-418c-8d0a-827936881713",
@@ -73861,12 +76589,12 @@
     "strengthOfOpponents": 1.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.7,
     "confidence": 91,
-    "rank": 93,
+    "rank": 92,
     "ratingGames": 58,
     "strengthOfPartners": 1.3,
     "strengthOfOpponents": 1.5
@@ -73889,19 +76617,19 @@
     "pid": "74202229-7c29-44eb-9574-de687495a1a6",
     "name": "Alain Hwang",
     "n": 10,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "3bd44a9f-5b56-4f17-bf82-071ea5041a66",
     "name": "Andres Cardona",
     "n": 5,
-    "synergy": 0
+    "synergy": 0.1
    },
    {
     "pid": "e0e0f273-d022-414b-bc6a-e32641effa86",
     "name": "Laura Kwasnoski",
     "n": 11,
-    "synergy": -0.5
+    "synergy": -0.4
    },
    {
     "pid": "f76a584d-94cf-4bb7-8c34-90e6c491ac10",
@@ -74237,6 +76965,17 @@
     "ratingGames": 37,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.3,
+    "confidence": 88,
+    "rank": 354,
+    "ratingGames": 37,
+    "strengthOfPartners": -0.4,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -74256,7 +76995,7 @@
     "pid": "b0b23784-946d-4ba9-bfc9-e3a81d6ead7c",
     "name": "Doug Horton",
     "n": 3,
-    "synergy": 0.8
+    "synergy": 0.7
    },
    {
     "pid": "be10853a-1f2c-4b56-8fd7-902ddc686401",
@@ -74274,7 +77013,7 @@
     "pid": "5fe741a3-6764-46ca-a3c4-6130303ab075",
     "name": "Hien Do",
     "n": 7,
-    "synergy": -1
+    "synergy": -0.9
    }
   ]
  },
@@ -74555,15 +77294,15 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.6,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.5,
     "confidence": 88,
-    "rank": 295,
+    "rank": 290,
     "ratingGames": 33,
     "strengthOfPartners": 1.7,
-    "strengthOfOpponents": 0.5
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -74571,7 +77310,7 @@
     "pid": "f8687730-86a2-4769-a38b-7c0269ee88f5",
     "name": "Jeff Zamorski",
     "n": 5,
-    "synergy": 1.6
+    "synergy": 1.8
    },
    {
     "pid": "23871699-a12b-4eb6-89cb-62fec790e3fb",
@@ -74583,7 +77322,7 @@
     "pid": "99779531-e32b-47d5-b580-171a74844d91",
     "name": "Chris Fratinardo",
     "n": 4,
-    "synergy": 0.5
+    "synergy": 0.4
    },
    {
     "pid": "75a01ddc-a43e-4853-bff8-5f88628c2204",
@@ -74595,7 +77334,7 @@
     "pid": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
     "name": "Emily Ocasio",
     "n": 3,
-    "synergy": -1.2
+    "synergy": -1.3
    },
    {
     "pid": "583c5e68-0868-4a21-b1f0-0e68b9559476",
@@ -74866,12 +77605,12 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.9,
     "confidence": 88,
-    "rank": 160,
+    "rank": 161,
     "ratingGames": 35,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.6
@@ -74885,15 +77624,15 @@
     "synergy": 1.9
    },
    {
-    "pid": "d031a0dc-141e-4181-8d4c-bb3fd9b70383",
-    "name": "Joyce Yu",
-    "n": 5,
-    "synergy": 0.3
-   },
-   {
     "pid": "bdf67f01-a772-481e-976a-0c44364c6f34",
     "name": "Angelique Gallucci",
     "n": 3,
+    "synergy": 0.3
+   },
+   {
+    "pid": "d031a0dc-141e-4181-8d4c-bb3fd9b70383",
+    "name": "Joyce Yu",
+    "n": 5,
     "synergy": 0.2
    },
    {
@@ -75328,6 +78067,17 @@
     "ratingGames": 56,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.9,
+    "confidence": 91,
+    "rank": 159,
+    "ratingGames": 56,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -75335,7 +78085,7 @@
     "pid": "2ee28d63-2f38-468f-b824-9b17aa938413",
     "name": "Daniel Ehala",
     "n": 13,
-    "synergy": 2.2
+    "synergy": 2.1
    },
    {
     "pid": "2e70afa6-2efb-4f99-aa57-388b45aa31cb",
@@ -75359,7 +78109,7 @@
     "pid": "8decf039-f1e5-4182-b3cf-6756789ae87a",
     "name": "Kate Siedell",
     "n": 12,
-    "synergy": -1.7
+    "synergy": -1.6
    }
   ]
  },
@@ -75808,20 +78558,31 @@
     "ratingGames": 56,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0,
+    "confidence": 91,
+    "rank": 236,
+    "ratingGames": 56,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
-   {
-    "pid": "9a26eab9-96be-45e1-b380-2845a0e8e668",
-    "name": "Gary White",
-    "n": 9,
-    "synergy": 0.9
-   },
    {
     "pid": "1fc2dd51-135b-46d6-91ef-9291b573e78a",
     "name": "Hayley Yandoli",
     "n": 5,
     "synergy": 0.9
+   },
+   {
+    "pid": "9a26eab9-96be-45e1-b380-2845a0e8e668",
+    "name": "Gary White",
+    "n": 9,
+    "synergy": 0.8
    },
    {
     "pid": "7a8e232f-7cb0-409f-ab0a-75c274ad2727",
@@ -75839,13 +78600,13 @@
     "pid": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
     "name": "Michael Mazzola",
     "n": 6,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "259fc7aa-7e69-4830-87d8-b9a758ec7fda",
     "name": "Matthew Friedman",
     "n": 5,
-    "synergy": -0.9
+    "synergy": -0.8
    }
   ]
  },
@@ -76294,6 +79055,17 @@
     "ratingGames": 65,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1,
+    "confidence": 92,
+    "rank": 146,
+    "ratingGames": 65,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -76331,13 +79103,13 @@
     "pid": "2e70afa6-2efb-4f99-aa57-388b45aa31cb",
     "name": "Danielle Kane",
     "n": 4,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "c19c7479-4f7e-4727-9e1d-4e7aafc7a86e",
     "name": "Ray Hooley",
     "n": 4,
-    "synergy": -0.7
+    "synergy": -0.6
    },
    {
     "pid": "0e35b16c-8027-4994-b04f-fd146d6d1709",
@@ -76831,6 +79603,17 @@
     "ratingGames": 68,
     "strengthOfPartners": 1.4,
     "strengthOfOpponents": 1.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.8,
+    "confidence": 92,
+    "rank": 165,
+    "ratingGames": 68,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": 1.1
    }
   ],
   "partners": [
@@ -76838,7 +79621,7 @@
     "pid": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc",
     "name": "Tessa Arendt",
     "n": 7,
-    "synergy": 1.5
+    "synergy": 1.6
    },
    {
     "pid": "b104bb38-14f6-40b1-8666-faf327d5f415",
@@ -76987,9 +79770,9 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.3,
     "confidence": 58,
     "rank": 125,
@@ -77158,6 +79941,17 @@
     "ratingGames": 9,
     "strengthOfPartners": -1,
     "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.6,
+    "confidence": 66,
+    "rank": 379,
+    "ratingGames": 9,
+    "strengthOfPartners": -1,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": []
@@ -77260,12 +80054,12 @@
     "strengthOfOpponents": -0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.3,
     "confidence": 57,
-    "rank": 263,
+    "rank": 274,
     "ratingGames": 6,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": -0.4
@@ -77360,9 +80154,9 @@
     "strengthOfOpponents": -1.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.1,
     "confidence": 29,
     "rank": 232,
@@ -77460,9 +80254,9 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.1,
     "confidence": 58,
     "rank": 231,
@@ -77620,9 +80414,9 @@
     "strengthOfOpponents": -0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.7,
     "confidence": 75,
     "rank": 182,
@@ -77636,7 +80430,7 @@
     "pid": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
     "name": "Mary Brashier",
     "n": 4,
-    "synergy": 1.1
+    "synergy": 1.2
    }
   ]
  },
@@ -78031,6 +80825,17 @@
     "ratingGames": 66,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": 0.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2,
+    "confidence": 92,
+    "rank": 73,
+    "ratingGames": 66,
+    "strengthOfPartners": -0.6,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
@@ -78044,7 +80849,7 @@
     "pid": "e76985fb-efd1-4180-a340-e4f36abbc8b4",
     "name": "Aimee Castellano",
     "n": 3,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "cae7c2db-b4d5-4927-9c44-ff92176b5507",
@@ -78068,7 +80873,7 @@
     "pid": "4c9897dc-1d71-46b0-bf05-e21d2f3efcb0",
     "name": "Cally Kerrigan",
     "n": 5,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "a3dbb909-29a5-4aa0-a40f-42bed311f9cd",
@@ -78230,15 +81035,15 @@
     "strengthOfOpponents": 1.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.7,
     "confidence": 82,
-    "rank": 96,
+    "rank": 95,
     "ratingGames": 22,
     "strengthOfPartners": 1.3,
-    "strengthOfOpponents": 1.7
+    "strengthOfOpponents": 1.8
    }
   ],
   "partners": [
@@ -78258,7 +81063,7 @@
     "pid": "dfc18c0e-5fa5-48ae-8b62-2a8f13904ed0",
     "name": "Jane Lin",
     "n": 3,
-    "synergy": -1.5
+    "synergy": -1.4
    }
   ]
  },
@@ -78387,12 +81192,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.2,
     "confidence": 67,
-    "rank": 224,
+    "rank": 226,
     "ratingGames": 10,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 0.2
@@ -78554,12 +81359,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.2,
     "confidence": 76,
-    "rank": 261,
+    "rank": 260,
     "ratingGames": 16,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.2
@@ -78873,12 +81678,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.9,
     "confidence": 86,
-    "rank": 316,
+    "rank": 315,
     "ratingGames": 28,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": -0.1
@@ -78965,15 +81770,15 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.4,
     "confidence": 57,
-    "rank": 350,
+    "rank": 371,
     "ratingGames": 6,
     "strengthOfPartners": 0,
-    "strengthOfOpponents": -0.3
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": []
@@ -79223,6 +82028,17 @@
     "ratingGames": 24,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.3,
+    "confidence": 83,
+    "rank": 269,
+    "ratingGames": 24,
+    "strengthOfPartners": 0.8,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -79230,7 +82046,7 @@
     "pid": "491f1066-05b8-482a-9ffd-3a381a25a7bc",
     "name": "Allie Harwood",
     "n": 4,
-    "synergy": 0.5
+    "synergy": 0.4
    },
    {
     "pid": "709f64c3-318a-4615-8026-34fff221d79a",
@@ -79344,15 +82160,15 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.7,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.8,
     "confidence": 55,
-    "rank": 384,
+    "rank": 391,
     "ratingGames": 6,
     "strengthOfPartners": 0,
-    "strengthOfOpponents": 0.2
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": []
@@ -79683,6 +82499,17 @@
     "ratingGames": 48,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": 0.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.8,
+    "confidence": 90,
+    "rank": 85,
+    "ratingGames": 48,
+    "strengthOfPartners": -0.6,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": [
@@ -80187,9 +83014,9 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.4,
     "confidence": 93,
     "rank": 200,
@@ -80215,7 +83042,7 @@
     "pid": "b5613775-f07c-408f-8130-b53d7f58438f",
     "name": "Ashlee Novelli",
     "n": 8,
-    "synergy": 0.8
+    "synergy": 0.9
    },
    {
     "pid": "815db0d4-3674-4cf2-bbf1-c3e7dcc938a2",
@@ -80245,7 +83072,7 @@
     "pid": "899ba1d1-37e5-4ad6-8daa-f726376776e5",
     "name": "Daniel Dechristopher",
     "n": 13,
-    "synergy": -2
+    "synergy": -1.9
    }
   ]
  },
@@ -80694,6 +83521,17 @@
     "ratingGames": 72,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 1.7
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.2,
+    "confidence": 93,
+    "rank": 61,
+    "ratingGames": 72,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 1.7
    }
   ],
   "partners": [
@@ -80701,7 +83539,7 @@
     "pid": "3bb1ed96-5e87-4701-9a91-35464c003b6f",
     "name": "Mickey Ma",
     "n": 7,
-    "synergy": 1.5
+    "synergy": 1.6
    },
    {
     "pid": "b312fbd5-22d1-4445-bff8-9bf18d762438",
@@ -80725,25 +83563,25 @@
     "pid": "5cd6231d-1bb7-4228-8d90-4a7c90a41d15",
     "name": "Lindsay Henzes",
     "n": 4,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "b104bb38-14f6-40b1-8666-faf327d5f415",
     "name": "Cait Kearney",
     "n": 6,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "9d3d247f-e4a6-4cdb-89f8-ddfdc2264aa8",
     "name": "Jesse Martinez",
     "n": 19,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "eea6a616-e242-4a3c-9a46-098432e0ab91",
     "name": "Elliott Bauer",
     "n": 7,
-    "synergy": -1.5
+    "synergy": -1.4
    }
   ]
  },
@@ -81100,12 +83938,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.5,
     "confidence": 91,
-    "rank": 195,
+    "rank": 194,
     "ratingGames": 51,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.5
@@ -81140,7 +83978,7 @@
     "pid": "5d13288d-69fe-4d0b-bf69-51c1d24e3409",
     "name": "Lance Brown",
     "n": 5,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "7f80a6cd-0daa-4c81-b9ff-7c0b863a24ae",
@@ -81461,9 +84299,9 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.2,
     "confidence": 89,
     "rank": 256,
@@ -81858,9 +84696,9 @@
     "strengthOfOpponents": 1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.1,
     "confidence": 91,
     "rank": 138,
@@ -81892,13 +84730,13 @@
     "pid": "c1c58200-c49c-4797-9c4a-cee408744794",
     "name": "Vanessa Zommi Kungne",
     "n": 8,
-    "synergy": 0.2
+    "synergy": 0.3
    },
    {
     "pid": "439d9ebf-9409-4214-ad91-7c18a0153c71",
     "name": "Joshua Mindlin",
     "n": 5,
-    "synergy": -3
+    "synergy": -3.1
    }
   ]
  },
@@ -82271,15 +85109,15 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0,
     "confidence": 90,
-    "rank": 246,
+    "rank": 238,
     "ratingGames": 46,
     "strengthOfPartners": 1.7,
-    "strengthOfOpponents": 0.8
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
@@ -82293,7 +85131,7 @@
     "pid": "9d3d247f-e4a6-4cdb-89f8-ddfdc2264aa8",
     "name": "Jesse Martinez",
     "n": 11,
-    "synergy": 0.8
+    "synergy": 0.7
    },
    {
     "pid": "26bb625f-1de2-4b78-95d6-de6e7b81fe6a",
@@ -82727,6 +85565,17 @@
     "ratingGames": 48,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.7,
+    "confidence": 90,
+    "rank": 180,
+    "ratingGames": 48,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -82746,13 +85595,13 @@
     "pid": "8decf039-f1e5-4182-b3cf-6756789ae87a",
     "name": "Kate Siedell",
     "n": 9,
-    "synergy": 0.6
+    "synergy": 0.5
    },
    {
     "pid": "04aefa29-20e3-41b7-a680-19d13f9d4289",
     "name": "Pam Boyd",
     "n": 4,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "fda50f9c-6e7b-42de-a8fd-f7140995bd49",
@@ -82764,7 +85613,7 @@
     "pid": "30b75fd5-95cf-4a1a-b296-10e7e381166e",
     "name": "Shayne Clowar",
     "n": 5,
-    "synergy": -0.6
+    "synergy": -0.7
    },
    {
     "pid": "79f8f03e-72ee-4c5e-a4d4-cd1c381fb302",
@@ -83154,6 +86003,17 @@
     "ratingGames": 45,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.8,
+    "confidence": 90,
+    "rank": 387,
+    "ratingGames": 45,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": [
@@ -83173,19 +86033,19 @@
     "pid": "97afd4ef-139b-43d3-bc43-1e8f4a50ef89",
     "name": "Kaylee Ritchie",
     "n": 10,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f",
     "name": "Matthew Schwartz",
     "n": 6,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "1dc544a2-42b1-41ed-b06d-d53cb2068d2f",
     "name": "Gabrielle Padilla",
     "n": 10,
-    "synergy": -1.9
+    "synergy": -1.8
    }
   ]
  },
@@ -83607,6 +86467,17 @@
     "ratingGames": 63,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.1,
+    "confidence": 92,
+    "rank": 324,
+    "ratingGames": 63,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -83626,19 +86497,19 @@
     "pid": "30b75fd5-95cf-4a1a-b296-10e7e381166e",
     "name": "Shayne Clowar",
     "n": 6,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "79f8f03e-72ee-4c5e-a4d4-cd1c381fb302",
     "name": "Allison Cavicchio",
     "n": 4,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "2ee28d63-2f38-468f-b824-9b17aa938413",
     "name": "Daniel Ehala",
     "n": 11,
-    "synergy": -0.9
+    "synergy": -1
    },
    {
     "pid": "c19c7479-4f7e-4727-9e1d-4e7aafc7a86e",
@@ -84066,6 +86937,17 @@
     "ratingGames": 59,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0,
+    "confidence": 92,
+    "rank": 235,
+    "ratingGames": 59,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
@@ -84073,7 +86955,7 @@
     "pid": "be531df0-e305-4ae2-b203-becfa490f719",
     "name": "Lauren Gnapp",
     "n": 6,
-    "synergy": 1.7
+    "synergy": 1.6
    },
    {
     "pid": "c314fe29-19de-4c08-956b-ae10493edcc8",
@@ -84082,21 +86964,21 @@
     "synergy": 0.6
    },
    {
+    "pid": "6aa4b196-23d0-4070-8825-2b1d4b80395d",
+    "name": "Joseph Mizrahi",
+    "n": 4,
+    "synergy": 0.2
+   },
+   {
     "pid": "4f18852d-92e3-4be7-8e3c-b65f093d9b33",
     "name": "Florence Doueck",
     "n": 7,
-    "synergy": 0.2
+    "synergy": 0.1
    },
    {
     "pid": "981135da-5a2e-412e-8027-db5a4fdf09c0",
     "name": "Chelsea Convissar",
     "n": 6,
-    "synergy": 0.2
-   },
-   {
-    "pid": "6aa4b196-23d0-4070-8825-2b1d4b80395d",
-    "name": "Joseph Mizrahi",
-    "n": 4,
     "synergy": 0.1
    },
    {
@@ -84115,7 +86997,7 @@
     "pid": "a4176c65-8252-4eee-b2cb-28b8b7f1f036",
     "name": "Jordan Brochin",
     "n": 9,
-    "synergy": -1.9
+    "synergy": -2
    }
   ]
  },
@@ -84483,6 +87365,17 @@
     "ratingGames": 54,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.4,
+    "confidence": 91,
+    "rank": 202,
+    "ratingGames": 54,
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -84490,7 +87383,7 @@
     "pid": "a4176c65-8252-4eee-b2cb-28b8b7f1f036",
     "name": "Jordan Brochin",
     "n": 14,
-    "synergy": 1.8
+    "synergy": 1.7
    },
    {
     "pid": "6aa4b196-23d0-4070-8825-2b1d4b80395d",
@@ -84921,6 +87814,17 @@
     "ratingGames": 53,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.7
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.5,
+    "confidence": 91,
+    "rank": 193,
+    "ratingGames": 53,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
@@ -84940,7 +87844,7 @@
     "pid": "eb8acf3f-de43-4af8-80b0-fd9d5887d80d",
     "name": "Jeremy Buckley",
     "n": 5,
-    "synergy": 0.8
+    "synergy": 0.7
    },
    {
     "pid": "672fdc71-2bf2-48ff-9dae-e5e6dd1059b6",
@@ -84952,13 +87856,13 @@
     "pid": "ab54bed3-c38f-47df-bec3-f1d9d24ba1d7",
     "name": "Samantha Muntzer",
     "n": 3,
-    "synergy": -0.9
+    "synergy": -1
    },
    {
     "pid": "5da3638e-c042-456f-9150-310bfcf0c6db",
     "name": "Sarah Landis",
     "n": 3,
-    "synergy": -1.3
+    "synergy": -1.4
    },
    {
     "pid": "cd92a1fd-5dd0-418c-8d0a-827936881713",
@@ -85148,12 +88052,12 @@
     "strengthOfOpponents": 1.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.9,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1,
     "confidence": 77,
-    "rank": 162,
+    "rank": 152,
     "ratingGames": 15,
     "strengthOfPartners": 1.8,
     "strengthOfOpponents": 1.4
@@ -85575,6 +88479,17 @@
     "ratingGames": 62,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1,
+    "confidence": 92,
+    "rank": 147,
+    "ratingGames": 62,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": [
@@ -85600,7 +88515,7 @@
     "pid": "2e70afa6-2efb-4f99-aa57-388b45aa31cb",
     "name": "Danielle Kane",
     "n": 9,
-    "synergy": 0.6
+    "synergy": 0.5
    },
    {
     "pid": "79f8f03e-72ee-4c5e-a4d4-cd1c381fb302",
@@ -85624,7 +88539,7 @@
     "pid": "2ee28d63-2f38-468f-b824-9b17aa938413",
     "name": "Daniel Ehala",
     "n": 13,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "6f9ffba3-cda6-43a2-a2bd-8a6233debdb8",
@@ -85636,7 +88551,7 @@
     "pid": "768c88bd-683d-4204-8124-a589c8028b6e",
     "name": "Stacey Frank",
     "n": 12,
-    "synergy": -1.7
+    "synergy": -1.6
    }
   ]
  },
@@ -85949,6 +88864,17 @@
     "ratingGames": 60,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.4,
+    "confidence": 92,
+    "rank": 359,
+    "ratingGames": 60,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
@@ -85956,19 +88882,19 @@
     "pid": "f7f8bedd-22d4-48dc-92cc-de4f17eed580",
     "name": "Leah Stup",
     "n": 5,
-    "synergy": 1.9
+    "synergy": 1.8
    },
    {
     "pid": "a44398f7-39fd-4373-8499-d4cfd364055c",
     "name": "Tristan Lane",
     "n": 5,
-    "synergy": 1.5
+    "synergy": 1.6
    },
    {
     "pid": "e7f278dd-8790-4223-9d89-074a9da7b0a1",
     "name": "Maria Valencia",
     "n": 7,
-    "synergy": 0.7
+    "synergy": 0.9
    },
    {
     "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
@@ -85983,15 +88909,15 @@
     "synergy": -0.7
    },
    {
-    "pid": "d6b1f30d-fc49-4927-9868-73955559d98a",
-    "name": "Joreen Sun",
-    "n": 3,
-    "synergy": -0.8
-   },
-   {
     "pid": "e97c7621-b35b-43f9-ad74-30ef1c365a59",
     "name": "Sharon Mathison",
     "n": 6,
+    "synergy": -0.8
+   },
+   {
+    "pid": "d6b1f30d-fc49-4927-9868-73955559d98a",
+    "name": "Joreen Sun",
+    "n": 3,
     "synergy": -0.9
    },
    {
@@ -86409,6 +89335,17 @@
     "ratingGames": 57,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.3,
+    "confidence": 92,
+    "rank": 262,
+    "ratingGames": 57,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -86416,13 +89353,7 @@
     "pid": "50c55e9f-2b0a-49f0-bbf8-6b8e3eab9c82",
     "name": "Taylor Regenwether",
     "n": 16,
-    "synergy": 0.7
-   },
-   {
-    "pid": "0b84dcdf-2b96-4a9e-9eae-5523bf89c4f6",
-    "name": "Michael Rapaglia",
-    "n": 6,
-    "synergy": 0.3
+    "synergy": 0.6
    },
    {
     "pid": "1dc544a2-42b1-41ed-b06d-d53cb2068d2f",
@@ -86435,6 +89366,12 @@
     "name": "Gary White",
     "n": 7,
     "synergy": 0.3
+   },
+   {
+    "pid": "0b84dcdf-2b96-4a9e-9eae-5523bf89c4f6",
+    "name": "Michael Rapaglia",
+    "n": 6,
+    "synergy": 0.2
    },
    {
     "pid": "259fc7aa-7e69-4830-87d8-b9a758ec7fda",
@@ -86788,12 +89725,12 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.1,
     "confidence": 91,
-    "rank": 244,
+    "rank": 248,
     "ratingGames": 50,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.2
@@ -86810,7 +89747,7 @@
     "pid": "26d1dea5-a222-41e0-b8eb-152de6a397fc",
     "name": "Lizz Dunn",
     "n": 7,
-    "synergy": 0.6
+    "synergy": 0.5
    },
    {
     "pid": "51352d99-02ac-4299-abac-a688bfade22f",
@@ -86834,7 +89771,7 @@
     "pid": "9790dabb-8be3-48df-9fc4-eecb920ec98c",
     "name": "Nick Babinsky",
     "n": 6,
-    "synergy": -0.9
+    "synergy": -1
    }
   ]
  },
@@ -87245,12 +90182,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.5,
     "confidence": 92,
-    "rank": 193,
+    "rank": 191,
     "ratingGames": 61,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.3
@@ -87285,7 +90222,7 @@
     "pid": "30b75fd5-95cf-4a1a-b296-10e7e381166e",
     "name": "Shayne Clowar",
     "n": 9,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "79f8f03e-72ee-4c5e-a4d4-cd1c381fb302",
@@ -87297,7 +90234,7 @@
     "pid": "efe3ef0c-82f8-4370-89cc-ec41bd6719cc",
     "name": "Christopher Yang",
     "n": 3,
-    "synergy": -1
+    "synergy": -0.9
    },
    {
     "pid": "8decf039-f1e5-4182-b3cf-6756789ae87a",
@@ -87309,7 +90246,7 @@
     "pid": "2ee28d63-2f38-468f-b824-9b17aa938413",
     "name": "Daniel Ehala",
     "n": 5,
-    "synergy": -1.5
+    "synergy": -1.6
    }
   ]
  },
@@ -87613,6 +90550,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Bounce Malvern",
+    "homeAway": "A",
+    "w": 1,
+    "l": 5,
+    "gp": 6,
+    "pf": 101,
+    "pa": 122,
+    "mx": [
+     0,
+     3
+    ],
+    "gn": [
+     1,
+     2
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -87758,38 +90722,55 @@
     "ratingGames": 67,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.7
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.4,
+    "confidence": 93,
+    "rank": 275,
+    "ratingGames": 73,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
    {
-    "pid": "548c8320-7e09-4649-bd1f-78fb770ead6f",
-    "name": "Alin Piranian",
-    "n": 7,
-    "synergy": 1
-   },
-   {
-    "pid": "76874590-6501-40f8-ab24-7df0fb631c71",
-    "name": "Chase Thomas",
-    "n": 4,
-    "synergy": 1
-   },
-   {
     "pid": "b933475f-e6a9-4716-a60a-acfbd36ec14c",
     "name": "Se Jun Kim",
     "n": 7,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "b07b7480-a964-459c-b47e-5c0f4a8774e9",
     "name": "Samuel Lee",
     "n": 6,
-    "synergy": 0.8
+    "synergy": 0.9
+   },
+   {
+    "pid": "548c8320-7e09-4649-bd1f-78fb770ead6f",
+    "name": "Alin Piranian",
+    "n": 8,
+    "synergy": 0.9
    },
    {
     "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
     "name": "Jessica Hyman",
+    "n": 11,
+    "synergy": 0.8
+   },
+   {
+    "pid": "6658ab78-4eee-48fb-aa13-0b6f14398a76",
+    "name": "Jj Pospiech",
     "n": 10,
     "synergy": 0.6
+   },
+   {
+    "pid": "76874590-6501-40f8-ab24-7df0fb631c71",
+    "name": "Chase Thomas",
+    "n": 5,
+    "synergy": 0.4
    },
    {
     "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
@@ -87798,16 +90779,10 @@
     "synergy": 0
    },
    {
-    "pid": "6658ab78-4eee-48fb-aa13-0b6f14398a76",
-    "name": "Jj Pospiech",
-    "n": 9,
-    "synergy": -0.1
-   },
-   {
     "pid": "936fd285-0e07-4c08-94b0-57b3c19ac59e",
     "name": "Kelly Feng",
     "n": 4,
-    "synergy": -1.3
+    "synergy": -1.2
    },
    {
     "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
@@ -88197,12 +91172,12 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.5,
     "confidence": 92,
-    "rank": 287,
+    "rank": 286,
     "ratingGames": 61,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.1
@@ -88213,7 +91188,7 @@
     "pid": "6035850e-af27-40db-bb81-f5787f344871",
     "name": "Joey Angelson",
     "n": 4,
-    "synergy": 1.2
+    "synergy": 1.3
    },
    {
     "pid": "6e92db16-8465-411e-bc3f-935badc74f47",
@@ -88225,7 +91200,7 @@
     "pid": "2db0eb6d-a738-4daa-9be3-8e7a535330ba",
     "name": "Serena Martz",
     "n": 7,
-    "synergy": 0.7
+    "synergy": 0.6
    },
    {
     "pid": "44864b51-f901-4470-a6bd-891495ffd132",
@@ -88267,7 +91242,7 @@
     "pid": "87358255-41e8-42ed-a7bd-97cf151f43c8",
     "name": "Danielle Mironova",
     "n": 4,
-    "synergy": -1.5
+    "synergy": -1.6
    }
   ]
  },
@@ -88743,12 +91718,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.5,
     "confidence": 94,
-    "rank": 189,
+    "rank": 188,
     "ratingGames": 85,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 0.5
@@ -88768,28 +91743,28 @@
     "synergy": 0.5
    },
    {
-    "pid": "7b7b29be-c4b7-4ca9-8fd9-77ec362e761b",
-    "name": "Laura Sweet",
-    "n": 10,
-    "synergy": 0.1
-   },
-   {
     "pid": "c6482905-6954-4241-a6c3-ba077c367846",
     "name": "Uzoma Nwankwo",
     "n": 20,
-    "synergy": -0.1
+    "synergy": 0
+   },
+   {
+    "pid": "7b7b29be-c4b7-4ca9-8fd9-77ec362e761b",
+    "name": "Laura Sweet",
+    "n": 10,
+    "synergy": 0
    },
    {
     "pid": "815db0d4-3674-4cf2-bbf1-c3e7dcc938a2",
     "name": "Bianca Previdi",
     "n": 5,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "ade1fbef-0cf7-45b1-b490-8f6b308bda17",
     "name": "Nhan Duong",
     "n": 13,
-    "synergy": -2
+    "synergy": -1.9
    }
   ]
  },
@@ -89146,12 +92121,12 @@
     "strengthOfOpponents": -0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.9,
     "confidence": 87,
-    "rank": 315,
+    "rank": 314,
     "ratingGames": 35,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": -0.7
@@ -89543,6 +92518,17 @@
     "ratingGames": 53,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0,
+    "confidence": 91,
+    "rank": 237,
+    "ratingGames": 53,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -89550,7 +92536,7 @@
     "pid": "049af356-3f26-4c77-b014-2b08082e759f",
     "name": "Katherine Ogorman",
     "n": 4,
-    "synergy": 1.6
+    "synergy": 1.5
    },
    {
     "pid": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8",
@@ -89568,12 +92554,6 @@
     "pid": "8b0ee775-d66b-4db5-9b14-f6dc0c8a2a33",
     "name": "Dan Kaytes",
     "n": 6,
-    "synergy": 0
-   },
-   {
-    "pid": "387e74d4-66ee-4a52-a4ac-aae3dbe1d21b",
-    "name": "Carly Pfeffer",
-    "n": 7,
     "synergy": -0.1
    },
    {
@@ -89585,6 +92565,12 @@
    {
     "pid": "cb324481-3d73-47c2-9cc0-a1e1650dd87f",
     "name": "Rebecca Lederman",
+    "n": 7,
+    "synergy": -0.2
+   },
+   {
+    "pid": "387e74d4-66ee-4a52-a4ac-aae3dbe1d21b",
+    "name": "Carly Pfeffer",
     "n": 7,
     "synergy": -0.2
    },
@@ -89604,7 +92590,7 @@
     "pid": "55816295-00f5-4b9b-bec7-6192da7c66c2",
     "name": "Kevin Lo",
     "n": 4,
-    "synergy": -0.4
+    "synergy": -0.5
    }
   ]
  },
@@ -89988,12 +92974,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.5,
     "confidence": 92,
-    "rank": 103,
+    "rank": 104,
     "ratingGames": 70,
     "strengthOfPartners": -2,
     "strengthOfOpponents": 0.5
@@ -90004,13 +92990,13 @@
     "pid": "1792707a-d1a2-4ca6-998f-01551abeaf03",
     "name": "Denise Chetaitis",
     "n": 12,
-    "synergy": 1.5
+    "synergy": 1.6
    },
    {
     "pid": "73ddd5e2-bd7b-4ae7-b9cb-57a0ea34b181",
     "name": "Austin Favale",
     "n": 4,
-    "synergy": 0.9
+    "synergy": 1.1
    },
    {
     "pid": "39822637-baa2-4c8b-98ce-bff28b9fbb4b",
@@ -90028,13 +93014,13 @@
     "pid": "7f44421c-476c-4857-99ed-3376b32289ca",
     "name": "Michael Vincent",
     "n": 16,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "1bde761d-b471-4515-8f78-91be432828a5",
     "name": "David Starr",
     "n": 3,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "1179ef3d-63b8-4754-8bf3-2cd6c5cc8725",
@@ -90046,7 +93032,7 @@
     "pid": "525f9d3d-1019-49bb-baec-a4dc75b7d62b",
     "name": "Heidi Hinz",
     "n": 4,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "3e9c7207-43d5-42fe-b0d0-e726068a9c4a",
@@ -90181,9 +93167,9 @@
     "strengthOfOpponents": -1.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.4,
     "confidence": 69,
     "rank": 417,
@@ -90304,12 +93290,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.3,
     "confidence": 70,
-    "rank": 273,
+    "rank": 272,
     "ratingGames": 11,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.1
@@ -90616,15 +93602,15 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.3,
     "confidence": 87,
-    "rank": 221,
+    "rank": 208,
     "ratingGames": 33,
     "strengthOfPartners": -0.9,
-    "strengthOfOpponents": 0.3
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -90632,7 +93618,7 @@
     "pid": "3efad314-83fb-4441-a7bf-510228cea1f8",
     "name": "Steven Gregov",
     "n": 5,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "a3dbb909-29a5-4aa0-a40f-42bed311f9cd",
@@ -90650,7 +93636,7 @@
     "pid": "4c9897dc-1d71-46b0-bf05-e21d2f3efcb0",
     "name": "Cally Kerrigan",
     "n": 5,
-    "synergy": -0.7
+    "synergy": -0.8
    },
    {
     "pid": "dae62b8e-5f8e-4721-8f41-3218518d1e30",
@@ -91078,6 +94064,17 @@
     "ratingGames": 61,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.4,
+    "confidence": 92,
+    "rank": 276,
+    "ratingGames": 61,
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -91097,19 +94094,19 @@
     "pid": "c19c7479-4f7e-4727-9e1d-4e7aafc7a86e",
     "name": "Ray Hooley",
     "n": 3,
-    "synergy": 0.4
+    "synergy": 0.3
    },
    {
     "pid": "7a1c361f-c7d3-4c22-b956-97042b883e96",
     "name": "Ernest Kinkel",
     "n": 6,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "6f9ffba3-cda6-43a2-a2bd-8a6233debdb8",
     "name": "David Gambone",
     "n": 9,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "0d70122a-9002-461f-8600-a9afed2e8c3f",
@@ -91133,7 +94130,7 @@
     "pid": "2e70afa6-2efb-4f99-aa57-388b45aa31cb",
     "name": "Danielle Kane",
     "n": 5,
-    "synergy": -0.6
+    "synergy": -0.7
    },
    {
     "pid": "efe3ef0c-82f8-4370-89cc-ec41bd6719cc",
@@ -91145,7 +94142,7 @@
     "pid": "0e35b16c-8027-4994-b04f-fd146d6d1709",
     "name": "Nachiket Vaidya",
     "n": 5,
-    "synergy": -1.3
+    "synergy": -1.4
    }
   ]
  },
@@ -91529,9 +94526,9 @@
     "strengthOfOpponents": -0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0,
     "confidence": 92,
     "rank": 234,
@@ -91587,7 +94584,7 @@
     "pid": "9790dabb-8be3-48df-9fc4-eecb920ec98c",
     "name": "Nick Babinsky",
     "n": 3,
-    "synergy": -0.6
+    "synergy": -0.7
    },
    {
     "pid": "4d33c53f-a066-4543-b2cf-313c11165227",
@@ -91896,12 +94893,12 @@
     "strengthOfOpponents": 0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.5,
     "confidence": 86,
-    "rank": 291,
+    "rank": 292,
     "ratingGames": 31,
     "strengthOfPartners": 2.1,
     "strengthOfOpponents": 0.9
@@ -92206,12 +95203,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1,
     "confidence": 89,
-    "rank": 146,
+    "rank": 149,
     "ratingGames": 40,
     "strengthOfPartners": -1.4,
     "strengthOfOpponents": 0.4
@@ -92228,13 +95225,13 @@
     "pid": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
     "name": "Eric Berlinger",
     "n": 8,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "9e2b45ad-e99b-4786-915c-d89e1d1bfee2",
     "name": "Patricia Kavanaugh",
     "n": 7,
-    "synergy": -0.5
+    "synergy": -0.4
    },
    {
     "pid": "5384ac1d-574b-4fe8-9360-010e903e9ec0",
@@ -92516,12 +95513,12 @@
     "strengthOfOpponents": 0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.3,
     "confidence": 86,
-    "rank": 130,
+    "rank": 123,
     "ratingGames": 29,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.9
@@ -92532,19 +95529,19 @@
     "pid": "981135da-5a2e-412e-8027-db5a4fdf09c0",
     "name": "Chelsea Convissar",
     "n": 10,
-    "synergy": 1.3
+    "synergy": 1.2
    },
    {
     "pid": "f902ef24-02e2-46ed-a636-7b347d91e387",
     "name": "Eugene Yudelson",
     "n": 7,
-    "synergy": 0.2
+    "synergy": 0.1
    },
    {
     "pid": "c314fe29-19de-4c08-956b-ae10493edcc8",
     "name": "Perri Goldstein",
     "n": 3,
-    "synergy": -0.3
+    "synergy": -0.4
    },
    {
     "pid": "a4176c65-8252-4eee-b2cb-28b8b7f1f036",
@@ -92961,12 +95958,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.3,
     "confidence": 92,
-    "rank": 207,
+    "rank": 206,
     "ratingGames": 67,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": 0
@@ -92977,13 +95974,13 @@
     "pid": "ab1e8f20-ca9b-42fe-9c6a-3785c86ffe65",
     "name": "Janelle Donnian",
     "n": 6,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "c94ae231-9f0c-4212-b769-7bd708d8fc38",
     "name": "Jiyun Yuh",
     "n": 9,
-    "synergy": 0.7
+    "synergy": 0.6
    },
    {
     "pid": "815db0d4-3674-4cf2-bbf1-c3e7dcc938a2",
@@ -92998,22 +95995,22 @@
     "synergy": 0
    },
    {
+    "pid": "b5613775-f07c-408f-8130-b53d7f58438f",
+    "name": "Ashlee Novelli",
+    "n": 14,
+    "synergy": -0.1
+   },
+   {
     "pid": "4cfe6084-c26a-46dd-8be0-c1abc2518176",
     "name": "Eric Padernilla",
     "n": 13,
     "synergy": -0.2
    },
    {
-    "pid": "b5613775-f07c-408f-8130-b53d7f58438f",
-    "name": "Ashlee Novelli",
-    "n": 14,
-    "synergy": -0.2
-   },
-   {
     "pid": "c6482905-6954-4241-a6c3-ba077c367846",
     "name": "Uzoma Nwankwo",
     "n": 8,
-    "synergy": -0.3
+    "synergy": -0.2
    }
   ]
  },
@@ -93316,12 +96313,12 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.2,
     "confidence": 88,
-    "rank": 220,
+    "rank": 223,
     "ratingGames": 38,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.1
@@ -93686,6 +96683,17 @@
     "ratingGames": 44,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.3,
+    "confidence": 89,
+    "rank": 352,
+    "ratingGames": 44,
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -93717,13 +96725,13 @@
     "pid": "491f1066-05b8-482a-9ffd-3a381a25a7bc",
     "name": "Allie Harwood",
     "n": 5,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "164bf044-d118-4bee-8bd6-d0bad38b79ea",
     "name": "Todd Mitchell",
     "n": 4,
-    "synergy": -0.4
+    "synergy": -0.5
    }
   ]
  },
@@ -94107,12 +97115,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.3,
     "confidence": 93,
-    "rank": 206,
+    "rank": 205,
     "ratingGames": 65,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.3
@@ -94126,6 +97134,12 @@
     "synergy": 1.8
    },
    {
+    "pid": "6035850e-af27-40db-bb81-f5787f344871",
+    "name": "Joey Angelson",
+    "n": 11,
+    "synergy": 0.3
+   },
+   {
     "pid": "2db0eb6d-a738-4daa-9be3-8e7a535330ba",
     "name": "Serena Martz",
     "n": 12,
@@ -94135,12 +97149,6 @@
     "pid": "7f80a6cd-0daa-4c81-b9ff-7c0b863a24ae",
     "name": "Eva Danieli",
     "n": 4,
-    "synergy": 0.2
-   },
-   {
-    "pid": "6035850e-af27-40db-bb81-f5787f344871",
-    "name": "Joey Angelson",
-    "n": 11,
     "synergy": 0.2
    },
    {
@@ -94165,7 +97173,7 @@
     "pid": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
     "name": "Sree Harsha Konduru",
     "n": 4,
-    "synergy": -1.5
+    "synergy": -1.6
    }
   ]
  },
@@ -94343,15 +97351,15 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.3,
     "confidence": 79,
-    "rank": 223,
+    "rank": 210,
     "ratingGames": 18,
     "strengthOfPartners": 0,
-    "strengthOfOpponents": 0
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
@@ -94359,7 +97367,7 @@
     "pid": "164bf044-d118-4bee-8bd6-d0bad38b79ea",
     "name": "Todd Mitchell",
     "n": 4,
-    "synergy": 1.6
+    "synergy": 1.5
    },
    {
     "pid": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8",
@@ -94668,12 +97676,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.1,
     "confidence": 88,
-    "rank": 257,
+    "rank": 250,
     "ratingGames": 36,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0
@@ -94690,18 +97698,18 @@
     "pid": "17cc768d-f6c8-484c-814e-063d17cec72f",
     "name": "Brittany Hall",
     "n": 4,
-    "synergy": -0.5
-   },
-   {
-    "pid": "30b75fd5-95cf-4a1a-b296-10e7e381166e",
-    "name": "Shayne Clowar",
-    "n": 6,
-    "synergy": -1
+    "synergy": -0.6
    },
    {
     "pid": "6f9ffba3-cda6-43a2-a2bd-8a6233debdb8",
     "name": "David Gambone",
     "n": 3,
+    "synergy": -0.9
+   },
+   {
+    "pid": "30b75fd5-95cf-4a1a-b296-10e7e381166e",
+    "name": "Shayne Clowar",
+    "n": 6,
     "synergy": -1
    },
    {
@@ -94881,12 +97889,12 @@
     "strengthOfOpponents": 1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.5,
     "confidence": 67,
-    "rank": 107,
+    "rank": 110,
     "ratingGames": 9,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 1.1
@@ -95155,6 +98163,17 @@
     "ratingGames": 35,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1,
+    "confidence": 87,
+    "rank": 321,
+    "ratingGames": 35,
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
@@ -95174,13 +98193,13 @@
     "pid": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb",
     "name": "Andy Ro",
     "n": 8,
-    "synergy": -1
+    "synergy": -0.9
    },
    {
     "pid": "ffe0a04b-eb97-4dda-8bc0-0ebe0fd1089e",
     "name": "Christine Ferraez",
     "n": 4,
-    "synergy": -1.2
+    "synergy": -1.1
    }
   ]
  },
@@ -95456,9 +98475,9 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.6,
     "confidence": 87,
     "rank": 376,
@@ -95478,7 +98497,7 @@
     "pid": "f7f8bedd-22d4-48dc-92cc-de4f17eed580",
     "name": "Leah Stup",
     "n": 3,
-    "synergy": 0.9
+    "synergy": 0.8
    },
    {
     "pid": "4a188481-bbb3-4d7b-b507-89f74d58af12",
@@ -95496,13 +98515,13 @@
     "pid": "1cb920b0-3fa7-418b-8240-daa87652e592",
     "name": "Ashley Hyde",
     "n": 3,
-    "synergy": -0.8
+    "synergy": -0.9
    },
    {
     "pid": "e97c7621-b35b-43f9-ad74-30ef1c365a59",
     "name": "Sharon Mathison",
     "n": 6,
-    "synergy": -1.1
+    "synergy": -1
    },
    {
     "pid": "a44398f7-39fd-4373-8499-d4cfd364055c",
@@ -95757,12 +98776,12 @@
     "strengthOfOpponents": 1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.9,
     "confidence": 84,
-    "rank": 161,
+    "rank": 162,
     "ratingGames": 25,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 1
@@ -96229,12 +99248,12 @@
     "strengthOfOpponents": 1.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.7,
     "confidence": 94,
-    "rank": 91,
+    "rank": 89,
     "ratingGames": 84,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 1.3
@@ -96248,22 +99267,22 @@
     "synergy": 1.6
    },
    {
-    "pid": "cf734409-68de-4180-9650-a5d7bd54f2cf",
-    "name": "Helen Kim",
-    "n": 4,
-    "synergy": 1
-   },
-   {
     "pid": "c98ed30f-de1a-46af-9013-9eacae4d15c1",
     "name": "Brady Schwartzberg",
     "n": 5,
     "synergy": 1
    },
    {
+    "pid": "cf734409-68de-4180-9650-a5d7bd54f2cf",
+    "name": "Helen Kim",
+    "n": 4,
+    "synergy": 0.9
+   },
+   {
     "pid": "2535fec2-d712-4d5d-8294-ee76232b2ca9",
     "name": "Quynh Nguyen",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.8
    },
    {
     "pid": "88069b92-8946-4a56-a1be-c0bb2bc00221",
@@ -96287,7 +99306,7 @@
     "pid": "8b8101dd-e7b3-4442-a19e-bb7ad0b9c971",
     "name": "Abram Lishansky",
     "n": 6,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "99ec5180-b829-4ef5-a2e7-4094f9483be4",
@@ -96299,7 +99318,7 @@
     "pid": "95b52495-c8be-4ae8-9342-46890410ac7d",
     "name": "Christopher Metsikas",
     "n": 3,
-    "synergy": -1.9
+    "synergy": -2
    }
   ]
  },
@@ -96645,6 +99664,17 @@
     "ratingGames": 46,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.6,
+    "confidence": 90,
+    "rank": 295,
+    "ratingGames": 46,
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -96652,7 +99682,7 @@
     "pid": "5fe741a3-6764-46ca-a3c4-6130303ab075",
     "name": "Hien Do",
     "n": 5,
-    "synergy": 2.5
+    "synergy": 2.4
    },
    {
     "pid": "02ac193a-6e5d-4859-80bf-c8c25a89c1c8",
@@ -97006,6 +100036,17 @@
     "ratingGames": 45,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.7,
+    "confidence": 90,
+    "rank": 381,
+    "ratingGames": 45,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -97019,18 +100060,18 @@
     "pid": "387e74d4-66ee-4a52-a4ac-aae3dbe1d21b",
     "name": "Carly Pfeffer",
     "n": 3,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "164bf044-d118-4bee-8bd6-d0bad38b79ea",
     "name": "Todd Mitchell",
     "n": 6,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
-    "pid": "5caeeba5-ffc7-4042-ad05-eb4c910a3baa",
-    "name": "Danielle Stein",
-    "n": 3,
+    "pid": "3bdfa83e-2025-4441-b347-fade413a4179",
+    "name": "Andrew Lin",
+    "n": 4,
     "synergy": -0.1
    },
    {
@@ -97040,9 +100081,9 @@
     "synergy": -0.1
    },
    {
-    "pid": "3bdfa83e-2025-4441-b347-fade413a4179",
-    "name": "Andrew Lin",
-    "n": 4,
+    "pid": "5caeeba5-ffc7-4042-ad05-eb4c910a3baa",
+    "name": "Danielle Stein",
+    "n": 3,
     "synergy": -0.2
    },
    {
@@ -97525,6 +100566,17 @@
     "ratingGames": 74,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.2,
+    "confidence": 93,
+    "rank": 215,
+    "ratingGames": 74,
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
@@ -97532,7 +100584,7 @@
     "pid": "3b266168-bee9-42c0-96d0-93ade18a2448",
     "name": "Julia Evernham",
     "n": 15,
-    "synergy": 2
+    "synergy": 1.9
    },
    {
     "pid": "be10853a-1f2c-4b56-8fd7-902ddc686401",
@@ -97544,7 +100596,7 @@
     "pid": "e6c25e67-a12c-4e07-b519-8c22579dbeaa",
     "name": "Danny Vazquez",
     "n": 3,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "ee78e47f-84f7-4e9a-ba5c-04e7850650f5",
@@ -97574,13 +100626,13 @@
     "pid": "0534f11f-c60b-49bf-8407-3d2ce0f1b7a0",
     "name": "Chuang Li",
     "n": 7,
-    "synergy": -0.8
+    "synergy": -0.7
    },
    {
     "pid": "02ac193a-6e5d-4859-80bf-c8c25a89c1c8",
     "name": "Adriene Khon",
     "n": 4,
-    "synergy": -1.7
+    "synergy": -1.8
    }
   ]
  },
@@ -97964,12 +101016,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.3,
     "confidence": 92,
-    "rank": 351,
+    "rank": 348,
     "ratingGames": 60,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": -0.1
@@ -97980,7 +101032,7 @@
     "pid": "b5613775-f07c-408f-8130-b53d7f58438f",
     "name": "Ashlee Novelli",
     "n": 5,
-    "synergy": 1
+    "synergy": 1.1
    },
    {
     "pid": "815db0d4-3674-4cf2-bbf1-c3e7dcc938a2",
@@ -97992,7 +101044,7 @@
     "pid": "c6482905-6954-4241-a6c3-ba077c367846",
     "name": "Uzoma Nwankwo",
     "n": 10,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "ade1fbef-0cf7-45b1-b490-8f6b308bda17",
@@ -98383,6 +101435,17 @@
     "rank": 169,
     "ratingGames": 41,
     "strengthOfPartners": 1.5,
+    "strengthOfOpponents": 1.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.8,
+    "confidence": 89,
+    "rank": 167,
+    "ratingGames": 41,
+    "strengthOfPartners": 1.4,
     "strengthOfOpponents": 1.2
    }
   ],
@@ -98843,15 +101906,20 @@
     "ratingGames": 58,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.3,
+    "confidence": 92,
+    "rank": 349,
+    "ratingGames": 58,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
-   {
-    "pid": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f",
-    "name": "Matthew Schwartz",
-    "n": 9,
-    "synergy": 0.9
-   },
    {
     "pid": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
     "name": "Michael Mazzola",
@@ -98859,10 +101927,16 @@
     "synergy": 0.9
    },
    {
+    "pid": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f",
+    "name": "Matthew Schwartz",
+    "n": 9,
+    "synergy": 0.8
+   },
+   {
     "pid": "1dc544a2-42b1-41ed-b06d-d53cb2068d2f",
     "name": "Gabrielle Padilla",
     "n": 4,
-    "synergy": 0.4
+    "synergy": 0.5
    },
    {
     "pid": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0",
@@ -98880,7 +101954,7 @@
     "pid": "259fc7aa-7e69-4830-87d8-b9a758ec7fda",
     "name": "Matthew Friedman",
     "n": 3,
-    "synergy": -0.1
+    "synergy": 0.1
    },
    {
     "pid": "b4c834a7-feed-4d26-8cef-2ae27c643ec4",
@@ -98892,7 +101966,7 @@
     "pid": "0b84dcdf-2b96-4a9e-9eae-5523bf89c4f6",
     "name": "Michael Rapaglia",
     "n": 10,
-    "synergy": -1.5
+    "synergy": -1.6
    }
   ]
  },
@@ -99200,6 +102274,17 @@
     "ratingGames": 41,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.2,
+    "confidence": 89,
+    "rank": 129,
+    "ratingGames": 41,
+    "strengthOfPartners": -0.7,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -99207,7 +102292,7 @@
     "pid": "9ef81f5d-1061-40b3-8d42-9ccc0c2c5c79",
     "name": "Carly Cebek",
     "n": 10,
-    "synergy": 1.2
+    "synergy": 1.1
    },
    {
     "pid": "cd92a1fd-5dd0-418c-8d0a-827936881713",
@@ -99344,12 +102429,12 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.3,
     "confidence": 62,
-    "rank": 212,
+    "rank": 211,
     "ratingGames": 7,
     "strengthOfPartners": 0.9,
     "strengthOfOpponents": 0.7
@@ -99477,12 +102562,12 @@
     "strengthOfOpponents": 2.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.4,
     "confidence": 58,
-    "rank": 115,
+    "rank": 116,
     "ratingGames": 7,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 2.7
@@ -99599,12 +102684,12 @@
     "strengthOfOpponents": 2.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0,
     "confidence": 60,
-    "rank": 230,
+    "rank": 241,
     "ratingGames": 7,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 2.5
@@ -99770,12 +102855,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.5,
     "confidence": 74,
-    "rank": 293,
+    "rank": 294,
     "ratingGames": 14,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.8
@@ -99958,6 +103043,17 @@
     "ratingGames": 28,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.2,
+    "confidence": 86,
+    "rank": 224,
+    "ratingGames": 28,
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -99965,7 +103061,7 @@
     "pid": "f902ef24-02e2-46ed-a636-7b347d91e387",
     "name": "Eugene Yudelson",
     "n": 6,
-    "synergy": 1.7
+    "synergy": 1.6
    },
    {
     "pid": "a4176c65-8252-4eee-b2cb-28b8b7f1f036",
@@ -100292,12 +103388,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.9,
     "confidence": 88,
-    "rank": 314,
+    "rank": 313,
     "ratingGames": 35,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": -0.1
@@ -100308,17 +103404,17 @@
     "pid": "d56483b8-a5b8-4c1f-8437-39fcf90a5030",
     "name": "Alice Napolitano",
     "n": 4,
-    "synergy": 0.5
-   },
-   {
-    "pid": "44864b51-f901-4470-a6bd-891495ffd132",
-    "name": "Varun Gurram",
-    "n": 5,
-    "synergy": 0.1
+    "synergy": 0.4
    },
    {
     "pid": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
     "name": "Sree Harsha Konduru",
+    "n": 5,
+    "synergy": 0
+   },
+   {
+    "pid": "44864b51-f901-4470-a6bd-891495ffd132",
+    "name": "Varun Gurram",
     "n": 5,
     "synergy": 0
    },
@@ -100549,6 +103645,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Bounce Malvern",
+    "homeAway": "A",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 99,
+    "pa": 113,
+    "mx": [
+     1,
+     2
+    ],
+    "gn": [
+     2,
+     1
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -100672,20 +103795,25 @@
     "ratingGames": 51,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": 1.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.2,
+    "confidence": 92,
+    "rank": 217,
+    "ratingGames": 57,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 1.2
    }
   ],
   "partners": [
    {
-    "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
-    "name": "Lindsey Allumbaugh",
-    "n": 3,
-    "synergy": 1.2
-   },
-   {
     "pid": "accc50ff-13a1-4349-9c6f-b725f2486931",
     "name": "Raaj Singh",
-    "n": 4,
-    "synergy": 0.9
+    "n": 5,
+    "synergy": 1.2
    },
    {
     "pid": "b07b7480-a964-459c-b47e-5c0f4a8774e9",
@@ -100696,26 +103824,38 @@
    {
     "pid": "2781e45d-77e0-4ec8-9796-1f54400fe031",
     "name": "Arjun Kumble",
-    "n": 9,
+    "n": 10,
+    "synergy": 0.6
+   },
+   {
+    "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
+    "name": "Lindsey Allumbaugh",
+    "n": 4,
+    "synergy": 0.3
+   },
+   {
+    "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
+    "name": "Sophy Siv",
+    "n": 14,
     "synergy": -0.1
+   },
+   {
+    "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
+    "name": "Jessica Hyman",
+    "n": 3,
+    "synergy": -0.3
    },
    {
     "pid": "936fd285-0e07-4c08-94b0-57b3c19ac59e",
     "name": "Kelly Feng",
     "n": 4,
-    "synergy": -0.3
-   },
-   {
-    "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
-    "name": "Sophy Siv",
-    "n": 13,
-    "synergy": -0.3
+    "synergy": -0.4
    },
    {
     "pid": "b933475f-e6a9-4716-a60a-acfbd36ec14c",
     "name": "Se Jun Kim",
     "n": 3,
-    "synergy": -0.6
+    "synergy": -0.5
    }
   ]
  },
@@ -101099,12 +104239,12 @@
     "strengthOfOpponents": -0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.3,
     "confidence": 90,
-    "rank": 353,
+    "rank": 350,
     "ratingGames": 45,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": -0.3
@@ -101115,13 +104255,13 @@
     "pid": "d64db065-87c9-4e7f-989b-6f0ec53240c9",
     "name": "Jordan Clever",
     "n": 9,
-    "synergy": 2
+    "synergy": 2.1
    },
    {
     "pid": "da53bfc3-c4c3-4746-b5b6-4f4af796cf0f",
     "name": "Yufan Chen",
     "n": 3,
-    "synergy": 0.8
+    "synergy": 0.7
    },
    {
     "pid": "ac412cd9-bd0a-4f98-8253-9c8c12911465",
@@ -101514,12 +104654,12 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1,
     "confidence": 89,
-    "rank": 322,
+    "rank": 320,
     "ratingGames": 44,
     "strengthOfPartners": 1.3,
     "strengthOfOpponents": 0.8
@@ -101539,15 +104679,15 @@
     "synergy": 0.8
    },
    {
-    "pid": "ab54bed3-c38f-47df-bec3-f1d9d24ba1d7",
-    "name": "Samantha Muntzer",
-    "n": 11,
-    "synergy": 0.6
-   },
-   {
     "pid": "74202229-7c29-44eb-9574-de687495a1a6",
     "name": "Alain Hwang",
     "n": 6,
+    "synergy": 0.6
+   },
+   {
+    "pid": "ab54bed3-c38f-47df-bec3-f1d9d24ba1d7",
+    "name": "Samantha Muntzer",
+    "n": 11,
     "synergy": 0.5
    },
    {
@@ -101756,6 +104896,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Bounce Malvern",
+    "homeAway": "A",
+    "w": 1,
+    "l": 4,
+    "gp": 5,
+    "pf": 81,
+    "pa": 97,
+    "mx": [
+     0,
+     2
+    ],
+    "gn": [
+     1,
+     2
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -101846,26 +105013,43 @@
     "ratingGames": 43,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.4,
+    "confidence": 91,
+    "rank": 279,
+    "ratingGames": 48,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
    {
-    "pid": "2781e45d-77e0-4ec8-9796-1f54400fe031",
-    "name": "Arjun Kumble",
-    "n": 4,
-    "synergy": 1
-   },
-   {
     "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
     "name": "Matthew Mintz",
-    "n": 11,
-    "synergy": 0.1
+    "n": 12,
+    "synergy": 0.7
+   },
+   {
+    "pid": "3c9a8ef2-1e8c-45d0-9564-bd4618b5e29a",
+    "name": "Alexandra Smith",
+    "n": 3,
+    "synergy": 0.6
+   },
+   {
+    "pid": "2781e45d-77e0-4ec8-9796-1f54400fe031",
+    "name": "Arjun Kumble",
+    "n": 5,
+    "synergy": 0.4
    },
    {
     "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
     "name": "Jessica Hyman",
     "n": 3,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
@@ -102073,6 +105257,33 @@
     "teamGL": 15,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "round": 2,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 0,
+    "l": 8,
+    "gp": 8,
+    "pf": 118,
+    "pa": 168,
+    "mx": [
+     0,
+     4
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 7,
+    "teamGL": 25,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -102207,56 +105418,67 @@
     "ratingGames": 47,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.2,
+    "confidence": 92,
+    "rank": 338,
+    "ratingGames": 55,
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
    {
     "pid": "ef0d1425-3573-439e-a197-69a837d1b27d",
     "name": "Joseph Albanese",
-    "n": 3,
-    "synergy": 1.5
+    "n": 4,
+    "synergy": 1.4
    },
    {
     "pid": "88c57c1f-436b-4280-9bd7-75eafe496b70",
     "name": "Kevin Sun",
-    "n": 11,
-    "synergy": 1.3
+    "n": 13,
+    "synergy": 1.1
    },
    {
     "pid": "e7f278dd-8790-4223-9d89-074a9da7b0a1",
     "name": "Maria Valencia",
     "n": 4,
-    "synergy": 0.8
+    "synergy": 1.1
+   },
+   {
+    "pid": "f7f8bedd-22d4-48dc-92cc-de4f17eed580",
+    "name": "Leah Stup",
+    "n": 5,
+    "synergy": -0.5
    },
    {
     "pid": "67f9503a-202f-4982-8e97-9b3383a35aee",
     "name": "Noah Ludwigsen",
     "n": 5,
-    "synergy": -0.7
+    "synergy": -0.6
    },
    {
     "pid": "1cb920b0-3fa7-418b-8240-daa87652e592",
     "name": "Ashley Hyde",
     "n": 6,
-    "synergy": -0.9
-   },
-   {
-    "pid": "f7f8bedd-22d4-48dc-92cc-de4f17eed580",
-    "name": "Leah Stup",
-    "n": 3,
-    "synergy": -1
+    "synergy": -0.8
    },
    {
     "pid": "d6b1f30d-fc49-4927-9868-73955559d98a",
     "name": "Joreen Sun",
     "n": 6,
-    "synergy": -1.1
+    "synergy": -1
    },
    {
     "pid": "4a188481-bbb3-4d7b-b507-89f74d58af12",
     "name": "Paige Rebeccah Smith",
     "n": 3,
-    "synergy": -2.2
+    "synergy": -2.1
    }
   ]
  },
@@ -102602,12 +105824,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.3,
     "confidence": 90,
-    "rank": 208,
+    "rank": 207,
     "ratingGames": 50,
     "strengthOfPartners": -1.7,
     "strengthOfOpponents": 0.2
@@ -102624,7 +105846,7 @@
     "pid": "09b3935e-a52d-4472-b540-b80f3ba54518",
     "name": "Danielle Burgess",
     "n": 4,
-    "synergy": 0.9
+    "synergy": 1.1
    },
    {
     "pid": "39822637-baa2-4c8b-98ce-bff28b9fbb4b",
@@ -102636,7 +105858,7 @@
     "pid": "3e9c7207-43d5-42fe-b0d0-e726068a9c4a",
     "name": "Eric Moore",
     "n": 10,
-    "synergy": 0.2
+    "synergy": 0.3
    },
    {
     "pid": "1792707a-d1a2-4ca6-998f-01551abeaf03",
@@ -102654,7 +105876,7 @@
     "pid": "60d497d1-af2d-4c6f-8a7b-a99d26ff5d9b",
     "name": "Alexander Morales",
     "n": 4,
-    "synergy": -2.3
+    "synergy": -2.2
    }
   ]
  },
@@ -103130,12 +106352,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.8,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.9,
     "confidence": 94,
-    "rank": 305,
+    "rank": 308,
     "ratingGames": 81,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.2
@@ -103158,12 +106380,18 @@
     "pid": "4cfe6084-c26a-46dd-8be0-c1abc2518176",
     "name": "Eric Padernilla",
     "n": 10,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "aabb2c71-bc56-468e-91b9-d431d6f2d26b",
     "name": "Shyler Smith",
     "n": 3,
+    "synergy": 0.1
+   },
+   {
+    "pid": "899ba1d1-37e5-4ad6-8daa-f726376776e5",
+    "name": "Daniel Dechristopher",
+    "n": 20,
     "synergy": 0
    },
    {
@@ -103173,28 +106401,22 @@
     "synergy": -0.1
    },
    {
-    "pid": "899ba1d1-37e5-4ad6-8daa-f726376776e5",
-    "name": "Daniel Dechristopher",
-    "n": 20,
-    "synergy": -0.1
-   },
-   {
     "pid": "bbfe7f09-94bd-4942-82a2-0590410c4d9e",
     "name": "Taylor Lambe",
     "n": 8,
-    "synergy": -0.3
+    "synergy": -0.2
    },
    {
     "pid": "ab1e8f20-ca9b-42fe-9c6a-3785c86ffe65",
     "name": "Janelle Donnian",
     "n": 13,
-    "synergy": -0.5
+    "synergy": -0.4
    },
    {
     "pid": "815db0d4-3674-4cf2-bbf1-c3e7dcc938a2",
     "name": "Bianca Previdi",
     "n": 9,
-    "synergy": -0.7
+    "synergy": -0.6
    }
   ]
  },
@@ -103497,29 +106719,29 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.4,
     "confidence": 86,
-    "rank": 204,
+    "rank": 203,
     "ratingGames": 31,
     "strengthOfPartners": -0.6,
-    "strengthOfOpponents": 0
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": [
+   {
+    "pid": "0834d1b4-cca5-4633-9ed9-41b158ee8132",
+    "name": "Leonard Krenek",
+    "n": 4,
+    "synergy": 0
+   },
    {
     "pid": "b4c834a7-feed-4d26-8cef-2ae27c643ec4",
     "name": "Olivia Iacono",
     "n": 3,
     "synergy": 0
-   },
-   {
-    "pid": "0834d1b4-cca5-4633-9ed9-41b158ee8132",
-    "name": "Leonard Krenek",
-    "n": 4,
-    "synergy": -0.1
    },
    {
     "pid": "1fc2dd51-135b-46d6-91ef-9291b573e78a",
@@ -103660,12 +106882,12 @@
     "strengthOfOpponents": 1.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.3,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.4,
     "confidence": 71,
-    "rank": 211,
+    "rank": 204,
     "ratingGames": 12,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 1.3
@@ -104152,14 +107374,14 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1.3,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.4,
     "confidence": 93,
-    "rank": 117,
+    "rank": 111,
     "ratingGames": 77,
-    "strengthOfPartners": -0.6,
+    "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.8
    }
   ],
@@ -104174,7 +107396,7 @@
     "pid": "bbfe7f09-94bd-4942-82a2-0590410c4d9e",
     "name": "Taylor Lambe",
     "n": 6,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "b5613775-f07c-408f-8130-b53d7f58438f",
@@ -104186,19 +107408,19 @@
     "pid": "7b7b29be-c4b7-4ca9-8fd9-77ec362e761b",
     "name": "Laura Sweet",
     "n": 14,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "815db0d4-3674-4cf2-bbf1-c3e7dcc938a2",
     "name": "Bianca Previdi",
     "n": 4,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "c6482905-6954-4241-a6c3-ba077c367846",
     "name": "Uzoma Nwankwo",
     "n": 13,
-    "synergy": -0.5
+    "synergy": -0.4
    },
    {
     "pid": "c94ae231-9f0c-4212-b769-7bd708d8fc38",
@@ -104578,12 +107800,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.4,
     "confidence": 90,
-    "rank": 362,
+    "rank": 364,
     "ratingGames": 46,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": -0.1
@@ -104606,13 +107828,13 @@
     "pid": "4572bf15-1066-42b7-ae74-94d6175b1b96",
     "name": "Gage Cvijic",
     "n": 7,
-    "synergy": 0.6
+    "synergy": 0.5
    },
    {
     "pid": "19d10737-b8cb-4106-9b6d-1c9aced87b19",
     "name": "Christopher Venuto",
     "n": 4,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "d031a0dc-141e-4181-8d4c-bb3fd9b70383",
@@ -105002,12 +108224,12 @@
     "strengthOfOpponents": 0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.1,
     "confidence": 91,
-    "rank": 251,
+    "rank": 247,
     "ratingGames": 51,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.9
@@ -105036,7 +108258,7 @@
     "pid": "97a33ff9-4337-4782-8906-226561b07c72",
     "name": "Caitlyn Suchanic",
     "n": 10,
-    "synergy": 0.4
+    "synergy": 0.3
    },
    {
     "pid": "eb8acf3f-de43-4af8-80b0-fd9d5887d80d",
@@ -105054,7 +108276,7 @@
     "pid": "1591fbbb-7191-49bc-bc26-e936af3f947c",
     "name": "Vinay Shankar Galla",
     "n": 3,
-    "synergy": -1.3
+    "synergy": -1.4
    }
   ]
  },
@@ -105400,14 +108622,14 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.9,
     "confidence": 92,
     "rank": 310,
     "ratingGames": 56,
-    "strengthOfPartners": 0.8,
+    "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.8
    }
   ],
@@ -105416,13 +108638,13 @@
     "pid": "b933475f-e6a9-4716-a60a-acfbd36ec14c",
     "name": "Se Jun Kim",
     "n": 6,
-    "synergy": 1.4
+    "synergy": 1.5
    },
    {
     "pid": "3c9a8ef2-1e8c-45d0-9564-bd4618b5e29a",
     "name": "Alexandra Smith",
     "n": 3,
-    "synergy": 1.1
+    "synergy": 1.2
    },
    {
     "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
@@ -105437,40 +108659,40 @@
     "synergy": -0.2
    },
    {
+    "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
+    "name": "Lindsey Allumbaugh",
+    "n": 3,
+    "synergy": -0.4
+   },
+   {
     "pid": "6658ab78-4eee-48fb-aa13-0b6f14398a76",
     "name": "Jj Pospiech",
     "n": 4,
-    "synergy": -0.3
+    "synergy": -0.4
    },
    {
     "pid": "b07b7480-a964-459c-b47e-5c0f4a8774e9",
     "name": "Samuel Lee",
     "n": 11,
-    "synergy": -0.4
-   },
-   {
-    "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
-    "name": "Lindsey Allumbaugh",
-    "n": 3,
     "synergy": -0.5
    },
    {
     "pid": "ad5025f0-478c-47b3-a437-85e53a87daa2",
     "name": "Sophy Siv",
     "n": 8,
-    "synergy": -0.6
+    "synergy": -0.7
    },
    {
     "pid": "011a3e6a-c2a3-4dcf-b1f4-9e32a4440789",
     "name": "Tanya Patterson",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.8
    },
    {
     "pid": "2781e45d-77e0-4ec8-9796-1f54400fe031",
     "name": "Arjun Kumble",
     "n": 4,
-    "synergy": -1.3
+    "synergy": -1.2
    }
   ]
  },
@@ -105719,12 +108941,12 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.2,
     "confidence": 83,
-    "rank": 260,
+    "rank": 259,
     "ratingGames": 22,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": 0.8
@@ -105735,7 +108957,7 @@
     "pid": "7827b964-4715-4aec-aec4-e75085199fc1",
     "name": "Jerry Li",
     "n": 4,
-    "synergy": 1
+    "synergy": 0.9
    },
    {
     "pid": "2535fec2-d712-4d5d-8294-ee76232b2ca9",
@@ -106077,12 +109299,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.8,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.7,
     "confidence": 89,
-    "rank": 386,
+    "rank": 382,
     "ratingGames": 44,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.1
@@ -106093,7 +109315,7 @@
     "pid": "07a0e948-6308-4920-a6a8-1d5945552ecb",
     "name": "Susan Ackley",
     "n": 4,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "c053f5d6-16e1-4847-b27b-49fe41f367c6",
@@ -106117,13 +109339,13 @@
     "pid": "b7555b30-f1b5-4d44-9eff-dffd3e1b1b28",
     "name": "Tim Dowd",
     "n": 5,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "1898b8fb-ea1d-4bb8-bcc5-17b1fba29700",
     "name": "Noelle Villa",
     "n": 5,
-    "synergy": -0.7
+    "synergy": -0.8
    },
    {
     "pid": "77234c18-83ca-4180-8a45-181f7d347542",
@@ -106497,15 +109719,20 @@
     "ratingGames": 42,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.1,
+    "confidence": 89,
+    "rank": 330,
+    "ratingGames": 42,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
-   {
-    "pid": "02ac193a-6e5d-4859-80bf-c8c25a89c1c8",
-    "name": "Adriene Khon",
-    "n": 3,
-    "synergy": 0.5
-   },
    {
     "pid": "0534f11f-c60b-49bf-8407-3d2ce0f1b7a0",
     "name": "Chuang Li",
@@ -106513,10 +109740,16 @@
     "synergy": 0.5
    },
    {
+    "pid": "02ac193a-6e5d-4859-80bf-c8c25a89c1c8",
+    "name": "Adriene Khon",
+    "n": 3,
+    "synergy": 0.4
+   },
+   {
     "pid": "5fe741a3-6764-46ca-a3c4-6130303ab075",
     "name": "Hien Do",
     "n": 3,
-    "synergy": 0.4
+    "synergy": 0.3
    },
    {
     "pid": "2095ce62-211d-400f-b2a1-b7d03eecb270",
@@ -106534,7 +109767,7 @@
     "pid": "be10853a-1f2c-4b56-8fd7-902ddc686401",
     "name": "David Brandolph",
     "n": 5,
-    "synergy": -0.7
+    "synergy": -0.5
    }
   ]
  },
@@ -106853,12 +110086,12 @@
     "strengthOfOpponents": 1.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.9,
     "confidence": 89,
-    "rank": 83,
+    "rank": 79,
     "ratingGames": 42,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 1.2
@@ -106875,13 +110108,13 @@
     "pid": "5da3638e-c042-456f-9150-310bfcf0c6db",
     "name": "Sarah Landis",
     "n": 10,
-    "synergy": 0.4
+    "synergy": 0.3
    },
    {
     "pid": "74202229-7c29-44eb-9574-de687495a1a6",
     "name": "Alain Hwang",
     "n": 4,
-    "synergy": 0.2
+    "synergy": 0.3
    },
    {
     "pid": "768ab04d-45af-4d4e-9026-596464473477",
@@ -107212,12 +110445,12 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.9,
     "confidence": 88,
-    "rank": 313,
+    "rank": 312,
     "ratingGames": 37,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.5
@@ -107228,7 +110461,7 @@
     "pid": "2781e45d-77e0-4ec8-9796-1f54400fe031",
     "name": "Arjun Kumble",
     "n": 6,
-    "synergy": 0.8
+    "synergy": 0.9
    },
    {
     "pid": "6658ab78-4eee-48fb-aa13-0b6f14398a76",
@@ -107246,7 +110479,7 @@
     "pid": "936fd285-0e07-4c08-94b0-57b3c19ac59e",
     "name": "Kelly Feng",
     "n": 11,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "85ee3181-a3ea-4022-8475-6d1c6b80211f",
@@ -107598,12 +110831,12 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.1,
     "confidence": 91,
-    "rank": 243,
+    "rank": 246,
     "ratingGames": 52,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.4
@@ -107614,7 +110847,7 @@
     "pid": "51352d99-02ac-4299-abac-a688bfade22f",
     "name": "Al Mancini",
     "n": 5,
-    "synergy": 1.2
+    "synergy": 1.1
    },
    {
     "pid": "19d10737-b8cb-4106-9b6d-1c9aced87b19",
@@ -107644,13 +110877,7 @@
     "pid": "a7de14f0-a8da-402c-9340-c57389b6736a",
     "name": "Rohan Sabharwal",
     "n": 3,
-    "synergy": -0.6
-   },
-   {
-    "pid": "4572bf15-1066-42b7-ae74-94d6175b1b96",
-    "name": "Gage Cvijic",
-    "n": 6,
-    "synergy": -0.9
+    "synergy": -0.7
    },
    {
     "pid": "06ae7962-cab5-454b-8788-76ccc249930f",
@@ -107663,6 +110890,12 @@
     "name": "Lauren Mammano",
     "n": 4,
     "synergy": -0.9
+   },
+   {
+    "pid": "4572bf15-1066-42b7-ae74-94d6175b1b96",
+    "name": "Gage Cvijic",
+    "n": 6,
+    "synergy": -1
    }
   ]
  },
@@ -108046,9 +111279,9 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.9,
     "confidence": 90,
     "rank": 311,
@@ -108062,13 +111295,13 @@
     "pid": "936fd285-0e07-4c08-94b0-57b3c19ac59e",
     "name": "Kelly Feng",
     "n": 6,
-    "synergy": 1.4
+    "synergy": 1.5
    },
    {
     "pid": "2781e45d-77e0-4ec8-9796-1f54400fe031",
     "name": "Arjun Kumble",
     "n": 7,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "548c8320-7e09-4649-bd1f-78fb770ead6f",
@@ -108080,13 +111313,13 @@
     "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
     "name": "Matthew Mintz",
     "n": 8,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "6658ab78-4eee-48fb-aa13-0b6f14398a76",
     "name": "Jj Pospiech",
     "n": 3,
-    "synergy": -0.6
+    "synergy": -0.5
    },
    {
     "pid": "a6be8670-4787-48dd-83ff-b2157062cb84",
@@ -108422,14 +111655,14 @@
     "strengthOfOpponents": -0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.2,
     "confidence": 88,
-    "rank": 343,
+    "rank": 340,
     "ratingGames": 35,
-    "strengthOfPartners": 0.1,
+    "strengthOfPartners": 0,
     "strengthOfOpponents": -0.2
    }
   ],
@@ -108444,7 +111677,7 @@
     "pid": "1dc544a2-42b1-41ed-b06d-d53cb2068d2f",
     "name": "Gabrielle Padilla",
     "n": 9,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f",
@@ -108468,7 +111701,7 @@
     "pid": "0834d1b4-cca5-4633-9ed9-41b158ee8132",
     "name": "Leonard Krenek",
     "n": 6,
-    "synergy": -2.8
+    "synergy": -2.7
    }
   ]
  },
@@ -108706,12 +111939,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.2,
     "confidence": 84,
-    "rank": 345,
+    "rank": 343,
     "ratingGames": 25,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.4
@@ -108722,7 +111955,7 @@
     "pid": "19d10737-b8cb-4106-9b6d-1c9aced87b19",
     "name": "Christopher Venuto",
     "n": 3,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "a7de14f0-a8da-402c-9340-c57389b6736a",
@@ -108734,7 +111967,7 @@
     "pid": "bdf67f01-a772-481e-976a-0c44364c6f34",
     "name": "Angelique Gallucci",
     "n": 3,
-    "synergy": -1
+    "synergy": -0.9
    },
    {
     "pid": "51352d99-02ac-4299-abac-a688bfade22f",
@@ -109178,12 +112411,12 @@
     "strengthOfOpponents": 1.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.7,
     "confidence": 94,
-    "rank": 92,
+    "rank": 91,
     "ratingGames": 80,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 1.5
@@ -109215,16 +112448,16 @@
     "synergy": 0.5
    },
    {
-    "pid": "7e23d9c2-bced-4fb0-bda3-98864cc751d6",
-    "name": "Shannon Gaffney",
-    "n": 7,
-    "synergy": 0.3
-   },
-   {
     "pid": "d7a91739-044a-4d8a-8079-640206c67db0",
     "name": "Jason Quach",
     "n": 5,
     "synergy": 0.3
+   },
+   {
+    "pid": "7e23d9c2-bced-4fb0-bda3-98864cc751d6",
+    "name": "Shannon Gaffney",
+    "n": 7,
+    "synergy": 0.2
    },
    {
     "pid": "0b588015-8739-40d6-ad50-3aced7e5551b",
@@ -109536,12 +112769,12 @@
     "strengthOfOpponents": 1.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.3,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.2,
     "confidence": 85,
-    "rank": 209,
+    "rank": 225,
     "ratingGames": 28,
     "strengthOfPartners": 2.5,
     "strengthOfOpponents": 1.3
@@ -109552,7 +112785,7 @@
     "pid": "c6a7f237-8e09-45e4-b34e-d179e46b61b1",
     "name": "Claudya Elefante",
     "n": 8,
-    "synergy": 1.2
+    "synergy": 1.1
    },
    {
     "pid": "772b8bd9-ee55-463b-8e7d-f5e571a2f047",
@@ -109965,12 +113198,12 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.1,
     "confidence": 91,
-    "rank": 242,
+    "rank": 244,
     "ratingGames": 56,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": 0.5
@@ -109987,13 +113220,13 @@
     "pid": "2e77eb09-81b2-4cc7-8ed1-4cbf034705f6",
     "name": "Pat Wilson",
     "n": 4,
-    "synergy": 2
+    "synergy": 2.1
    },
    {
     "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
     "name": "Maritoni Agatep",
     "n": 5,
-    "synergy": 0.8
+    "synergy": 0.9
    },
    {
     "pid": "df0934fe-e584-4b4f-a549-a90499016d33",
@@ -110002,15 +113235,15 @@
     "synergy": -0.1
    },
    {
-    "pid": "a24bc2af-aca9-45dd-a827-12fb12f7b784",
-    "name": "Ricky Jutkiewicz",
-    "n": 6,
-    "synergy": -0.5
-   },
-   {
     "pid": "74a2b723-b60c-4ffb-b60e-0913baf60b3c",
     "name": "Kristy Detore",
     "n": 5,
+    "synergy": -0.6
+   },
+   {
+    "pid": "a24bc2af-aca9-45dd-a827-12fb12f7b784",
+    "name": "Ricky Jutkiewicz",
+    "n": 6,
     "synergy": -0.6
    },
    {
@@ -110338,15 +113571,15 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.2,
     "confidence": 87,
-    "rank": 129,
+    "rank": 130,
     "ratingGames": 36,
-    "strengthOfPartners": -1.8,
-    "strengthOfOpponents": 0
+    "strengthOfPartners": -1.7,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": [
@@ -110354,7 +113587,7 @@
     "pid": "e6db1ff1-d041-4147-b56d-f876727269a7",
     "name": "Ian Vomero",
     "n": 8,
-    "synergy": 1
+    "synergy": 0.9
    },
    {
     "pid": "94fc7bef-596e-4194-9bff-d48b74316630",
@@ -110372,7 +113605,7 @@
     "pid": "73ddd5e2-bd7b-4ae7-b9cb-57a0ea34b181",
     "name": "Austin Favale",
     "n": 4,
-    "synergy": -2.3
+    "synergy": -2.2
    }
   ]
  },
@@ -110675,12 +113908,12 @@
     "strengthOfOpponents": 1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.2,
     "confidence": 88,
-    "rank": 258,
+    "rank": 257,
     "ratingGames": 36,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 1.1
@@ -111120,12 +114353,12 @@
     "strengthOfOpponents": -0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1,
     "confidence": 93,
-    "rank": 320,
+    "rank": 318,
     "ratingGames": 67,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": -0.2
@@ -111139,15 +114372,15 @@
     "synergy": 0.7
    },
    {
-    "pid": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
-    "name": "Sree Harsha Konduru",
-    "n": 7,
-    "synergy": 0.7
-   },
-   {
     "pid": "5fd7e152-10cf-4669-bcf2-09a067870bf0",
     "name": "Stephanie Moniz",
     "n": 3,
+    "synergy": 0.6
+   },
+   {
+    "pid": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
+    "name": "Sree Harsha Konduru",
+    "n": 7,
     "synergy": 0.6
    },
    {
@@ -111178,7 +114411,7 @@
     "pid": "d56483b8-a5b8-4c1f-8437-39fcf90a5030",
     "name": "Alice Napolitano",
     "n": 4,
-    "synergy": -1.8
+    "synergy": -1.9
    }
   ]
  },
@@ -111589,15 +114822,15 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.7,
     "confidence": 93,
     "rank": 299,
     "ratingGames": 70,
     "strengthOfPartners": -0.2,
-    "strengthOfOpponents": 0.7
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
@@ -111653,7 +114886,7 @@
     "pid": "0fc17b3e-17c5-43af-be22-89b0fd25490e",
     "name": "Elisia Clark",
     "n": 6,
-    "synergy": -1.1
+    "synergy": -1
    },
    {
     "pid": "180f0f07-fb1c-4736-bc2a-b73df793ea05",
@@ -111788,14 +115021,14 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.1,
     "confidence": 73,
-    "rank": 228,
+    "rank": 229,
     "ratingGames": 13,
-    "strengthOfPartners": 1.2,
+    "strengthOfPartners": 1.3,
     "strengthOfOpponents": 0.7
    }
   ],
@@ -111999,12 +115232,12 @@
     "strengthOfOpponents": 2.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 2.2,
-    "confidence": 74,
-    "rank": 62,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 2.3,
+    "confidence": 75,
+    "rank": 57,
     "ratingGames": 13,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": 2.4
@@ -112246,12 +115479,12 @@
     "strengthOfOpponents": -0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.8,
     "confidence": 85,
-    "rank": 433,
+    "rank": 435,
     "ratingGames": 26,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": -0.6
@@ -112631,12 +115864,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0.1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 0.2,
     "confidence": 92,
-    "rank": 226,
+    "rank": 218,
     "ratingGames": 55,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 0.3
@@ -112680,34 +115913,34 @@
     "synergy": 0.2
    },
    {
-    "pid": "4052933b-54a7-407d-97df-697a796cf798",
-    "name": "Alicia Campbell",
-    "n": 3,
-    "synergy": 0.1
-   },
-   {
     "pid": "06ae7962-cab5-454b-8788-76ccc249930f",
     "name": "Stephany Venuto",
     "n": 5,
     "synergy": 0.1
    },
    {
+    "pid": "4052933b-54a7-407d-97df-697a796cf798",
+    "name": "Alicia Campbell",
+    "n": 3,
+    "synergy": 0
+   },
+   {
     "pid": "26d1dea5-a222-41e0-b8eb-152de6a397fc",
     "name": "Lizz Dunn",
     "n": 4,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "51352d99-02ac-4299-abac-a688bfade22f",
     "name": "Al Mancini",
     "n": 5,
-    "synergy": -1
+    "synergy": -1.1
    },
    {
     "pid": "6774a445-ef5d-478f-a7ca-d77c9217d1aa",
     "name": "Caitlin Hall",
     "n": 4,
-    "synergy": -1.2
+    "synergy": -1.3
    }
   ]
  },
@@ -113091,12 +116324,12 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 0,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.1,
     "confidence": 91,
-    "rank": 237,
+    "rank": 245,
     "ratingGames": 55,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.4
@@ -113116,22 +116349,22 @@
     "synergy": 0.7
    },
    {
+    "pid": "6774a445-ef5d-478f-a7ca-d77c9217d1aa",
+    "name": "Caitlin Hall",
+    "n": 8,
+    "synergy": 0.4
+   },
+   {
     "pid": "871e077e-f25b-4c8d-8a7b-871d22ebc3b5",
     "name": "Julie Randall",
     "n": 6,
     "synergy": 0.3
    },
    {
-    "pid": "6774a445-ef5d-478f-a7ca-d77c9217d1aa",
-    "name": "Caitlin Hall",
-    "n": 8,
-    "synergy": 0.3
-   },
-   {
     "pid": "4d33c53f-a066-4543-b2cf-313c11165227",
     "name": "Nicholas Vanderveer",
     "n": 3,
-    "synergy": 0.2
+    "synergy": 0.3
    },
    {
     "pid": "41dd9aae-5704-4643-8bf6-d6df750fab8b",
@@ -113143,13 +116376,13 @@
     "pid": "06ae7962-cab5-454b-8788-76ccc249930f",
     "name": "Stephany Venuto",
     "n": 5,
-    "synergy": -0.8
+    "synergy": -0.7
    },
    {
     "pid": "4052933b-54a7-407d-97df-697a796cf798",
     "name": "Alicia Campbell",
     "n": 3,
-    "synergy": -1
+    "synergy": -0.9
    },
    {
     "pid": "fe8af1d3-ff62-430d-90af-32794cc7b912",
@@ -113566,12 +116799,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.1,
     "confidence": 92,
-    "rank": 132,
+    "rank": 134,
     "ratingGames": 69,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": 0.7
@@ -113588,13 +116821,13 @@
     "pid": "60d497d1-af2d-4c6f-8a7b-a99d26ff5d9b",
     "name": "Alexander Morales",
     "n": 8,
-    "synergy": 1
+    "synergy": 0.9
    },
    {
     "pid": "3e9c7207-43d5-42fe-b0d0-e726068a9c4a",
     "name": "Eric Moore",
     "n": 11,
-    "synergy": 0.7
+    "synergy": 0.8
    },
    {
     "pid": "94fc7bef-596e-4194-9bff-d48b74316630",
@@ -113612,7 +116845,7 @@
     "pid": "7f44421c-476c-4857-99ed-3376b32289ca",
     "name": "Michael Vincent",
     "n": 8,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "1792707a-d1a2-4ca6-998f-01551abeaf03",
@@ -113624,7 +116857,7 @@
     "pid": "525f9d3d-1019-49bb-baec-a4dc75b7d62b",
     "name": "Heidi Hinz",
     "n": 3,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "73ddd5e2-bd7b-4ae7-b9cb-57a0ea34b181",
@@ -113705,12 +116938,12 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1,
     "confidence": 64,
-    "rank": 150,
+    "rank": 154,
     "ratingGames": 8,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": 0.7
@@ -113849,12 +117082,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.2,
     "confidence": 64,
-    "rank": 225,
+    "rank": 227,
     "ratingGames": 8,
     "strengthOfPartners": -1.6,
     "strengthOfOpponents": -0.1
@@ -113993,12 +117226,12 @@
     "strengthOfOpponents": -0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.7,
     "confidence": 63,
-    "rank": 383,
+    "rank": 386,
     "ratingGames": 8,
     "strengthOfPartners": -1.5,
     "strengthOfOpponents": -0.8
@@ -114049,15 +117282,15 @@
     "strengthOfOpponents": -0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2,
     "confidence": 62,
-    "rank": 396,
+    "rank": 398,
     "ratingGames": 8,
-    "strengthOfPartners": -0.7,
-    "strengthOfOpponents": -0.6
+    "strengthOfPartners": -0.6,
+    "strengthOfOpponents": -0.5
    }
   ],
   "partners": []
@@ -114350,12 +117583,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.1,
     "confidence": 87,
-    "rank": 332,
+    "rank": 331,
     "ratingGames": 32,
     "strengthOfPartners": 1.5,
     "strengthOfOpponents": 0.7
@@ -114741,9 +117974,9 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.2,
     "confidence": 92,
     "rank": 216,
@@ -114757,7 +117990,7 @@
     "pid": "5c9f7ef9-c4c9-4da6-abae-f28862899fc2",
     "name": "Barry Friedman",
     "n": 7,
-    "synergy": 1.5
+    "synergy": 1.6
    },
    {
     "pid": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
@@ -114769,25 +118002,25 @@
     "pid": "d1541ad0-e7fc-4783-949a-8f3f1ce9722d",
     "name": "John Lottier",
     "n": 10,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "5384ac1d-574b-4fe8-9360-010e903e9ec0",
     "name": "Jorge Diaz",
     "n": 8,
-    "synergy": 0.2
+    "synergy": 0.1
    },
    {
     "pid": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
     "name": "Mary Brashier",
     "n": 11,
-    "synergy": 0
+    "synergy": 0.1
    },
    {
     "pid": "ccd0807d-67ac-4dbc-a7c7-4b4df3dea598",
     "name": "Johanna Kreilick",
     "n": 7,
-    "synergy": -0.5
+    "synergy": -0.4
    },
    {
     "pid": "17019012-f2ff-4e9a-958a-928369685b36",
@@ -115194,12 +118427,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.4,
     "confidence": 92,
-    "rank": 278,
+    "rank": 277,
     "ratingGames": 57,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.7
@@ -115228,13 +118461,13 @@
     "pid": "899ba1d1-37e5-4ad6-8daa-f726376776e5",
     "name": "Daniel Dechristopher",
     "n": 10,
-    "synergy": 0.1
+    "synergy": 0
    },
    {
     "pid": "ab1e8f20-ca9b-42fe-9c6a-3785c86ffe65",
     "name": "Janelle Donnian",
     "n": 14,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "815db0d4-3674-4cf2-bbf1-c3e7dcc938a2",
@@ -115576,12 +118809,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.7,
     "confidence": 89,
-    "rank": 381,
+    "rank": 384,
     "ratingGames": 41,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": 0
@@ -115784,14 +119017,14 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.7,
     "confidence": 71,
-    "rank": 304,
+    "rank": 303,
     "ratingGames": 11,
-    "strengthOfPartners": 0.6,
+    "strengthOfPartners": 0.7,
     "strengthOfOpponents": -0.1
    }
   ],
@@ -115907,12 +119140,12 @@
     "strengthOfOpponents": -0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.1,
     "confidence": 71,
-    "rank": 401,
+    "rank": 404,
     "ratingGames": 11,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": -0.9
@@ -115923,7 +119156,7 @@
     "pid": "7ed1c503-4fef-4347-87c6-f8ca1a4acdd0",
     "name": "Mary Callaghan",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.6
    },
    {
     "pid": "180f0f07-fb1c-4736-bc2a-b73df793ea05",
@@ -116378,9 +119611,9 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.4,
     "confidence": 93,
     "rank": 201,
@@ -116776,6 +120009,17 @@
     "ratingGames": 49,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.1,
+    "confidence": 90,
+    "rank": 326,
+    "ratingGames": 49,
+    "strengthOfPartners": -0.3,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -116804,22 +120048,22 @@
     "synergy": -0.1
    },
    {
-    "pid": "3efad314-83fb-4441-a7bf-510228cea1f8",
-    "name": "Steven Gregov",
-    "n": 3,
-    "synergy": -0.1
-   },
-   {
     "pid": "4c9897dc-1d71-46b0-bf05-e21d2f3efcb0",
     "name": "Cally Kerrigan",
     "n": 6,
     "synergy": -0.2
    },
    {
+    "pid": "3efad314-83fb-4441-a7bf-510228cea1f8",
+    "name": "Steven Gregov",
+    "n": 3,
+    "synergy": -0.2
+   },
+   {
     "pid": "cae7c2db-b4d5-4927-9c44-ff92176b5507",
     "name": "Jamison Rowles",
     "n": 8,
-    "synergy": -1
+    "synergy": -0.9
    },
    {
     "pid": "c053f5d6-16e1-4847-b27b-49fe41f367c6",
@@ -117220,14 +120464,14 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.2,
     "confidence": 91,
-    "rank": 250,
+    "rank": 252,
     "ratingGames": 55,
-    "strengthOfPartners": -0.2,
+    "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.6
    }
   ],
@@ -117242,7 +120486,7 @@
     "pid": "4bc5dc80-f744-41e1-ab6e-a02c600abed8",
     "name": "Andrew Cooley",
     "n": 4,
-    "synergy": 1.2
+    "synergy": 1.1
    },
    {
     "pid": "1be61a78-e9d0-4b67-9c1b-0c9fe2a0e0f6",
@@ -117254,7 +120498,7 @@
     "pid": "25879a0b-5df5-4c12-9066-4aaaf4e6cbc0",
     "name": "Sheila Siu",
     "n": 5,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
@@ -117278,7 +120522,7 @@
     "pid": "c6c3c899-b824-4074-b683-ad755850747a",
     "name": "Kathy Behrmann",
     "n": 9,
-    "synergy": -1.5
+    "synergy": -1.6
    }
   ]
  },
@@ -117608,12 +120852,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.2,
     "confidence": 88,
-    "rank": 342,
+    "rank": 339,
     "ratingGames": 36,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.6
@@ -117630,7 +120874,7 @@
     "pid": "eb8acf3f-de43-4af8-80b0-fd9d5887d80d",
     "name": "Jeremy Buckley",
     "n": 5,
-    "synergy": 1.3
+    "synergy": 1.4
    },
    {
     "pid": "9ef81f5d-1061-40b3-8d42-9ccc0c2c5c79",
@@ -117914,12 +121158,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.7,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.6,
     "confidence": 87,
-    "rank": 382,
+    "rank": 375,
     "ratingGames": 36,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0
@@ -117948,13 +121192,13 @@
     "pid": "387e74d4-66ee-4a52-a4ac-aae3dbe1d21b",
     "name": "Carly Pfeffer",
     "n": 5,
-    "synergy": -1.1
+    "synergy": -1.2
    },
    {
     "pid": "5caeeba5-ffc7-4042-ad05-eb4c910a3baa",
     "name": "Danielle Stein",
     "n": 3,
-    "synergy": -2
+    "synergy": -1.9
    }
   ]
  },
@@ -118376,12 +121620,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.1,
     "confidence": 92,
-    "rank": 328,
+    "rank": 325,
     "ratingGames": 61,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.3
@@ -118416,13 +121660,13 @@
     "pid": "ab1e8f20-ca9b-42fe-9c6a-3785c86ffe65",
     "name": "Janelle Donnian",
     "n": 4,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "899ba1d1-37e5-4ad6-8daa-f726376776e5",
     "name": "Daniel Dechristopher",
     "n": 5,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "7b7b29be-c4b7-4ca9-8fd9-77ec362e761b",
@@ -118434,13 +121678,13 @@
     "pid": "c6482905-6954-4241-a6c3-ba077c367846",
     "name": "Uzoma Nwankwo",
     "n": 9,
-    "synergy": -0.7
+    "synergy": -0.6
    },
    {
     "pid": "b5613775-f07c-408f-8130-b53d7f58438f",
     "name": "Ashlee Novelli",
     "n": 3,
-    "synergy": -1.1
+    "synergy": -1.2
    }
   ]
  },
@@ -118781,6 +122025,17 @@
     "ratingGames": 45,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": 0.4
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.2,
+    "confidence": 90,
+    "rank": 254,
+    "ratingGames": 45,
+    "strengthOfPartners": -0.6,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -118958,15 +122213,15 @@
     "strengthOfOpponents": -0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.7,
     "confidence": 75,
     "rank": 302,
     "ratingGames": 14,
-    "strengthOfPartners": -1.3,
-    "strengthOfOpponents": -0.2
+    "strengthOfPartners": -1.2,
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": [
@@ -119169,12 +122424,12 @@
     "strengthOfOpponents": -1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.5,
     "confidence": 75,
-    "rank": 457,
+    "rank": 458,
     "ratingGames": 14,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": -1.1
@@ -119185,7 +122440,7 @@
     "pid": "6cf82c92-fdfb-46bc-bad1-beec6ab96691",
     "name": "Sara Wiggert",
     "n": 4,
-    "synergy": 0.4
+    "synergy": 0.3
    }
   ]
  },
@@ -119347,12 +122602,12 @@
     "strengthOfOpponents": 1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.3,
     "confidence": 75,
-    "rank": 272,
+    "rank": 271,
     "ratingGames": 14,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 1
@@ -119363,7 +122618,7 @@
     "pid": "8b0ee775-d66b-4db5-9b14-f6dc0c8a2a33",
     "name": "Dan Kaytes",
     "n": 4,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "27c5fb81-315a-4331-a117-8ca7e3a10813",
@@ -119677,12 +122932,12 @@
     "strengthOfOpponents": 1.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.2,
     "confidence": 90,
-    "rank": 219,
+    "rank": 221,
     "ratingGames": 45,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 1.2
@@ -119693,7 +122948,7 @@
     "pid": "11467d78-b959-46ff-b325-68c9ad836652",
     "name": "Jessica Fernandez",
     "n": 4,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "88069b92-8946-4a56-a1be-c0bb2bc00221",
@@ -120048,6 +123303,17 @@
     "ratingGames": 37,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.7
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.5,
+    "confidence": 89,
+    "rank": 289,
+    "ratingGames": 37,
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
@@ -120067,7 +123333,7 @@
     "pid": "be10853a-1f2c-4b56-8fd7-902ddc686401",
     "name": "David Brandolph",
     "n": 7,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
     "pid": "4713d707-405c-4342-be20-dc4e2b47b544",
@@ -120085,7 +123351,7 @@
     "pid": "2095ce62-211d-400f-b2a1-b7d03eecb270",
     "name": "Jessica Zook",
     "n": 7,
-    "synergy": -0.8
+    "synergy": -0.7
    },
    {
     "pid": "7fac835a-1e97-49c1-af56-43607cc830ef",
@@ -120356,12 +123622,12 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.2,
     "confidence": 86,
-    "rank": 333,
+    "rank": 342,
     "ratingGames": 31,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": 0.8
@@ -120372,7 +123638,7 @@
     "pid": "74202229-7c29-44eb-9574-de687495a1a6",
     "name": "Alain Hwang",
     "n": 7,
-    "synergy": 1.1
+    "synergy": 1.3
    },
    {
     "pid": "9ef81f5d-1061-40b3-8d42-9ccc0c2c5c79",
@@ -120682,12 +123948,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.5,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.6,
     "confidence": 88,
-    "rank": 420,
+    "rank": 425,
     "ratingGames": 37,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": -0.1
@@ -120722,7 +123988,7 @@
     "pid": "d031a0dc-141e-4181-8d4c-bb3fd9b70383",
     "name": "Joyce Yu",
     "n": 3,
-    "synergy": -1.5
+    "synergy": -1.4
    }
   ]
  },
@@ -121117,6 +124383,17 @@
     "ratingGames": 48,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.4,
+    "confidence": 90,
+    "rank": 361,
+    "ratingGames": 48,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
@@ -121145,34 +124422,34 @@
     "synergy": 0.4
    },
    {
+    "pid": "e8036546-eecf-466f-8b07-52272a291104",
+    "name": "Kylie Moulin",
+    "n": 5,
+    "synergy": 0.1
+   },
+   {
     "pid": "672fdc71-2bf2-48ff-9dae-e5e6dd1059b6",
     "name": "Clifford Kleckley",
     "n": 5,
     "synergy": 0.1
    },
    {
-    "pid": "e8036546-eecf-466f-8b07-52272a291104",
-    "name": "Kylie Moulin",
-    "n": 5,
-    "synergy": 0
-   },
-   {
     "pid": "eb8acf3f-de43-4af8-80b0-fd9d5887d80d",
     "name": "Jeremy Buckley",
     "n": 3,
-    "synergy": -0.6
-   },
-   {
-    "pid": "9ef81f5d-1061-40b3-8d42-9ccc0c2c5c79",
-    "name": "Carly Cebek",
-    "n": 4,
-    "synergy": -1
+    "synergy": -0.7
    },
    {
     "pid": "df50b777-55ba-476a-bff9-12f1f19a539b",
     "name": "Alex Bey",
     "n": 3,
-    "synergy": -1.3
+    "synergy": -1.1
+   },
+   {
+    "pid": "9ef81f5d-1061-40b3-8d42-9ccc0c2c5c79",
+    "name": "Carly Cebek",
+    "n": 4,
+    "synergy": -1.1
    }
   ]
  },
@@ -121529,12 +124806,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.3,
     "confidence": 89,
-    "rank": 355,
+    "rank": 353,
     "ratingGames": 43,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": 0.6
@@ -121548,16 +124825,16 @@
     "synergy": 0.8
    },
    {
+    "pid": "0fc17b3e-17c5-43af-be22-89b0fd25490e",
+    "name": "Elisia Clark",
+    "n": 8,
+    "synergy": 0.7
+   },
+   {
     "pid": "5a15e437-7769-4d60-bd0c-b6c48176289c",
     "name": "Jeremy Workman",
     "n": 4,
     "synergy": 0.7
-   },
-   {
-    "pid": "0fc17b3e-17c5-43af-be22-89b0fd25490e",
-    "name": "Elisia Clark",
-    "n": 8,
-    "synergy": 0.6
    },
    {
     "pid": "6aa60ea2-e7b6-49d6-80b1-a933dd6c475c",
@@ -121840,15 +125117,15 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.8,
     "confidence": 85,
     "rank": 388,
     "ratingGames": 26,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": 0.3
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -121862,7 +125139,7 @@
     "pid": "936fd285-0e07-4c08-94b0-57b3c19ac59e",
     "name": "Kelly Feng",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.8
    }
   ]
  },
@@ -122219,12 +125496,12 @@
     "strengthOfOpponents": 1.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.1,
     "confidence": 92,
-    "rank": 134,
+    "rank": 137,
     "ratingGames": 61,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 1.4
@@ -122235,18 +125512,18 @@
     "pid": "7e23d9c2-bced-4fb0-bda3-98864cc751d6",
     "name": "Shannon Gaffney",
     "n": 3,
-    "synergy": 1.5
-   },
-   {
-    "pid": "c98ed30f-de1a-46af-9013-9eacae4d15c1",
-    "name": "Brady Schwartzberg",
-    "n": 5,
-    "synergy": 1
+    "synergy": 1.4
    },
    {
     "pid": "95b8ab07-bf3e-4bbf-8b71-9242ddae8289",
     "name": "Veronica Furmanets",
     "n": 7,
+    "synergy": 0.9
+   },
+   {
+    "pid": "c98ed30f-de1a-46af-9013-9eacae4d15c1",
+    "name": "Brady Schwartzberg",
+    "n": 5,
     "synergy": 0.9
    },
    {
@@ -122265,7 +125542,7 @@
     "pid": "11467d78-b959-46ff-b325-68c9ad836652",
     "name": "Jessica Fernandez",
     "n": 4,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "68e4e990-d8cf-4d28-8491-54d7ce2c4e87",
@@ -122277,7 +125554,7 @@
     "pid": "8b8101dd-e7b3-4442-a19e-bb7ad0b9c971",
     "name": "Abram Lishansky",
     "n": 3,
-    "synergy": -0.3
+    "synergy": -0.2
    },
    {
     "pid": "88069b92-8946-4a56-a1be-c0bb2bc00221",
@@ -122722,6 +125999,17 @@
     "ratingGames": 48,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.5,
+    "confidence": 91,
+    "rank": 287,
+    "ratingGames": 48,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -123116,14 +126404,14 @@
     "strengthOfOpponents": 1.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1.1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.2,
     "confidence": 91,
-    "rank": 137,
+    "rank": 128,
     "ratingGames": 50,
-    "strengthOfPartners": -0.3,
+    "strengthOfPartners": -0.4,
     "strengthOfOpponents": 1.3
    }
   ],
@@ -123132,7 +126420,7 @@
     "pid": "68e4e990-d8cf-4d28-8491-54d7ce2c4e87",
     "name": "Aradhna Saxena",
     "n": 4,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "8b8101dd-e7b3-4442-a19e-bb7ad0b9c971",
@@ -123150,7 +126438,7 @@
     "pid": "99ec5180-b829-4ef5-a2e7-4094f9483be4",
     "name": "Memo Elgayar",
     "n": 4,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "95b8ab07-bf3e-4bbf-8b71-9242ddae8289",
@@ -123530,6 +126818,17 @@
     "ratingGames": 52,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.8,
+    "confidence": 90,
+    "rank": 433,
+    "ratingGames": 52,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -123549,13 +126848,13 @@
     "pid": "ffe0a04b-eb97-4dda-8bc0-0ebe0fd1089e",
     "name": "Christine Ferraez",
     "n": 3,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "1898b8fb-ea1d-4bb8-bcc5-17b1fba29700",
     "name": "Noelle Villa",
     "n": 5,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "07a0e948-6308-4920-a6a8-1d5945552ecb",
@@ -123573,7 +126872,7 @@
     "pid": "f3f6addc-ea42-4e7b-ac54-67bf69cffeeb",
     "name": "Andy Ro",
     "n": 3,
-    "synergy": -0.1
+    "synergy": -0.2
    },
    {
     "pid": "77234c18-83ca-4180-8a45-181f7d347542",
@@ -123959,12 +127258,12 @@
     "strengthOfOpponents": 0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.4,
     "confidence": 91,
-    "rank": 359,
+    "rank": 360,
     "ratingGames": 50,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.9
@@ -123975,7 +127274,7 @@
     "pid": "ff43e224-f380-42ae-ab2d-d135dc7f9905",
     "name": "Vic Nguyen",
     "n": 8,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
     "pid": "18f5ee39-59cc-458d-8080-a296d6c15364",
@@ -124005,7 +127304,7 @@
     "pid": "357f1431-e723-4249-9c5c-c8ffa1a43a57",
     "name": "Madeleine Shusterman",
     "n": 6,
-    "synergy": -1.1
+    "synergy": -1
    }
   ]
  },
@@ -124096,12 +127395,12 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.2,
     "confidence": 57,
-    "rank": 349,
+    "rank": 347,
     "ratingGames": 6,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.1
@@ -124229,15 +127528,15 @@
     "strengthOfOpponents": 1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.9,
     "confidence": 55,
-    "rank": 318,
+    "rank": 316,
     "ratingGames": 6,
-    "strengthOfPartners": 1,
-    "strengthOfOpponents": 0.9
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": []
@@ -124296,12 +127595,12 @@
     "strengthOfOpponents": 1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.3,
     "confidence": 58,
-    "rank": 213,
+    "rank": 212,
     "ratingGames": 6,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 1.1
@@ -124456,12 +127755,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.4,
     "confidence": 73,
-    "rank": 284,
+    "rank": 283,
     "ratingGames": 12,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": 0.5
@@ -124673,14 +127972,14 @@
     "strengthOfOpponents": -0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.8,
     "confidence": 72,
     "rank": 437,
     "ratingGames": 12,
-    "strengthOfPartners": 1.3,
+    "strengthOfPartners": 1.2,
     "strengthOfOpponents": -0.3
    }
   ],
@@ -124927,9 +128226,9 @@
     "strengthOfOpponents": -0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.4,
     "confidence": 75,
     "rank": 416,
@@ -125160,12 +128459,12 @@
     "strengthOfOpponents": 1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.3,
     "confidence": 81,
-    "rank": 210,
+    "rank": 209,
     "ratingGames": 21,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 1.2
@@ -125176,7 +128475,7 @@
     "pid": "cb324481-3d73-47c2-9cc0-a1e1650dd87f",
     "name": "Rebecca Lederman",
     "n": 4,
-    "synergy": 1.3
+    "synergy": 1.2
    },
    {
     "pid": "55816295-00f5-4b9b-bec7-6192da7c66c2",
@@ -125480,12 +128779,12 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.5,
     "confidence": 89,
-    "rank": 289,
+    "rank": 288,
     "ratingGames": 39,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 0.4
@@ -125502,7 +128801,7 @@
     "pid": "9790dabb-8be3-48df-9fc4-eecb920ec98c",
     "name": "Nick Babinsky",
     "n": 5,
-    "synergy": 1.2
+    "synergy": 1.1
    },
    {
     "pid": "4572bf15-1066-42b7-ae74-94d6175b1b96",
@@ -125514,7 +128813,7 @@
     "pid": "19d10737-b8cb-4106-9b6d-1c9aced87b19",
     "name": "Christopher Venuto",
     "n": 5,
-    "synergy": -1
+    "synergy": -1.1
    },
    {
     "pid": "4052933b-54a7-407d-97df-697a796cf798",
@@ -125730,14 +129029,14 @@
     "strengthOfOpponents": 1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.3,
     "confidence": 85,
-    "rank": 269,
+    "rank": 268,
     "ratingGames": 27,
-    "strengthOfPartners": -0.5,
+    "strengthOfPartners": -0.4,
     "strengthOfOpponents": 1.1
    }
   ],
@@ -125752,7 +129051,7 @@
     "pid": "d2076d9d-aa9e-4904-b971-8da1be95013f",
     "name": "Valerie Interrante",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.6
    },
    {
     "pid": "357f1431-e723-4249-9c5c-c8ffa1a43a57",
@@ -126029,12 +129328,12 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.5,
     "confidence": 86,
-    "rank": 371,
+    "rank": 372,
     "ratingGames": 30,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 0.4
@@ -126063,7 +129362,7 @@
     "pid": "6e92db16-8465-411e-bc3f-935badc74f47",
     "name": "Abhishekh Mehra",
     "n": 3,
-    "synergy": -0.9
+    "synergy": -0.8
    }
   ]
  },
@@ -126393,12 +129692,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.3,
     "confidence": 88,
-    "rank": 341,
+    "rank": 355,
     "ratingGames": 36,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.2
@@ -126698,14 +129997,14 @@
     "strengthOfOpponents": -0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.6,
     "confidence": 87,
-    "rank": 425,
+    "rank": 427,
     "ratingGames": 33,
-    "strengthOfPartners": -0.5,
+    "strengthOfPartners": -0.6,
     "strengthOfOpponents": -0.3
    }
   ],
@@ -127084,15 +130383,15 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.9,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1,
     "confidence": 90,
-    "rank": 312,
+    "rank": 319,
     "ratingGames": 46,
     "strengthOfPartners": 0,
-    "strengthOfOpponents": 0.6
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -127100,13 +130399,13 @@
     "pid": "4cfe6084-c26a-46dd-8be0-c1abc2518176",
     "name": "Eric Padernilla",
     "n": 5,
-    "synergy": 1
+    "synergy": 1.1
    },
    {
     "pid": "ade1fbef-0cf7-45b1-b490-8f6b308bda17",
     "name": "Nhan Duong",
     "n": 8,
-    "synergy": 0.8
+    "synergy": 0.9
    },
    {
     "pid": "ab1e8f20-ca9b-42fe-9c6a-3785c86ffe65",
@@ -127118,13 +130417,13 @@
     "pid": "bbfe7f09-94bd-4942-82a2-0590410c4d9e",
     "name": "Taylor Lambe",
     "n": 14,
-    "synergy": -0.2
+    "synergy": -0.1
    },
    {
     "pid": "815db0d4-3674-4cf2-bbf1-c3e7dcc938a2",
     "name": "Bianca Previdi",
     "n": 3,
-    "synergy": -1.1
+    "synergy": -1.2
    }
   ]
  },
@@ -127454,12 +130753,12 @@
     "strengthOfOpponents": -0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.9,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2,
     "confidence": 87,
-    "rank": 393,
+    "rank": 397,
     "ratingGames": 34,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": -0.3
@@ -127470,7 +130769,7 @@
     "pid": "97afd4ef-139b-43d3-bc43-1e8f4a50ef89",
     "name": "Kaylee Ritchie",
     "n": 4,
-    "synergy": 1.6
+    "synergy": 1.7
    },
    {
     "pid": "259fc7aa-7e69-4830-87d8-b9a758ec7fda",
@@ -127485,22 +130784,22 @@
     "synergy": 0.4
    },
    {
+    "pid": "77cbf169-63d7-4ce8-a5b7-9e930e1a9846",
+    "name": "Daniel Bradley",
+    "n": 4,
+    "synergy": 0
+   },
+   {
     "pid": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0",
     "name": "Daniel Antonelli",
     "n": 3,
     "synergy": 0
    },
    {
-    "pid": "77cbf169-63d7-4ce8-a5b7-9e930e1a9846",
-    "name": "Daniel Bradley",
-    "n": 4,
-    "synergy": -0.1
-   },
-   {
     "pid": "7a8e232f-7cb0-409f-ab0a-75c274ad2727",
     "name": "Alyssa Krenek",
     "n": 6,
-    "synergy": -2.8
+    "synergy": -2.7
    }
   ]
  },
@@ -127841,6 +131140,17 @@
     "ratingGames": 41,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.7,
+    "confidence": 89,
+    "rank": 300,
+    "ratingGames": 41,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
@@ -127848,7 +131158,7 @@
     "pid": "672fdc71-2bf2-48ff-9dae-e5e6dd1059b6",
     "name": "Clifford Kleckley",
     "n": 10,
-    "synergy": 1.2
+    "synergy": 1.1
    },
    {
     "pid": "ee3f2c63-99d9-48cf-9fdf-ccd732f638bc",
@@ -127872,13 +131182,13 @@
     "pid": "3bd44a9f-5b56-4f17-bf82-071ea5041a66",
     "name": "Andres Cardona",
     "n": 4,
-    "synergy": -1
+    "synergy": -1.1
    },
    {
     "pid": "768ab04d-45af-4d4e-9026-596464473477",
     "name": "Matthew Hopkins",
     "n": 3,
-    "synergy": -2.8
+    "synergy": -2.7
    }
   ]
  },
@@ -128289,9 +131599,9 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.7,
     "confidence": 93,
     "rank": 177,
@@ -128305,7 +131615,7 @@
     "pid": "95b52495-c8be-4ae8-9342-46890410ac7d",
     "name": "Christopher Metsikas",
     "n": 17,
-    "synergy": 1.5
+    "synergy": 1.4
    },
    {
     "pid": "88069b92-8946-4a56-a1be-c0bb2bc00221",
@@ -128323,7 +131633,7 @@
     "pid": "7e23d9c2-bced-4fb0-bda3-98864cc751d6",
     "name": "Shannon Gaffney",
     "n": 3,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "11467d78-b959-46ff-b325-68c9ad836652",
@@ -128341,7 +131651,7 @@
     "pid": "0b588015-8739-40d6-ad50-3aced7e5551b",
     "name": "Nicole Votta",
     "n": 6,
-    "synergy": -0.7
+    "synergy": -0.6
    },
    {
     "pid": "2535fec2-d712-4d5d-8294-ee76232b2ca9",
@@ -128608,12 +131918,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.4,
     "confidence": 82,
-    "rank": 366,
+    "rank": 367,
     "ratingGames": 22,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.3
@@ -128891,14 +132201,14 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.8,
     "confidence": 83,
-    "rank": 435,
+    "rank": 436,
     "ratingGames": 22,
-    "strengthOfPartners": 1.3,
+    "strengthOfPartners": 1.2,
     "strengthOfOpponents": 0.4
    }
   ],
@@ -128907,19 +132217,19 @@
     "pid": "3c9a8ef2-1e8c-45d0-9564-bd4618b5e29a",
     "name": "Alexandra Smith",
     "n": 4,
-    "synergy": 1.2
+    "synergy": 1.3
    },
    {
     "pid": "ad956d26-e552-40eb-97c4-38edfc1b0bc1",
     "name": "Matthew Mintz",
     "n": 5,
-    "synergy": 0.5
+    "synergy": 0.4
    },
    {
     "pid": "6c8e2373-9549-4f25-9cbf-4264745eda64",
     "name": "Lindsey Allumbaugh",
     "n": 3,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "b933475f-e6a9-4716-a60a-acfbd36ec14c",
@@ -129347,15 +132657,15 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.4,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.3,
     "confidence": 92,
-    "rank": 275,
+    "rank": 261,
     "ratingGames": 63,
-    "strengthOfPartners": -1,
-    "strengthOfOpponents": 0.2
+    "strengthOfPartners": -0.9,
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": [
@@ -129363,7 +132673,7 @@
     "pid": "74f9fe34-f8c5-49dd-b504-939d0b4f5aaa",
     "name": "Bryan Mccourt",
     "n": 4,
-    "synergy": 2.3
+    "synergy": 2.2
    },
    {
     "pid": "df0934fe-e584-4b4f-a549-a90499016d33",
@@ -129375,7 +132685,7 @@
     "pid": "a24bc2af-aca9-45dd-a827-12fb12f7b784",
     "name": "Ricky Jutkiewicz",
     "n": 7,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "74a2b723-b60c-4ffb-b60e-0913baf60b3c",
@@ -129393,19 +132703,19 @@
     "pid": "c6c3c899-b824-4074-b683-ad755850747a",
     "name": "Kathy Behrmann",
     "n": 4,
-    "synergy": -0.6
+    "synergy": -0.7
    },
    {
     "pid": "e0aaa7d5-716d-487e-8e8b-890ec98b9552",
     "name": "Phil Mania",
     "n": 5,
-    "synergy": -0.7
+    "synergy": -0.8
    },
    {
     "pid": "4fd249ba-ff70-4e34-a92c-0ea979aa608b",
     "name": "Jacquelyn Hardenburgh",
     "n": 4,
-    "synergy": -0.9
+    "synergy": -1
    },
    {
     "pid": "f74b8c41-058d-42b1-9e6b-a67cd0b65e91",
@@ -129645,12 +132955,12 @@
     "strengthOfOpponents": 1.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.3,
     "confidence": 80,
-    "rank": 271,
+    "rank": 270,
     "ratingGames": 19,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": 1.4
@@ -129661,7 +132971,7 @@
     "pid": "94fc7bef-596e-4194-9bff-d48b74316630",
     "name": "Kimberly Ercolino",
     "n": 3,
-    "synergy": 1.9
+    "synergy": 2
    },
    {
     "pid": "e6db1ff1-d041-4147-b56d-f876727269a7",
@@ -129997,15 +133307,15 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.4,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.3,
     "confidence": 90,
-    "rank": 363,
+    "rank": 351,
     "ratingGames": 45,
     "strengthOfPartners": -0.8,
-    "strengthOfOpponents": 0.1
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -130013,7 +133323,7 @@
     "pid": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3",
     "name": "Marc Kunesch",
     "n": 7,
-    "synergy": 1.1
+    "synergy": 1
    },
    {
     "pid": "74a2b723-b60c-4ffb-b60e-0913baf60b3c",
@@ -130025,7 +133335,7 @@
     "pid": "1be61a78-e9d0-4b67-9c1b-0c9fe2a0e0f6",
     "name": "Nicole Niver",
     "n": 3,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "2e77eb09-81b2-4cc7-8ed1-4cbf034705f6",
@@ -130043,7 +133353,7 @@
     "pid": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
     "name": "Kevin Sheehan",
     "n": 6,
-    "synergy": -0.5
+    "synergy": -0.6
    },
    {
     "pid": "e0aaa7d5-716d-487e-8e8b-890ec98b9552",
@@ -130401,12 +133711,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.7,
     "confidence": 89,
-    "rank": 380,
+    "rank": 383,
     "ratingGames": 42,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0
@@ -130417,7 +133727,7 @@
     "pid": "30b75fd5-95cf-4a1a-b296-10e7e381166e",
     "name": "Shayne Clowar",
     "n": 3,
-    "synergy": 0.4
+    "synergy": 0.3
    },
    {
     "pid": "fda50f9c-6e7b-42de-a8fd-f7140995bd49",
@@ -130441,7 +133751,7 @@
     "pid": "04aefa29-20e3-41b7-a680-19d13f9d4289",
     "name": "Pam Boyd",
     "n": 4,
-    "synergy": -0.7
+    "synergy": -0.6
    },
    {
     "pid": "7a1c361f-c7d3-4c22-b956-97042b883e96",
@@ -130858,12 +134168,12 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.7,
     "confidence": 92,
-    "rank": 427,
+    "rank": 430,
     "ratingGames": 58,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0
@@ -130880,7 +134190,7 @@
     "pid": "bbfe7f09-94bd-4942-82a2-0590410c4d9e",
     "name": "Taylor Lambe",
     "n": 9,
-    "synergy": 0.7
+    "synergy": 0.6
    },
    {
     "pid": "899ba1d1-37e5-4ad6-8daa-f726376776e5",
@@ -131277,15 +134587,15 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.9,
     "confidence": 91,
-    "rank": 394,
+    "rank": 392,
     "ratingGames": 55,
-    "strengthOfPartners": -0.9,
-    "strengthOfOpponents": 0.3
+    "strengthOfPartners": -0.8,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -131293,7 +134603,7 @@
     "pid": "e6db1ff1-d041-4147-b56d-f876727269a7",
     "name": "Ian Vomero",
     "n": 11,
-    "synergy": 0.7
+    "synergy": 0.8
    },
    {
     "pid": "39822637-baa2-4c8b-98ce-bff28b9fbb4b",
@@ -131305,7 +134615,7 @@
     "pid": "73ddd5e2-bd7b-4ae7-b9cb-57a0ea34b181",
     "name": "Austin Favale",
     "n": 10,
-    "synergy": 0.2
+    "synergy": 0.3
    },
    {
     "pid": "1792707a-d1a2-4ca6-998f-01551abeaf03",
@@ -131317,7 +134627,7 @@
     "pid": "94fc7bef-596e-4194-9bff-d48b74316630",
     "name": "Kimberly Ercolino",
     "n": 10,
-    "synergy": -1.1
+    "synergy": -1.2
    },
    {
     "pid": "09b3935e-a52d-4472-b540-b80f3ba54518",
@@ -131669,12 +134979,12 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.1,
     "confidence": 90,
-    "rank": 331,
+    "rank": 329,
     "ratingGames": 43,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.8
@@ -131931,12 +135241,12 @@
     "strengthOfOpponents": 1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.5,
     "confidence": 79,
-    "rank": 292,
+    "rank": 293,
     "ratingGames": 17,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 1.1
@@ -131953,7 +135263,7 @@
     "pid": "439d9ebf-9409-4214-ad91-7c18a0153c71",
     "name": "Joshua Mindlin",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.6
    }
   ]
  },
@@ -132272,12 +135582,12 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.2,
     "confidence": 88,
-    "rank": 344,
+    "rank": 341,
     "ratingGames": 34,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.4
@@ -132599,6 +135909,17 @@
     "ratingGames": 40,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 0.5
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.7,
+    "confidence": 89,
+    "rank": 385,
+    "ratingGames": 40,
+    "strengthOfPartners": -0.4,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -132606,7 +135927,7 @@
     "pid": "387e74d4-66ee-4a52-a4ac-aae3dbe1d21b",
     "name": "Carly Pfeffer",
     "n": 5,
-    "synergy": 1.3
+    "synergy": 1.2
    },
    {
     "pid": "709f64c3-318a-4615-8026-34fff221d79a",
@@ -132618,13 +135939,13 @@
     "pid": "8b0ee775-d66b-4db5-9b14-f6dc0c8a2a33",
     "name": "Dan Kaytes",
     "n": 3,
-    "synergy": -0.1
+    "synergy": -0.2
    },
    {
     "pid": "31d46bdc-ddd7-4a47-b2e6-1fc98e1785b2",
     "name": "Oscar Montoya",
     "n": 5,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "164bf044-d118-4bee-8bd6-d0bad38b79ea",
@@ -132642,7 +135963,7 @@
     "pid": "670bca7b-680e-426c-835d-5677a6a46605",
     "name": "Martyna Dudek",
     "n": 3,
-    "synergy": -2
+    "synergy": -1.9
    }
   ]
  },
@@ -132891,12 +136212,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.8,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.9,
     "confidence": 84,
-    "rank": 434,
+    "rank": 440,
     "ratingGames": 24,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.5
@@ -132907,7 +136228,7 @@
     "pid": "eb8acf3f-de43-4af8-80b0-fd9d5887d80d",
     "name": "Jeremy Buckley",
     "n": 4,
-    "synergy": 1.3
+    "synergy": 1.4
    },
    {
     "pid": "97a33ff9-4337-4782-8906-226561b07c72",
@@ -132925,7 +136246,7 @@
     "pid": "9ef81f5d-1061-40b3-8d42-9ccc0c2c5c79",
     "name": "Carly Cebek",
     "n": 3,
-    "synergy": -2.8
+    "synergy": -2.7
    }
   ]
  },
@@ -133309,15 +136630,15 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.5,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.4,
     "confidence": 90,
-    "rank": 369,
+    "rank": 362,
     "ratingGames": 48,
-    "strengthOfPartners": -0.6,
-    "strengthOfOpponents": 0.6
+    "strengthOfPartners": -0.5,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
@@ -133325,25 +136646,25 @@
     "pid": "1bde761d-b471-4515-8f78-91be432828a5",
     "name": "David Starr",
     "n": 3,
-    "synergy": 0.9
+    "synergy": 0.8
    },
    {
     "pid": "1792707a-d1a2-4ca6-998f-01551abeaf03",
     "name": "Denise Chetaitis",
     "n": 6,
-    "synergy": 0.2
+    "synergy": 0.3
    },
    {
     "pid": "09b3935e-a52d-4472-b540-b80f3ba54518",
     "name": "Danielle Burgess",
     "n": 16,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "e6db1ff1-d041-4147-b56d-f876727269a7",
     "name": "Ian Vomero",
     "n": 8,
-    "synergy": 0
+    "synergy": -0.1
    },
    {
     "pid": "a59960af-3245-4a35-8daf-f861c1feb605",
@@ -133484,12 +136805,12 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.8,
     "confidence": 58,
-    "rank": 174,
+    "rank": 171,
     "ratingGames": 7,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": 1
@@ -133551,12 +136872,12 @@
     "strengthOfOpponents": 1.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": 1.4,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.3,
     "confidence": 55,
-    "rank": 116,
+    "rank": 126,
     "ratingGames": 7,
     "strengthOfPartners": -1,
     "strengthOfOpponents": 1.9
@@ -133629,12 +136950,12 @@
     "strengthOfOpponents": 1.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0.1,
     "confidence": 61,
-    "rank": 229,
+    "rank": 230,
     "ratingGames": 7,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 1.8
@@ -133995,12 +137316,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.1,
     "confidence": 90,
-    "rank": 340,
+    "rank": 328,
     "ratingGames": 46,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": 0
@@ -134035,7 +137356,7 @@
     "pid": "1be61a78-e9d0-4b67-9c1b-0c9fe2a0e0f6",
     "name": "Nicole Niver",
     "n": 6,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
@@ -134371,12 +137692,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.4,
     "confidence": 90,
-    "rank": 361,
+    "rank": 363,
     "ratingGames": 46,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.7
@@ -134840,15 +138161,15 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.6,
     "confidence": 93,
     "rank": 423,
     "ratingGames": 73,
     "strengthOfPartners": -1,
-    "strengthOfOpponents": 0.1
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -134856,13 +138177,13 @@
     "pid": "09b3935e-a52d-4472-b540-b80f3ba54518",
     "name": "Danielle Burgess",
     "n": 12,
-    "synergy": 1.5
+    "synergy": 1.6
    },
    {
     "pid": "7f44421c-476c-4857-99ed-3376b32289ca",
     "name": "Michael Vincent",
     "n": 6,
-    "synergy": 0.2
+    "synergy": 0.3
    },
    {
     "pid": "73ddd5e2-bd7b-4ae7-b9cb-57a0ea34b181",
@@ -134898,7 +138219,7 @@
     "pid": "3b534150-ed7b-4312-98c4-7b4a67a1a637",
     "name": "Raina Alexander",
     "n": 3,
-    "synergy": -1.2
+    "synergy": -1.3
    },
    {
     "pid": "1179ef3d-63b8-4754-8bf3-2cd6c5cc8725",
@@ -135353,15 +138674,15 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.1,
     "confidence": 93,
-    "rank": 404,
+    "rank": 401,
     "ratingGames": 70,
     "strengthOfPartners": 0,
-    "strengthOfOpponents": 0.7
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
@@ -135387,7 +138708,7 @@
     "pid": "709b0a32-cd57-4408-872f-47db26fcda85",
     "name": "Mai Nhu",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.6
    },
    {
     "pid": "357f1431-e723-4249-9c5c-c8ffa1a43a57",
@@ -135408,16 +138729,16 @@
     "synergy": -0.9
    },
    {
-    "pid": "c979c513-454d-434c-8a65-3b5fea8a8d7d",
-    "name": "Matthew Shusterman",
-    "n": 3,
-    "synergy": -1
-   },
-   {
     "pid": "18f5ee39-59cc-458d-8080-a296d6c15364",
     "name": "Hada Solorzano",
     "n": 5,
-    "synergy": -1.2
+    "synergy": -1.1
+   },
+   {
+    "pid": "c979c513-454d-434c-8a65-3b5fea8a8d7d",
+    "name": "Matthew Shusterman",
+    "n": 3,
+    "synergy": -1.1
    },
    {
     "pid": "41e02aef-d06c-4fda-87a1-61d609cec74f",
@@ -135677,12 +138998,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.3,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.2,
     "confidence": 87,
-    "rank": 412,
+    "rank": 408,
     "ratingGames": 37,
     "strengthOfPartners": -1.7,
     "strengthOfOpponents": 0.1
@@ -135711,13 +139032,13 @@
     "pid": "a59960af-3245-4a35-8daf-f861c1feb605",
     "name": "Kevin Smith",
     "n": 5,
-    "synergy": -0.8
+    "synergy": -0.9
    },
    {
     "pid": "39822637-baa2-4c8b-98ce-bff28b9fbb4b",
     "name": "Laura Capuano",
     "n": 3,
-    "synergy": -1.1
+    "synergy": -1.2
    },
    {
     "pid": "1792707a-d1a2-4ca6-998f-01551abeaf03",
@@ -135874,15 +139195,15 @@
     "strengthOfOpponents": 1.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 1.6,
     "confidence": 76,
-    "rank": 100,
+    "rank": 101,
     "ratingGames": 15,
     "strengthOfPartners": -1.2,
-    "strengthOfOpponents": 1.7
+    "strengthOfOpponents": 1.8
    }
   ],
   "partners": [
@@ -135890,13 +139211,13 @@
     "pid": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3",
     "name": "Marc Kunesch",
     "n": 4,
-    "synergy": 2.3
+    "synergy": 2.2
    },
    {
     "pid": "f74b8c41-058d-42b1-9e6b-a67cd0b65e91",
     "name": "Lian Odonnell",
     "n": 3,
-    "synergy": 0
+    "synergy": 0.1
    }
   ]
  },
@@ -136145,9 +139466,9 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.7,
     "confidence": 85,
     "rank": 301,
@@ -136470,15 +139791,15 @@
     "strengthOfOpponents": -0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.2,
     "confidence": 88,
-    "rank": 447,
+    "rank": 449,
     "ratingGames": 35,
     "strengthOfPartners": -0.2,
-    "strengthOfOpponents": -0.3
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": [
@@ -136504,13 +139825,13 @@
     "pid": "c053f5d6-16e1-4847-b27b-49fe41f367c6",
     "name": "Kelly Arvidson",
     "n": 4,
-    "synergy": -0.4
+    "synergy": -0.3
    },
    {
     "pid": "77234c18-83ca-4180-8a45-181f7d347542",
     "name": "Layla Darian",
     "n": 3,
-    "synergy": -0.6
+    "synergy": -0.5
    },
    {
     "pid": "1898b8fb-ea1d-4bb8-bcc5-17b1fba29700",
@@ -136602,9 +139923,9 @@
     "strengthOfOpponents": -0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.2,
     "confidence": 45,
     "rank": 410,
@@ -136735,15 +140056,15 @@
     "strengthOfOpponents": -1.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -4.6,
     "confidence": 63,
-    "rank": 469,
+    "rank": 470,
     "ratingGames": 8,
     "strengthOfPartners": 0.2,
-    "strengthOfOpponents": -1.1
+    "strengthOfOpponents": -1.2
    }
   ],
   "partners": []
@@ -136802,12 +140123,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.2,
     "confidence": 64,
-    "rank": 450,
+    "rank": 453,
     "ratingGames": 8,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": -0.2
@@ -136896,15 +140217,15 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.8,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.7,
     "confidence": 77,
-    "rank": 436,
+    "rank": 431,
     "ratingGames": 16,
     "strengthOfPartners": -0.5,
-    "strengthOfOpponents": 0.7
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": [
@@ -136918,13 +140239,13 @@
     "pid": "09b3935e-a52d-4472-b540-b80f3ba54518",
     "name": "Danielle Burgess",
     "n": 4,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "e6db1ff1-d041-4147-b56d-f876727269a7",
     "name": "Ian Vomero",
     "n": 3,
-    "synergy": -0.9
+    "synergy": -0.8
    }
   ]
  },
@@ -137254,14 +140575,14 @@
     "strengthOfOpponents": 1.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.4,
     "confidence": 90,
     "rank": 280,
     "ratingGames": 49,
-    "strengthOfPartners": -0.6,
+    "strengthOfPartners": -0.5,
     "strengthOfOpponents": 1.3
    }
   ],
@@ -137294,7 +140615,7 @@
     "pid": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3",
     "name": "Marc Kunesch",
     "n": 4,
-    "synergy": -0.6
+    "synergy": -0.7
    },
    {
     "pid": "f74b8c41-058d-42b1-9e6b-a67cd0b65e91",
@@ -137306,7 +140627,7 @@
     "pid": "df0934fe-e584-4b4f-a549-a90499016d33",
     "name": "Jacob Yoo",
     "n": 9,
-    "synergy": -1.5
+    "synergy": -1.6
    }
   ]
  },
@@ -137690,12 +141011,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.2,
     "confidence": 91,
-    "rank": 405,
+    "rank": 406,
     "ratingGames": 62,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": 0.5
@@ -137706,7 +141027,7 @@
     "pid": "2511945d-cb6f-4855-9d89-e36a3f4e9a8d",
     "name": "Zach Dellabough",
     "n": 3,
-    "synergy": 1.9
+    "synergy": 2
    },
    {
     "pid": "1179ef3d-63b8-4754-8bf3-2cd6c5cc8725",
@@ -137748,7 +141069,7 @@
     "pid": "3e9c7207-43d5-42fe-b0d0-e726068a9c4a",
     "name": "Eric Moore",
     "n": 10,
-    "synergy": -1.1
+    "synergy": -1.2
    }
   ]
  },
@@ -137991,12 +141312,12 @@
     "strengthOfOpponents": -0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.1,
     "confidence": 85,
-    "rank": 407,
+    "rank": 402,
     "ratingGames": 29,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": -0.1
@@ -138007,7 +141328,7 @@
     "pid": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
     "name": "Kevin Sheehan",
     "n": 4,
-    "synergy": 2
+    "synergy": 2.1
    },
    {
     "pid": "a24bc2af-aca9-45dd-a827-12fb12f7b784",
@@ -138262,12 +141583,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.5,
     "confidence": 87,
-    "rank": 421,
+    "rank": 420,
     "ratingGames": 30,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.2
@@ -138302,7 +141623,7 @@
     "pid": "bdf67f01-a772-481e-976a-0c44364c6f34",
     "name": "Angelique Gallucci",
     "n": 5,
-    "synergy": -0.8
+    "synergy": -0.7
    },
    {
     "pid": "9790dabb-8be3-48df-9fc4-eecb920ec98c",
@@ -138472,6 +141793,17 @@
     "rating": -2.1,
     "confidence": 77,
     "rank": 400,
+    "ratingGames": 15,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": 0
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.1,
+    "confidence": 77,
+    "rank": 403,
     "ratingGames": 15,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0
@@ -138686,15 +142018,15 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.8,
     "confidence": 82,
     "rank": 389,
     "ratingGames": 22,
-    "strengthOfPartners": -0.5,
-    "strengthOfOpponents": 0.7
+    "strengthOfPartners": -0.4,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -138705,15 +142037,15 @@
     "synergy": 0.3
    },
    {
-    "pid": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3",
-    "name": "Marc Kunesch",
-    "n": 5,
-    "synergy": -0.7
-   },
-   {
     "pid": "a24bc2af-aca9-45dd-a827-12fb12f7b784",
     "name": "Ricky Jutkiewicz",
     "n": 3,
+    "synergy": -0.8
+   },
+   {
+    "pid": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3",
+    "name": "Marc Kunesch",
+    "n": 5,
     "synergy": -0.8
    }
   ]
@@ -138962,12 +142294,12 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.4,
     "confidence": 89,
-    "rank": 364,
+    "rank": 365,
     "ratingGames": 39,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 0.8
@@ -138978,7 +142310,7 @@
     "pid": "c98ed30f-de1a-46af-9013-9eacae4d15c1",
     "name": "Brady Schwartzberg",
     "n": 4,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "95b52495-c8be-4ae8-9342-46890410ac7d",
@@ -138990,7 +142322,7 @@
     "pid": "0b588015-8739-40d6-ad50-3aced7e5551b",
     "name": "Nicole Votta",
     "n": 5,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "7827b964-4715-4aec-aec4-e75085199fc1",
@@ -139279,12 +142611,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.9,
     "confidence": 89,
-    "rank": 392,
+    "rank": 393,
     "ratingGames": 40,
     "strengthOfPartners": -1.7,
     "strengthOfOpponents": 0
@@ -139536,12 +142868,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.9,
     "confidence": 79,
-    "rank": 440,
+    "rank": 441,
     "ratingGames": 18,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 0.2
@@ -139848,12 +143180,12 @@
     "strengthOfOpponents": 1.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.5,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.6,
     "confidence": 88,
-    "rank": 370,
+    "rank": 374,
     "ratingGames": 36,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 1.3
@@ -139876,13 +143208,13 @@
     "pid": "99ec5180-b829-4ef5-a2e7-4094f9483be4",
     "name": "Memo Elgayar",
     "n": 3,
-    "synergy": -0.3
+    "synergy": -0.2
    },
    {
     "pid": "7827b964-4715-4aec-aec4-e75085199fc1",
     "name": "Jerry Li",
     "n": 6,
-    "synergy": -0.9
+    "synergy": -0.8
    }
   ]
  },
@@ -140185,9 +143517,9 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.4,
     "confidence": 89,
     "rank": 281,
@@ -140207,7 +143539,7 @@
     "pid": "115f3958-d110-41f0-a04c-aa2f8e17a54f",
     "name": "Kevin Sheehan",
     "n": 5,
-    "synergy": 0.8
+    "synergy": 0.9
    },
    {
     "pid": "74a2b723-b60c-4ffb-b60e-0913baf60b3c",
@@ -140696,12 +144028,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.2,
     "confidence": 94,
-    "rank": 338,
+    "rank": 337,
     "ratingGames": 88,
     "strengthOfPartners": -1.6,
     "strengthOfOpponents": 0.3
@@ -140730,7 +144062,7 @@
     "pid": "ccd0807d-67ac-4dbc-a7c7-4b4df3dea598",
     "name": "Johanna Kreilick",
     "n": 8,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "17019012-f2ff-4e9a-958a-928369685b36",
@@ -140754,7 +144086,7 @@
     "pid": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
     "name": "John Fallone",
     "n": 3,
-    "synergy": -1.5
+    "synergy": -1.6
    }
   ]
  },
@@ -141100,24 +144432,18 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.1,
     "confidence": 90,
-    "rank": 330,
+    "rank": 327,
     "ratingGames": 47,
-    "strengthOfPartners": -0.6,
+    "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
-   {
-    "pid": "99ec5180-b829-4ef5-a2e7-4094f9483be4",
-    "name": "Memo Elgayar",
-    "n": 5,
-    "synergy": 1
-   },
    {
     "pid": "7827b964-4715-4aec-aec4-e75085199fc1",
     "name": "Jerry Li",
@@ -141128,6 +144454,12 @@
     "pid": "d7a91739-044a-4d8a-8079-640206c67db0",
     "name": "Jason Quach",
     "n": 4,
+    "synergy": 1
+   },
+   {
+    "pid": "99ec5180-b829-4ef5-a2e7-4094f9483be4",
+    "name": "Memo Elgayar",
+    "n": 5,
     "synergy": 0.9
    },
    {
@@ -141590,14 +144922,14 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.9,
     "confidence": 93,
     "rank": 309,
     "ratingGames": 66,
-    "strengthOfPartners": -2,
+    "strengthOfPartners": -2.1,
     "strengthOfOpponents": 0.4
    }
   ],
@@ -141612,7 +144944,7 @@
     "pid": "9e2b45ad-e99b-4786-915c-d89e1d1bfee2",
     "name": "Patricia Kavanaugh",
     "n": 7,
-    "synergy": 1.5
+    "synergy": 1.6
    },
    {
     "pid": "5384ac1d-574b-4fe8-9360-010e903e9ec0",
@@ -141624,7 +144956,7 @@
     "pid": "d1541ad0-e7fc-4783-949a-8f3f1ce9722d",
     "name": "John Lottier",
     "n": 4,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "c085cda7-0089-48e8-be2a-29f839ae0a88",
@@ -141639,15 +144971,15 @@
     "synergy": -0.4
    },
    {
-    "pid": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
-    "name": "John Fallone",
-    "n": 4,
-    "synergy": -0.5
-   },
-   {
     "pid": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
     "name": "Mary Brashier",
     "n": 8,
+    "synergy": -0.4
+   },
+   {
+    "pid": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
+    "name": "John Fallone",
+    "n": 4,
     "synergy": -0.5
    },
    {
@@ -142077,9 +145409,9 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.3,
     "confidence": 93,
     "rank": 411,
@@ -142114,16 +145446,16 @@
     "synergy": 0.8
    },
    {
-    "pid": "9e2b45ad-e99b-4786-915c-d89e1d1bfee2",
-    "name": "Patricia Kavanaugh",
-    "n": 8,
-    "synergy": 0.2
-   },
-   {
     "pid": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
     "name": "John Fallone",
     "n": 5,
     "synergy": 0.2
+   },
+   {
+    "pid": "9e2b45ad-e99b-4786-915c-d89e1d1bfee2",
+    "name": "Patricia Kavanaugh",
+    "n": 8,
+    "synergy": 0.1
    },
    {
     "pid": "ccd0807d-67ac-4dbc-a7c7-4b4df3dea598",
@@ -142573,14 +145905,14 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.6,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.7,
     "confidence": 94,
-    "rank": 374,
+    "rank": 380,
     "ratingGames": 88,
-    "strengthOfPartners": -1.4,
+    "strengthOfPartners": -1.5,
     "strengthOfOpponents": 0.4
    }
   ],
@@ -142595,7 +145927,7 @@
     "pid": "ef42e106-1059-4976-98c3-daccda942f56",
     "name": "Gail Welkes",
     "n": 4,
-    "synergy": 1.1
+    "synergy": 1.2
    },
    {
     "pid": "5384ac1d-574b-4fe8-9360-010e903e9ec0",
@@ -142607,7 +145939,7 @@
     "pid": "9e2b45ad-e99b-4786-915c-d89e1d1bfee2",
     "name": "Patricia Kavanaugh",
     "n": 11,
-    "synergy": 0
+    "synergy": 0.1
    },
    {
     "pid": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
@@ -142619,25 +145951,25 @@
     "pid": "5c9f7ef9-c4c9-4da6-abae-f28862899fc2",
     "name": "Barry Friedman",
     "n": 8,
-    "synergy": -0.5
+    "synergy": -0.4
    },
    {
     "pid": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
     "name": "John Fallone",
     "n": 3,
-    "synergy": -0.5
+    "synergy": -0.4
    },
    {
     "pid": "c085cda7-0089-48e8-be2a-29f839ae0a88",
     "name": "Jillian Hart",
     "n": 8,
-    "synergy": -0.8
+    "synergy": -0.7
    },
    {
     "pid": "8f56fb31-09f6-4c12-aa46-6b2f56433f3d",
     "name": "Monika Torbus",
     "n": 3,
-    "synergy": -1.2
+    "synergy": -1.3
    }
   ]
  },
@@ -142684,12 +146016,12 @@
     "strengthOfOpponents": 1.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.1,
     "confidence": 53,
-    "rank": 336,
+    "rank": 335,
     "ratingGames": 5,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 1.3
@@ -142784,9 +146116,9 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.5,
     "confidence": 53,
     "rank": 422,
@@ -142917,15 +146249,15 @@
     "strengthOfOpponents": 1.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.3,
     "confidence": 53,
-    "rank": 409,
+    "rank": 415,
     "ratingGames": 5,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": 1.5
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 1.4
    }
   ],
   "partners": []
@@ -143364,12 +146696,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3,
     "confidence": 92,
-    "rank": 444,
+    "rank": 445,
     "ratingGames": 64,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.5
@@ -143380,7 +146712,7 @@
     "pid": "95b8ab07-bf3e-4bbf-8b71-9242ddae8289",
     "name": "Veronica Furmanets",
     "n": 17,
-    "synergy": 1.5
+    "synergy": 1.4
    },
    {
     "pid": "2535fec2-d712-4d5d-8294-ee76232b2ca9",
@@ -143410,7 +146742,7 @@
     "pid": "0b588015-8739-40d6-ad50-3aced7e5551b",
     "name": "Nicole Votta",
     "n": 3,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "68e4e990-d8cf-4d28-8491-54d7ce2c4e87",
@@ -143434,7 +146766,7 @@
     "pid": "7827b964-4715-4aec-aec4-e75085199fc1",
     "name": "Jerry Li",
     "n": 3,
-    "synergy": -1.9
+    "synergy": -2
    }
   ]
  },
@@ -143737,14 +147069,14 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -4.4,
     "confidence": 88,
-    "rank": 468,
+    "rank": 469,
     "ratingGames": 41,
-    "strengthOfPartners": -1.4,
+    "strengthOfPartners": -1.3,
     "strengthOfOpponents": 0
    }
   ],
@@ -143801,7 +147133,7 @@
     "pid": "1179ef3d-63b8-4754-8bf3-2cd6c5cc8725",
     "name": "Mary Smith",
     "n": 3,
-    "synergy": -1.1
+    "synergy": -1.2
    }
   ]
  },
@@ -144050,12 +147382,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -5.1,
-    "confidence": 79,
-    "rank": 470,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -5,
+    "confidence": 80,
+    "rank": 471,
     "ratingGames": 21,
     "strengthOfPartners": -1,
     "strengthOfOpponents": 0
@@ -144078,7 +147410,7 @@
     "pid": "1792707a-d1a2-4ca6-998f-01551abeaf03",
     "name": "Denise Chetaitis",
     "n": 3,
-    "synergy": -1.2
+    "synergy": -1.3
    }
   ]
  },
@@ -144392,14 +147724,14 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.8,
     "confidence": 88,
-    "rank": 432,
+    "rank": 434,
     "ratingGames": 37,
-    "strengthOfPartners": -0.6,
+    "strengthOfPartners": -0.5,
     "strengthOfOpponents": 0.2
    }
   ],
@@ -144420,7 +147752,7 @@
     "pid": "74f9fe34-f8c5-49dd-b504-939d0b4f5aaa",
     "name": "Bryan Mccourt",
     "n": 3,
-    "synergy": 0
+    "synergy": 0.1
    },
    {
     "pid": "c6c3c899-b824-4074-b683-ad755850747a",
@@ -144709,12 +148041,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -3.1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -3,
     "confidence": 85,
-    "rank": 445,
+    "rank": 446,
     "ratingGames": 27,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.7
@@ -144725,19 +148057,19 @@
     "pid": "99ec5180-b829-4ef5-a2e7-4094f9483be4",
     "name": "Memo Elgayar",
     "n": 3,
-    "synergy": 1.5
-   },
-   {
-    "pid": "88069b92-8946-4a56-a1be-c0bb2bc00221",
-    "name": "Guadalupe Reyes",
-    "n": 7,
-    "synergy": 0.3
+    "synergy": 1.4
    },
    {
     "pid": "95b8ab07-bf3e-4bbf-8b71-9242ddae8289",
     "name": "Veronica Furmanets",
     "n": 3,
-    "synergy": 0.1
+    "synergy": 0.2
+   },
+   {
+    "pid": "88069b92-8946-4a56-a1be-c0bb2bc00221",
+    "name": "Guadalupe Reyes",
+    "n": 7,
+    "synergy": 0.2
    },
    {
     "pid": "d7a91739-044a-4d8a-8079-640206c67db0",
@@ -145073,12 +148405,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2,
     "confidence": 91,
-    "rank": 395,
+    "rank": 396,
     "ratingGames": 49,
     "strengthOfPartners": -2,
     "strengthOfOpponents": 0.2
@@ -145116,15 +148448,15 @@
     "synergy": 0.2
    },
    {
-    "pid": "5c9f7ef9-c4c9-4da6-abae-f28862899fc2",
-    "name": "Barry Friedman",
-    "n": 4,
-    "synergy": -0.5
-   },
-   {
     "pid": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
     "name": "Mary Brashier",
     "n": 3,
+    "synergy": -0.4
+   },
+   {
+    "pid": "5c9f7ef9-c4c9-4da6-abae-f28862899fc2",
+    "name": "Barry Friedman",
+    "n": 4,
     "synergy": -0.5
    },
    {
@@ -145137,7 +148469,7 @@
     "pid": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
     "name": "Eric Berlinger",
     "n": 3,
-    "synergy": -1.5
+    "synergy": -1.6
    }
   ]
  },
@@ -145532,6 +148864,17 @@
     "ratingGames": 49,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 0.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.6,
+    "confidence": 91,
+    "rank": 424,
+    "ratingGames": 49,
+    "strengthOfPartners": -0.5,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
@@ -145539,7 +148882,7 @@
     "pid": "714331ee-d124-483d-a89e-11d1431a7fca",
     "name": "Shania Bui",
     "n": 5,
-    "synergy": 2.5
+    "synergy": 2.4
    },
    {
     "pid": "ee78e47f-84f7-4e9a-ba5c-04e7850650f5",
@@ -145557,7 +148900,7 @@
     "pid": "4713d707-405c-4342-be20-dc4e2b47b544",
     "name": "Amy Ly",
     "n": 3,
-    "synergy": 0.4
+    "synergy": 0.3
    },
    {
     "pid": "0534f11f-c60b-49bf-8407-3d2ce0f1b7a0",
@@ -145587,7 +148930,7 @@
     "pid": "da53bfc3-c4c3-4746-b5b6-4f4af796cf0f",
     "name": "Yufan Chen",
     "n": 7,
-    "synergy": -1
+    "synergy": -0.9
    }
   ]
  },
@@ -145944,9 +149287,9 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.9,
     "confidence": 90,
     "rank": 439,
@@ -145972,7 +149315,7 @@
     "pid": "a24bc2af-aca9-45dd-a827-12fb12f7b784",
     "name": "Ricky Jutkiewicz",
     "n": 3,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "f74b8c41-058d-42b1-9e6b-a67cd0b65e91",
@@ -145984,13 +149327,13 @@
     "pid": "74a2b723-b60c-4ffb-b60e-0913baf60b3c",
     "name": "Kristy Detore",
     "n": 6,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "4fd249ba-ff70-4e34-a92c-0ea979aa608b",
     "name": "Jacquelyn Hardenburgh",
     "n": 6,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3",
@@ -146267,6 +149610,17 @@
     "ratingGames": 34,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.3
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.6,
+    "confidence": 87,
+    "rank": 426,
+    "ratingGames": 34,
+    "strengthOfPartners": -0.7,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -146298,13 +149652,13 @@
     "pid": "5caeeba5-ffc7-4042-ad05-eb4c910a3baa",
     "name": "Danielle Stein",
     "n": 5,
-    "synergy": -0.2
+    "synergy": -0.3
    },
    {
     "pid": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8",
     "name": "Alexander King",
     "n": 3,
-    "synergy": -0.6
+    "synergy": -0.7
    }
   ]
  },
@@ -146515,12 +149869,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.2,
     "confidence": 79,
-    "rank": 399,
+    "rank": 409,
     "ratingGames": 17,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": 0.2
@@ -146595,15 +149949,15 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.8,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.7,
     "confidence": 56,
-    "rank": 308,
+    "rank": 304,
     "ratingGames": 6,
     "strengthOfPartners": -0.7,
-    "strengthOfOpponents": 0.4
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -146788,6 +150142,17 @@
     "ratingGames": 14,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 1.9
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -3.2,
+    "confidence": 76,
+    "rank": 450,
+    "ratingGames": 14,
+    "strengthOfPartners": 0.8,
+    "strengthOfOpponents": 1.9
    }
   ],
   "partners": [
@@ -146887,9 +150252,9 @@
     "strengthOfOpponents": -0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.8,
     "confidence": 53,
     "rank": 438,
@@ -147042,15 +150407,15 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.3,
     "confidence": 57,
     "rank": 414,
     "ratingGames": 6,
     "strengthOfPartners": -1.1,
-    "strengthOfOpponents": 0
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": []
@@ -147120,15 +150485,15 @@
     "strengthOfOpponents": 1.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.4,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.3,
     "confidence": 57,
-    "rank": 368,
+    "rank": 356,
     "ratingGames": 6,
     "strengthOfPartners": 0.7,
-    "strengthOfOpponents": 1.7
+    "strengthOfOpponents": 1.9
    }
   ],
   "partners": []
@@ -147187,15 +150552,15 @@
     "strengthOfOpponents": 1.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2,
     "confidence": 57,
-    "rank": 397,
+    "rank": 399,
     "ratingGames": 6,
     "strengthOfPartners": -0.6,
-    "strengthOfOpponents": 1.1
+    "strengthOfOpponents": 1
    }
   ],
   "partners": []
@@ -147325,12 +150690,12 @@
     "strengthOfOpponents": 1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -0.7,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -0.8,
     "confidence": 73,
-    "rank": 303,
+    "rank": 305,
     "ratingGames": 12,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 1
@@ -147569,14 +150934,14 @@
     "strengthOfOpponents": 1.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.6,
     "confidence": 83,
     "rank": 377,
     "ratingGames": 25,
-    "strengthOfPartners": -0.7,
+    "strengthOfPartners": -0.6,
     "strengthOfOpponents": 1.2
    }
   ],
@@ -147879,12 +151244,12 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.7,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.6,
     "confidence": 84,
-    "rank": 429,
+    "rank": 428,
     "ratingGames": 25,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": 0.5
@@ -147895,13 +151260,13 @@
     "pid": "7f44421c-476c-4857-99ed-3376b32289ca",
     "name": "Michael Vincent",
     "n": 3,
-    "synergy": 0.9
+    "synergy": 0.8
    },
    {
     "pid": "09b3935e-a52d-4472-b540-b80f3ba54518",
     "name": "Danielle Burgess",
     "n": 3,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "39822637-baa2-4c8b-98ce-bff28b9fbb4b",
@@ -148232,12 +151597,12 @@
     "strengthOfOpponents": 1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.2,
     "confidence": 90,
-    "rank": 406,
+    "rank": 407,
     "ratingGames": 44,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 1
@@ -148260,7 +151625,7 @@
     "pid": "d7a91739-044a-4d8a-8079-640206c67db0",
     "name": "Jason Quach",
     "n": 5,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "88069b92-8946-4a56-a1be-c0bb2bc00221",
@@ -148272,13 +151637,13 @@
     "pid": "95b52495-c8be-4ae8-9342-46890410ac7d",
     "name": "Christopher Metsikas",
     "n": 3,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "95b8ab07-bf3e-4bbf-8b71-9242ddae8289",
     "name": "Veronica Furmanets",
     "n": 6,
-    "synergy": -0.7
+    "synergy": -0.6
    }
   ]
  },
@@ -148451,12 +151816,12 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.1,
     "confidence": 74,
-    "rank": 446,
+    "rank": 447,
     "ratingGames": 13,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": 0.3
@@ -148671,15 +152036,15 @@
     "strengthOfOpponents": -0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.2,
     "confidence": 75,
-    "rank": 448,
+    "rank": 451,
     "ratingGames": 14,
-    "strengthOfPartners": 0,
-    "strengthOfOpponents": -0.3
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": []
@@ -148771,9 +152136,9 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.9,
     "confidence": 64,
     "rank": 463,
@@ -148849,12 +152214,12 @@
     "strengthOfOpponents": -0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.2,
     "confidence": 64,
-    "rank": 449,
+    "rank": 452,
     "ratingGames": 8,
     "strengthOfPartners": -2.2,
     "strengthOfOpponents": -0.2
@@ -149123,12 +152488,12 @@
     "strengthOfOpponents": 0
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -3.9,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -4,
     "confidence": 87,
-    "rank": 462,
+    "rank": 464,
     "ratingGames": 32,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": 0
@@ -149139,13 +152504,13 @@
     "pid": "9e2b45ad-e99b-4786-915c-d89e1d1bfee2",
     "name": "Patricia Kavanaugh",
     "n": 10,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "5c9f7ef9-c4c9-4da6-abae-f28862899fc2",
     "name": "Barry Friedman",
     "n": 4,
-    "synergy": 0.3
+    "synergy": 0.4
    },
    {
     "pid": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
@@ -149416,12 +152781,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.9,
     "confidence": 87,
-    "rank": 461,
+    "rank": 462,
     "ratingGames": 33,
     "strengthOfPartners": -2.2,
     "strengthOfOpponents": 0.2
@@ -149656,14 +153021,14 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -4.2,
     "confidence": 84,
-    "rank": 466,
+    "rank": 467,
     "ratingGames": 26,
-    "strengthOfPartners": -0.8,
+    "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.2
    }
   ],
@@ -149684,13 +153049,13 @@
     "pid": "1be61a78-e9d0-4b67-9c1b-0c9fe2a0e0f6",
     "name": "Nicole Niver",
     "n": 6,
-    "synergy": -0.1
+    "synergy": 0
    },
    {
     "pid": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3",
     "name": "Marc Kunesch",
     "n": 4,
-    "synergy": -0.9
+    "synergy": -1
    }
   ]
  },
@@ -149885,12 +153250,12 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -4.2,
     "confidence": 67,
-    "rank": 467,
+    "rank": 468,
     "ratingGames": 9,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.5
@@ -150197,14 +153562,14 @@
     "strengthOfOpponents": 0.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.9,
     "confidence": 90,
-    "rank": 460,
+    "rank": 461,
     "ratingGames": 46,
-    "strengthOfPartners": -1.7,
+    "strengthOfPartners": -1.8,
     "strengthOfOpponents": 0.3
    }
   ],
@@ -150234,16 +153599,16 @@
     "synergy": -0.3
    },
    {
+    "pid": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
+    "name": "Mary Brashier",
+    "n": 8,
+    "synergy": -0.7
+   },
+   {
     "pid": "cc8cfbf1-a6d3-40d7-99a9-eb20343774eb",
     "name": "Stephen Villani",
     "n": 3,
     "synergy": -0.7
-   },
-   {
-    "pid": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
-    "name": "Mary Brashier",
-    "n": 8,
-    "synergy": -0.8
    },
    {
     "pid": "9e2b45ad-e99b-4786-915c-d89e1d1bfee2",
@@ -150378,15 +153743,15 @@
     "strengthOfOpponents": 0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.5,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.4,
     "confidence": 68,
-    "rank": 372,
+    "rank": 368,
     "ratingGames": 10,
     "strengthOfPartners": -0.6,
-    "strengthOfOpponents": 0.5
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -150394,7 +153759,7 @@
     "pid": "5a15e437-7769-4d60-bd0c-b6c48176289c",
     "name": "Jeremy Workman",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.6
    }
   ]
  },
@@ -150643,11 +154008,11 @@
     "strengthOfOpponents": 1.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.8,
-    "confidence": 81,
+    "confidence": 82,
     "rank": 390,
     "ratingGames": 21,
     "strengthOfPartners": -0.2,
@@ -150935,6 +154300,17 @@
     "ratingGames": 26,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 1.8
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.5,
+    "confidence": 85,
+    "rank": 421,
+    "ratingGames": 26,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 1.8
    }
   ],
   "partners": [
@@ -150942,7 +154318,7 @@
     "pid": "e0e0f273-d022-414b-bc6a-e32641effa86",
     "name": "Laura Kwasnoski",
     "n": 4,
-    "synergy": -0.1
+    "synergy": -0.2
    },
    {
     "pid": "5da3638e-c042-456f-9150-310bfcf0c6db",
@@ -150960,7 +154336,7 @@
     "pid": "3bd44a9f-5b56-4f17-bf82-071ea5041a66",
     "name": "Andres Cardona",
     "n": 3,
-    "synergy": -1.3
+    "synergy": -1.1
    }
   ]
  },
@@ -151225,12 +154601,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.5,
     "confidence": 84,
-    "rank": 456,
+    "rank": 457,
     "ratingGames": 25,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 0.3
@@ -151247,7 +154623,7 @@
     "pid": "7827b964-4715-4aec-aec4-e75085199fc1",
     "name": "Jerry Li",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.8
    },
    {
     "pid": "c98ed30f-de1a-46af-9013-9eacae4d15c1",
@@ -151438,9 +154814,9 @@
     "strengthOfOpponents": 1.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.6,
     "confidence": 75,
     "rank": 297,
@@ -151643,12 +155019,12 @@
     "strengthOfOpponents": 0.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.4,
     "confidence": 76,
-    "rank": 454,
+    "rank": 455,
     "ratingGames": 14,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.8
@@ -151832,15 +155208,15 @@
     "strengthOfOpponents": 0.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -3.7,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -3.8,
     "confidence": 74,
-    "rank": 458,
+    "rank": 460,
     "ratingGames": 14,
-    "strengthOfPartners": -2.3,
-    "strengthOfOpponents": 0.5
+    "strengthOfPartners": -2.4,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -151854,7 +155230,7 @@
     "pid": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
     "name": "Mary Brashier",
     "n": 3,
-    "synergy": -1.2
+    "synergy": -1.3
    }
   ]
  },
@@ -152103,14 +155479,14 @@
     "strengthOfOpponents": -1.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -4.1,
     "confidence": 78,
-    "rank": 464,
+    "rank": 465,
     "ratingGames": 18,
-    "strengthOfPartners": -1.9,
+    "strengthOfPartners": -1.8,
     "strengthOfOpponents": -1.1
    }
   ],
@@ -152122,15 +155498,15 @@
     "synergy": -0.3
    },
    {
-    "pid": "1179ef3d-63b8-4754-8bf3-2cd6c5cc8725",
-    "name": "Mary Smith",
-    "n": 5,
-    "synergy": -0.8
-   },
-   {
     "pid": "39822637-baa2-4c8b-98ce-bff28b9fbb4b",
     "name": "Laura Capuano",
     "n": 3,
+    "synergy": -0.9
+   },
+   {
+    "pid": "1179ef3d-63b8-4754-8bf3-2cd6c5cc8725",
+    "name": "Mary Smith",
+    "n": 5,
     "synergy": -0.9
    }
   ]
@@ -152177,6 +155553,17 @@
     "ratingGames": 8,
     "strengthOfPartners": -1.5,
     "strengthOfOpponents": 1.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": 1.1,
+    "confidence": 62,
+    "rank": 141,
+    "ratingGames": 8,
+    "strengthOfPartners": -1.5,
+    "strengthOfOpponents": 1.7
    }
   ],
   "partners": []
@@ -152222,6 +155609,17 @@
     "rank": 459,
     "ratingGames": 8,
     "strengthOfPartners": -0.8,
+    "strengthOfOpponents": 1.6
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -3.7,
+    "confidence": 62,
+    "rank": 459,
+    "ratingGames": 8,
+    "strengthOfPartners": -0.9,
     "strengthOfOpponents": 1.6
    }
   ],
@@ -152269,6 +155667,17 @@
     "ratingGames": 7,
     "strengthOfPartners": -1.6,
     "strengthOfOpponents": 1.1
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.1,
+    "confidence": 59,
+    "rank": 334,
+    "ratingGames": 7,
+    "strengthOfPartners": -1.6,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": []
@@ -152315,6 +155724,63 @@
     "ratingGames": 5,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": 1.2
+   },
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2,
+    "confidence": 51,
+    "rank": 400,
+    "ratingGames": 5,
+    "strengthOfPartners": -0.3,
+    "strengthOfOpponents": 1.1
+   }
+  ],
+  "partners": []
+ },
+ "2a302d21-a60a-4e90-b1e2-c2d1d9036eda": {
+  "log": [],
+  "playoffLog": [
+   {
+    "round": 2,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 2,
+    "l": 6,
+    "gp": 8,
+    "pf": 118,
+    "pa": 162,
+    "mx": [
+     2,
+     2
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 7,
+    "teamGL": 25,
+    "sub": 1,
+    "subFor": "Pickleball Kingdom Hillsborough"
+   }
+  ],
+  "ratingHistory": [
+   {
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.4,
+    "confidence": 64,
+    "rank": 369,
+    "ratingGames": 8,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 2
    }
   ],
   "partners": []
@@ -152417,15 +155883,15 @@
     "strengthOfOpponents": 0.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.9,
     "confidence": 47,
-    "rank": 319,
+    "rank": 317,
     "ratingGames": 4,
     "strengthOfPartners": 0.3,
-    "strengthOfOpponents": 0.9
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": []
@@ -152594,12 +156060,12 @@
     "strengthOfOpponents": 2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": 0,
     "confidence": 48,
-    "rank": 240,
+    "rank": 242,
     "ratingGames": 4,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 2
@@ -152738,14 +156204,14 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -1.8,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.9,
     "confidence": 31,
-    "rank": 391,
+    "rank": 395,
     "ratingGames": 2,
-    "strengthOfPartners": -3.1,
+    "strengthOfPartners": -3,
     "strengthOfOpponents": 0.2
    }
   ],
@@ -152827,12 +156293,12 @@
     "strengthOfOpponents": -0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.6,
     "confidence": 51,
-    "rank": 426,
+    "rank": 429,
     "ratingGames": 5,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": -0.5
@@ -152916,14 +156382,14 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.4,
     "confidence": 41,
     "rank": 419,
     "ratingGames": 3,
-    "strengthOfPartners": -1.8,
+    "strengthOfPartners": -1.7,
     "strengthOfOpponents": 0.7
    }
   ],
@@ -153093,9 +156559,9 @@
     "strengthOfOpponents": 1.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.3,
     "confidence": 52,
     "rank": 357,
@@ -153149,12 +156615,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1,
     "confidence": 57,
-    "rank": 326,
+    "rank": 323,
     "ratingGames": 6,
     "strengthOfPartners": -2.2,
     "strengthOfOpponents": 0.7
@@ -153205,12 +156671,12 @@
     "strengthOfOpponents": 2.4
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.1,
     "confidence": 47,
-    "rank": 337,
+    "rank": 336,
     "ratingGames": 4,
     "strengthOfPartners": -1,
     "strengthOfOpponents": 2.4
@@ -153305,15 +156771,15 @@
     "strengthOfOpponents": -0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -2.3,
     "confidence": 62,
-    "rank": 408,
+    "rank": 412,
     "ratingGames": 8,
     "strengthOfPartners": -2.6,
-    "strengthOfOpponents": -0.7
+    "strengthOfOpponents": -0.8
    }
   ],
   "partners": []
@@ -153383,12 +156849,12 @@
     "strengthOfOpponents": 0.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.9,
     "confidence": 57,
-    "rank": 443,
+    "rank": 444,
     "ratingGames": 6,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.7
@@ -153483,15 +156949,15 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.1,
     "confidence": 58,
-    "rank": 403,
+    "rank": 405,
     "ratingGames": 8,
     "strengthOfPartners": -1.9,
-    "strengthOfOpponents": -0.2
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": []
@@ -153649,12 +157115,12 @@
     "strengthOfOpponents": -0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.7,
     "confidence": 57,
-    "rank": 430,
+    "rank": 432,
     "ratingGames": 6,
     "strengthOfPartners": -2.1,
     "strengthOfOpponents": -0.1
@@ -153738,9 +157204,9 @@
     "strengthOfOpponents": 2.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.8,
     "confidence": 62,
     "rank": 307,
@@ -153871,12 +157337,12 @@
     "strengthOfOpponents": -0.5
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -3.4,
     "confidence": 63,
-    "rank": 455,
+    "rank": 456,
     "ratingGames": 8,
     "strengthOfPartners": -1.1,
     "strengthOfOpponents": -0.4
@@ -154015,12 +157481,12 @@
     "strengthOfOpponents": 0.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.9,
     "confidence": 63,
-    "rank": 442,
+    "rank": 443,
     "ratingGames": 8,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.1
@@ -154192,15 +157658,15 @@
     "strengthOfOpponents": 2.2
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1.4,
     "confidence": 60,
-    "rank": 367,
+    "rank": 370,
     "ratingGames": 7,
     "strengthOfPartners": -0.2,
-    "strengthOfOpponents": 2.2
+    "strengthOfOpponents": 2.3
    }
   ],
   "partners": []
@@ -154314,12 +157780,12 @@
     "strengthOfOpponents": 0.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.9,
     "confidence": 64,
-    "rank": 441,
+    "rank": 442,
     "ratingGames": 8,
     "strengthOfPartners": -2.3,
     "strengthOfOpponents": 0.1
@@ -154496,12 +157962,12 @@
     "strengthOfOpponents": 1.8
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -1,
     "confidence": 69,
-    "rank": 325,
+    "rank": 322,
     "ratingGames": 10,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 1.8
@@ -154576,9 +158042,9 @@
     "strengthOfOpponents": 2.1
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.3,
     "confidence": 60,
     "rank": 413,
@@ -154632,12 +158098,12 @@
     "strengthOfOpponents": 2.7
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -0.3,
     "confidence": 63,
-    "rank": 274,
+    "rank": 273,
     "ratingGames": 8,
     "strengthOfPartners": -2,
     "strengthOfOpponents": 2.6
@@ -154688,14 +158154,14 @@
     "strengthOfOpponents": 1.6
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -2.4,
     "confidence": 64,
     "rank": 418,
     "ratingGames": 8,
-    "strengthOfPartners": -1.9,
+    "strengthOfPartners": -2,
     "strengthOfOpponents": 1.6
    }
   ],
@@ -154843,14 +158309,14 @@
     "strengthOfOpponents": 1.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
     "rating": -4.1,
     "confidence": 56,
-    "rank": 465,
+    "rank": 466,
     "ratingGames": 6,
-    "strengthOfPartners": -2.4,
+    "strengthOfPartners": -2.5,
     "strengthOfOpponents": 1.9
    }
   ],
@@ -154910,15 +158376,15 @@
     "strengthOfOpponents": 2.9
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -2.1,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -1.9,
     "confidence": 61,
-    "rank": 402,
+    "rank": 394,
     "ratingGames": 8,
     "strengthOfPartners": -1.2,
-    "strengthOfOpponents": 2.9
+    "strengthOfOpponents": 3
    }
   ],
   "partners": []
@@ -154977,14 +158443,14 @@
     "strengthOfOpponents": 3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -3.2,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -3.1,
     "confidence": 63,
-    "rank": 451,
+    "rank": 448,
     "ratingGames": 8,
-    "strengthOfPartners": -1.1,
+    "strengthOfPartners": -1,
     "strengthOfOpponents": 3.1
    }
   ],
@@ -155208,15 +158674,15 @@
     "strengthOfOpponents": 0.3
    },
    {
-    "playoffRound": 1,
-    "seq": 20,
-    "label": "P1",
-    "rating": -3.3,
+    "playoffRound": 2,
+    "seq": 21,
+    "label": "P2",
+    "rating": -3.4,
     "confidence": 81,
-    "rank": 452,
+    "rank": 454,
     "ratingGames": 20,
     "strengthOfPartners": -1.9,
-    "strengthOfOpponents": 0.4
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": [
