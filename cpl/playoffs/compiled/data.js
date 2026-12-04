@@ -170,7 +170,7 @@ window.CPL_PLAYOFFS = {
    "slug": "cca69ab9",
    "division": "4.5 Mens",
    "teams": 13,
-   "asOf": "2026-12-02T14:47:17.438Z",
+   "asOf": "2026-12-04T21:08:42.380Z",
    "stage": "playoffs",
    "current": "Championship",
    "regular": {"played":77,"total":78,"times":["2026-10-24T09:00:00"]},

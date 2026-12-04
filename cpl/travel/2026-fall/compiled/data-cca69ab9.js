@@ -54402,7 +54402,53 @@
    "complete": false,
    "homeSeed": 1,
    "awaySeed": 4,
-   "game": 1
+   "game": 1,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Yoon Choi",
+      "Adam Weinstock"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eugene Zaslavsky",
+      "Nicholas Lagrua"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Tom Laiso",
+      "Marcin Glowacki"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Samuel Levinson",
+      "Chenfei Gao"
+     ]
+    }
+   ]
   }
  ],
  "extraPlayerIds": {
@@ -55269,7 +55315,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-02T14:47:17.438Z";
+  DATA.meta.asOf = "2026-12-04T21:08:42.380Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["cca69ab9"] = DATA;
