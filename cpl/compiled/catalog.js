@@ -28,7 +28,7 @@ window.CPL_CATALOG = {
      "landingSlug": "b7ca04e4",
      "divisions": [
       {"slug":"e27386b3","divisionName":"3.0","asOf":"2026-12-01T14:42:56.798Z"},
-      {"slug":"1e12eb3f","divisionName":"3.0 (50+)","asOf":"2026-12-05T02:43:48.640Z"},
+      {"slug":"1e12eb3f","divisionName":"3.0 (50+)","asOf":"2026-12-05T14:43:16.850Z"},
       {"slug":"b7ca04e4","divisionName":"3.5","asOf":"2026-12-05T02:46:40.573Z"},
       {"slug":"c43b8608","divisionName":"3.5 (50+)","asOf":"2026-12-05T02:48:23.980Z"},
       {"slug":"a1413f3d","divisionName":"4.0","asOf":"2026-12-05T08:08:31.149Z"},
