@@ -54875,7 +54875,7 @@
    "round": 3,
    "home": "Pickle House",
    "away": "Bounce Malvern",
-   "time": "2026-12-06T11:00:00",
+   "time": "2026-12-06T12:00:00",
    "complete": false,
    "homeSeed": 2,
    "awaySeed": 2,
@@ -56086,7 +56086,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-05T02:47:14.842Z";
+  DATA.meta.asOf = "2026-12-05T20:47:58.286Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["6619816f"] = DATA;
