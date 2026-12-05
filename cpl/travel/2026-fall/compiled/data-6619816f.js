@@ -54879,7 +54879,361 @@
    "complete": false,
    "homeSeed": 2,
    "awaySeed": 2,
-   "game": 1
+   "game": 1,
+   "games": [
+    {
+     "t": "mixed",
+     "h": [
+      "Lissa Eagles",
+      "Zach Hollmann"
+     ],
+     "a": [
+      "Yuki Kim",
+      "Nick Meale"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Taylor Hartman",
+      "Nick Dehmer"
+     ],
+     "a": [
+      "Teresa Wang",
+      "Chris Tabeling"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Yoyo Shen",
+      "Michael Li"
+     ],
+     "a": [
+      "Scotland Reynolds",
+      "Lou Frignito"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Emily Babinsky",
+      "Chris Damato"
+     ],
+     "a": [
+      "Sarah Kline",
+      "Vince Ha"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Taylor Hartman",
+      "Lissa Eagles"
+     ],
+     "a": [
+      "Scotland Reynolds",
+      "Sarah Kline"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Emily Babinsky",
+      "Yoyo Shen"
+     ],
+     "a": [
+      "Yuki Kim",
+      "Teresa Wang"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Michael Li",
+      "Chris Damato"
+     ],
+     "a": [
+      "Lou Frignito",
+      "Vince Ha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Zach Hollmann",
+      "Nick Dehmer"
+     ],
+     "a": [
+      "Nick Meale",
+      "Chris Tabeling"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Lissa Eagles",
+      "Zach Hollmann"
+     ],
+     "a": [
+      "Yuki Kim",
+      "Nick Meale"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Yoyo Shen",
+      "Michael Li"
+     ],
+     "a": [
+      "Teresa Wang",
+      "Vince Ha"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Taylor Hartman",
+      "Nick Dehmer"
+     ],
+     "a": [
+      "Scotland Reynolds",
+      "Chris Tabeling"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Emily Babinsky",
+      "Chris Damato"
+     ],
+     "a": [
+      "Sarah Kline",
+      "Lou Frignito"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Emily Babinsky",
+      "Yoyo Shen"
+     ],
+     "a": [
+      "Yuki Kim",
+      "Teresa Wang"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Lissa Eagles",
+      "Taylor Hartman"
+     ],
+     "a": [
+      "Scotland Reynolds",
+      "Sarah Kline"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Michael Li",
+      "Chris Damato"
+     ],
+     "a": [
+      "Lou Frignito",
+      "Vince Ha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Zach Hollmann",
+      "Nick Dehmer"
+     ],
+     "a": [
+      "Nick Meale",
+      "Chris Tabeling"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Yoyo Shen",
+      "Zach Hollmann"
+     ],
+     "a": [
+      "Yuki Kim",
+      "Lou Frignito"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Taylor Hartman",
+      "Michael Li"
+     ],
+     "a": [
+      "Sarah Kline",
+      "Vince Ha"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Emily Babinsky",
+      "Nick Dehmer"
+     ],
+     "a": [
+      "Teresa Wang",
+      "Chris Tabeling"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Lissa Eagles",
+      "Chris Damato"
+     ],
+     "a": [
+      "Scotland Reynolds",
+      "Nick Meale"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Yoyo Shen",
+      "Lissa Eagles"
+     ],
+     "a": [
+      "Scotland Reynolds",
+      "Teresa Wang"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Taylor Hartman",
+      "Emily Babinsky"
+     ],
+     "a": [
+      "Yuki Kim",
+      "Sarah Kline"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Zach Hollmann",
+      "Chris Damato"
+     ],
+     "a": [
+      "Lou Frignito",
+      "Nick Meale"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Michael Li",
+      "Nick Dehmer"
+     ],
+     "a": [
+      "Chris Tabeling",
+      "Vince Ha"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Yoyo Shen",
+      "Zach Hollmann"
+     ],
+     "a": [
+      "Yuki Kim",
+      "Chris Tabeling"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Taylor Hartman",
+      "Michael Li"
+     ],
+     "a": [
+      "Teresa Wang",
+      "Vince Ha"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Lissa Eagles",
+      "Chris Damato"
+     ],
+     "a": [
+      "Scotland Reynolds",
+      "Nick Meale"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Emily Babinsky",
+      "Nick Dehmer"
+     ],
+     "a": [
+      "Sarah Kline",
+      "Lou Frignito"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Yoyo Shen",
+      "Lissa Eagles"
+     ],
+     "a": [
+      "Teresa Wang",
+      "Scotland Reynolds"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Emily Babinsky",
+      "Taylor Hartman"
+     ],
+     "a": [
+      "Yuki Kim",
+      "Sarah Kline"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Zach Hollmann",
+      "Chris Damato"
+     ],
+     "a": [
+      "Lou Frignito",
+      "Nick Meale"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Nick Dehmer",
+      "Michael Li"
+     ],
+     "a": [
+      "Chris Tabeling",
+      "Vince Ha"
+     ]
+    }
+   ]
   }
  ],
  "extraPlayerIds": {
@@ -55732,7 +56086,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-03T07:56:46.406Z";
+  DATA.meta.asOf = "2026-12-05T02:47:14.842Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["6619816f"] = DATA;

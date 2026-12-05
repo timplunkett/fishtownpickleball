@@ -45202,7 +45202,361 @@
    "complete": false,
    "homeSeed": 2,
    "awaySeed": 2,
-   "game": 1
+   "game": 1,
+   "games": [
+    {
+     "t": "female",
+     "h": [
+      "Ronnie Kostak",
+      "Marie Chen"
+     ],
+     "a": [
+      "Brittany Messing",
+      "Marian Kingston"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Vilayvanh Sysounthone",
+      "Joanne Rim"
+     ],
+     "a": [
+      "Kathy Baker",
+      "Gina Faccone"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Kelly Lopinto",
+      "Hope Lo"
+     ],
+     "a": [
+      "Jerzie-Ann Coppola",
+      "Caroline Kinlin"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ani Stone",
+      "Sarah Law"
+     ],
+     "a": [
+      "Kathleen Nitti",
+      "Rachel Levkov"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "San Yang",
+      "Kumi Dalton"
+     ],
+     "a": [
+      "Jackie Coneeny",
+      "Kathy Baker"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ly Kim",
+      "Marie Chen"
+     ],
+     "a": [
+      "Marie Walsh Mccarty",
+      "Kathleen Nitti"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Vilayvanh Sysounthone",
+      "Ronnie Kostak"
+     ],
+     "a": [
+      "Rachel Levkov",
+      "Marian Kingston"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Kelly Lopinto",
+      "Sarah Law"
+     ],
+     "a": [
+      "Gina Faccone",
+      "Brittany Messing"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Janine Thompson",
+      "Kumi Dalton"
+     ],
+     "a": [
+      "Jerzie-Ann Coppola",
+      "Jackie Coneeny"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Kelly Lopinto",
+      "Marie Chen"
+     ],
+     "a": [
+      "Kathy Baker",
+      "Rachel Levkov"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ani Stone",
+      "Sarah Law"
+     ],
+     "a": [
+      "Kathleen Nitti",
+      "Gina Faccone"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Vilayvanh Sysounthone",
+      "Joanne Rim"
+     ],
+     "a": [
+      "Brittany Messing",
+      "Caroline Kinlin"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ani Stone",
+      "Joanne Rim"
+     ],
+     "a": [
+      "Brittany Messing",
+      "Rachel Levkov"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Hope Lo",
+      "Janine Thompson"
+     ],
+     "a": [
+      "Marian Kingston",
+      "Marie Walsh Mccarty"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "San Yang",
+      "Ly Kim"
+     ],
+     "a": [
+      "Gina Faccone",
+      "Caroline Kinlin"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Vilayvanh Sysounthone",
+      "Ronnie Kostak"
+     ],
+     "a": [
+      "Kathy Baker",
+      "Kathleen Nitti"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Hope Lo",
+      "Janine Thompson"
+     ],
+     "a": [
+      "Jerzie-Ann Coppola",
+      "Kathleen Nitti"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "San Yang",
+      "Kumi Dalton"
+     ],
+     "a": [
+      "Caroline Kinlin",
+      "Jackie Coneeny"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Kelly Lopinto",
+      "Sarah Law"
+     ],
+     "a": [
+      "Brittany Messing",
+      "Kathy Baker"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ronnie Kostak",
+      "Marie Chen"
+     ],
+     "a": [
+      "Gina Faccone",
+      "Rachel Levkov"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ani Stone",
+      "Kelly Lopinto"
+     ],
+     "a": [
+      "Caroline Kinlin",
+      "Marian Kingston"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Vilayvanh Sysounthone",
+      "Marie Chen"
+     ],
+     "a": [
+      "Kathy Baker",
+      "Gina Faccone"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Sarah Law",
+      "Joanne Rim"
+     ],
+     "a": [
+      "Kathleen Nitti",
+      "Rachel Levkov"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "San Yang",
+      "Ly Kim"
+     ],
+     "a": [
+      "Brittany Messing",
+      "Marie Walsh Mccarty"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Janine Thompson",
+      "Kumi Dalton"
+     ],
+     "a": [
+      "Jerzie-Ann Coppola",
+      "Jackie Coneeny"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ly Kim",
+      "Marie Chen"
+     ],
+     "a": [
+      "Marian Kingston",
+      "Marie Walsh Mccarty"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Sarah Law",
+      "Ronnie Kostak"
+     ],
+     "a": [
+      "Kathy Baker",
+      "Rachel Levkov"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ani Stone",
+      "Kelly Lopinto"
+     ],
+     "a": [
+      "Gina Faccone",
+      "Kathleen Nitti"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Hope Lo",
+      "Kelly Lopinto"
+     ],
+     "a": [
+      "Jerzie-Ann Coppola",
+      "Caroline Kinlin"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Sarah Law",
+      "Ronnie Kostak"
+     ],
+     "a": [
+      "Kathy Baker",
+      "Kathleen Nitti"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ani Stone",
+      "Joanne Rim"
+     ],
+     "a": [
+      "Brittany Messing",
+      "Marian Kingston"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Vilayvanh Sysounthone",
+      "Marie Chen"
+     ],
+     "a": [
+      "Gina Faccone",
+      "Rachel Levkov"
+     ]
+    }
+   ]
   }
  ],
  "extraPlayerIds": {
@@ -45792,7 +46146,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-04T20:49:54.578Z";
+  DATA.meta.asOf = "2026-12-05T02:49:23.809Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["ad44e3bd"] = DATA;

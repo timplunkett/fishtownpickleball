@@ -79603,8 +79603,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Umang Pathak",
+      "Bill Olderman"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -79614,8 +79614,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "John Manuzza",
+      "Cesar Santamaria-Aranda"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -79625,8 +79625,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Meet Thakkar",
+      "Xhulio Kola"
      ],
      "a": [
       "Luca Hendrickson",
@@ -79636,8 +79636,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jesse Mynahan",
+      "Shalin Rawal"
      ],
      "a": [
       "Carlos Idrovo",
@@ -79647,8 +79647,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Meet Thakkar",
+      "Xhulio Kola"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -79658,8 +79658,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "John Manuzza"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -79669,8 +79669,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Tsang",
+      "Cesar Santamaria-Aranda"
      ],
      "a": [
       "Luca Hendrickson",
@@ -79680,8 +79680,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Umang Pathak",
+      "Ram Dr"
      ],
      "a": [
       "Carlos Idrovo",
@@ -79691,8 +79691,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Shalin Rawal"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -79702,8 +79702,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "John Manuzza",
+      "Cesar Santamaria-Aranda"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -79713,8 +79713,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ram Dr",
+      "Umang Pathak"
      ],
      "a": [
       "David Wheeler",
@@ -79724,8 +79724,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jesse Mynahan",
+      "Brandon Tsang"
      ],
      "a": [
       "Nesip Cengiz",
@@ -79735,8 +79735,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "Umang Pathak"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -79746,8 +79746,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cesar Santamaria-Aranda",
+      "Brandon Tsang"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -79757,8 +79757,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "John Manuzza"
      ],
      "a": [
       "David Wheeler",
@@ -79768,8 +79768,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Bill Olderman",
+      "Jesse Mynahan"
      ],
      "a": [
       "Nesip Cengiz",
@@ -79779,8 +79779,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ram Dr",
+      "Cesar Santamaria-Aranda"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -79790,8 +79790,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Umang Pathak"
      ],
      "a": [
       "Luca Hendrickson",
@@ -79801,8 +79801,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "John Manuzza",
+      "Shalin Rawal"
      ],
      "a": [
       "Jimmy Ramja",
@@ -79812,8 +79812,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Bill Olderman",
+      "Meet Thakkar"
      ],
      "a": [
       "Nesip Cengiz",
@@ -79823,8 +79823,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cesar Santamaria-Aranda",
+      "Ram Dr"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -79834,8 +79834,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Shalin Rawal"
      ],
      "a": [
       "Luca Hendrickson",
@@ -79845,8 +79845,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Umang Pathak",
+      "John Manuzza"
      ],
      "a": [
       "Jimmy Ramja",
@@ -79856,8 +79856,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jesse Mynahan",
+      "Bill Olderman"
      ],
      "a": [
       "Nesip Cengiz",
@@ -79867,8 +79867,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Umang Pathak"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -79878,8 +79878,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Bill Olderman",
+      "Cesar Santamaria-Aranda"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -79889,8 +79889,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "Meet Thakkar"
      ],
      "a": [
       "Kyle Korman",
@@ -79900,8 +79900,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jesse Mynahan",
+      "Brandon Tsang"
      ],
      "a": [
       "David Wheeler",
@@ -79911,8 +79911,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shalin Rawal",
+      "Umang Pathak"
      ],
      "a": [
       "Noah Ludwigsen",
@@ -79922,8 +79922,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jesse Mynahan",
+      "Ram Dr"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -79933,8 +79933,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Xhulio Kola",
+      "John Manuzza"
      ],
      "a": [
       "Kyle Korman",
@@ -79944,8 +79944,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Tsang",
+      "Bill Olderman"
      ],
      "a": [
       "David Wheeler",
@@ -80854,7 +80854,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-04T02:51:09.672Z";
+  DATA.meta.asOf = "2026-12-05T02:50:05.494Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c118b8e9"] = DATA;

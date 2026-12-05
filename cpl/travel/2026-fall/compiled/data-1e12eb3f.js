@@ -113608,8 +113608,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Cheryl Minerowicz",
+      "Ward Greer"
      ],
      "a": [
       "Linda Bozzo",
@@ -113619,8 +113619,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kristin Duva",
+      "Jack Cappello"
      ],
      "a": [
       "Jennifer Applebee",
@@ -113630,8 +113630,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "James Azarowicz"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -113641,8 +113641,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Debbie Spurr",
+      "Matt Mcnulty"
      ],
      "a": [
       "Kathi Savage",
@@ -113652,8 +113652,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Theresa Corderi"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -113663,8 +113663,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kristin Duva",
+      "Cheryl Minerowicz"
      ],
      "a": [
       "Kathi Savage",
@@ -113674,8 +113674,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ward Greer",
+      "Jack Cappello"
      ],
      "a": [
       "John Danks",
@@ -113685,8 +113685,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ken Bienkowski",
+      "Jake Denooyer"
      ],
      "a": [
       "Michael Barry",
@@ -113696,8 +113696,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kristin Duva",
+      "Jack Cappello"
      ],
      "a": [
       "Marita Dow",
@@ -113707,8 +113707,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Charlene Fletcher",
+      "Matt Mcnulty"
      ],
      "a": [
       "Linda Bozzo",
@@ -113718,8 +113718,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Cheryl Minerowicz",
+      "James Azarowicz"
      ],
      "a": [
       "Jennifer Applebee",
@@ -113729,8 +113729,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Debbie Spurr",
+      "Ward Greer"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -113740,8 +113740,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Charlene Fletcher",
+      "Theresa Corderi"
      ],
      "a": [
       "Linda Bozzo",
@@ -113751,8 +113751,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Cheryl Minerowicz"
      ],
      "a": [
       "Jennifer Applebee",
@@ -113762,8 +113762,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matt Mcnulty",
+      "Ken Bienkowski"
      ],
      "a": [
       "John Danks",
@@ -113773,8 +113773,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "James Azarowicz",
+      "Jake Denooyer"
      ],
      "a": [
       "Louis Sapirman",
@@ -113784,8 +113784,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Cheryl Minerowicz",
+      "Jack Cappello"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -113795,8 +113795,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kristin Duva",
+      "Ken Bienkowski"
      ],
      "a": [
       "Marita Dow",
@@ -113806,8 +113806,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Charlene Fletcher",
+      "Jake Denooyer"
      ],
      "a": [
       "Jennifer Applebee",
@@ -113817,8 +113817,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Ward Greer"
      ],
      "a": [
       "Linda Bozzo",
@@ -113828,8 +113828,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kristin Duva",
+      "Cheryl Minerowicz"
      ],
      "a": [
       "Linda Bozzo",
@@ -113839,8 +113839,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Theresa Corderi",
+      "Debbie Spurr"
      ],
      "a": [
       "Kathi Savage",
@@ -113850,8 +113850,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ward Greer",
+      "Matt Mcnulty"
      ],
      "a": [
       "John Danks",
@@ -113861,8 +113861,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "James Azarowicz",
+      "Jack Cappello"
      ],
      "a": [
       "Ed Amato",
@@ -113872,8 +113872,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Debbie Spurr",
+      "Jake Denooyer"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -113883,8 +113883,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Charlene Fletcher",
+      "Ken Bienkowski"
      ],
      "a": [
       "Kathi Savage",
@@ -113894,8 +113894,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kristin Duva",
+      "Matt Mcnulty"
      ],
      "a": [
       "Linda Bozzo",
@@ -113905,8 +113905,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "James Azarowicz"
      ],
      "a": [
       "Jennifer Applebee",
@@ -113916,8 +113916,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Debbie Spurr",
+      "Charlene Fletcher"
      ],
      "a": [
       "Linda Bozzo",
@@ -113927,8 +113927,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Theresa Corderi"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -113938,8 +113938,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "James Azarowicz",
+      "Ward Greer"
      ],
      "a": [
       "John Danks",
@@ -113949,8 +113949,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jack Cappello",
+      "Jake Denooyer"
      ],
      "a": [
       "Ed Amato",
@@ -116145,7 +116145,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-04T20:43:46.579Z";
+  DATA.meta.asOf = "2026-12-05T02:43:48.640Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["1e12eb3f"] = DATA;
