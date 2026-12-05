@@ -99133,8 +99133,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jill Delpozzo",
+      "Iassen Christov"
      ],
      "a": [
       "Amanda Kahriman",
@@ -99144,8 +99144,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kaleigh Tierney",
+      "Neel Goyal"
      ],
      "a": [
       "Angela Luo",
@@ -99155,8 +99155,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Mackenzi Furlong",
+      "Jake Maske"
      ],
      "a": [
       "Morgan Fishman",
@@ -99166,8 +99166,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Maria Franco",
+      "Matthew Marletta"
      ],
      "a": [
       "Richa Shah",
@@ -99177,8 +99177,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jill Delpozzo",
+      "Brittany Anghel"
      ],
      "a": [
       "Amanda Kahriman",
@@ -99188,8 +99188,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Mackenzi Furlong",
+      "Kaleigh Tierney"
      ],
      "a": [
       "Morgan Fishman",
@@ -99199,8 +99199,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Marletta",
+      "Aadhar Rohila"
      ],
      "a": [
       "Ali Husain",
@@ -99210,8 +99210,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Maske",
+      "Pranav Tailor"
      ],
      "a": [
       "Meet Patel",
@@ -99221,8 +99221,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Mackenzi Furlong",
+      "Iassen Christov"
      ],
      "a": [
       "Sophia Kaufmann",
@@ -99232,8 +99232,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Brittany Anghel",
+      "Aadhar Rohila"
      ],
      "a": [
       "Angela Luo",
@@ -99243,8 +99243,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jill Delpozzo",
+      "Matthew Marletta"
      ],
      "a": [
       "Morgan Fishman",
@@ -99254,8 +99254,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kaleigh Tierney",
+      "Neel Goyal"
      ],
      "a": [
       "Amanda Kahriman",
@@ -99265,8 +99265,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kaleigh Tierney",
+      "Maria Franco"
      ],
      "a": [
       "Angela Luo",
@@ -99276,8 +99276,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Brittany Anghel",
+      "Mackenzi Furlong"
      ],
      "a": [
       "Amanda Kahriman",
@@ -99287,8 +99287,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Pranav Tailor",
+      "Aadhar Rohila"
      ],
      "a": [
       "Ashus Mahmood",
@@ -99298,8 +99298,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Maske",
+      "Neel Goyal"
      ],
      "a": [
       "Ali Husain",
@@ -99309,8 +99309,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Brittany Anghel",
+      "Pranav Tailor"
      ],
      "a": [
       "Angela Luo",
@@ -99320,8 +99320,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jill Delpozzo",
+      "Matthew Marletta"
      ],
      "a": [
       "Morgan Fishman",
@@ -99331,8 +99331,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Mackenzi Furlong",
+      "Neel Goyal"
      ],
      "a": [
       "Richa Shah",
@@ -99342,8 +99342,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kaleigh Tierney",
+      "Aadhar Rohila"
      ],
      "a": [
       "Sophia Kaufmann",
@@ -99353,8 +99353,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Brittany Anghel",
+      "Mackenzi Furlong"
      ],
      "a": [
       "Amanda Kahriman",
@@ -99364,8 +99364,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jill Delpozzo",
+      "Maria Franco"
      ],
      "a": [
       "Angela Luo",
@@ -99375,8 +99375,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Marletta",
+      "Neel Goyal"
      ],
      "a": [
       "Ali Husain",
@@ -99386,8 +99386,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Maske",
+      "Pranav Tailor"
      ],
      "a": [
       "Ashus Mahmood",
@@ -99397,8 +99397,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Kaleigh Tierney",
+      "Aadhar Rohila"
      ],
      "a": [
       "Richa Shah",
@@ -99408,8 +99408,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Jill Delpozzo",
+      "Iassen Christov"
      ],
      "a": [
       "Sophia Kaufmann",
@@ -99419,8 +99419,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Brittany Anghel",
+      "Matthew Marletta"
      ],
      "a": [
       "Morgan Fishman",
@@ -99430,8 +99430,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Mackenzi Furlong",
+      "Jake Maske"
      ],
      "a": [
       "Amanda Kahriman",
@@ -99441,8 +99441,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jill Delpozzo",
+      "Brittany Anghel"
      ],
      "a": [
       "Amanda Kahriman",
@@ -99452,8 +99452,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Mackenzi Furlong",
+      "Kaleigh Tierney"
      ],
      "a": [
       "Angela Luo",
@@ -99463,8 +99463,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Maske",
+      "Neel Goyal"
      ],
      "a": [
       "Ali Husain",
@@ -99474,8 +99474,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Marletta",
+      "Aadhar Rohila"
      ],
      "a": [
       "Meet Patel",
@@ -99498,8 +99498,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Emily Ocasio",
+      "Harvey Mitchell"
      ],
      "a": [
       "Claudya Elefante",
@@ -99509,8 +99509,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Megan Harvey",
+      "Andrew Mavraganis"
      ],
      "a": [
       "Stephanie George",
@@ -99520,8 +99520,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Nam Barsh",
+      "Jeff Zamorski"
      ],
      "a": [
       "Paige Metzler",
@@ -99531,8 +99531,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Taina Wesner",
+      "Jacinth Chikkala"
      ],
      "a": [
       "Daisy Zhang",
@@ -99542,8 +99542,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nam Barsh",
+      "Megan Harvey"
      ],
      "a": [
       "Stephanie George",
@@ -99553,8 +99553,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Taina Wesner",
+      "Emily Ocasio"
      ],
      "a": [
       "Daisy Zhang",
@@ -99564,8 +99564,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Kraft",
+      "Andrew Mavraganis"
      ],
      "a": [
       "Tejas Goculdas",
@@ -99575,8 +99575,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Jacinth Chikkala"
      ],
      "a": [
       "Dominic Ferraro",
@@ -99586,8 +99586,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Taina Wesner",
+      "Jacinth Chikkala"
      ],
      "a": [
       "Stephanie George",
@@ -99597,8 +99597,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Emily Ocasio",
+      "Harvey Mitchell"
      ],
      "a": [
       "Paige Metzler",
@@ -99608,8 +99608,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Megan Harvey",
+      "Jeff Zamorski"
      ],
      "a": [
       "Daisy Zhang",
@@ -99619,8 +99619,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Nam Barsh",
+      "Matthew Kraft"
      ],
      "a": [
       "Claudya Elefante",
@@ -99630,8 +99630,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Taina Wesner",
+      "Emily Ocasio"
      ],
      "a": [
       "Daisy Zhang",
@@ -99641,8 +99641,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nam Barsh",
+      "Megan Harvey"
      ],
      "a": [
       "Melody Grohotolski",
@@ -99652,8 +99652,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacinth Chikkala",
+      "Harvey Mitchell"
      ],
      "a": [
       "Tejas Goculdas",
@@ -99663,8 +99663,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Kraft",
+      "Jeff Zamorski"
      ],
      "a": [
       "Dominic Ferraro",
@@ -99674,8 +99674,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Emily Ocasio",
+      "Jacinth Chikkala"
      ],
      "a": [
       "Claudya Elefante",
@@ -99685,8 +99685,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Megan Harvey",
+      "Andrew Mavraganis"
      ],
      "a": [
       "Stephanie George",
@@ -99696,8 +99696,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Taina Wesner",
+      "Harvey Mitchell"
      ],
      "a": [
       "Paige Metzler",
@@ -99707,8 +99707,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Nam Barsh",
+      "Jeff Zamorski"
      ],
      "a": [
       "Melody Grohotolski",
@@ -99718,8 +99718,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Ocasio",
+      "Nam Barsh"
      ],
      "a": [
       "Claudya Elefante",
@@ -99729,8 +99729,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Taina Wesner",
+      "Megan Harvey"
      ],
      "a": [
       "Daisy Zhang",
@@ -99740,8 +99740,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeff Zamorski",
+      "Jacinth Chikkala"
      ],
      "a": [
       "Tejas Goculdas",
@@ -99751,8 +99751,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Kraft",
+      "Andrew Mavraganis"
      ],
      "a": [
       "Michael Velez",
@@ -99762,8 +99762,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Taina Wesner",
+      "Jeff Zamorski"
      ],
      "a": [
       "Paige Metzler",
@@ -99773,8 +99773,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Megan Harvey",
+      "Harvey Mitchell"
      ],
      "a": [
       "Claudya Elefante",
@@ -99784,8 +99784,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Nam Barsh",
+      "Matthew Kraft"
      ],
      "a": [
       "Stephanie George",
@@ -99795,8 +99795,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Emily Ocasio",
+      "Andrew Mavraganis"
      ],
      "a": [
       "Melody Grohotolski",
@@ -99806,8 +99806,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Ocasio",
+      "Megan Harvey"
      ],
      "a": [
       "Claudya Elefante",
@@ -99817,8 +99817,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nam Barsh",
+      "Taina Wesner"
      ],
      "a": [
       "Paige Metzler",
@@ -99828,8 +99828,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacinth Chikkala",
+      "Jeff Zamorski"
      ],
      "a": [
       "Tejas Goculdas",
@@ -99839,8 +99839,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Matthew Kraft"
      ],
      "a": [
       "Dominic Ferraro",
@@ -101085,7 +101085,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-05T02:44:53.308Z";
+  DATA.meta.asOf = "2026-12-05T08:08:31.149Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a1413f3d"] = DATA;

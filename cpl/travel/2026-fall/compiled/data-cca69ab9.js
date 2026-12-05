@@ -54407,8 +54407,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Scott Bohrer",
+      "Ryan Rosen"
      ],
      "a": [
       "Yoon Choi",
@@ -54418,8 +54418,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Anushk Gupta"
      ],
      "a": [
       "Eugene Zaslavsky",
@@ -54429,8 +54429,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Mark Kilimnik"
      ],
      "a": [
       "Tom Laiso",
@@ -54440,8 +54440,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Long",
+      "Shawn Ganow"
      ],
      "a": [
       "Samuel Levinson",
@@ -54451,8 +54451,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Jeff Zamorski"
      ],
      "a": [
       "Yoon Choi",
@@ -54462,8 +54462,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Jordan Long"
      ],
      "a": [
       "Tom Laiso",
@@ -54473,8 +54473,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mark Kilimnik",
+      "Austin Gow"
      ],
      "a": [
       "Marcin Glowacki",
@@ -54484,8 +54484,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Scott Bohrer"
      ],
      "a": [
       "Samuel Levinson",
@@ -54495,8 +54495,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Ryan Rosen"
      ],
      "a": [
       "Yoon Choi",
@@ -54506,8 +54506,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Long",
+      "Anushk Gupta"
      ],
      "a": [
       "Eugene Zaslavsky",
@@ -54517,8 +54517,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Shawn Ganow"
      ],
      "a": [
       "Adam Weinstock",
@@ -54528,8 +54528,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Mark Kilimnik"
      ],
      "a": [
       "Samuel Levinson",
@@ -54539,8 +54539,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Mark Kilimnik"
      ],
      "a": [
       "Yoon Choi",
@@ -54550,8 +54550,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Ryan Rosen"
      ],
      "a": [
       "Tom Laiso",
@@ -54561,8 +54561,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Long",
+      "Austin Gow"
      ],
      "a": [
       "Samuel Levinson",
@@ -54572,8 +54572,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Jeff Zamorski"
      ],
      "a": [
       "Chenfei Gao",
@@ -54583,8 +54583,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Dustin Rabinowitz"
      ],
      "a": [
       "Yoon Choi",
@@ -54594,8 +54594,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Shawn Ganow"
      ],
      "a": [
       "Eugene Zaslavsky",
@@ -54605,8 +54605,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeff Zamorski",
+      "Ryan Rosen"
      ],
      "a": [
       "Adam Weinstock",
@@ -54616,8 +54616,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Gow",
+      "Anushk Gupta"
      ],
      "a": [
       "Chenfei Gao",
@@ -54627,8 +54627,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Ryan Rosen"
      ],
      "a": [
       "Yoon Choi",
@@ -54638,8 +54638,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Long",
+      "Jeff Zamorski"
      ],
      "a": [
       "Eugene Zaslavsky",
@@ -54649,8 +54649,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shashank Kamdar",
+      "Austin Gow"
      ],
      "a": [
       "Samuel Levinson",
@@ -54660,8 +54660,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Shawn Ganow"
      ],
      "a": [
       "Chenfei Gao",
@@ -54671,8 +54671,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Anushk Gupta"
      ],
      "a": [
       "Yoon Choi",
@@ -54682,8 +54682,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dustin Rabinowitz",
+      "Shashank Kamdar"
      ],
      "a": [
       "Tom Laiso",
@@ -54693,8 +54693,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Jeff Zamorski"
      ],
      "a": [
       "Adam Weinstock",
@@ -54704,8 +54704,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Long",
+      "Austin Gow"
      ],
      "a": [
       "Nicholas Lagrua",
@@ -54715,8 +54715,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lou Frignito",
+      "Dustin Rabinowitz"
      ],
      "a": [
       "Yoon Choi",
@@ -54726,8 +54726,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Long",
+      "Jeff Zamorski"
      ],
      "a": [
       "Tom Laiso",
@@ -54737,8 +54737,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shawn Ganow",
+      "Anushk Gupta"
      ],
      "a": [
       "Adam Weinstock",
@@ -54748,8 +54748,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Shashank Kamdar"
      ],
      "a": [
       "Nicholas Lagrua",
@@ -55623,7 +55623,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-05T02:48:56.205Z";
+  DATA.meta.asOf = "2026-12-05T08:11:51.242Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["cca69ab9"] = DATA;
