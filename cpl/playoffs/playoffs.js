@@ -347,13 +347,17 @@
   // absolutely — one first-round match per row, each later match centred
   // between its two feeders — and the connectors are one SVG laid under them. A
   // bracket whose rounds did not chain (`linked` false) has no `from` anywhere,
-  // and is drawn as plain columns.
+  // and is drawn as plain columns. The champion hangs under the final, in the
+  // final's own column, so a decided bracket is no wider than the rounds: a
+  // column of its own pushed a four-round bracket past the page and made it
+  // scroll sideways.
 
   var CARD_W = 208;
   var CARD_H = 66;
   var ROW_GAP = 12;
   var COL_GAP = 40;
   var HEAD_H = 28;
+  var CHAMP_GAP = 20;
 
   function layout(rounds, linked) {
     var positions = rounds.map(function (round) { return new Array(round.slots.length); });
@@ -460,7 +464,7 @@
     var grid = layout(rounds, row.linked);
     var unit = CARD_H + ROW_GAP;
     var decided = row.stage === 'decided' && row.podium && row.podium.length;
-    var columns = rounds.length + (row.drawPending ? 1 : 0) + (decided ? 1 : 0);
+    var columns = rounds.length + (row.drawPending ? 1 : 0);
     var width = columns * CARD_W + (columns - 1) * COL_GAP;
     var height = HEAD_H + grid.rows * unit - ROW_GAP;
     var x = function (level) { return level * (CARD_W + COL_GAP); };
@@ -497,12 +501,14 @@
     }
     if (decided) {
       var lastLevel = rounds.length - 1;
-      var finalY = y(lastLevel, 0);
-      var champX = x(rounds.length);
-      parts.push(heading('Champion', champX, false));
-      parts.push(positioned('pb-card is-champion', champX, finalY,
-        '<span class="pb-trophy" aria-hidden="true">🏆</span>' + teamLink(row, row.podium[0], 'pb-champ-name')));
-      paths.push('<path class="is-settled" d="M' + (x(lastLevel) + CARD_W) + ' ' + (finalY + CARD_H / 2) + 'H' + champX + '"/>');
+      var finalX = x(lastLevel);
+      var champY = y(lastLevel, 0) + CARD_H + CHAMP_GAP;
+      // A small bracket has no room under its final, so it grows to fit.
+      height = Math.max(height, champY + CARD_H);
+      parts.push(positioned('pb-card is-champion', finalX, champY,
+        '<span class="pb-trophy" aria-hidden="true">🏆</span><span class="pb-champ">' +
+        '<span class="pb-champ-label">Champion</span>' + teamLink(row, row.podium[0], 'pb-champ-name') + '</span>'));
+      paths.push('<path class="is-settled" d="M' + (finalX + CARD_W / 2) + ' ' + (champY - CHAMP_GAP) + 'V' + champY + '"/>');
     }
 
     return '<div class="pb-scroll"><div class="pb-bracket" role="group" aria-label="' +

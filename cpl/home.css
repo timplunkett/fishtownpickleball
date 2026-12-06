@@ -822,6 +822,21 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
 
 .pb-trophy { font-size: 1.3rem; }
 
+/* Stands in for the column heading the champion no longer has. */
+.pb-champ {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.pb-champ-label {
+  font-size: .62rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--mut);
+}
+
 .pb-champ-name {
   font-weight: 700;
   color: var(--gold);
