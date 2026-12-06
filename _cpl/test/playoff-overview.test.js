@@ -349,9 +349,12 @@ test('cut back a round at a time, every archived bracket is redrawn from the pod
         playoffs: withoutGames(data.playoffs.filter((m) => m.round <= numbers[keep - 1])),
       });
       for (let level = keep; level < cut.rounds.length; level += 1) {
+        // By team, not slot index: without game numbers the first round is
+        // listed in posted order, so the same pairing can carry different
+        // indexes (Fall 2026 3.0 (50+) is listed that way).
         assert.equal(
-          pairsOf(cut.rounds[level]),
-          pairsOf(truth.rounds[level]),
+          teamPairsOf(cut, level),
+          teamPairsOf(truth, level),
           `${division.label}: cut to ${keep} round(s), ${cut.rounds[level].label} was drawn wrong`,
         );
         redrawn += 1;
@@ -404,6 +407,12 @@ test('the overview names every archived round the way the dashboard does', () =>
 // and it sent 7/2/3/2 to a 14-team bracket, so it was seeded some other way.
 const UNEVEN_PODS = new Set(['travel/2026-spring/data-dd1144f2.js']);
 
+// Single pods the league seeded against its own rule. Fall 2026 3.0 Southeast
+// put Bounce Tempest (6–2 in the pod, 9–4 overall) above Players Courtyard
+// (7–1 in the pod, and 2–0 against Tempest), which only overall record
+// explains. Fall 2026's other 33 pods fit in-pod record, seven of them only it.
+const OFF_RULE_PODS = new Set(['travel/2026-fall/data-e27386b3.js Southeast']);
+
 function seededPods() {
   const pods = [];
   for (const { division, data } of archivedBrackets()) {
@@ -417,7 +426,8 @@ function seededPods() {
     for (const pod of new Set(data.teams.map((t) => t.reportedPod))) {
       const teams = data.teams.filter((t) => t.reportedPod === pod);
       const sent = teams.filter((t) => seed.has(t.name)).sort((a, b) => seed.get(a.name) - seed.get(b.name));
-      if (sent.length) pods.push({ label: `${division.label} ${pod}`, teams, sent, matches: data.matches });
+      const label = `${division.label} ${pod}`;
+      if (sent.length && !OFF_RULE_PODS.has(label)) pods.push({ label, teams, sent, matches: data.matches });
     }
   }
   return pods;
