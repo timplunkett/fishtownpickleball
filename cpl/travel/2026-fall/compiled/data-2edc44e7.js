@@ -53239,7 +53239,6 @@
    "homeSeed": 2,
    "awaySeed": 3,
    "game": 1,
-   "provisional": true,
    "homePoints": 637,
    "awayPoints": 555,
    "homeGW": 22,
@@ -54694,7 +54693,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-06T02:42:05.442Z";
+  DATA.meta.asOf = "2026-12-06T14:42:01.730Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["2edc44e7"] = DATA;

@@ -114409,8 +114409,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Holly Ferguson",
+      "Paul Phillips"
      ],
      "a": [
       "Linda Bozzo",
@@ -114420,8 +114420,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Stangota",
+      "Eric Brezina"
      ],
      "a": [
       "Jennifer Applebee",
@@ -114431,8 +114431,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Gail Hannagan",
+      "Tom Dominczyk"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -114442,8 +114442,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sheila Curran",
+      "Jeffrey Hartford"
      ],
      "a": [
       "Amanda Nguyen",
@@ -114453,8 +114453,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sheila Curran",
+      "Sharon Oddy"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -114464,8 +114464,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gail Hannagan",
+      "Sarah Stangota"
      ],
      "a": [
       "Linda Bozzo",
@@ -114475,8 +114475,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tom Dominczyk",
+      "Paul Phillips"
      ],
      "a": [
       "John Danks",
@@ -114486,8 +114486,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Brezina",
+      "Jeffrey Hartford"
      ],
      "a": [
       "Michael Barry",
@@ -114497,8 +114497,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Stangota",
+      "Tom Dominczyk"
      ],
      "a": [
       "Linda Bozzo",
@@ -114508,8 +114508,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Gail Hannagan",
+      "Jeffrey Hartford"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -114519,8 +114519,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sheila Curran",
+      "Eric Brezina"
      ],
      "a": [
       "Kathi Savage",
@@ -114530,8 +114530,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Margo Langer",
+      "Ren Mortara"
      ],
      "a": [
       "Jennifer Applebee",
@@ -114541,8 +114541,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sharon Oddy",
+      "Holly Ferguson"
      ],
      "a": [
       "Kathi Savage",
@@ -114552,8 +114552,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Margo Langer",
+      "Gail Hannagan"
      ],
      "a": [
       "Linda Bozzo",
@@ -114563,8 +114563,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Brezina",
+      "Tom Dominczyk"
      ],
      "a": [
       "Ed Amato",
@@ -114574,8 +114574,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ren Mortara",
+      "Paul Phillips"
      ],
      "a": [
       "John Danks",
@@ -114585,8 +114585,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Holly Ferguson",
+      "Paul Phillips"
      ],
      "a": [
       "Jennifer Applebee",
@@ -114596,8 +114596,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Gail Hannagan",
+      "Ren Mortara"
      ],
      "a": [
       "Amanda Nguyen",
@@ -114607,8 +114607,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Stangota",
+      "Tom Dominczyk"
      ],
      "a": [
       "Linda Bozzo",
@@ -114618,8 +114618,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sheila Curran",
+      "Eric Brezina"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -114629,8 +114629,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gail Hannagan",
+      "Sarah Stangota"
      ],
      "a": [
       "Linda Bozzo",
@@ -114640,8 +114640,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Holly Ferguson",
+      "Sharon Oddy"
      ],
      "a": [
       "Kathi Savage",
@@ -114651,8 +114651,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Hartford",
+      "Paul Phillips"
      ],
      "a": [
       "John Danks",
@@ -114662,8 +114662,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Brezina",
+      "Tom Dominczyk"
      ],
      "a": [
       "Louis Sapirman",
@@ -114673,8 +114673,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Gail Hannagan",
+      "Tom Dominczyk"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -114684,8 +114684,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Margo Langer",
+      "Ren Mortara"
      ],
      "a": [
       "Linda Bozzo",
@@ -114695,8 +114695,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sheila Curran",
+      "Jeffrey Hartford"
      ],
      "a": [
       "Amanda Nguyen",
@@ -114706,8 +114706,8 @@
     {
      "t": "mixed",
      "h": [
-      "",
-      ""
+      "Sarah Stangota",
+      "Eric Brezina"
      ],
      "a": [
       "Jennifer Applebee",
@@ -114717,8 +114717,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sheila Curran",
+      "Sharon Oddy"
      ],
      "a": [
       "Linda Bozzo",
@@ -114728,8 +114728,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarah Stangota",
+      "Margo Langer"
      ],
      "a": [
       "Linda Vilaikeo",
@@ -114739,8 +114739,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tom Dominczyk",
+      "Paul Phillips"
      ],
      "a": [
       "John Danks",
@@ -114750,8 +114750,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Brezina",
+      "Jeffrey Hartford"
      ],
      "a": [
       "Michael Barry",
@@ -116951,7 +116951,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-06T02:44:32.693Z";
+  DATA.meta.asOf = "2026-12-06T14:44:19.795Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["1e12eb3f"] = DATA;
