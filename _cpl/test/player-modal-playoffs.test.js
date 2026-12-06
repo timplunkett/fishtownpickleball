@@ -1,6 +1,7 @@
-// A player's playoff matches in their modal: a section of their own at the top,
-// the bracket's rounds on the rating chart after the regular weeks, and their
-// playoff games below the regular season's in the game-by-game log. Checked on
+// A player's playoff matches in their modal: one row per match in the match
+// table after the regular weeks, the bracket's
+// rounds on the rating chart after the regular weeks, and their playoff games
+// below the regular season's in the game-by-game log. Checked on
 // every archived division with a finished playoff match, and required to find
 // some: a check that only ever ran on players without playoffs would pass on
 // a modal that never shows them.
@@ -27,8 +28,6 @@ function loadDivisionApp(division) {
   return context;
 }
 
-const count = (html, pattern) => (html.match(pattern) || []).length;
-
 test('a player who played in the playoffs sees them in their modal', () => {
   const divisions = divisionsWithPlayoffs();
   assert.ok(divisions.length, 'no archived division has a finished playoff match');
@@ -43,21 +42,50 @@ test('a player who played in the playoffs sees them in their modal', () => {
       const where = `${division.label}: ${player.name}`;
       const body = context.renderModalBody(player);
 
-      // The playoff section comes first, ahead of everything else in the body.
-      const section = body.indexOf('class="mtrend mplayoffs"');
-      assert.ok(section >= 0, `${where}: no playoff section`);
-      for (const later of ['other-leagues-host', 'Rating by week', 'Game-by-game log']) {
-        assert.ok(section < body.indexOf(later), `${where}: the playoff section is not above "${later}"`);
+      // The sections in order: other leagues, the match table, the rating
+      // chart, partner chemistry, then the game log. Each must be there except
+      // partner chemistry, which a player whose only games were forfeits lacks.
+      // (Markers from the markup itself: the note at the bottom names them too.)
+      const order = [
+        ['other-leagues-host', true],
+        ['<table class="mlog">', true],
+        ['Rating by week', true],
+        ['class="mchem"', false],
+        ['Game-by-game log', true],
+      ];
+      const present = [];
+      for (const [marker, required] of order) {
+        const at = body.indexOf(marker);
+        if (required) assert.ok(at >= 0, `${where}: no "${marker}"`);
+        if (at >= 0) present.push([marker, at]);
       }
-      const sectionHtml = body.slice(section, body.indexOf('other-leagues-host'));
-      assert.equal(
-        count(sectionHtml, /<tr(?: class="subrow")?>\s*<td class="l">/g),
-        player.playoffLog.length,
-        `${where}: not one row per playoff match`,
+      present.slice(1).forEach(([marker, at], i) => assert.ok(
+        present[i][1] < at,
+        `${where}: "${present[i][0]}" is not above "${marker}"`,
+      ));
+
+      // No playoff section of its own: the playoffs live in the match table.
+      assert.ok(!body.includes('mplayoffs'), `${where}: a separate playoff section`);
+
+      // The match table: every regular week, then one row per playoff match,
+      // each named by its round.
+      const tableStart = body.indexOf('<table class="mlog">');
+      assert.ok(tableStart >= 0, `${where}: no match table`);
+      const tableHtml = body.slice(tableStart, body.indexOf('</table>', tableStart));
+      const firstCells = [...tableHtml.matchAll(/<tr(?: class="subrow")?>\s*<td class="l">([^<]+)/g)].map((m) => m[1].trim());
+      const regularRows = (player.log || []).length;
+      assert.equal(firstCells.length, regularRows + player.playoffLog.length, `${where}: not one row per match`);
+      assert.ok(
+        firstCells.slice(0, regularRows).every((cell) => /^Wk \d+$/.test(cell)),
+        `${where}: a playoff match is listed among the regular weeks`,
       );
-      for (const entry of player.playoffLog) {
-        assert.ok(sectionHtml.includes(context.playoffRoundLabel(entry.round)), `${where}: round ${entry.round} is not named`);
-      }
+      assert.deepEqual(
+        firstCells.slice(regularRows),
+        // Spread into this realm's array: playoffLog comes from the app's vm
+        // context, and deepEqual tells the two realms' Arrays apart.
+        [...player.playoffLog].map((entry) => context.playoffRoundLabel(entry.round)),
+        `${where}: the playoff rows don't follow the regular weeks round by round`,
+      );
 
       // The rating chart runs on into the playoff rounds the player played.
       const history = player.ratingHistory || [];
@@ -84,7 +112,7 @@ test('a player who played in the playoffs sees them in their modal', () => {
   assert.ok(checked > 0, 'no player with a playoff match was checked');
 });
 
-test('a player with no playoff match gets no playoff section', () => {
+test('a player with no playoff match gets no playoff rows', () => {
   const [division] = divisionsWithPlayoffs();
   const context = loadDivisionApp(division);
   const player = context.DATA.players.find((candidate) => (

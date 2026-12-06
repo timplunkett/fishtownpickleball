@@ -5276,13 +5276,12 @@ const MODAL_SKELETON = `
   <p class="mskel-note">Loading match history…</p>
 `;
 
-// The match table's header row, shared by the regular season's and the
-// playoffs' (`firstColumn` names the round column).
-function matchLogHeadHtml(firstColumn) {
+// The match table's header row.
+function matchLogHeadHtml() {
   return `
     <thead>
       <tr>
-        <th class="l">${firstColumn}</th>
+        <th class="l">Week</th>
         <th class="l">Opponent</th>
         <th>Ind. W–L</th>
         <th>Pts F–A</th>
@@ -5294,43 +5293,11 @@ function matchLogHeadHtml(firstColumn) {
   `;
 }
 
-// The player's playoff run, at the top of their modal: totals over every
-// playoff match they played, then one row per match in the same format as the
-// regular season's match table. Nothing for a player with no playoff match.
-// The header's numbers stay regular-season only; the rating counts both.
-function renderPlayoffStatsSection(player) {
-  const log = player.playoffLog || [];
-  if (!log.length) return '';
-  const sum = (pick) => log.reduce((total, entry) => total + pick(entry), 0);
-  const wins = sum((entry) => entry.w);
-  const losses = sum((entry) => entry.l);
-  const pointsFor = sum((entry) => entry.pf);
-  const pointsAgainst = sum((entry) => entry.pa);
-  const diff = pointsFor - pointsAgainst;
-  const games = wins + losses;
-  const winPct = games ? Math.round((1000 * wins) / games) / 10 : 0;
-  const teamWins = log.filter((entry) => !entry.sub && entry.teamRes === 'W').length;
-  const teamLosses = log.filter((entry) => !entry.sub && entry.teamRes === 'L').length;
-  const matchCount = log.length;
-  return `
-    <section class="mtrend mplayoffs">
-      <div class="gtitle">Playoffs <span>${matchCount} ${pluralize(matchCount, 'match', 'matches')} • counted in the rating below</span></div>
-      <div class="mtrend-summary">
-        <div><span class="lab">Games W–L</span><b>${wins}–${losses}</b> <span class="mut">${winPct}%</span></div>
-        <div><span class="lab">Points F–A</span><b>${pointsFor}–${pointsAgainst}</b> <span class="${diff >= 0 ? 'pos-diff' : 'neg-diff'}">${formatSignedValue(diff)}</span></div>
-        <div><span class="lab">Matches W–L</span><b>${teamWins}–${teamLosses}</b></div>
-      </div>
-      <table class="mlog">
-        ${matchLogHeadHtml('Round')}
-        <tbody>${renderMatchLogRows(player, { playoff: true })}</tbody>
-      </table>
-    </section>
-  `;
-}
-
 function renderModalBody(player) {
   const projectedGames = getProjectedPlayerGames(player);
-  const matchRows = renderMatchLogRows(player);
+  // Week by week, then the playoff rounds under their own names, as the
+  // game-by-game log below does.
+  const matchRows = renderMatchLogRows(player) + renderMatchLogRows(player, { playoff: true });
   const gameRows = renderGameLogRows(player, projectedGames);
   const gameCount = (player.games || []).length;
   const playoffGameCount = (player.playoffGames || []).length;
@@ -5356,14 +5323,13 @@ function renderModalBody(player) {
   const otherLeaguesSummary = renderOtherLeaguesSummary(player);
 
   return `
-    ${renderPlayoffStatsSection(player)}
     <div class="other-leagues-host">${otherLeaguesSummary}</div>
-    ${ratingHistorySection}
-    ${renderPartnerChemistrySection(player)}
     <table class="mlog">
-      ${matchLogHeadHtml('Week')}
+      ${matchLogHeadHtml()}
       <tbody>${matchRows}</tbody>
     </table>
+    ${ratingHistorySection}
+    ${renderPartnerChemistrySection(player)}
     <div class="gtitle">Game-by-game log <span>${gameCount} games${playoffGameCount ? ` + ${playoffGameCount} playoff` : ''}${projectedCount ? ` + ${projectedCount} projected` : ''}${upsetLine}</span></div>
     <table class="mlog glog">
       <thead>
@@ -5378,7 +5344,7 @@ function renderModalBody(player) {
       </thead>
       <tbody>${gameRows}</tbody>
     </table>
-    <p class="mnote">The rating counts playoff matches like any other week, and the chart carries on through the playoff rounds a player played in, plus a last point after the final for everyone (every rating is solved together, so it moves a little after each round). The chart is cumulative through each week, so each point shows what the model would have said at that moment in the season; rank is the player&#39;s place among rated players in this division for that snapshot. Partner chemistry lists everyone they have partnered: <b>Chemistry</b> is how many points per game the pair beats (or trails) the margin their four ratings predict, shrunk toward 0 on small samples and shown only at 3+ rated games together; <b>Actual/g</b> and <b>Expected/g</b> are the pair&#39;s real and predicted average margins. Forfeits are left out. Match table = per-week match summary (league-recorded splits). Bottom = every individual game with partner, opponents and the actual final score, plus pending lineup projections when posted — a <b>TBD</b> slot is a lineup spot the team has not submitted yet, and a game with one still open cannot be projected.${SINGLE_GENDER ? '' : 'Type: <b>MIX</b> mixed • <b>W</b> women&#39;s • <b>M</b> men&#39;s. '}An <b>F</b> tag marks a forfeit/walkover (1–0) — it counts in the win/loss record but is excluded from the Rating. <b>sub</b> rows are intra-league sub appearances for another team and are not counted in the match total. Projection is rating-based and uses expected pair-rating margin (pts/game): <b>Proj W/L</b> = clear favorite/underdog (&gt;2.5 pt margin); <b>Slight W/L</b> = mild edge (1.0–2.5 pt margin); <b>Even</b> = too close to call (&lt;1.0 pt margin). For completed games the Result column shows: <b>exp</b> = result met expectations when there is a rating-based favorite; <b>↑</b> = upset win (overcame a pair-rating deficit of ≥1.0 pt); <b>↓</b> = upset loss (pair had a rating advantage of ≥1.0 pt). Tags appear only when all four players have a rating and the matchup is not rated Even.</p>
+    <p class="mnote">The rating counts playoff matches like any other week, and the chart carries on through the playoff rounds a player played in, plus a last point after the final for everyone (every rating is solved together, so it moves a little after each round). The chart is cumulative through each week, so each point shows what the model would have said at that moment in the season; rank is the player&#39;s place among rated players in this division for that snapshot. Partner chemistry lists everyone they have partnered: <b>Chemistry</b> is how many points per game the pair beats (or trails) the margin their four ratings predict, shrunk toward 0 on small samples and shown only at 3+ rated games together; <b>Actual/g</b> and <b>Expected/g</b> are the pair&#39;s real and predicted average margins. Forfeits are left out. Match table = per-week match summary (league-recorded splits), then each playoff match under its round. Bottom = every individual game with partner, opponents and the actual final score, plus pending lineup projections when posted — a <b>TBD</b> slot is a lineup spot the team has not submitted yet, and a game with one still open cannot be projected.${SINGLE_GENDER ? '' : 'Type: <b>MIX</b> mixed • <b>W</b> women&#39;s • <b>M</b> men&#39;s. '}An <b>F</b> tag marks a forfeit/walkover (1–0) — it counts in the win/loss record but is excluded from the Rating. <b>sub</b> rows are intra-league sub appearances for another team and are not counted in the match total. Projection is rating-based and uses expected pair-rating margin (pts/game): <b>Proj W/L</b> = clear favorite/underdog (&gt;2.5 pt margin); <b>Slight W/L</b> = mild edge (1.0–2.5 pt margin); <b>Even</b> = too close to call (&lt;1.0 pt margin). For completed games the Result column shows: <b>exp</b> = result met expectations when there is a rating-based favorite; <b>↑</b> = upset win (overcame a pair-rating deficit of ≥1.0 pt); <b>↓</b> = upset loss (pair had a rating advantage of ≥1.0 pt). Tags appear only when all four players have a rating and the matchup is not rated Even.</p>
   `;
 }
 
