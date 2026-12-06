@@ -102939,7 +102939,361 @@
    "complete": false,
    "homeSeed": 1,
    "awaySeed": 1,
-   "game": 1
+   "game": 1,
+   "games": [
+    {
+     "t": "mixed",
+     "h": [
+      "Allison Sobieski",
+      "Chris Balta"
+     ],
+     "a": [
+      "Meggie Hodgson",
+      "Grady Craig"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Zyanya Flores",
+      "Michael Alfaro"
+     ],
+     "a": [
+      "Jennifer Lynch",
+      "Joseph Gronczewski"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Alina Allakhveranova",
+      "James Cooper"
+     ],
+     "a": [
+      "Evelyn Geating",
+      "Brad De Jesus"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Kimberley Levins",
+      "Thomas Carretta"
+     ],
+     "a": [
+      "Minjel Shah",
+      "William Waggenspack"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Allison Sobieski",
+      "Sarah Dente"
+     ],
+     "a": [
+      "Thuy Le",
+      "Meggie Hodgson"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Alina Allakhveranova",
+      "Zyanya Flores"
+     ],
+     "a": [
+      "Minjel Shah",
+      "Evelyn Geating"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Chris Balta",
+      "Michael Alfaro"
+     ],
+     "a": [
+      "William Waggenspack",
+      "Derek Lombardi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Lionell Matthews",
+      "James Cooper"
+     ],
+     "a": [
+      "Grady Craig",
+      "Brad De Jesus"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Kimberley Levins",
+      "Thomas Carretta"
+     ],
+     "a": [
+      "Thuy Le",
+      "Derek Lombardi"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Zyanya Flores",
+      "Lionell Matthews"
+     ],
+     "a": [
+      "Jennifer Lynch",
+      "William Waggenspack"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Allison Sobieski",
+      "Michael Alfaro"
+     ],
+     "a": [
+      "Meggie Hodgson",
+      "Grady Craig"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Sarah Dente",
+      "Chris Balta"
+     ],
+     "a": [
+      "Minjel Shah",
+      "Joseph Gronczewski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Allison Sobieski",
+      "Kimberley Levins"
+     ],
+     "a": [
+      "Jennifer Lynch",
+      "Thuy Le"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Sarah Dente",
+      "Alina Allakhveranova"
+     ],
+     "a": [
+      "Minjel Shah",
+      "Evelyn Geating"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Lionell Matthews",
+      "Chris Balta"
+     ],
+     "a": [
+      "Grady Craig",
+      "Joseph Gronczewski"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "James Cooper",
+      "Thomas Carretta"
+     ],
+     "a": [
+      "Brad De Jesus",
+      "Derek Lombardi"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Allison Sobieski",
+      "Chris Balta"
+     ],
+     "a": [
+      "Meggie Hodgson",
+      "William Waggenspack"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Zyanya Flores",
+      "Michael Alfaro"
+     ],
+     "a": [
+      "Jennifer Lynch",
+      "Joseph Gronczewski"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Sarah Dente",
+      "Lionell Matthews"
+     ],
+     "a": [
+      "Thuy Le",
+      "Derek Lombardi"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Alina Allakhveranova",
+      "James Cooper"
+     ],
+     "a": [
+      "Evelyn Geating",
+      "Brad De Jesus"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Sarah Dente",
+      "Allison Sobieski"
+     ],
+     "a": [
+      "Meggie Hodgson",
+      "Minjel Shah"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Kimberley Levins",
+      "Zyanya Flores"
+     ],
+     "a": [
+      "Evelyn Geating",
+      "Jennifer Lynch"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Lionell Matthews",
+      "James Cooper"
+     ],
+     "a": [
+      "Derek Lombardi",
+      "William Waggenspack"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Michael Alfaro",
+      "Thomas Carretta"
+     ],
+     "a": [
+      "Grady Craig",
+      "Brad De Jesus"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Allison Sobieski",
+      "Michael Alfaro"
+     ],
+     "a": [
+      "Meggie Hodgson",
+      "William Waggenspack"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Zyanya Flores",
+      "Chris Balta"
+     ],
+     "a": [
+      "Thuy Le",
+      "Joseph Gronczewski"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Sarah Dente",
+      "Lionell Matthews"
+     ],
+     "a": [
+      "Evelyn Geating",
+      "Grady Craig"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Alina Allakhveranova",
+      "Thomas Carretta"
+     ],
+     "a": [
+      "Minjel Shah",
+      "Brad De Jesus"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Alina Allakhveranova",
+      "Kimberley Levins"
+     ],
+     "a": [
+      "Thuy Le",
+      "Jennifer Lynch"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Sarah Dente",
+      "Zyanya Flores"
+     ],
+     "a": [
+      "Meggie Hodgson",
+      "Minjel Shah"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Chris Balta",
+      "Michael Alfaro"
+     ],
+     "a": [
+      "William Waggenspack",
+      "Grady Craig"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Thomas Carretta",
+      "Lionell Matthews"
+     ],
+     "a": [
+      "Brad De Jesus",
+      "Derek Lombardi"
+     ]
+    }
+   ]
   }
  ],
  "extraPlayerIds": {
@@ -103991,7 +104345,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-06T02:43:05.741Z";
+  DATA.meta.asOf = "2026-12-06T07:53:05.577Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["e27386b3"] = DATA;
