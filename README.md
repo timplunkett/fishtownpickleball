@@ -83,13 +83,14 @@ grouped by season with `<optgroup>` when more than one season is live (a lone
 season gets no group heading, matching the Division selector on every
 dashboard). Within a season the labels already separate the leagues: a travel
 division is a bare bracket, a local one is prefixed with its club. When nothing
-is live at all, the box says so.
+is live at all, the box says so. Its *Playoff overview* link appears only once
+a live division has a bracket the league has posted (the catalog marks those
+divisions `bracket: true`), and opens on that division's season.
 
-`/cpl/archive/` is a table per finished season — division, 🥇/🥈/🥉, and what
-decided it. It reads `cpl/archive/compiled/data.js`, which is generated
-alongside the catalog but kept out of it: those rows are read by one page and
-grow with every season that finishes, while `catalog.js` loads everywhere.
-Same split as `cpl/dupr-audit/compiled/data.js`.
+The Archive box lists the finished seasons, each a link to that season on the
+playoffs page, which is where finished seasons live (below). `/cpl/archive/`
+was their own page once; it is now a stub that forwards to the playoffs page,
+turning the `#season-<slug>` its old links carried into `?season=<slug>`.
 
 ### Working out who won
 
@@ -103,14 +104,14 @@ semi-final, so the shape of the last round is what identifies it:
   and silver, the 3v4 for bronze. Read as a pair of semi-finals it looks like a
   bracket waiting on a final that never comes, which is how every local division
   that played one was once reported as undecided.
-- **Anything else, or a final nobody played** — the season is not decided, and
-  the row falls back to the final regular-season table and labels itself
-  `Regular season` rather than crowning the top seed.
+- **Anything else, or a final nobody played** — the season is not decided by
+  the playoffs. A finished season falls back to the final regular-season table
+  and labels itself `Regular season` rather than crowning the top seed.
 
 Where no bronze match was played, third place is left **blank**. These brackets
 have two beaten semi-finalists and nothing between them, so naming either one
-puts a team under a medal it did not win. (`archive-outputs.js` still records
-the better-placed of the two and flags it `thirdFromStandings`; the page simply
+puts a team under a medal it did not win. (`podiumOf` still records the
+better-placed of the two and flags it `thirdFromStandings`; the page simply
 does not show it.) See `_cpl/modules/archive-outputs.js` and its tests.
 
 Local divisions are grouped under a club heading spanning the table rather than
@@ -148,13 +149,25 @@ gets a player row. See `computeWeeklyRatingHistory` in `_cpl/modules/ratings.js`
 
 ### The playoff overview
 
-`/cpl/playoffs/` is every division of every **current** season on one page: a
+`/cpl/playoffs/` is every division of a season on one page, for every season
+that has been played, live and finished, **one season at a time**. A pill per
+season switches between them (`?season=<slug>`); with none named it opens on
+the newest live season, else the newest finished one. For the season shown: a
 tile per division saying what stage it has reached, a "Coming up" table of every
-posted playoff match still to be played, and a section per division with its
-bracket drawn out (or, before the league posts one, the top of each pod). It
-reads `cpl/playoffs/compiled/data.js`, which `_cpl/modules/playoff-outputs.js`
-builds from the compiled shards — the same split as the archive's `data.js`.
-Finished seasons are the archive's job, so they are not on it.
+posted playoff match still to be played (live seasons only), and a section per
+division with its bracket drawn out (or, before the league posts one, the top
+of each pod).
+
+A finished season shows how each division ended instead: the podium, and
+whether the playoffs or the regular-season table decided it (the rule under
+"Working out who won", via `podiumOf`). A final nobody played is shown as it
+stood, marked not played, never as a fixture still to come; a division with no
+bracket at all shows its top three.
+
+It reads `cpl/playoffs/compiled/data.js`, which `_cpl/modules/playoff-outputs.js`
+builds from the compiled shards. It is kept out of the catalog, which loads
+everywhere, while this file is read by one page and grows with every season
+(about 4 KB gzipped a season).
 
 The API publishes a bracket as a flat list of matches per round, a round at a
 time. Each match carries `playoffGame`, its slot in the round, and that is what
@@ -321,8 +334,8 @@ player is re-fetched, not which players are in scope.
 A `compiled/` directory sits beside every page that reads generated output —
 `cpl/compiled/`, next to the homepage `cpl/index.html`; `cpl/<league>/compiled/`,
 next to that league's redirect stub; `cpl/<league>/<season>/compiled/`, next to
-that season's dashboard; `cpl/archive/compiled/`, `cpl/playoffs/compiled/` and
-`cpl/dupr-audit/compiled/`, next to those three pages. Anything inside one of
+that season's dashboard; `cpl/playoffs/compiled/` and
+`cpl/dupr-audit/compiled/`, next to those two pages. Anything inside one of
 those is written by the pipeline. Editing it by hand works exactly until the
 next run, which overwrites your change without a word:
 
@@ -339,8 +352,7 @@ next run, which overwrites your change without a word:
   `_cpl/modules/bootstrap-gen.js`
 - `cpl/compiled/catalog.js` — the league/season/division index every page reads
 - `cpl/compiled/player-index.js`
-- `cpl/archive/compiled/data.js`, `cpl/playoffs/compiled/data.js` and
-  `cpl/dupr-audit/compiled/data.js`
+- `cpl/playoffs/compiled/data.js` and `cpl/dupr-audit/compiled/data.js`
 - `cpl/compiled/dupr-ratings.js` — the one file in `compiled/` that
   `npm run compile` doesn't write. `npm run dupr:fetch` does; compile only
   *reads* it, to derive the per-division shards above. It lives in
@@ -367,10 +379,10 @@ text link — `.back-link` is chrome labelling the way up a level, and
 `.player-result-entry` is a whole-row anchor whose affordance is its hover
 background. A test asserts the shared rule still covers all four selectors.
 
-Neither are the four standalone pages — `cpl/index.html` + `cpl/home.js`,
-`cpl/archive/index.html` + `cpl/archive/archive.js`,
+Neither are the standalone pages — `cpl/index.html` + `cpl/home.js`,
 `cpl/playoffs/index.html` + `cpl/playoffs/playoffs.js`, and
-`cpl/dupr-audit/index.html`. They read the generated data files at runtime
+`cpl/dupr-audit/index.html` — nor the `cpl/archive/index.html` stub that
+forwards to the playoffs page. They read the generated data files at runtime
 (from their own `compiled/`) rather than being generated themselves.
 
 ## Automation
@@ -435,7 +447,7 @@ push. It's enabled by the `prepare` npm script, so it activates on
 plus the two league/season `index.html` files that are generated but stay
 outside `compiled/` (see "Generated paths" above) — not the hand-written
 pages (`cpl/app.js`, `cpl/home.js`, `cpl/styles.css`, `cpl/home.css`,
-`cpl/index.html`, `cpl/archive/index.html`, `cpl/archive/archive.js`,
+`cpl/index.html`, `cpl/archive/index.html`,
 `cpl/playoffs/index.html`, `cpl/playoffs/playoffs.js`,
 `cpl/dupr-audit/index.html`). A push that only touches those, or nothing
 under `_cpl/`/`cpl/` at all, is left alone.
@@ -470,8 +482,9 @@ newer one appears upstream, so this is only for freezing one early:
 
 1. Add its slug to `archive` for that league in `_cpl/seasons.config.json`.
 2. `npm run compile` — no fetch needed; the split is decided at read time.
-3. Commit. The season moves into the Archive panel on `/cpl/`, its dashboards
-   start reading "final", and no future run will fetch it.
+3. Commit. The season moves into the Archive panel on `/cpl/` and becomes a
+   finished season on the playoffs page, its dashboards start reading "final",
+   and no future run will fetch it.
 
 **Backfill a season that was never fetched.** A season in `seasons.json` with no
 directory under `_cpl/data-<league>/` is skipped quietly on every compile — that

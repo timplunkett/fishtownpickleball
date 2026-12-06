@@ -1,4 +1,5 @@
-/* Playoff overview (cpl/playoffs/index.html): every current division's playoffs. */
+/* Playoff overview (cpl/playoffs/index.html): every division's playoffs, one
+   season at a time, the live seasons and the finished ones alike. */
 (function () {
   'use strict';
 
@@ -22,6 +23,16 @@
     var data = window.CPL_PLAYOFFS;
     return data && Array.isArray(data.divisions) ? data.divisions : [];
   }
+
+  // A finished season's division. A row with no status at all comes from a
+  // data.js cached from before finished seasons were in it, when every row was
+  // a live one.
+  function isArchived(row) {
+    return row.status === 'archived';
+  }
+
+  var MEDALS = ['🥇', '🥈', '🥉'];
+  var PLACE_NAMES = ['First place', 'Second place', 'Third place'];
 
   // --- Small formatting helpers ----------------------------------------------
 
@@ -125,7 +136,20 @@
 
   // --- What stage a division is at -----------------------------------------------
 
+  // A finished season says what decided its podium, in the archive's own two
+  // words: both kinds sit side by side, and "first place" means two different
+  // things between them. Short, because a tile's pill shares a line with a
+  // local division's long club-and-bracket name; the title says the rest.
   function stageOf(row) {
+    if (isArchived(row)) {
+      return row.stage === 'decided'
+        ? { key: 'decided', text: 'Playoffs', title: 'Decided by the playoff bracket.' }
+        : {
+          key: 'final',
+          text: 'Regular season',
+          title: 'No playoff final was played, so this is the final regular-season table.',
+        };
+    }
     if (row.stage === 'decided') return { key: 'decided', text: 'Champion decided' };
     if (row.stage === 'playoffs') {
       var posted = (row.rounds || []).some(function (round) {
@@ -142,13 +166,16 @@
 
   function stagePill(row) {
     var stage = stageOf(row);
-    return '<span class="po-stage is-' + stage.key + '">' + escapeHtml(stage.text) + '</span>';
+    return '<span class="po-stage is-' + stage.key + '"' +
+      (stage.title ? ' title="' + escapeHtml(stage.title) + '"' : '') + '>' + escapeHtml(stage.text) + '</span>';
   }
 
   // Where each round stands, for the strip of round markers on a tile: played
   // out, the one being played now, or still to come.
+  // A finished season has no round being played: one it never finished stays
+  // unlit rather than marked as the one in progress.
   function roundStates(row) {
-    var currentSeen = false;
+    var currentSeen = isArchived(row);
     return (row.rounds || []).map(function (round) {
       var playable = round.slots.filter(function (slot) { return !slot.bye; });
       var done = !round.projected && playable.every(function (slot) { return slot.result; });
@@ -175,9 +202,21 @@
       ' regular-season matches played"><span style="width:' + share + '%"></span></span>';
   }
 
+  // The podium, a line per place. Third is missing wherever no bronze match
+  // decided it — two beaten semi-finalists and nothing between them — and is
+  // left out rather than handed to either. The medal is the line's only label,
+  // so the place is its title.
+  function podiumLines(row) {
+    return (row.podium || []).slice(0, 3).map(function (name, index) {
+      if (!name) return '';
+      return '<span class="po-place' + (index === 0 ? ' po-champ' : '') + '" title="' + PLACE_NAMES[index] + '">' +
+        '<span aria-hidden="true">' + MEDALS[index] + '</span> ' + escapeHtml(name) + '</span>';
+    }).join('');
+  }
+
   function tileFacts(row) {
-    if (row.stage === 'decided') {
-      return '<span class="po-champ"><span aria-hidden="true">🏆</span> ' + escapeHtml(row.podium[0]) + '</span>';
+    if (row.stage === 'decided' || row.stage === 'final') {
+      return '<span class="po-podium">' + podiumLines(row) + '</span>';
     }
     var facts = [];
     var times;
@@ -212,6 +251,13 @@
   }
 
   function countsLine(rows) {
+    if (rows.every(isArchived)) {
+      var byPlayoffs = rows.filter(function (row) { return row.stage === 'decided'; }).length;
+      var finished = [];
+      if (byPlayoffs) finished.push(byPlayoffs + ' decided by the playoffs');
+      if (rows.length - byPlayoffs) finished.push((rows.length - byPlayoffs) + ' by the regular season');
+      return plural(rows.length, 'division') + (finished.length ? ' · ' + finished.join(' · ') : '');
+    }
     var counts = { playoffs: 0, regular: 0, awaiting: 0, decided: 0 };
     rows.forEach(function (row) { counts[row.stage] = (counts[row.stage] || 0) + 1; });
     var parts = [];
@@ -268,6 +314,8 @@
   function upcomingMatches(rows) {
     var list = [];
     rows.forEach(function (row, order) {
+      // A finished season's unplayed final is never coming up.
+      if (isArchived(row)) return;
       (row.rounds || []).forEach(function (round) {
         if (round.projected) return;
         round.slots.forEach(function (slot) {
@@ -441,7 +489,10 @@
     } else {
       classes.push('is-pending');
       lines = teamLine(row, slot.home, slot.homeSeed, '', null) + teamLine(row, slot.away, slot.awaySeed, '', null);
-      meta = slot.time ? formatWhen(slot.time) : 'Time TBD';
+      // A finished season's match with no result was never played; its old
+      // date would read as a fixture still to come.
+      if (isArchived(row)) meta = 'Not played';
+      else meta = slot.time ? formatWhen(slot.time) : 'Time TBD';
     }
     return { classes: classes.join(' '), html: lines + '<div class="pb-meta">' + escapeHtml(meta) + '</div>' };
   }
@@ -527,8 +578,10 @@
 
   // --- The field and the pod tables --------------------------------------------------
 
-  function statusCell(team) {
+  function statusCell(row, team) {
     if (team.status === 'champion') return '<span class="po-status is-champion">🏆 Champion</span>';
+    // Still in it when the season ended: the final nobody played.
+    if (team.status === 'alive' && isArchived(row)) return '<span class="po-status is-out">Final not played</span>';
     if (team.status === 'alive') return '<span class="po-status is-alive">Alive</span>';
     if (team.place === 2) return '<span class="po-status is-out">🥈 Runner-up</span>';
     if (team.place === 3) return '<span class="po-status is-out">🥉 Bronze</span>';
@@ -545,11 +598,12 @@
         '<th scope="row">' + teamLink(row, team.name) + '</th>' +
         (hasPods ? '<td>' + escapeHtml(team.pod || '') + '</td>' : '') +
         '<td class="po-num">' + (team.w != null ? team.w + '–' + team.l : '') + '</td>' +
-        '<td>' + statusCell(team) + '</td>' +
+        '<td>' + statusCell(row, team) + '</td>' +
         '</tr>';
     }).join('');
+    var count = isArchived(row) ? plural(row.field.length, 'team') : row.alive + ' of ' + row.field.length + ' still alive';
     return '<details class="po-field">' +
-      '<summary>Playoff field · ' + escapeHtml(row.alive + ' of ' + row.field.length + ' still alive') + '</summary>' +
+      '<summary>Playoff field · ' + escapeHtml(count) + '</summary>' +
       '<div class="arch-scroll"><table class="arch-table">' +
       '<thead><tr><th scope="col" title="Regular-season rank in the division">Seed</th><th scope="col">Team</th>' +
       (hasPods ? '<th scope="col">Pod</th>' : '') +
@@ -589,7 +643,9 @@
 
   function divisionSummaryLine(row) {
     var bits = [plural(row.teams, 'team')];
-    if (row.rounds && row.rounds.length) {
+    if (row.stage === 'final') {
+      bits.push('won by ' + row.podium[0] + ' on the regular-season table');
+    } else if (row.rounds && row.rounds.length) {
       if (row.stage === 'decided') {
         bits.push('won by ' + row.podium[0]);
       } else {
@@ -601,17 +657,47 @@
     return bits.join(' · ');
   }
 
+  // The podium as a list of its own, with each team linked: the tile carries
+  // it too, but a tile is a link and cannot hold links of its own.
+  function podiumHtml(row) {
+    if (!row.podium || !row.podium.length) return '';
+    var items = row.podium.slice(0, 3).map(function (name, index) {
+      if (!name) return '';
+      return '<li title="' + PLACE_NAMES[index] + '"><span aria-hidden="true">' + MEDALS[index] + '</span> ' +
+        teamLink(row, name) + '</li>';
+    }).join('');
+    return '<ol class="po-podium-list" aria-label="Podium">' + items + '</ol>';
+  }
+
+  // What decided a finished season that no playoff final did.
+  function finalNote(row) {
+    if (row.stage !== 'final') return '';
+    var text = row.rounds && row.rounds.length
+      ? 'The playoff final was never played, so the regular-season table decided the podium. The bracket is shown as it stood.'
+      : 'No playoff final was played, so this is the top of the final regular-season table.';
+    return '<p class="po-note">' + escapeHtml(text) + '</p>';
+  }
+
   function divisionSectionHtml(row) {
     // A round posted in part has projected matches of its own.
     var projected = (row.rounds || []).some(function (round) {
       return round.slots.some(function (slot) { return slot.projected; });
     });
-    var legend = projected
-      ? '<p class="po-note po-note-quiet">Dashed matches aren’t posted by the league yet; they show who meets whom as the earlier rounds are decided.</p>'
-      : '';
-    var body = row.rounds && row.rounds.length
-      ? bracketHtml(row) + legend + bronzeHtml(row) + fieldHtml(row)
-      : leadersHtml(row);
+    var legend = '';
+    if (projected) {
+      legend = isArchived(row)
+        ? '<p class="po-note po-note-quiet">Dashed matches were never posted by the league.</p>'
+        : '<p class="po-note po-note-quiet">Dashed matches aren’t posted by the league yet; they show who meets whom as the earlier rounds are decided.</p>';
+    }
+    var podium = row.stage === 'decided' || row.stage === 'final' ? podiumHtml(row) : '';
+    var body;
+    if (row.rounds && row.rounds.length) {
+      body = podium + finalNote(row) + bracketHtml(row) + legend + bronzeHtml(row) + fieldHtml(row);
+    } else if (row.stage === 'final') {
+      body = podium + finalNote(row);
+    } else {
+      body = leadersHtml(row);
+    }
     return '<section class="po-section po-division" id="' + sectionId(row) + '">' +
       '<div class="po-division-head"><h2 class="tier-head">' + escapeHtml(divisionLabel(row)) + '</h2>' +
       stagePill(row) + '</div>' +
@@ -622,10 +708,11 @@
 
   // --- The strip ---------------------------------------------------------------------
   //
-  // The archive page's strip, cut down: pills that jump to a section, marking
-  // the one the reader is in. Written out here rather than shared, for the
-  // reason archive.js gives — this page loads none of app.js — and styled once,
-  // in styles.css. The pills are plain fragment links; the sections carry a
+  // The dashboards' strip, cut down: pills that jump to a section, marking the
+  // one the reader is in. Written out here rather than shared with cpl/app.js:
+  // this page loads none of app.js, and pulling a dashboard onto it to borrow a
+  // scroll spy would cost the reader far more than it saves. Styled once, in
+  // styles.css. The pills are plain fragment links; the sections carry a
   // scroll-margin that clears the strip.
 
   var toc = document.getElementById('playoffs-toc');
@@ -692,14 +779,65 @@
     markCurrent(sections);
   }
 
+  // --- Which season ----------------------------------------------------------------
+  //
+  // One season at a time: the whole layout above, for the season a pill picks.
+  // ?season= names it, so a season is a link that can be shared and the back
+  // button walks between them; a #season-… fragment is what /cpl/archive/
+  // links carried, and is read the same way. With neither, the newest season
+  // still being played, else the newest finished one.
+
+  function requestedSeason() {
+    var query = /[?&]season=([^&#]+)/.exec(window.location.search || '');
+    if (query) return decodeURIComponent(query[1]);
+    var fragment = /^#season-(.+)$/.exec(window.location.hash || '');
+    return fragment ? decodeURIComponent(fragment[1]) : null;
+  }
+
+  function pickSeason(groups) {
+    var wanted = requestedSeason();
+    var named = wanted && groups.filter(function (group) { return group.slug === wanted; })[0];
+    if (named) return named;
+    return groups.filter(function (group) { return group.live; })[0] || groups[0];
+  }
+
+  function seasonHref(group) {
+    return '?season=' + encodeURIComponent(group.slug);
+  }
+
+  // Plain links rather than buttons: each season is its own URL. Hidden when
+  // there is only one season to show, as the strip below is with one section.
+  function renderSeasonNav(groups, chosen) {
+    var nav = document.getElementById('playoffs-seasons');
+    if (!nav) return;
+    if (groups.length < 2) {
+      nav.hidden = true;
+      return;
+    }
+    nav.innerHTML = groups.map(function (group) {
+      var on = group === chosen;
+      return '<a href="' + escapeHtml(seasonHref(group)) + '"' +
+        (on ? ' class="toc-current" aria-current="page"' : '') + '>' +
+        escapeHtml(group.label) + (group.live ? ' · live' : '') + '</a>';
+    }).join('');
+    nav.hidden = false;
+  }
+
   // --- The page ------------------------------------------------------------------------
 
-  function renderFreshness(rows, groups) {
+  // A live season says how fresh it is. A finished one says it never will be
+  // again, as the archive page did: a reader who follows a link from here to a
+  // frozen dashboard needs to know why its numbers stopped moving.
+  function renderFreshness(group) {
     var line = document.getElementById('playoffs-freshness');
     if (!line) return;
-    var newest = rows.map(function (row) { return row.asOf; }).filter(Boolean).sort().pop();
+    if (!group.live) {
+      line.textContent = group.label + ' · finished, kept exactly as it ended. Nothing here updates any more.';
+      return;
+    }
+    var newest = group.rows.map(function (row) { return row.asOf; }).filter(Boolean).sort().pop();
     var age = newest ? shared.formatDataAge(newest) : null;
-    line.textContent = groups.map(function (group) { return group.label; }).join(' · ') + (age ? ' · ' + age.text : '');
+    line.textContent = group.label + (age ? ' · ' + age.text : '');
     if (age && age.title) line.title = age.title;
   }
 
@@ -711,31 +849,35 @@
 
   var rows = divisions();
   var groups = seasonGroups(rows);
+  groups.forEach(function (group) {
+    group.live = group.rows.some(function (row) { return !isArchived(row); });
+  });
   // Set either way: the markup ships the empty line hidden, and leaving the
   // page's correctness to an attribute in a file nothing checks is how the two
   // drift apart.
   if (empty) empty.hidden = rows.length > 0;
   if (!rows.length) {
+    renderSeasonNav([], null);
     renderToc([]);
     return;
   }
 
-  renderFreshness(rows, groups);
+  var chosen = pickSeason(groups);
+  renderSeasonNav(groups, chosen);
+  renderFreshness(chosen);
 
   var tocEntries = [{ id: 'summary', label: 'Summary' }];
-  appendHtml('<section class="po-section" id="summary"><h2 class="tier-head">Summary</h2>' + summaryHtml(groups) + '</section>');
+  appendHtml('<section class="po-section" id="summary"><h2 class="tier-head">Summary</h2>' + summaryHtml([chosen]) + '</section>');
 
-  var upcoming = upcomingHtml(rows);
+  var upcoming = upcomingHtml(chosen.rows);
   if (upcoming) {
     appendHtml(upcoming);
     tocEntries.push({ id: 'coming-up', label: 'Coming up' });
   }
 
-  groups.forEach(function (group) {
-    group.rows.forEach(function (row) {
-      appendHtml(divisionSectionHtml(row));
-      tocEntries.push({ id: sectionId(row), label: divisionLabel(row) });
-    });
+  chosen.rows.forEach(function (row) {
+    appendHtml(divisionSectionHtml(row));
+    tocEntries.push({ id: sectionId(row), label: divisionLabel(row) });
   });
 
   renderToc(tocEntries);

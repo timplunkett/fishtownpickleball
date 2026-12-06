@@ -70,17 +70,17 @@
       </div>
       <div id="now-select-host"></div>
       <p class="panel-empty" id="now-empty" hidden>No season is in progress right now.</p>
-      <!-- Every live division's bracket on one page. Hidden by home.js along
-           with the picker when nothing is being played. -->
-      <p class="now-links" id="now-playoffs" hidden>
-        <a href="playoffs/" class="app-link">Playoff overview →</a>
-      </p>
+      <!-- Every live division's bracket on one page. home.js fills this in,
+           pointed at the right season, once a live division has a bracket the
+           league has posted, and leaves it hidden until then. -->
+      <p class="now-links" id="now-playoffs" hidden></p>
     </div>
 
-    <!-- Finished seasons live on their own page: with two leagues and a few
-         seasons a year this list outgrows a landing page quickly, and nobody
-         arriving here is usually looking for last season. home.js hides this
-         box when nothing is archived yet. -->
+    <!-- Finished seasons live on the playoffs page, a season at a time: with
+         two leagues and a few seasons a year this list outgrows a landing page
+         quickly, and nobody arriving here is usually looking for last season.
+         home.js links each season and hides this box when nothing is archived
+         yet. -->
     <div class="panel" id="archive-panel" hidden>
       <div class="panel-head">
         <h2>Archive</h2>
@@ -88,7 +88,7 @@
       </div>
       <ul class="archive-list" id="archive-list"></ul>
       <p style="margin:0">
-        <a href="archive/" class="app-link">Browse the archive →</a>
+        <a href="playoffs/" class="app-link" id="archive-link">Browse the archive →</a>
       </p>
     </div>
   </div>

@@ -56,8 +56,23 @@
     // only ever needed to unhide it — but that makes the page's correctness
     // depend on an attribute in a file nothing checks, and the two would drift.
     if (empty) empty.hidden = count > 0;
+    // The playoffs page is offered once a live division has a bracket to
+    // show — until then it would be a page of pod tables saying the draw is
+    // not out — and it opens on that division's season, which with two
+    // seasons live is not necessarily the one it would pick by itself. The
+    // catalog marks a division whose bracket the league has posted.
     var playoffsLink = document.getElementById('now-playoffs');
-    if (playoffsLink) playoffsLink.hidden = !count;
+    if (playoffsLink) {
+      var bracketSeason = live.filter(function (group) {
+        return group.entries.some(function (entry) {
+          return entry.season.divisions.some(function (division) { return division.bracket; });
+        });
+      })[0];
+      playoffsLink.hidden = !bracketSeason;
+      playoffsLink.innerHTML = bracketSeason
+        ? '<a href="' + escapeHtml(seasonPageHref(bracketSeason)) + '" class="app-link">Playoff overview →</a>'
+        : '';
+    }
     if (seasonLine) {
       // Every league between seasons at once reads as a lull rather than a
       // fault: no counts, and the empty line above says why.
@@ -93,20 +108,29 @@
     host.appendChild(wrap);
   }
 
-  // The box linking to /cpl/archive/, listing the finished seasons by name so
-  // the link says what is behind it. Hidden outright when nothing is archived,
-  // which is what both leagues look like in their first season — an "Archive"
-  // heading over nothing invites someone to wonder what is missing.
+  // A season on the playoffs page, which holds the finished seasons as well as
+  // the live ones, one at a time.
+  function seasonPageHref(group) {
+    return 'playoffs/?season=' + encodeURIComponent(group.slug);
+  }
+
+  // The box listing the finished seasons by name, each a link to that season
+  // on the playoffs page. Hidden outright when nothing is archived, which is
+  // what both leagues look like in their first season — an "Archive" heading
+  // over nothing invites someone to wonder what is missing.
   function buildArchiveBox() {
     var panel = document.getElementById('archive-panel');
     var summary = document.getElementById('archive-summary');
     var list = document.getElementById('archive-list');
+    var browse = document.getElementById('archive-link');
     if (!panel) return;
 
     var groups = shared.seasonsInPlay('archived');
     // Set either way, for the same reason as the Now box above.
     panel.hidden = !groups.length;
     if (!groups.length) return;
+    // The newest finished season: the archive used to open on it, at the top.
+    if (browse) browse.setAttribute('href', seasonPageHref(groups[0]));
 
     var divisions = groups.reduce(function (total, group) {
       return total + group.entries.reduce(function (n, e) { return n + e.season.divisions.length; }, 0);
@@ -121,8 +145,9 @@
       list.innerHTML = '';
       groups.forEach(function (group) {
         var item = document.createElement('li');
-        var name = document.createElement('span');
+        var name = document.createElement('a');
         name.className = 'archive-list-season';
+        name.setAttribute('href', seasonPageHref(group));
         name.textContent = group.label;
         var leagues = document.createElement('span');
         leagues.className = 'archive-list-meta';

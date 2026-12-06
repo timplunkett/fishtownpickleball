@@ -29,7 +29,6 @@ const SOURCES = [
   'cpl/home.css',
   'cpl/index.html',
   'cpl/archive/index.html',
-  'cpl/archive/archive.js',
   'cpl/playoffs/index.html',
   'cpl/playoffs/playoffs.js',
   'cpl/dupr-audit/index.html',

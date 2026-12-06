@@ -1,20 +1,20 @@
-// cpl/playoffs/compiled/data.js — the playoff picture of every division in a
-// season still being played: how far each one has got, its bracket as far as it
-// can honestly be drawn, and who is still alive.
+// cpl/playoffs/compiled/data.js — the playoff picture of every division of
+// every season that has been played: for a season still being played, how far
+// each division has got, its bracket as far as it can honestly be drawn, and
+// who is still alive; for a finished one, how it ended and what decided it.
 //
-// Kept out of cpl/compiled/catalog.js for the same reason the archive's podium
-// rows are: one page reads it, and the catalog loads everywhere. Built from the
-// compiled data shards rather than the cached API JSON, because the shard is
-// where standings order and provisional results have already been settled —
-// working them out again here would be a second implementation to keep in step.
+// Kept out of cpl/compiled/catalog.js because one page reads it and the catalog
+// loads everywhere. Built from the compiled data shards rather than the cached
+// API JSON, because the shard is where standings order and provisional results
+// have already been settled — working them out again here would be a second
+// implementation to keep in step.
 //
-// Current seasons only. A finished season's outcome lives on /cpl/archive/, and
-// an upcoming one has no bracket to show.
+// Current and archived seasons. An upcoming one has no bracket to show.
 
 const fs = require('fs');
 const path = require('path');
 const { expandJson } = require('./json-utils');
-const { readCompiledData } = require('./archive-outputs');
+const { podiumOf, readCompiledData } = require('./archive-outputs');
 const { displayPodGroups } = require('./shared');
 
 // A bye is published as a match against a team called "Bye" with no seed.
@@ -605,12 +605,41 @@ function divisionPlayoffs(data) {
   return result;
 }
 
+// A division of a finished season, as it ended.
+//
+// The same bracket and field as a live division, with nothing left to happen:
+// a round the league never posted is dropped rather than projected, and there
+// are no pod leaders, no "current round" and no draw pending.
+//
+// The podium is podiumOf's, the rule the archive table used. Where a playoff
+// final was played the two agree on all three places (playoff-overview.test.js
+// holds them to it), so the bracket's own podium stands. Where none was — a
+// local division that never had a bracket, or a final nobody played — the
+// season ended on the regular-season table, and its top three are the podium.
+// That is stage 'final', with decidedBy saying which of the two it was, so the
+// page says what decided it instead of reading as a draw still to come.
+function finalPlayoffs(data) {
+  const out = divisionPlayoffs(data);
+  const podium = podiumOf(data);
+  delete out.leaders;
+  delete out.current;
+  delete out.drawPending;
+  if (out.rounds) out.rounds = out.rounds.filter((round) => !round.projected);
+  out.decidedBy = podium.basis;
+  if (podium.basis !== 'playoffs') {
+    out.stage = 'final';
+    out.podium = podium.places;
+  }
+  return out;
+}
+
 // --- The file ---------------------------------------------------------------
 
 function buildPlayoffRows(rootDir, { eachLeagueSeason, seasonCompiledDir, sortDivisionsForLeague }) {
   const rows = [];
   for (const { league, season, divisions } of eachLeagueSeason()) {
-    if (season.status !== 'current') continue;
+    if (season.status !== 'current' && season.status !== 'archived') continue;
+    const archived = season.status === 'archived';
     const compiledDir = seasonCompiledDir(rootDir, league, season.slug);
     for (const division of sortDivisionsForLeague(league, divisions)) {
       const data = readCompiledData(path.join(compiledDir, `data-${division.slug}.js`));
@@ -619,13 +648,14 @@ function buildPlayoffRows(rootDir, { eachLeagueSeason, seasonCompiledDir, sortDi
         season: season.slug,
         seasonLabel: season.label,
         order: season.seasonYear * 10 + season.seasonNumber,
+        status: season.status,
         league,
         slug: division.slug,
         division: division.divisionName,
         ...(division.clubName ? { clubName: division.clubName } : {}),
         teams: Array.isArray(data.teams) ? data.teams.length : 0,
         asOf: (data.meta && data.meta.asOf) || null,
-        ...divisionPlayoffs(data),
+        ...(archived ? finalPlayoffs(data) : divisionPlayoffs(data)),
       });
     }
   }
@@ -642,7 +672,8 @@ function writePlayoffData(rootDir, helpers) {
     path.join(outDir, 'data.js'),
     `window.CPL_PLAYOFFS = ${expandJson({ divisions }, 3)};\n`,
   );
-  console.log(`✓ playoffs/data.js written (${divisions.length} current division rows).`);
+  const current = divisions.filter((row) => row.status === 'current').length;
+  console.log(`✓ playoffs/data.js written (${current} current, ${divisions.length - current} archived division rows).`);
   return divisions;
 }
 
@@ -650,6 +681,7 @@ module.exports = {
   buildBracket,
   buildPlayoffRows,
   divisionPlayoffs,
+  finalPlayoffs,
   pairForNextRound,
   rankPod,
   roundName,

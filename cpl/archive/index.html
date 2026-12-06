@@ -2,71 +2,31 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Season Archive — Fishtown Pickleball</title>
-<!-- These pages publish the names and ratings of some three thousand real
-     people. Anyone with the link is welcome to them; a search engine is not.
-     The Open Graph tags below are unaffected by this and are meant to be: robots
-     rules govern crawlers, unfurlers read OG, so the link still previews
-     properly when it is pasted into a group chat. -->
+<!-- Same reasoning as every other page under /cpl/: it publishes real people's
+     names and is deliberately not indexable. A redirect stub has nothing to
+     index either way, and noindex here keeps a crawler from following it in. -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Finished seasons of the Cross Club League and the local club leagues, kept exactly as they ended.">
-<meta name="theme-color" content="#0d1117">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="/assets/logo.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Fishtown Pickleball Club">
-<meta property="og:title" content="CPL Season Archive">
-<meta property="og:description" content="Finished seasons, kept exactly as they ended. Standings, results and ratings for every division that has played.">
-<meta property="og:url" content="https://fishtownpickleball.com/cpl/archive/">
-<meta property="og:image" content="https://fishtownpickleball.com/assets/logo.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="CPL Season Archive">
-<meta name="twitter:description" content="Finished seasons, kept exactly as they ended.">
-<meta name="twitter:image" content="https://fishtownpickleball.com/assets/logo.png">
 <link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../home.css">
+<!-- The archive now lives on the playoffs page, a season at a time, beside the
+     live seasons. This URL was shared before that, so it forwards there, and a
+     #season-<slug> fragment — the archive's links to one season — becomes that
+     season on the playoffs page. GitHub Pages cannot redirect, so this happens
+     in the browser; replace() keeps the stub out of the back button. -->
+<script>
+  (function () {
+    var season = /^#season-([a-z0-9-]+)$/.exec(window.location.hash);
+    window.location.replace('../playoffs/' + (season ? '?season=' + season[1] : ''));
+  }());
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=../playoffs/"></noscript>
 </head>
-<body class="archive-page">
-  <noscript>
-    <p class="load-error" role="alert">This page builds its season lists in the browser, so it needs
-    JavaScript switched on. Nothing here works without it.</p>
-  </noscript>
-
-  <!-- Left-aligned, and constrained to the same column as the tables below it.
-       The landing page is a centred layout of narrow panels; this page is a wide
-       left-aligned table, and a centred header over it left the back link
-       floating in the middle of the page with nothing under it. -->
-  <div class="hero">
-    <div class="kicker"><a class="back-link" href="../">← CPL</a></div>
-    <h1>Season Archive</h1>
-    <!-- Said plainly, because a reader who lands on a frozen dashboard from here
-         needs to know why its numbers stopped moving. -->
-    <p class="freshness">Finished seasons, kept exactly as they ended. Nothing here updates any more.</p>
-  </div>
-
-  <!-- One pill per season, filled in by archive.js once it knows how many there
-       are. Ships hidden: a page with a single archived season has nothing to
-       jump between, and a page with no script at all must not show an empty
-       bar where a list of seasons should be. -->
-  <nav class="section-toc" id="archive-toc" aria-label="Jump to a season" hidden></nav>
-
-  <div id="archive-host"></div>
-
-  <!-- Shown in place of the list when no season has finished yet, which is what
-       both leagues look like in their first season. -->
-  <p class="panel-empty tier-empty" id="archive-empty" hidden>
-    No season has finished yet. When one does, it lands here.
-  </p>
-
-  <p class="attrib archive-attrib">Unofficial. Compiled from the Cross Club League API and DUPR; not affiliated
-  with, endorsed by, or operated by DUPR or the Cross Club League.</p>
-
-<script src="../compiled/shared.js" defer></script>
-<!-- One row per archived division and its podium. Kept out of catalog.js, which
-     loads on every page of the site: these rows are read here and nowhere else,
-     and they grow with every season that finishes. -->
-<script src="compiled/data.js" defer></script>
-<script src="archive.js" defer></script>
+<body>
+<div class="wrap">
+  <p class="load-error" role="status">The season archive has moved to the
+  <a href="../playoffs/">playoffs page</a>.</p>
+</div>
 </body>
 </html>

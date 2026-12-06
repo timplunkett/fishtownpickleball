@@ -109,7 +109,7 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
   text-transform: uppercase;
 }
 
-/* Section headings on the archive page: one per finished season. */
+/* Section headings on the playoffs page. */
 .tier-head {
   margin: 0 0 .1rem;
   font-size: .95rem;
@@ -124,8 +124,8 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
   color: var(--mut);
 }
 
-/* An archive with nothing in it yet — what both leagues look like in their
-   first season. Should read as a lull, not a fault. */
+/* A page with nothing in it yet — what the playoffs page looks like before
+   any season has been played. Should read as a lull, not a fault. */
 .tier-empty {
   width: 100%;
   max-width: 980px;
@@ -145,8 +145,8 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
 .link-panel[hidden] { display: none; }
 
 /* The signpost links out of the landing page's boxes. Only the size is local,
-   and it is scoped to the boxes: the archive table's division links are also
-   .app-link and take their size from the table. Colour and underline come from
+   and it is scoped to the boxes: the playoffs page's tables hold .app-link
+   links too, and they take their size from the table. Colour and underline come from
    the Links block in styles.css. */
 .panel .app-link { font-size: .875rem; }
 
@@ -264,8 +264,8 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
 .favorites-remove:hover { color: var(--accent); }
 .favorites-remove:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 
-/* The finished-season list inside the Archive box on the landing page. Names
-   the seasons so the link says what is behind it. */
+/* The finished-season list inside the Archive box on the landing page, each
+   season a link to it on the playoffs page. */
 .archive-list {
   list-style: none;
   margin: 0;
@@ -287,12 +287,10 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
 .archive-list-season { color: var(--txt); font-weight: 600; }
 .archive-list-meta { color: var(--mut); font-size: .72rem; text-align: right; }
 
-/* --- The archive page's podium tables ------------------------------------ */
+/* --- Tables on the playoffs page (Coming up, the playoff field) ----------- */
 
-.archive-season { width: 100%; max-width: 980px; margin: 0 auto 2rem; padding: 0 1rem; }
-
-/* A table of five columns with team names in three of them outgrows a phone.
-   It scrolls inside its own box rather than pushing the page sideways. */
+/* A table with two team names on a row outgrows a phone. It scrolls inside
+   its own box rather than pushing the page sideways. */
 .arch-scroll {
   overflow-x: auto;
   border: 1px solid var(--line);
@@ -328,14 +326,7 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
 .arch-table tbody th { font-weight: 600; }
 .arch-table tbody tr:hover { background: rgb(255 255 255 / 3%); }
 
-/* A place nobody won: a bracket with no third-place match, or a division too
-   small to fill the podium. Empty rather than dashed — there is no result to
-   report, and a dash reads as one that is missing. */
-.arch-none { color: var(--mut); }
-
-/* A club heading a run of its own divisions, spanning the table. Four Summer
-   2026 clubs run more than one division, and repeating the club on every row
-   was most of the table's width. */
+/* A heading row spanning the table: a day in Coming up. */
 .arch-group th {
   padding-top: .8rem;
   color: var(--mut);
@@ -347,62 +338,6 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
 }
 
 .arch-table tbody tr.arch-group:hover { background: rgb(255 255 255 / 2%); }
-
-/* Whether the playoff bracket or the regular-season table decided the podium.
-   Both kinds sit in this page at once, and "first place" means two different
-   things between them. */
-.arch-tag {
-  padding: 1px 7px;
-  border-radius: 999px;
-  font-size: 9.5px;
-  font-weight: 700;
-  letter-spacing: .04em;
-  text-transform: uppercase;
-  cursor: help;
-}
-
-.arch-tag.is-playoffs { color: var(--accent); border: 1px solid var(--accent); }
-.arch-tag.is-standings { color: var(--mut); border: 1px solid var(--line); }
-
-/* The archive page is a wide left-aligned table, not the landing page's centred
-   column of narrow panels. Its header follows the table rather than the body's
-   centring, so the back link sits above the first column instead of floating in
-   the middle of the page. */
-.archive-page { justify-content: flex-start; gap: 1.5rem; }
-
-.archive-page .hero,
-.archive-page .archive-attrib {
-  width: 100%;
-  max-width: 980px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 1rem;
-  padding-right: 1rem;
-  text-align: left;
-}
-
-/* The season strip. .section-toc and its pills are defined once, in styles.css,
-   and shared with the division dashboards; what is left to say here is where the
-   strip sits on this page — the same 980px column as the tables under it, rather
-   than shrink-wrapped to its own content by the body's centring.
-
-   The body is a flex column with a 1.5rem gap, so the strip's own top margin
-   would stack on top of that gap and leave it hanging below the header; the
-   padding is the strip's, and the horizontal rem matches the column's. */
-.archive-page .section-toc {
-  width: 100%;
-  max-width: 980px;
-  margin: 0 auto;
-  padding: 8px 1rem;
-}
-
-/* Clear of the strip when a pill scrolls a season into view. The literal is
-   archive.js's SCROLL_GAP; --toc-height is the strip's measured height, which it
-   publishes, and 0 is the right fallback for the moment before it has — and for
-   a page whose single season shows no strip at all. */
-.archive-page .archive-season {
-  scroll-margin-top: calc(var(--toc-height, 0px) + 10px);
-}
 
 /* Player Finder */
 .finder-panel {
@@ -560,8 +495,7 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
 
 /* --- The playoff overview (cpl/playoffs/) --------------------------------- */
 
-/* Laid out like the archive page — a left-aligned column under a left-aligned
-   header — but wider, because a four-round bracket is four card columns side
+/* A left-aligned column under a left-aligned header, wide a four-round bracket is four card columns side
    by side. Anything wider than the column scrolls inside its own box. */
 .playoffs-page { justify-content: flex-start; gap: 1.5rem; }
 
@@ -586,6 +520,20 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
 .playoffs-page #playoffs-host { width: 100%; min-width: 0; }
 
 .playoffs-page .section-toc { padding-top: 8px; padding-bottom: 8px; }
+
+/* The season pills. The strip's chips (styles.css), without the strip: it is
+   not sticky — the section strip below it is the one that follows the reader
+   down the page — and it has no band of its own, so the two never read as one
+   doubled bar. Pills here are links to another URL, not fragments, so the
+   strip's scroll spy never touches them; the one marked is the season shown. */
+.playoffs-page .po-seasons {
+  position: static;
+  margin-top: 0;
+  margin-bottom: 0;
+  background: none;
+  backdrop-filter: none;
+  border-bottom: 0;
+}
 
 /* Clear of the sticky strip when a pill or a tile jumps to a section. The
    literal is playoffs.js's SCROLL_GAP. */
@@ -653,6 +601,22 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
 
 .po-champ { color: var(--gold); font-weight: 700; }
 
+/* The podium on a tile, a line per place. */
+.po-podium { display: flex; flex-direction: column; gap: .15rem; color: var(--txt); }
+
+/* And at the top of a division's section, where the names are links. */
+.po-podium-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1.25rem;
+  margin: 0 0 .8rem;
+  padding: 0;
+  list-style: none;
+  font-size: .85rem;
+}
+
+.po-podium-list li:first-child .pname { color: var(--gold); font-weight: 700; }
+
 /* What stage a division is at. Text first, colour second: the words carry the
    state, so it reads the same without the colour. */
 .po-stage {
@@ -671,6 +635,8 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
 .po-stage.is-playoffs { color: var(--accent); border-color: var(--accent); }
 .po-stage.is-awaiting { color: var(--txt); border-color: #4a5568; }
 .po-stage.is-decided { color: var(--gold); border-color: var(--gold); }
+.po-stage.is-final { color: var(--txt); border-color: #4a5568; }
+.po-stage[title] { cursor: help; }
 
 /* The rounds strip on a tile: played, being played, still to come. */
 .po-rounds {
@@ -713,7 +679,7 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
   background: var(--mut);
 }
 
-/* Coming up. Borrows the archive's table and its group rows for the days. */
+/* Coming up. The shared table above, with its group rows for the days. */
 .po-upcoming td { white-space: nowrap; }
 .po-time { color: var(--mut); font-variant-numeric: tabular-nums; }
 .po-round-cell { color: var(--mut); }

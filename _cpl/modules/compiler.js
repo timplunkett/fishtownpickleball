@@ -26,7 +26,6 @@ const {
 const { getDivisionBracket } = require('./brackets');
 const { assignPods } = require('./pods');
 const { writeDuprShards } = require('./dupr-outputs');
-const { writeArchiveData } = require('./archive-outputs');
 const { writePlayoffData } = require('./playoff-outputs');
 const { expandJson } = require('./json-utils');
 const {
@@ -1886,13 +1885,9 @@ function buildPlayerIndex({ asOfBySlug = new Map(), ratingsBySlug = new Map() } 
   );
   console.log(`✓ dupr-audit/data.js written (${auditRows.length} roster rows).`);
 
-  // The archive page's own rows: one per division of every archived season,
-  // with its podium. Read from the compiled shards just above, so this runs
-  // after them.
-  writeArchiveData(rootDir, { eachLeagueSeason, seasonCompiledDir, sortDivisionsForLeague });
-
-  // The playoff overview's rows: every division of every current season, with
-  // its bracket worked out. Read from the compiled shards too.
+  // The playoffs page's rows: every division of every current and archived
+  // season, with its bracket worked out. Read from the compiled shards just
+  // above, so this runs after them.
   writePlayoffData(rootDir, { eachLeagueSeason, seasonCompiledDir, sortDivisionsForLeague });
 
   // Keep a DUPR shard beside every division dataset. The DUPR refresh rewrites

@@ -10,14 +10,14 @@
      rules govern crawlers, unfurlers read OG, so the link still previews
      properly when it is pasted into a group chat. -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Where every division of the current season stands in its playoffs: brackets, who is still alive, and what is coming up.">
+<meta name="description" content="Every division's playoffs, season by season: where the live season stands, and how every finished one ended.">
 <meta name="theme-color" content="#0d1117">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/assets/logo.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fishtown Pickleball Club">
 <meta property="og:title" content="CPL Playoff Overview">
-<meta property="og:description" content="Every division's bracket in one place: who is still alive, who plays next, and who has won.">
+<meta property="og:description" content="Every division's bracket in one place: who is still alive, who plays next, and who won every finished season.">
 <meta property="og:url" content="https://fishtownpickleball.com/cpl/playoffs/">
 <meta property="og:image" content="https://fishtownpickleball.com/assets/logo.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -37,9 +37,15 @@
     <div class="kicker"><a class="back-link" href="../">← CPL</a></div>
     <h1>Playoff Overview</h1>
     <!-- Filled in by playoffs.js: which season, and how fresh the newest
-         division on the page is. Empty until then, so a slow load makes no claim. -->
+         division on the page is, or that a finished season no longer updates.
+         Empty until then, so a slow load makes no claim. -->
     <p class="freshness" id="playoffs-freshness"></p>
   </div>
+
+  <!-- One link per season, live and finished: the page shows one season at a
+       time, and this is how to reach the others. Ships hidden, like the strip
+       below, and stays hidden when there is only one season. -->
+  <nav class="section-toc po-seasons" id="playoffs-seasons" aria-label="Season" hidden></nav>
 
   <!-- One pill for the summary, one for what is coming up, and one per division.
        Ships hidden, like the archive's: a page with no script must not show an
@@ -48,18 +54,17 @@
 
   <div id="playoffs-host"></div>
 
-  <!-- Shown in place of everything else when no season is being played. -->
+  <!-- Shown in place of everything else when no season has been played. -->
   <p class="panel-empty tier-empty" id="playoffs-empty" hidden>
-    No season is being played right now. Finished seasons are in the
-    <a class="app-link" href="../archive/">archive</a>.
+    No season has been played yet.
   </p>
 
   <p class="attrib playoffs-attrib">Unofficial. Compiled from the Cross Club League API and DUPR; not affiliated
   with, endorsed by, or operated by DUPR or the Cross Club League.</p>
 
 <script src="../compiled/shared.js" defer></script>
-<!-- Every division of every current season, with its bracket already worked
-     out by the compiler (see _cpl/modules/playoff-outputs.js). Kept out of
+<!-- Every division of every current and finished season, with its bracket
+     already worked out by the compiler (see _cpl/modules/playoff-outputs.js). Kept out of
      catalog.js, which loads on every page. -->
 <script src="compiled/data.js" defer></script>
 <script src="playoffs.js" defer></script>

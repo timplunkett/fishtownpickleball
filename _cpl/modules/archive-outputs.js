@@ -1,10 +1,6 @@
-// cpl/archive/compiled/data.js — one row per archived division, with who
-// finished on the podium.
-//
-// Kept out of cpl/compiled/catalog.js on purpose. The catalog loads on every
-// page of the site and needs to stay small; podium rows are read by exactly
-// one page and grow with every season that finishes. Same split, and same
-// reasoning, as cpl/dupr-audit/compiled/data.js.
+// Who finished on the podium of a division, and what decided it: the rule
+// the playoffs page applies to a finished season (finalPlayoffs in
+// playoff-outputs.js).
 //
 // Built by reading the compiled data shards rather than the cached API JSON,
 // because standings are a computed thing: the shard is where the win/loss
@@ -12,9 +8,7 @@
 // here would be a second implementation to keep in step with the first.
 
 const fs = require('fs');
-const path = require('path');
 const vm = require('node:vm');
-const { expandJson } = require('./json-utils');
 
 // Reads a compiled data-<slug>.js back into its DATA object. The shard is a
 // plain assignment to window.DATA, so a bare context is enough.
@@ -141,53 +135,4 @@ function podiumOf(data) {
   };
 }
 
-// One row per division of every archived season, newest season first, in the
-// catalog's own division order within each.
-function buildArchiveRows(rootDir, { eachLeagueSeason, seasonCompiledDir, sortDivisionsForLeague }) {
-  const rows = [];
-  for (const { league, season, divisions } of eachLeagueSeason()) {
-    if (season.status !== 'archived') continue;
-    const compiledDir = seasonCompiledDir(rootDir, league, season.slug);
-    for (const division of sortDivisionsForLeague(league, divisions)) {
-      const data = readCompiledData(path.join(compiledDir, `data-${division.slug}.js`));
-      if (!data) continue;
-      const podium = podiumOf(data);
-      rows.push({
-        season: season.slug,
-        seasonLabel: season.label,
-        // The same numeric stamp the catalog carries (year and season number),
-        // so the archive page can order seasons the way the landing page's
-        // Archive box does. Without it the page fell back to the order these
-        // rows happen to be emitted in — league by league — which put a local
-        // season after every travel one however recently it was played.
-        order: season.seasonYear * 10 + season.seasonNumber,
-        league,
-        slug: division.slug,
-        division: division.divisionName,
-        ...(division.clubName ? { clubName: division.clubName } : {}),
-        teams: Array.isArray(data.teams) ? data.teams.length : 0,
-        matches: (data.meta && data.meta.matchesPlayed) || 0,
-        basis: podium.basis,
-        thirdFromStandings: podium.thirdFromStandings,
-        places: podium.places,
-      });
-    }
-  }
-  return rows;
-}
-
-function writeArchiveData(rootDir, helpers) {
-  const rows = buildArchiveRows(rootDir, helpers);
-  const outDir = path.join(rootDir, 'cpl', 'archive', 'compiled');
-  fs.mkdirSync(outDir, { recursive: true });
-  // levels=2: one row per line, so a season being archived shows up as the
-  // handful of added lines it actually is.
-  fs.writeFileSync(
-    path.join(outDir, 'data.js'),
-    `window.CPL_ARCHIVE = ${expandJson({ rows }, 2)};\n`,
-  );
-  console.log(`✓ archive/data.js written (${rows.length} archived division rows).`);
-  return rows;
-}
-
-module.exports = { buildArchiveRows, podiumOf, readCompiledData, writeArchiveData };
+module.exports = { podiumOf, readCompiledData };

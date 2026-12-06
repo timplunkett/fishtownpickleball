@@ -6017,11 +6017,13 @@ function renderPlayoffs() {
       </div>`;
   }).join('');
 
-  // Every division's bracket on one page, for a season still being played —
-  // the overview carries current seasons only. Two levels up to cpl/, like the
-  // other hand-written paths in this file (see loadPlayerIndexScript).
-  const overviewLink = DATA.meta.seasonStatus === 'current'
-    ? '<p class="playoffs-overview-link"><a class="app-link" href="../../playoffs/">Every division\u2019s playoffs →</a></p>'
+  // Every division's bracket on one page, opened on this dashboard's own
+  // season — the overview holds finished seasons as well as live ones. Not for
+  // an upcoming season, which the overview leaves out. Two levels up to cpl/,
+  // like the other hand-written paths in this file (see loadPlayerIndexScript).
+  const overviewSeason = DATA.meta.seasonStatus !== 'upcoming' && DATA.meta.seasonSlug;
+  const overviewLink = overviewSeason
+    ? `<p class="playoffs-overview-link"><a class="app-link" href="../../playoffs/?season=${encodeURIComponent(overviewSeason)}">Every division\u2019s playoffs →</a></p>`
     : '';
 
   // The heading lives in index.html with the other section headings, so it gets

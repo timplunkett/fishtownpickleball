@@ -101,6 +101,19 @@ function readCompiledAsOf(outDir, slug) {
   return match ? JSON.parse(match[1]) : '';
 }
 
+// Whether the league has posted any of a division's playoff bracket, read off
+// its data file the same way: the shard writes each top-level key of DATA at
+// the start of its own line, so an empty bracket is the one line
+// ` "playoffs": [],` and a posted one opens a list there instead. The landing
+// page needs to know this to offer the playoffs page only once a bracket
+// exists, and the catalog is the one file it loads.
+function readCompiledHasBracket(outDir, slug) {
+  const dataPath = path.join(outDir, `data-${slug}.js`);
+  if (!fs.existsSync(dataPath)) return false;
+  const match = /^ "playoffs": \[(\])?/m.exec(fs.readFileSync(dataPath, 'utf8'));
+  return !!match && !match[1];
+}
+
 // The playerId → rating lookup for a division this run did not recompile,
 // recovered the same way readCompiledAsOf recovers its timestamp: from the
 // data file already on disk rather than by re-deriving it from matchups.json.
@@ -157,6 +170,7 @@ function buildCatalog(rootDir, { asOfBySlug = new Map() } = {}) {
               || readCompiledAsOf(compiledDir, div.slug);
             return asOf ? { asOf } : {};
           })(),
+          ...(readCompiledHasBracket(compiledDir, div.slug) ? { bracket: true } : {}),
         })),
       };
     }).filter((season) => season.divisions.length);
@@ -198,6 +212,7 @@ module.exports = {
   buildCatalog,
   eachLeagueSeason,
   readCompiledAsOf,
+  readCompiledHasBracket,
   readCompiledRatings,
   readLeagueSeasons,
   readSeasonDivisions,

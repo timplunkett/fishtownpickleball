@@ -1,12 +1,11 @@
-// The landing page's two boxes (cpl/home.js) and the season archive
-// (cpl/archive/archive.js).
+// The landing page's two boxes (cpl/home.js), the links into the playoffs
+// page they carry, and the /cpl/archive/ stub that forwards there.
 //
 // The landing page is built from cpl/compiled/catalog.js, so the cases worth
 // pinning are the ones the old league-per-panel layout could not express: a
 // league between seasons, both leagues between seasons, and a season two
-// leagues both played. The archive page is built from its own
-// cpl/archive/compiled/data.js instead — those rows are read here and nowhere
-// else, and they grow with every finished season.
+// leagues both played. The playoffs page itself, finished seasons included, is
+// playoff-overview.test.js's.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -110,7 +109,7 @@ function makeDocument(ids) {
   };
 }
 
-function runPage(file, { catalog, ids, archive, hash = '', hidden = [] } = {}) {
+function runPage(file, { catalog, ids, playoffs, hash = '', search = '', hidden = [] } = {}) {
   const document = makeDocument(ids);
   // Elements the markup ships hidden, so a test can tell "the page showed it"
   // from "nothing touched it".
@@ -142,13 +141,14 @@ function runPage(file, { catalog, ids, archive, hash = '', hidden = [] } = {}) {
   context.pageListeners = {};
   context.location = {
     hash,
-    pathname: '/cpl/archive/',
+    search,
+    pathname: '/cpl/',
     get href() { return 'http://x/cpl/'; },
     set href(value) { navigated.push(value); },
   };
   context.window.location = context.location;
   if (catalog) context.CPL_CATALOG = catalog;
-  if (archive) context.CPL_ARCHIVE = archive;
+  if (playoffs) context.CPL_PLAYOFFS = playoffs;
 
   vm.runInNewContext(fs.readFileSync(path.join(CPL, 'compiled', 'shared.js'), 'utf8'), context);
   vm.runInNewContext(fs.readFileSync(file, 'utf8'), context, { filename: file });
@@ -183,9 +183,6 @@ function collect(root, pick) {
 
 const selectsIn = (root) => collect(root, (node) => (node.tagName === 'SELECT' ? node : undefined));
 // Every real option's value, skipping the disabled placeholder.
-// The stub does not synthesize a parent's innerHTML from appended children, so
-// asserting across a whole section means joining what its children hold.
-const htmlOf = (root) => (root.innerHTML || '') + (root.children || []).map(htmlOf).join('');
 const optionValues = (select) => [...select.innerHTML.matchAll(/<option value="([^"]+)"/g)].map((m) => m[1]);
 const textsIn = (root, className) => collect(
   root,
@@ -235,7 +232,7 @@ const BOTH_LIVE = {
 const HOME_IDS = [
   'now-select-host', 'now-empty', 'now-season', 'archive-panel', 'archive-summary',
   'archive-list', 'data-freshness', 'player-search', 'player-results', 'finder-hint',
-  'now-playoffs',
+  'now-playoffs', 'archive-link',
 ];
 
 function runHome(catalog) {
@@ -303,10 +300,31 @@ test('both leagues between seasons reads as a lull, not a fault', () => {
   assert.equal(app.el('now-playoffs').hidden, true);
 });
 
-// The markup ships it hidden, as it does the empty line.
-test('the playoff overview link shows while anything is being played', () => {
+// The markup ships it hidden, as it does the empty line. A live season whose
+// league has posted no bracket yet would open on a page of pod tables saying
+// the draw is not out, so the link waits for one.
+test('the playoff overview link waits for a live division to have a bracket', () => {
   const app = runHome(BOTH_LIVE);
+  assert.equal(app.el('now-playoffs').hidden, true);
+  assert.equal(app.el('now-playoffs').innerHTML, '');
+});
+
+// A bracket in an archived season is not one being played.
+test('a finished season\'s bracket does not bring the playoff overview link back', () => {
+  const catalog = JSON.parse(JSON.stringify(BOTH_LIVE));
+  catalog.leagues[0].seasons[1].divisions[0].bracket = true;
+  const app = runHome(catalog);
+  assert.equal(app.el('now-playoffs').hidden, true);
+});
+
+// Opened on the season with the bracket. With two seasons live the page
+// would otherwise open on the newer one, which here has none.
+test('the playoff overview link shows once a live division has a bracket, opening its season', () => {
+  const catalog = JSON.parse(JSON.stringify(BOTH_LIVE));
+  catalog.leagues[0].seasons[0].divisions[1].bracket = true;
+  const app = runHome(catalog);
   assert.equal(app.el('now-playoffs').hidden, false);
+  assert.match(app.el('now-playoffs').innerHTML, /<a href="playoffs\/\?season=2026-fall" class="app-link">Playoff overview →<\/a>/);
 });
 
 test('a travel option is a bare bracket and a local one names its club', () => {
@@ -459,6 +477,12 @@ test('the archive box is hidden until a season has finished', () => {
 
 test('the archive box counts what is behind the link and names the seasons', () => {
   const app = runHome(BOTH_LIVE);
+  // Each season is a link to it on the playoffs page, and so is the box's own
+  // link, to the newest one: the archive page opened on it, at the top.
+  const seasons = collect(app.el('archive-list'), (node) => (node.className === 'archive-list-season' ? node : undefined));
+  assert.deepEqual(seasons.map((node) => node.tagName), ['A']);
+  assert.equal(seasons[0].getAttribute('href'), 'playoffs/?season=2026-spring');
+  assert.equal(app.el('archive-link').getAttribute('href'), 'playoffs/?season=2026-spring');
   assert.equal(app.el('archive-panel').hidden, false);
   assert.equal(app.el('archive-summary').textContent, '1 finished season · 1 division');
   assert.deepEqual(
@@ -524,323 +548,6 @@ test('a season both leagues played is listed once, naming both', () => {
   assert.equal(app.el('archive-summary').textContent, '1 finished season · 2 divisions');
 });
 
-// --- The archive page ------------------------------------------------------
-
-const ARCHIVE_IDS = ['archive-host', 'archive-empty', 'archive-toc'];
-
-const ARCHIVE_ROWS = {
-  rows: [
-    {
-      season: '2026-spring',
-      seasonLabel: 'Spring 2026',
-      order: 20261,
-      league: 'travel',
-      slug: 'dddd4444',
-      division: '4.5',
-      teams: 12,
-      matches: 65,
-      basis: 'playoffs',
-      thirdFromStandings: false,
-      places: ['Alpha', 'Bravo', 'Charlie'],
-    },
-    {
-      season: '2026-spring',
-      seasonLabel: 'Spring 2026',
-      order: 20261,
-      league: 'travel',
-      slug: 'eeee5555',
-      division: '3.5',
-      teams: 10,
-      matches: 55,
-      basis: 'playoffs',
-      thirdFromStandings: true,
-      places: ['Delta', 'Echo', 'Foxtrot'],
-    },
-    {
-      season: '2025-fall',
-      seasonLabel: 'Fall 2025',
-      order: 20253,
-      league: 'local',
-      slug: 'ffff6666',
-      division: '3.0',
-      clubName: 'Flemington',
-      teams: 6,
-      matches: 30,
-      basis: 'standings',
-      thirdFromStandings: true,
-      places: ['Golf', 'Hotel'],
-    },
-  ],
-};
-
-// Two divisions of one club, then one of another — what a local season looks
-// like once its rows are sorted by club.
-const CLUBBED_ROWS = {
-  rows: [
-    {
-      season: '2026-summer',
-      seasonLabel: 'Summer 2026',
-      order: 20262,
-      league: 'local',
-      slug: 'aaaa0001',
-      division: '3.0',
-      clubName: 'Flemington',
-      teams: 6,
-      matches: 30,
-      basis: 'standings',
-      thirdFromStandings: true,
-      places: ['India', 'Juliett', 'Kilo'],
-    },
-    {
-      season: '2026-summer',
-      seasonLabel: 'Summer 2026',
-      order: 20262,
-      league: 'local',
-      slug: 'aaaa0002',
-      division: '4.0',
-      clubName: 'Flemington',
-      teams: 6,
-      matches: 30,
-      basis: 'standings',
-      thirdFromStandings: true,
-      places: ['Lima', 'Mike', 'November'],
-    },
-    {
-      season: '2026-summer',
-      seasonLabel: 'Summer 2026',
-      order: 20262,
-      league: 'local',
-      slug: 'aaaa0003',
-      division: '3.5',
-      clubName: 'Bounce - Philly',
-      teams: 6,
-      matches: 30,
-      basis: 'playoffs',
-      thirdFromStandings: false,
-      places: ['Oscar', 'Papa', 'Quebec'],
-    },
-  ],
-};
-
-function runArchive(archive) {
-  const app = runPage(path.join(CPL, 'archive', 'archive.js'), { ids: ARCHIVE_IDS, archive });
-  return app;
-}
-
-test('the archive groups rows into a table per season, newest first', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  const blocks = app.el('archive-host').children;
-  assert.equal(blocks.length, 2);
-  assert.match(blocks[0].innerHTML, /Spring 2026/);
-  assert.match(blocks[0].innerHTML, /2 divisions/);
-  assert.match(blocks[1].innerHTML, /Fall 2025/);
-  assert.match(blocks[1].innerHTML, /1 division/);
-});
-
-// The medals belong to the column headers. Repeating one on every row of a
-// nineteen-row table is decoration rather than information.
-test('medals head the columns and appear nowhere in the rows', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  // One section at a time: the page holds a table per season, so slicing across
-  // all of them would read the second season's header as part of the first
-  // season's body.
-  const html = htmlOf(app.el('archive-host').children[0]);
-  const head = html.slice(html.indexOf('<thead>'), html.indexOf('</thead>'));
-  const body = html.slice(html.indexOf('<tbody>'));
-  ['🥇', '🥈', '🥉'].forEach((medal) => {
-    assert.ok(head.includes(medal), 'the header lost ' + medal);
-    assert.ok(!body.includes(medal), medal + ' is still being repeated on the rows');
-  });
-  assert.ok(body.includes('Alpha') && body.includes('Bravo') && body.includes('Charlie'));
-});
-
-// Both kinds of row sit in this table at once, and "first place" means two
-// different things between them, so each row says which it is.
-test('a row states whether playoffs or the regular season decided it', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  const html = htmlOf(app.el('archive-host'));
-  assert.ok(html.includes('>Playoffs<'), 'no playoff tag');
-  assert.ok(html.includes('>Regular season<'), 'no regular-season tag');
-});
-
-// Third place with no match behind it is left empty. These brackets have two
-// beaten semi-finalists and no third-place match, so naming either one puts a
-// team under a bronze medal it did not win.
-test('a bronze nobody played for is left blank, and one that was is shown', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  const rowsHtml = htmlOf(app.el('archive-host')).split('<tr>');
-  const played = rowsHtml.find((chunk) => chunk.includes('Alpha'));
-  const unearned = rowsHtml.find((chunk) => chunk.includes('Delta'));
-  assert.ok(played.includes('Charlie'), 'a bronze that was won on court went missing');
-  assert.ok(!unearned.includes('Foxtrot'), 'a team was shown under a bronze it did not win');
-  assert.match(unearned, /arch-none/);
-});
-
-// A division too small to fill the podium, or a bracket that stopped early.
-test('a place nobody filled is an empty cell', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  assert.match(htmlOf(app.el('archive-host').children[1]), /arch-none/);
-});
-
-// Four Summer 2026 clubs run more than one division, and repeating the club on
-// every row was most of the table's width.
-test('a club heads a run of its divisions instead of repeating on each row', () => {
-  const app = runArchive(CLUBBED_ROWS);
-  const html = htmlOf(app.el('archive-host'));
-  assert.equal((html.match(/Flemington/g) || []).length, 1, 'the club is repeated per row');
-  assert.ok(
-    html.includes('<tr class="arch-group"><th scope="colgroup" colspan="5">Flemington</th></tr>'),
-    'no club group row spanning the table',
-  );
-  // And the division cells hold only their bracket.
-  assert.ok(html.includes('>3.0</a>') && html.includes('>4.0</a>'));
-});
-
-test('a travel division, having no club, gets no group row', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  assert.ok(!htmlOf(app.el('archive-host').children[0]).includes('arch-group'));
-});
-
-test('a division links to its own frozen dashboard, two directories up', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  const html = htmlOf(app.el('archive-host'));
-  assert.match(html, /href="\.\.\/travel\/2026-spring\/\?d=dddd4444"/);
-  assert.match(html, /href="\.\.\/local\/2025-fall\/\?d=ffff6666"/);
-});
-
-test('a local division names its club beside the bracket', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  assert.match(app.el('archive-host').children[1].innerHTML, /Flemington/);
-});
-
-test('an archive with nothing in it says so', () => {
-  const app = runArchive({ rows: [] });
-  assert.equal(app.el('archive-host').children.length, 0);
-  assert.equal(app.el('archive-empty').hidden, false);
-});
-
-// data.js is a separate file with its own cache entry, so it can be the one
-// thing that fails to load. The page has to say so rather than sit blank.
-test('a missing archive dataset leaves the page saying so, not empty', () => {
-  const app = runArchive(undefined);
-  assert.equal(app.el('archive-empty').hidden, false);
-});
-
-// --- The season strip ------------------------------------------------------
-//
-// The same sticky strip of pills the division dashboards carry. This page stacks
-// a table per season down one column, so by the fourth or fifth season the ones
-// at the bottom are only reachable by scrolling past every division above them.
-
-const chip = (app, id) => (app.el('archive-toc').chips || new Map()).get(id);
-// Reading the strip's chips is what builds them, so ask for them before looking
-// one up.
-const readChips = (app) => app.el('archive-toc').querySelectorAll('a[href^="#"]');
-
-test('every season gets an id and a pill that points at it', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  const strip = app.el('archive-toc');
-  assert.equal(strip.hidden, false);
-  assert.deepEqual(
-    app.el('archive-host').children.map((section) => section.id),
-    ['season-2026-spring', 'season-2025-fall'],
-  );
-  assert.match(strip.innerHTML, /href="#season-2026-spring">Spring 2026</);
-  assert.match(strip.innerHTML, /href="#season-2025-fall">Fall 2025</);
-  // Newest first, the same order as the sections themselves.
-  assert.ok(
-    strip.innerHTML.indexOf('season-2026-spring') < strip.innerHTML.indexOf('season-2025-fall'),
-  );
-  // The way back up, which the sections themselves cannot offer.
-  assert.match(strip.innerHTML, /class="toc-top"/);
-  // Nothing collapses on this page, so there is nothing to collapse all of.
-  assert.ok(!strip.innerHTML.includes('toc-bulk'), 'a bulk control with nothing to act on');
-});
-
-test('a single archived season gets no strip', () => {
-  const oneSeason = { rows: ARCHIVE_ROWS.rows.filter((row) => row.season === '2025-fall') };
-  const app = runArchive(oneSeason);
-  // The whole page is already on screen; a bar offering to take you to the only
-  // thing on it is noise.
-  assert.equal(app.el('archive-toc').hidden, true);
-  assert.equal(app.el('archive-toc').innerHTML, '');
-});
-
-test('an empty archive builds no strip at all', () => {
-  const app = runArchive({ rows: [] });
-  assert.equal(app.el('archive-toc').innerHTML, '');
-});
-
-test('the strip marks the season whose top has passed under it', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  const [spring, fall] = app.el('archive-host').children;
-  readChips(app);
-  const marked = () => ['season-2026-spring', 'season-2025-fall']
-    .filter((id) => chip(app, id) && chip(app, id).className === 'toc-current');
-
-  // At the top of the page: both seasons below the strip, so the first one.
-  spring.rect = { ...spring.rect, top: 400, bottom: 1000 };
-  fall.rect = { ...fall.rect, top: 1000, bottom: 1600 };
-  app.fire('scroll');
-  assert.deepEqual(marked(), ['season-2026-spring']);
-  assert.equal(chip(app, 'season-2026-spring').getAttribute('aria-current'), 'true');
-
-  // Scrolled on until Fall 2025 is under the strip.
-  spring.rect = { ...spring.rect, top: -600, bottom: 0 };
-  fall.rect = { ...fall.rect, top: 20, bottom: 700 };
-  app.fire('scroll');
-  assert.deepEqual(marked(), ['season-2025-fall'], 'exactly one season is current');
-  assert.equal(chip(app, 'season-2026-spring').getAttribute('aria-current'), undefined);
-});
-
-test('the strip publishes its height for the scroll margin to spend', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  // The stub's boxes are 40px tall. What matters is that it is published at all:
-  // the stylesheet spends it as each season's scroll-margin, so a pill lands its
-  // season below the strip rather than behind it.
-  assert.equal(app.rootStyle().getPropertyValue('--toc-height'), '40px');
-});
-
-test('a pill scrolls to its season and puts it in the URL', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  let prevented = false;
-  app.el('archive-toc').fire('click', {
-    target: { closest: (selector) => (selector === '.toc-top' ? null : { getAttribute: () => '#season-2025-fall' }) },
-    preventDefault() { prevented = true; },
-  });
-  assert.equal(app.el('archive-host').children[1].scrolledIntoView, true);
-  assert.deepEqual(app.replaced, ['#season-2025-fall']);
-  // The browser's own jump would land the season behind the sticky strip.
-  assert.equal(prevented, true, 'the default jump was left to happen as well');
-});
-
-test('Top goes back to the heading and takes the fragment out of the URL', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  app.el('archive-toc').fire('click', {
-    target: { closest: (selector) => (selector === '.toc-top' ? { tagName: 'BUTTON' } : null) },
-  });
-  // Read field by field: the object comes from the vm realm, so it is
-  // structurally equal to this one but not the same kind of object.
-  assert.equal(app.scrolled.length, 1);
-  assert.equal(app.scrolled[0].top, 0);
-  assert.equal(app.scrolled[0].behavior, 'smooth');
-  // Otherwise a reload would drop straight back to the season just left.
-  assert.deepEqual(app.replaced, ['/cpl/archive/']);
-});
-
-test('a season fragment the page was opened with is applied once it has content', () => {
-  // The browser cannot do this itself: nothing on this page is in the document
-  // when it parses the URL.
-  const app = runPage(path.join(CPL, 'archive', 'archive.js'), {
-    ids: ARCHIVE_IDS,
-    archive: ARCHIVE_ROWS,
-    hash: '#season-2025-fall',
-  });
-  assert.equal(app.el('archive-host').children[1].scrolledIntoView, true);
-  // Applied, not re-stated: the fragment is already in the URL.
-  assert.deepEqual(app.replaced, []);
-});
-
 // --- Link styling ----------------------------------------------------------
 //
 // The archive's division links once carried a class that set body colour, no
@@ -854,7 +561,7 @@ test('every link class the pages emit is defined in a stylesheet', () => {
     .join('\n');
 
   const sources = [
-    'index.html', 'home.js', 'archive/index.html', 'archive/archive.js',
+    'index.html', 'home.js', 'archive/index.html',
     'dupr-audit/index.html', 'playoffs/index.html', 'playoffs/playoffs.js',
   ].map((file) => fs.readFileSync(path.join(CPL, file), 'utf8')).join('\n');
 
@@ -909,7 +616,7 @@ test('only links that leave the site are accented', () => {
 
   // And the site's own links are still relative, or the rule above catches them
   // by mistake.
-  const pages = ['index.html', 'archive/index.html', 'archive/archive.js', 'home.js', 'playoffs/index.html', 'playoffs/playoffs.js']
+  const pages = ['index.html', 'archive/index.html', 'home.js', 'playoffs/index.html', 'playoffs/playoffs.js']
     .map((file) => fs.readFileSync(path.join(CPL, file), 'utf8')).join('\n');
   assert.ok(
     !/<a[^>]*href="https:\/\/fishtownpickleball/.test(pages),
@@ -926,41 +633,48 @@ test('the opt-outs are the two documented ones and they carry their own affordan
   assert.match(css, /\.player-result-entry:hover/, 'the finder rows have no hover state');
 });
 
-test('the archive division links carry a styled link class', () => {
-  const app = runArchive(ARCHIVE_ROWS);
-  const html = htmlOf(app.el('archive-host'));
-  assert.ok(html.includes('<a class="app-link"'), 'division links lost their link styling');
-  assert.ok(!html.includes('arch-link'), 'the old unstyled class is back');
-});
-
-// The archive page sets each section's innerHTML in one go, so its heading is
-// markup rather than a child element — collect() cannot see it.
-const seasonHeadings = (app) => app.el('archive-host').children
-  .map((section) => (/tier-head">([^<]*)</.exec(section.innerHTML) || [])[1])
-  .filter(Boolean);
-
 // --- Season ordering -------------------------------------------------------
 //
-// The Archive box on the landing page and the sections on /cpl/archive/ list
-// the same seasons, and they used to sort them differently: the page took the
-// order the compiler emits, which walks league by league, so a local season
-// landed after every travel one however recently it was played. They share one
-// comparator now, and these hold them to it.
+// The Archive box on the landing page and the season pills on the playoffs
+// page list the same finished seasons, and the archive page once sorted them
+// differently from the box: it took the order the compiler emits, which walks
+// league by league, so a local season landed after every travel one however
+// recently it was played. They share one comparator, and these hold them to it.
 
-test('the archive page orders seasons newest first, not league by league', () => {
+const PLAYOFFS_IDS = ['playoffs-host', 'playoffs-empty', 'playoffs-toc', 'playoffs-seasons', 'playoffs-freshness'];
+
+function runPlayoffs(divisions, options = {}) {
+  return runPage(path.join(CPL, 'playoffs', 'playoffs.js'), { ids: PLAYOFFS_IDS, playoffs: { divisions }, ...options });
+}
+
+// A finished division with nothing more than the page needs to list it.
+const finishedRow = (seasonSlug, label, order, league, slug, extra = {}) => ({
+  season: seasonSlug,
+  seasonLabel: label,
+  order,
+  status: 'archived',
+  league,
+  slug,
+  division: '3.5',
+  teams: 6,
+  stage: 'final',
+  decidedBy: 'standings',
+  podium: ['A', 'B', 'C'],
+  regular: { played: 30, total: 30 },
+  ...extra,
+});
+
+const seasonPills = (app) => [...app.el('playoffs-seasons').innerHTML.matchAll(/<a [^>]*>([^<]*)<\/a>/g)].map((m) => m[1]);
+
+test('the playoffs page orders seasons newest first, not league by league', () => {
   // Rows arrive travel-first, which is the order the compiler emits them in.
   // Summer 2026 is local and the most recent, so it has to climb to the top.
-  const app = runArchive({
-    rows: [
-      { ...ARCHIVE_ROWS.rows[0] },
-      { season: '2025-fall', seasonLabel: 'Fall 2025', order: 20253, league: 'travel', slug: 'a1', division: '3.5', basis: 'standings', thirdFromStandings: true, places: ['A'] },
-      { season: '2026-summer', seasonLabel: 'Summer 2026', order: 20262, league: 'local', slug: 'b1', division: '3.0', clubName: 'Flemington', basis: 'standings', thirdFromStandings: true, places: ['B'] },
-    ],
-  });
-  assert.deepEqual(
-    seasonHeadings(app),
-    ['Summer 2026', 'Spring 2026', 'Fall 2025'],
-  );
+  const app = runPlayoffs([
+    finishedRow('2026-spring', 'Spring 2026', 20261, 'travel', 'a0'),
+    finishedRow('2025-fall', 'Fall 2025', 20253, 'travel', 'a1'),
+    finishedRow('2026-summer', 'Summer 2026', 20262, 'local', 'b1', { clubName: 'Flemington' }),
+  ]);
+  assert.deepEqual(seasonPills(app), ['Summer 2026', 'Spring 2026', 'Fall 2025']);
 });
 
 test('the two pages order the same seasons the same way', () => {
@@ -993,39 +707,57 @@ test('the two pages order the same seasons the same way', () => {
   const box = runHome(catalog);
   const boxOrder = textsIn(box.el('archive-list'), 'archive-list-season');
 
-  // The archive page, via its own rows — deliberately shuffled, since the point
-  // is that neither page depends on the order it is handed.
-  const page = runArchive({
-    rows: seasons.map((entry, i) => ({
-      season: entry.slug,
-      seasonLabel: entry.label,
-      order: entry.order,
-      league: 'travel',
-      slug: `s${i}`,
-      division: '3.5',
-      basis: 'standings',
-      thirdFromStandings: true,
-      places: ['A'],
-    })),
-  });
-  const pageOrder = seasonHeadings(page);
+  // The playoffs page, via its own rows — deliberately shuffled, since the
+  // point is that neither page depends on the order it is handed.
+  const page = runPlayoffs(seasons.map((entry, i) => finishedRow(entry.slug, entry.label, entry.order, 'travel', `s${i}`)));
 
-  assert.deepEqual(pageOrder, boxOrder, 'the archive page and the Archive box disagree');
-  assert.deepEqual(pageOrder, ['Summer 2026', 'Spring 2026', 'Fall 2025']);
+  assert.deepEqual(seasonPills(page), boxOrder, 'the playoffs page and the Archive box disagree');
+  assert.deepEqual(boxOrder, ['Summer 2026', 'Spring 2026', 'Fall 2025']);
 });
 
 // Slugs read <year>-<name>, so sorting them as strings puts Summer above Fall
 // within a year. The numeric stamp is what prevents that, and it is the trap
 // both pages fell into independently.
 test('seasons of one year order chronologically, not alphabetically', () => {
-  const rows = [
-    { season: '2026-fall', seasonLabel: 'Fall 2026', order: 20263, league: 'travel', slug: 'f1', division: '3.5', basis: 'standings', thirdFromStandings: true, places: ['A'] },
-    { season: '2026-summer', seasonLabel: 'Summer 2026', order: 20262, league: 'travel', slug: 's1', division: '3.5', basis: 'standings', thirdFromStandings: true, places: ['A'] },
-    { season: '2026-spring', seasonLabel: 'Spring 2026', order: 20261, league: 'travel', slug: 'p1', division: '3.5', basis: 'standings', thirdFromStandings: true, places: ['A'] },
-  ];
-  const app = runArchive({ rows: rows.slice().reverse() });
-  assert.deepEqual(
-    seasonHeadings(app),
-    ['Fall 2026', 'Summer 2026', 'Spring 2026'],
-  );
+  const app = runPlayoffs([
+    finishedRow('2026-spring', 'Spring 2026', 20261, 'travel', 'p1'),
+    finishedRow('2026-summer', 'Summer 2026', 20262, 'travel', 's1'),
+    finishedRow('2026-fall', 'Fall 2026', 20263, 'travel', 'f1'),
+  ]);
+  assert.deepEqual(seasonPills(app), ['Fall 2026', 'Summer 2026', 'Spring 2026']);
+});
+
+// --- The /cpl/archive/ stub ------------------------------------------------
+//
+// Links to the archive were shared before it moved onto the playoffs page, and
+// its links to one season carried #season-<slug>. The stub forwards both.
+
+function runArchiveStub(hash) {
+  const html = fs.readFileSync(path.join(CPL, 'archive', 'index.html'), 'utf8');
+  const script = /<script>([^]*?)<\/script>/.exec(html);
+  assert.ok(script, 'the archive stub has no inline forwarding script');
+  const replaced = [];
+  const context = { location: { hash, replace: (url) => replaced.push(url) } };
+  context.window = context;
+  vm.runInNewContext(script[1], context);
+  return replaced;
+}
+
+test('the archive URL forwards to the playoffs page', () => {
+  assert.deepEqual(runArchiveStub(''), ['../playoffs/']);
+});
+
+test('an archive link to one season forwards to that season', () => {
+  assert.deepEqual(runArchiveStub('#season-2026-spring'), ['../playoffs/?season=2026-spring']);
+});
+
+test('a fragment that is not a season is not carried across', () => {
+  assert.deepEqual(runArchiveStub('#season-"><script>'), ['../playoffs/']);
+  assert.deepEqual(runArchiveStub('#division-aaaa1111'), ['../playoffs/']);
+});
+
+test('without scripts the archive URL still gets to the playoffs page', () => {
+  const html = fs.readFileSync(path.join(CPL, 'archive', 'index.html'), 'utf8');
+  assert.match(html, /<noscript><meta http-equiv="refresh" content="0; url=\.\.\/playoffs\/"><\/noscript>/);
+  assert.match(html, /<a href="\.\.\/playoffs\/">/);
 });

@@ -18,7 +18,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const {
-  buildBracket, divisionPlayoffs, pairForNextRound, rankPod, roundName,
+  buildBracket, divisionPlayoffs, finalPlayoffs, pairForNextRound, rankPod, roundName,
 } = require('../modules/playoff-outputs');
 const { podiumOf } = require('../modules/archive-outputs');
 const { CPL, archivedDivisions, compiledData } = require('./helpers/compiled');
@@ -515,7 +515,7 @@ function makeElement() {
   return element;
 }
 
-function runPage(divisions, { now = Date.UTC(2026, 0, 1, 12) } = {}) {
+function runPage(divisions, { now = Date.UTC(2026, 0, 1, 12), search = '', hash = '' } = {}) {
   const elements = new Map();
   const document = {
     getElementById(id) {
@@ -538,7 +538,7 @@ function runPage(divisions, { now = Date.UTC(2026, 0, 1, 12) } = {}) {
     document,
     Date: FixedDate,
     URLSearchParams,
-    location: { hash: '', pathname: '/cpl/playoffs/' },
+    location: { hash, search, pathname: '/cpl/playoffs/' },
     history: { replaceState() {} },
     addEventListener() {},
     requestAnimationFrame: (fn) => fn(),
@@ -752,4 +752,198 @@ test('Coming up breaks a tie in start time by division, in page order', () => {
     '8:00 PM B1',
     '8:00 PM B2',
   ]);
+});
+
+// --- Finished seasons ------------------------------------------------------------------
+//
+// The page holds the finished seasons the archive page used to list, one season
+// at a time beside the live ones. Everything the archive showed has a place
+// here: the podium with all three places (third left blank where no match
+// decided it), what decided it, each division's frozen dashboard, the club
+// beside a local bracket, and the seasons newest first.
+
+// Every finished division ends on this page the way the archive's rule
+// (podiumOf) says it ended: decided by the bracket with the same three places,
+// or by the regular-season table with its top three. Both kinds have to be
+// there, or the check proves nothing about one of them.
+test('every archived division ends here the way podiumOf says it ended', () => {
+  const kinds = { playoffs: 0, standings: 0, standingsWithBracket: 0 };
+  for (const division of archivedDivisions()) {
+    const data = compiledData(division);
+    const podium = podiumOf(data);
+    const out = finalPlayoffs(data);
+    kinds[podium.basis] += 1;
+    assert.equal(out.decidedBy, podium.basis, division.label);
+    assert.equal(out.stage, podium.basis === 'playoffs' ? 'decided' : 'final', division.label);
+    // The archive left third blank when no bronze match decided it.
+    const archived = podium.places.slice(0, 3);
+    if (podium.basis === 'playoffs' && podium.thirdFromStandings) archived.length = Math.min(archived.length, 2);
+    assert.deepEqual(out.podium.slice(0, 3), archived, `${division.label} lost or changed a podium place`);
+    assert.equal(out.leaders, undefined, `${division.label} still lists pod leaders`);
+    assert.equal(out.drawPending, undefined, `${division.label} still waits on a draw`);
+    assert.ok(!(out.rounds || []).some((round) => round.projected), `${division.label} projects a round`);
+    if (podium.basis === 'standings' && out.rounds && out.rounds.length) kinds.standingsWithBracket += 1;
+  }
+  assert.ok(kinds.playoffs >= 10, `only ${kinds.playoffs} archived divisions decided by playoffs`);
+  assert.ok(kinds.standings >= 2, `only ${kinds.standings} archived divisions decided by the table`);
+  assert.ok(kinds.standingsWithBracket >= 1, 'no archived division with an unplayed final to check');
+});
+
+// The catalog's bracket flag, which the landing page decides its playoffs link
+// on, against what each finished division's data actually holds. Both answers
+// have to turn up, or the check proves nothing about one of them.
+test('the catalog marks a division as having a bracket exactly when its data holds one', () => {
+  const { readCompiledHasBracket } = require('../modules/catalog');
+  const seen = new Set();
+  for (const division of archivedDivisions()) {
+    const expected = compiledData(division).playoffs.length > 0;
+    assert.equal(readCompiledHasBracket(path.dirname(division.file), division.slug), expected, division.label);
+    seen.add(expected);
+  }
+  assert.deepEqual([...seen].sort(), [false, true]);
+});
+
+const LIVE = (fields) => row({ status: 'current', ...fields });
+const DONE = (fields) => row({ season: '2098-fall', seasonLabel: 'Fall 2098', order: 20983, status: 'archived', ...fields });
+
+// A small finished bracket: semi-finals, then a final and a bronze match.
+const MEDAL_TEAMS = ['T1', 'T2', 'T3', 'T4'].map((name) => team(name, 'A'));
+const MEDAL_ROUNDS = [
+  match(1, 'T1', 'T4', 'home', 1, 4),
+  match(1, 'T2', 'T3', 'home', 2, 3),
+  match(2, 'T1', 'T2', 'away', 1, 2),
+  match(2, 'T4', 'T3', 'home', 3, 4),
+];
+
+const finished = (playoffs, extra = {}) => finalPlayoffs({ teams: MEDAL_TEAMS, matches: [], meta: {}, playoffs, ...extra });
+
+const seasonNav = (page) => page.el('playoffs-seasons');
+const pills = (page) => [...seasonNav(page).innerHTML.matchAll(/<a href="([^"]*)"([^>]*)>([^<]*)<\/a>/g)]
+  .map(([, href, attrs, text]) => ({ href, current: attrs.includes('aria-current="page"'), text }));
+
+test('the page opens on the live season, with a pill for every season', () => {
+  const page = runPage([
+    LIVE({ slug: 'aaaa0001', division: '3.0', ...divisionPlayoffs({ teams: CROSSED_TEAMS, playoffs: CROSSED_ROUND_1, matches: [] }) }),
+    DONE({ slug: 'bbbb0001', division: '3.5', ...finished(MEDAL_ROUNDS) }),
+  ]);
+  assert.equal(seasonNav(page).hidden, false);
+  assert.deepEqual(pills(page), [
+    { href: '?season=2099-spring', current: true, text: 'Spring 2099 · live' },
+    { href: '?season=2098-fall', current: false, text: 'Fall 2098' },
+  ]);
+  // One season at a time.
+  assert.ok(page.html.includes('id="division-aaaa0001"'));
+  assert.ok(!page.html.includes('id="division-bbbb0001"'), 'a finished season is drawn under the live one');
+});
+
+test('with nothing live, the newest finished season opens', () => {
+  const page = runPage([
+    DONE({ season: '2097-fall', seasonLabel: 'Fall 2097', order: 20973, slug: 'cccc0001', division: '3.0', ...finished(MEDAL_ROUNDS) }),
+    DONE({ slug: 'bbbb0001', division: '3.5', ...finished(MEDAL_ROUNDS) }),
+  ]);
+  assert.deepEqual(pills(page).filter((pill) => pill.current).map((pill) => pill.text), ['Fall 2098']);
+  assert.ok(page.html.includes('id="division-bbbb0001"'));
+});
+
+test('?season= opens that season, and an unknown one falls back to the live season', () => {
+  const divisions = [
+    LIVE({ slug: 'aaaa0001', division: '3.0', ...divisionPlayoffs({ teams: CROSSED_TEAMS, playoffs: CROSSED_ROUND_1, matches: [] }) }),
+    DONE({ slug: 'bbbb0001', division: '3.5', ...finished(MEDAL_ROUNDS) }),
+  ];
+  const named = runPage(divisions, { search: '?season=2098-fall' });
+  assert.ok(named.html.includes('id="division-bbbb0001"'));
+  assert.ok(!named.html.includes('id="division-aaaa0001"'));
+  assert.deepEqual(pills(named).filter((pill) => pill.current).map((pill) => pill.text), ['Fall 2098']);
+
+  const unknown = runPage(divisions, { search: '?season=1999-spring' });
+  assert.ok(unknown.html.includes('id="division-aaaa0001"'));
+});
+
+// What /cpl/archive/ links to one season carried. The stub turns them into
+// ?season=, but a copy of this page reached with the old fragment still works.
+test('a #season- fragment opens that season', () => {
+  const page = runPage([
+    LIVE({ slug: 'aaaa0001', division: '3.0', ...divisionPlayoffs({ teams: CROSSED_TEAMS, playoffs: CROSSED_ROUND_1, matches: [] }) }),
+    DONE({ slug: 'bbbb0001', division: '3.5', ...finished(MEDAL_ROUNDS) }),
+  ], { hash: '#season-2098-fall' });
+  assert.ok(page.html.includes('id="division-bbbb0001"'));
+});
+
+test('a single season gets no season pills', () => {
+  const page = runPage([DONE({ slug: 'bbbb0001', division: '3.5', ...finished(MEDAL_ROUNDS) })]);
+  assert.equal(seasonNav(page).hidden, true);
+});
+
+// The archive said this at the top of the page: a reader who follows a link
+// from here to a frozen dashboard needs to know why its numbers stopped moving.
+test('a finished season says it no longer updates, and nothing of it is coming up', () => {
+  // A final nobody played, scheduled in the future of the pinned clock: on a
+  // live page it would be listed as coming up.
+  const unplayed = MEDAL_ROUNDS.slice(0, 2).concat({ ...match(2, 'T1', 'T2', null, 1, 2), complete: false, time: '2026-01-07T19:00:00' });
+  const page = runPage([DONE({ slug: 'bbbb0001', division: '3.5', ...finished(unplayed) })]);
+  assert.match(page.el('playoffs-freshness').textContent, /^Fall 2098 · finished, .*Nothing here updates any more\.$/);
+  assert.ok(!page.html.includes('id="coming-up"'), 'a finished season has a Coming up');
+  assert.ok(!page.html.includes('Alive'), 'a finalist of a finished season reads as alive');
+  assert.ok(page.html.includes('Final not played'));
+  assert.ok(!page.html.includes('still alive'));
+  // Nor is its old date a fixture, or its unfinished round the one in play.
+  assert.ok(!page.html.includes('Wed, Jan 7'), 'the unplayed final shows its date as if still to come');
+  assert.ok(page.html.includes('<div class="pb-meta">Not played</div>'));
+  assert.ok(!page.html.includes('po-round is-current'), 'a finished season has a round in progress');
+});
+
+// Both kinds sit side by side, and "first place" means two different things
+// between them, so each division says which it is — as the archive's
+// "Decided by" column did.
+test('a finished division says whether playoffs or the regular season decided it', () => {
+  const page = runPage([
+    DONE({ slug: 'bbbb0001', division: '3.5', ...finished(MEDAL_ROUNDS) }),
+    DONE({ slug: 'bbbb0002', division: '4.0', ...finished([]) }),
+  ]);
+  assert.ok(page.html.includes('<span class="po-stage is-decided" title="Decided by the playoff bracket.">Playoffs</span>'));
+  assert.ok(page.html.includes('<span class="po-stage is-final" title="No playoff final was played, so this is the final regular-season table.">Regular season</span>'));
+  assert.ok(page.html.includes('2 divisions · 1 decided by the playoffs · 1 by the regular season'));
+});
+
+test('the whole podium is on the tile and the section, and a bronze nobody played for stays blank', () => {
+  const noBronze = MEDAL_ROUNDS.slice(0, 3);
+  const page = runPage([
+    DONE({ slug: 'bbbb0001', division: '3.5', ...finished(MEDAL_ROUNDS) }),
+    DONE({ slug: 'bbbb0002', division: '4.0', ...finished(noBronze) }),
+  ]);
+  const tile = (slug) => new RegExp(`<a class="po-tile[^"]*" href="#division-${slug}">[^]*?</a>`).exec(page.html)[0];
+  const section = (slug) => new RegExp(`<section class="po-section po-division" id="division-${slug}">[^]*?</section>`).exec(page.html)[0];
+
+  // Won on court: T2 beat T1 in the final, T4 beat T3 for bronze.
+  for (const html of [tile('bbbb0001'), section('bbbb0001')]) {
+    assert.match(html, /title="First place"><span aria-hidden="true">🥇<\/span> (<a [^>]*>)?T2/);
+    assert.match(html, /title="Second place"><span aria-hidden="true">🥈<\/span> (<a [^>]*>)?T1/);
+    assert.match(html, /title="Third place"><span aria-hidden="true">🥉<\/span> (<a [^>]*>)?T4/);
+  }
+  // Two beaten semi-finalists and nothing between them: no third place at all.
+  for (const html of [tile('bbbb0002'), section('bbbb0002')]) {
+    assert.ok(html.includes('🥈'));
+    assert.ok(!html.includes('🥉'), 'a team was put under a bronze it did not win');
+  }
+});
+
+test('a division decided on the regular-season table shows its top three, not a draw to come', () => {
+  const page = runPage([DONE({ slug: 'bbbb0002', division: '4.0', ...finished([]) })]);
+  assert.ok(page.html.includes('No playoff final was played, so this is the top of the final regular-season table.'));
+  assert.ok(page.html.includes('won by T1 on the regular-season table'));
+  assert.ok(!page.html.includes('po-pods'), 'pod leaders on a finished season');
+  assert.ok(!page.html.includes('once the league posts it'), 'a finished season waits for a bracket');
+  for (const name of ['T1', 'T2', 'T3']) {
+    assert.ok(page.html.includes(`title="${name}">${name}</a>`), `${name} is missing from the podium`);
+  }
+});
+
+test('a finished division links to its own frozen dashboard, and a local one names its club', () => {
+  const page = runPage([
+    DONE({ slug: 'bbbb0001', division: '3.5', ...finished(MEDAL_ROUNDS) }),
+    DONE({ slug: 'bbbb0002', league: 'local', division: '3.0', clubName: 'Flemington', ...finished([]) }),
+  ]);
+  assert.ok(page.html.includes('<a class="app-link" href="../travel/2098-fall/?d=bbbb0001">Division dashboard</a>'));
+  assert.ok(page.html.includes('<a class="app-link" href="../local/2098-fall/?d=bbbb0002">Division dashboard</a>'));
+  assert.ok(page.html.includes('Flemington'), 'the local division lost its club');
 });
