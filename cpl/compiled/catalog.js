@@ -12,12 +12,12 @@ window.CPL_CATALOG = {
      "order": 20264,
      "landingSlug": "8b1c2590",
      "divisions": [
-      {"slug":"8b1c2590","divisionName":"3.0 Mens","asOf":"2026-11-29T18:01:19.111Z"},
-      {"slug":"460d2b26","divisionName":"3.0 Womens","asOf":"2026-11-29T18:01:18.727Z"},
-      {"slug":"27ab7236","divisionName":"3.5 Mens","asOf":"2026-11-29T18:01:17.877Z"},
-      {"slug":"09475e06","divisionName":"3.5 Womens","asOf":"2026-11-29T18:01:17.190Z"},
-      {"slug":"022234f5","divisionName":"4.0 Mens","asOf":"2026-11-29T18:01:17.536Z"},
-      {"slug":"a0d5ca8d","divisionName":"4.0 Womens","asOf":"2026-11-29T18:01:18.231Z"}
+      {"slug":"8b1c2590","divisionName":"3.0 Mens","asOf":"2026-12-06T17:18:32.700Z"},
+      {"slug":"460d2b26","divisionName":"3.0 Womens","asOf":"2026-12-06T17:18:25.974Z"},
+      {"slug":"27ab7236","divisionName":"3.5 Mens","asOf":"2026-12-06T17:18:07.098Z"},
+      {"slug":"09475e06","divisionName":"3.5 Womens","asOf":"2026-12-06T17:17:53.490Z"},
+      {"slug":"022234f5","divisionName":"4.0 Mens","asOf":"2026-12-06T17:18:00.398Z"},
+      {"slug":"a0d5ca8d","divisionName":"4.0 Womens","asOf":"2026-12-06T17:18:13.217Z"}
      ]
     },
     {
@@ -30,8 +30,8 @@ window.CPL_CATALOG = {
       {"slug":"e27386b3","divisionName":"3.0","asOf":"2026-12-06T07:53:05.577Z"},
       {"slug":"1e12eb3f","divisionName":"3.0 (50+)","asOf":"2026-12-06T14:44:19.795Z"},
       {"slug":"b7ca04e4","divisionName":"3.5","asOf":"2026-12-06T07:55:49.157Z"},
-      {"slug":"c43b8608","divisionName":"3.5 (50+)","asOf":"2026-12-06T07:57:14.370Z"},
-      {"slug":"a1413f3d","divisionName":"4.0","asOf":"2026-12-05T20:45:27.741Z"},
+      {"slug":"c43b8608","divisionName":"3.5 (50+)","asOf":"2026-12-06T17:16:18.248Z"},
+      {"slug":"a1413f3d","divisionName":"4.0","asOf":"2026-12-06T17:12:47.114Z"},
       {"slug":"2edc44e7","divisionName":"4.0 (50+)","asOf":"2026-12-06T14:42:01.730Z"},
       {"slug":"6619816f","divisionName":"4.5","asOf":"2026-12-05T20:47:58.286Z"},
       {"slug":"ad44e3bd","divisionName":"3.25 Womens","asOf":"2026-12-06T02:48:40.985Z"},

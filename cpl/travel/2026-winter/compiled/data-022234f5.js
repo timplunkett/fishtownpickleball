@@ -22,13 +22,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 108,
+   "leagueRank": 132,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "05dac392-82dc-4f06-bfea-39887b921722"
+  },
+  {
+   "name": "Abdullah Osman",
+   "gender": "Male",
+   "team": "Montville",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 111,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "c8f3b265-67a8-412c-84f5-aee92a913aac"
   },
   {
    "name": "Abhishekh Mehra",
@@ -51,7 +80,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 82,
+   "leagueRank": 99,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -80,7 +109,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 120,
+   "leagueRank": 147,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -109,7 +138,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 28,
+   "leagueRank": 32,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -138,7 +167,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 74,
+   "leagueRank": 89,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -147,7 +176,7 @@
    "playerId": "51352d99-02ac-4299-abac-a688bfade22f"
   },
   {
-   "name": "Alexander King",
+   "name": "Alex Lee",
    "gender": "Male",
    "team": "Allstar Pickler",
    "matches": 0,
@@ -167,7 +196,36 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 57,
+   "leagueRank": 79,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "22e2201d-16d7-4474-847b-5f4f0cef44e6"
+  },
+  {
+   "name": "Alexander King",
+   "gender": "Male",
+   "team": "Allstar Pickler",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": true,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 68,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -196,7 +254,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 69,
+   "leagueRank": 83,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -225,7 +283,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 112,
+   "leagueRank": 138,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -254,7 +312,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 83,
+   "leagueRank": 100,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -283,7 +341,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 46,
+   "leagueRank": 52,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -312,13 +370,71 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 44,
+   "leagueRank": 50,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "0e577096-0b13-441d-b087-cc49cb55cfe2"
+  },
+  {
+   "name": "Austin Williams",
+   "gender": "Male",
+   "team": "Home Court",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 154,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "bb0bdc33-be20-4a45-9de9-0a52a88d7af9"
+  },
+  {
+   "name": "Brian O'Neill",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 109,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "a00f55b9-a52a-4982-8ffc-9dbe4e66469e"
   },
   {
    "name": "Bryan Mccourt",
@@ -341,7 +457,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 81,
+   "leagueRank": 98,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -370,7 +486,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 33,
+   "leagueRank": 37,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -399,7 +515,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 72,
+   "leagueRank": 86,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -428,7 +544,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 127,
+   "leagueRank": 157,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -457,13 +573,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 26,
+   "leagueRank": 30,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "445e89c8-a23c-440c-bd3c-7eab366bdd85"
+  },
+  {
+   "name": "Chris Fratinardo",
+   "gender": "Male",
+   "team": "Bounce Malvern",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 43,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "99779531-e32b-47d5-b580-171a74844d91"
   },
   {
    "name": "Christopher Hendrickson",
@@ -486,7 +631,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 51,
+   "leagueRank": 60,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -515,7 +660,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 122,
+   "leagueRank": 150,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -544,7 +689,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 90,
+   "leagueRank": 107,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -573,7 +718,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 23,
+   "leagueRank": 25,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -602,7 +747,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 38,
+   "leagueRank": 42,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -631,7 +776,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 3,
+   "leagueRank": 4,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -660,7 +805,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 15,
+   "leagueRank": 16,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -689,7 +834,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 99,
+   "leagueRank": 122,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -718,13 +863,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 16,
+   "leagueRank": 17,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "be10853a-1f2c-4b56-8fd7-902ddc686401"
+  },
+  {
+   "name": "Davis Kahl",
+   "gender": "Male",
+   "team": "Forward",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": true,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 65,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "76b19538-3ce3-4569-b273-34c14544ce30"
   },
   {
    "name": "Dennis Yap",
@@ -747,7 +921,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 130,
+   "leagueRank": 160,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -776,7 +950,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 21,
+   "leagueRank": 23,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -805,7 +979,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 94,
+   "leagueRank": 115,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -834,7 +1008,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 11,
+   "leagueRank": 12,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -863,13 +1037,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 61,
+   "leagueRank": 74,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "75496a80-8064-40ae-ba4b-36c156d70885"
+  },
+  {
+   "name": "Elliot Stevens",
+   "gender": "Male",
+   "team": "Home Court",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 143,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "3c27afe7-2382-44c1-a50d-cf7326aa325a"
   },
   {
    "name": "Elliott Bauer",
@@ -892,7 +1095,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 7,
+   "leagueRank": 8,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -921,7 +1124,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 8,
+   "leagueRank": 9,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -950,7 +1153,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 75,
+   "leagueRank": 91,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -979,13 +1182,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 105,
+   "leagueRank": 129,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "479815f2-1e14-4b96-9423-d99c15b2fe2b"
+  },
+  {
+   "name": "Ernest Kinkel",
+   "gender": "Male",
+   "team": "Forward",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 69,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "7a1c361f-c7d3-4c22-b956-97042b883e96"
   },
   {
    "name": "Eshan Kanetkar",
@@ -1008,7 +1240,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 55,
+   "leagueRank": 66,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1037,7 +1269,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 65,
+   "leagueRank": 78,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1066,7 +1298,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 133,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1095,7 +1327,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 133,
+   "leagueRank": 163,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1124,7 +1356,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 45,
+   "leagueRank": 51,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1153,13 +1385,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 25,
+   "leagueRank": 29,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "4572bf15-1066-42b7-ae74-94d6175b1b96"
+  },
+  {
+   "name": "Gary White",
+   "gender": "Male",
+   "team": "Premiere",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 153,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
   },
   {
    "name": "Graham Heavenrich",
@@ -1182,7 +1443,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 50,
+   "leagueRank": 59,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1211,7 +1472,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 13,
+   "leagueRank": 14,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1240,13 +1501,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 85,
+   "leagueRank": 102,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
+  },
+  {
+   "name": "Iassen Christov",
+   "gender": "Male",
+   "team": "Montville",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 26,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "f07038ef-9bd8-4959-8ffd-cc939d3488ee"
   },
   {
    "name": "Jacob Rosengarten",
@@ -1269,7 +1559,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 110,
+   "leagueRank": 135,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1298,7 +1588,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 132,
+   "leagueRank": 162,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1327,7 +1617,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 2,
+   "leagueRank": 3,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1356,13 +1646,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 79,
+   "leagueRank": 95,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "dae921b5-d9da-47cb-9f22-0b6863940dd5"
+  },
+  {
+   "name": "James Cooper",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 28,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "37355d05-aa6b-42d5-a4a2-874c8774bb5d"
   },
   {
    "name": "Jason Feldman",
@@ -1385,7 +1704,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 35,
+   "leagueRank": 39,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1414,7 +1733,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 121,
+   "leagueRank": 149,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1443,13 +1762,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 107,
+   "leagueRank": 131,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "f5831f41-366b-4666-b780-448fc7971ad7"
+  },
+  {
+   "name": "Jb Harrington",
+   "gender": "Male",
+   "team": "Pickle Place",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 56,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "73ed4fb9-ec9c-4203-952a-1a52b70ffc3e"
   },
   {
    "name": "Jeff Laniado",
@@ -1472,7 +1820,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 63,
+   "leagueRank": 76,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1501,7 +1849,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 128,
+   "leagueRank": 158,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1530,7 +1878,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 89,
+   "leagueRank": 106,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1559,7 +1907,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 27,
+   "leagueRank": 31,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1588,7 +1936,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 92,
+   "leagueRank": 113,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1617,7 +1965,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 102,
+   "leagueRank": 125,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1646,7 +1994,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 34,
+   "leagueRank": 38,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1675,7 +2023,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 100,
+   "leagueRank": 123,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1704,7 +2052,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 124,
+   "leagueRank": 152,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1733,7 +2081,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 18,
+   "leagueRank": 19,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1762,7 +2110,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 24,
+   "leagueRank": 27,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1791,7 +2139,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 30,
+   "leagueRank": 34,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1820,7 +2168,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 86,
+   "leagueRank": 103,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1849,7 +2197,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 36,
+   "leagueRank": 40,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1878,7 +2226,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 58,
+   "leagueRank": 70,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1907,7 +2255,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 114,
+   "leagueRank": 140,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1936,7 +2284,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 84,
+   "leagueRank": 101,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1965,13 +2313,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 118,
+   "leagueRank": 145,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "d0e16b4b-7708-425d-ae9d-e3992c4e7fe2"
+  },
+  {
+   "name": "Keith Brown",
+   "gender": "Male",
+   "team": "Pickle Place",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 21,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "1df6af54-9d20-46ae-91cd-b93f25cbfefc"
   },
   {
    "name": "Keith Goldberg",
@@ -1994,7 +2371,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 42,
+   "leagueRank": 48,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2023,7 +2400,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 5,
+   "leagueRank": 6,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2052,7 +2429,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 70,
+   "leagueRank": 84,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2081,7 +2458,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 60,
+   "leagueRank": 73,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2110,7 +2487,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 125,
+   "leagueRank": 155,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2139,7 +2516,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 134,
+   "leagueRank": 164,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2168,7 +2545,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 66,
+   "leagueRank": 80,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2197,7 +2574,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 52,
+   "leagueRank": 61,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2226,7 +2603,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 62,
+   "leagueRank": 75,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2255,7 +2632,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 96,
+   "leagueRank": 118,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2284,7 +2661,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 10,
+   "leagueRank": 11,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2313,7 +2690,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 32,
+   "leagueRank": 36,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2342,7 +2719,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 9,
+   "leagueRank": 10,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2371,7 +2748,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 17,
+   "leagueRank": 18,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2400,13 +2777,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 22,
+   "leagueRank": 24,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "6a2f3777-38b2-4f02-b550-ce38395914d2"
+  },
+  {
+   "name": "Matthew Friedman",
+   "gender": "Male",
+   "team": "Premiere",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 44,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "259fc7aa-7e69-4830-87d8-b9a758ec7fda"
   },
   {
    "name": "Matthew Schwartz",
@@ -2429,7 +2835,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 111,
+   "leagueRank": 137,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2458,7 +2864,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 1,
+   "leagueRank": 2,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2472,7 +2878,7 @@
    "team": "Bounce Malvern",
    "matches": 0,
    "outsideSub": false,
-   "isCaptain": false,
+   "isCaptain": true,
    "gamesPlayed": 0,
    "wins": 0,
    "losses": 0,
@@ -2487,7 +2893,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 37,
+   "leagueRank": 41,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2516,7 +2922,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 80,
+   "leagueRank": 96,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2545,7 +2951,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 103,
+   "leagueRank": 126,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2574,7 +2980,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 119,
+   "leagueRank": 146,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2603,7 +3009,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 123,
+   "leagueRank": 151,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2632,7 +3038,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 77,
+   "leagueRank": 93,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2661,13 +3067,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 73,
+   "leagueRank": 88,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "98bd685a-3161-45fc-941f-3a8c9f4849cf"
+  },
+  {
+   "name": "Neil Ottrando",
+   "gender": "Male",
+   "team": "Premiere",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 112,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "4de9fd52-8910-4c2f-9aad-e2e55a0e33a1"
   },
   {
    "name": "Nick Babinsky",
@@ -2690,7 +3125,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 4,
+   "leagueRank": 5,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2719,7 +3154,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 64,
+   "leagueRank": 77,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2748,7 +3183,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 88,
+   "leagueRank": 105,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2777,7 +3212,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 47,
+   "leagueRank": 54,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2806,7 +3241,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 71,
+   "leagueRank": 85,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2835,7 +3270,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 126,
+   "leagueRank": 156,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2864,7 +3299,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 106,
+   "leagueRank": 130,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2893,7 +3328,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 113,
+   "leagueRank": 139,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2922,7 +3357,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 31,
+   "leagueRank": 35,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2951,7 +3386,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 95,
+   "leagueRank": 116,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2980,7 +3415,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 93,
+   "leagueRank": 114,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3009,13 +3444,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 12,
+   "leagueRank": 13,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "23d1d322-f31d-46b3-bf95-d86faab58b06"
+  },
+  {
+   "name": "Roberto Marcillo",
+   "gender": "Male",
+   "team": "Allstar Pickler",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 90,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "4516a66f-67b3-4981-a16d-036deb8db9bc"
   },
   {
    "name": "Ryan Hathaway",
@@ -3038,7 +3502,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 49,
+   "leagueRank": 58,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3067,13 +3531,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 53,
+   "leagueRank": 64,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "62677973-769a-4bbb-a645-06442c103c58"
+  },
+  {
+   "name": "Ryan Rosen",
+   "gender": "Male",
+   "team": "Bounce Malvern",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 134,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "97f2b250-2030-4296-be61-63cffb17043b"
   },
   {
    "name": "Sagar Punjabi",
@@ -3096,7 +3589,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 101,
+   "leagueRank": 124,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3125,7 +3618,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 87,
+   "leagueRank": 104,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3154,7 +3647,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 20,
+   "leagueRank": 22,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3183,7 +3676,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 68,
+   "leagueRank": 82,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3212,7 +3705,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 116,
+   "leagueRank": 142,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3226,7 +3719,7 @@
    "team": "Bounce Malvern",
    "matches": 0,
    "outsideSub": false,
-   "isCaptain": false,
+   "isCaptain": true,
    "gamesPlayed": 0,
    "wins": 0,
    "losses": 0,
@@ -3241,7 +3734,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 14,
+   "leagueRank": 15,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3270,7 +3763,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 104,
+   "leagueRank": 127,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3299,13 +3792,100 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 59,
+   "leagueRank": 72,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd"
+  },
+  {
+   "name": "Steven Perillo",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 120,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "7b88592c-0736-4fd3-b0e8-57ed1b521506"
+  },
+  {
+   "name": "Tayon Hart",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 57,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "545f9968-fc0a-420b-ba42-db16c6e1f884"
+  },
+  {
+   "name": "Todd Gasparre",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 46,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "9f205d60-6056-482a-bcca-3dfdbacf1e8d"
   },
   {
    "name": "Tusharkant Lenka",
@@ -3328,13 +3908,71 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 67,
+   "leagueRank": 81,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "d54e2349-4533-4eae-861d-94842e36fe5c"
+  },
+  {
+   "name": "Varun Gurram",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 53,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "44864b51-f901-4470-a6bd-891495ffd132"
+  },
+  {
+   "name": "Vaughn Mcclelland",
+   "gender": "Male",
+   "team": "Pickle House",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 97,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "c33f3ff1-2c81-4630-8980-64fa03a7b102"
   },
   {
    "name": "Vic Nguyen",
@@ -3357,7 +3995,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 91,
+   "leagueRank": 108,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3386,7 +4024,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 29,
+   "leagueRank": 33,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3415,13 +4053,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 129,
+   "leagueRank": 159,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "51dd0df2-d833-4037-a26d-5da2eb3d570e"
+  },
+  {
+   "name": "Xhulio Kola",
+   "gender": "Male",
+   "team": "Montville",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 71,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "765b48a2-1800-4796-9b6e-39f78b3dfe8c"
   }
  ],
  "teams": [
@@ -3479,7 +4146,7 @@
     ]
    },
    "power": null,
-   "pod": 1,
+   "pod": 2,
    "reportedPod": null,
    "podName": null
   },
@@ -3508,36 +4175,7 @@
     ]
    },
    "power": null,
-   "pod": 1,
-   "reportedPod": null,
-   "podName": null
-  },
-  {
-   "name": "Flemington",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0,
-   "gw": 0,
-   "gl": 0,
-   "diff": 0,
-   "gameDiff": 0,
-   "fmt": {
-    "mixed": [
-     0,
-     0
-    ],
-    "male": [
-     0,
-     0
-    ],
-    "female": [
-     0,
-     0
-    ]
-   },
-   "power": null,
-   "pod": 1,
+   "pod": 2,
    "reportedPod": null,
    "podName": null
   },
@@ -3566,36 +4204,7 @@
     ]
    },
    "power": null,
-   "pod": 1,
-   "reportedPod": null,
-   "podName": null
-  },
-  {
-   "name": "Game On New Jersey",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0,
-   "gw": 0,
-   "gl": 0,
-   "diff": 0,
-   "gameDiff": 0,
-   "fmt": {
-    "mixed": [
-     0,
-     0
-    ],
-    "male": [
-     0,
-     0
-    ],
-    "female": [
-     0,
-     0
-    ]
-   },
-   "power": null,
-   "pod": 1,
+   "pod": 2,
    "reportedPod": null,
    "podName": null
   },
@@ -3682,7 +4291,7 @@
     ]
    },
    "power": null,
-   "pod": 1,
+   "pod": 3,
    "reportedPod": null,
    "podName": null
   },
@@ -3711,7 +4320,7 @@
     ]
    },
    "power": null,
-   "pod": 1,
+   "pod": 2,
    "reportedPod": null,
    "podName": null
   },
@@ -3740,7 +4349,7 @@
     ]
    },
    "power": null,
-   "pod": 1,
+   "pod": 3,
    "reportedPod": null,
    "podName": null
   },
@@ -3798,36 +4407,7 @@
     ]
    },
    "power": null,
-   "pod": 1,
-   "reportedPod": null,
-   "podName": null
-  },
-  {
-   "name": "Picklr Newark",
-   "w": 0,
-   "l": 0,
-   "pf": 0,
-   "pa": 0,
-   "gw": 0,
-   "gl": 0,
-   "diff": 0,
-   "gameDiff": 0,
-   "fmt": {
-    "mixed": [
-     0,
-     0
-    ],
-    "male": [
-     0,
-     0
-    ],
-    "female": [
-     0,
-     0
-    ]
-   },
-   "power": null,
-   "pod": 1,
+   "pod": 3,
    "reportedPod": null,
    "podName": null
   },
@@ -3856,28 +4436,2322 @@
     ]
    },
    "power": null,
-   "pod": 1,
+   "pod": 3,
    "reportedPod": null,
    "podName": null
   }
  ],
  "duos": [],
- "matches": [],
+ "matches": [
+  {
+   "result": null,
+   "week": 1,
+   "home": "Pickleball Kingdom Hillsborough",
+   "away": "Montville",
+   "time": "2026-12-07T19:30:00",
+   "complete": false,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "Paul Ricciardi",
+      "Josh Fink"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Ritesh Patel",
+      "Jun Zhi Tan"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "John Fallone",
+      "Nick Lavalette"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Eric Berlinger",
+      "Mark Bernstein"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Ritesh Patel",
+      "Nick Lavalette"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Mark Bernstein",
+      "Josh Fink"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Corey Chen",
+      "Jun Zhi Tan"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Al Davies",
+      "Paul Ricciardi"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Eric Berlinger",
+      "John Fallone"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Al Davies",
+      "Nick Lavalette"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Paul Ricciardi",
+      "Ritesh Patel"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Corey Chen",
+      "Josh Fink"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Al Davies",
+      "Corey Chen"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "John Fallone",
+      "Mark Bernstein"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Eric Berlinger",
+      "Josh Fink"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jun Zhi Tan",
+      "Nick Lavalette"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jun Zhi Tan",
+      "Paul Ricciardi"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Corey Chen",
+      "Eric Berlinger"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Al Davies",
+      "Mark Bernstein"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "John Fallone",
+      "Ritesh Patel"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Mark Bernstein",
+      "Ritesh Patel"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Paul Ricciardi",
+      "Nick Lavalette"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Eric Berlinger",
+      "Jun Zhi Tan"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Josh Fink",
+      "John Fallone"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Josh Fink",
+      "Nick Lavalette"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Al Davies",
+      "Jun Zhi Tan"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Corey Chen",
+      "Ritesh Patel"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Mark Bernstein",
+      "Paul Ricciardi"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Al Davies",
+      "Eric Berlinger"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Ritesh Patel",
+      "Josh Fink"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "John Fallone",
+      "Paul Ricciardi"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Corey Chen",
+      "Nick Lavalette"
+     ],
+     "a": [
+      "",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "result": null,
+   "week": 1,
+   "home": "Forward",
+   "away": "Pickle Place",
+   "time": "2026-12-07T19:30:00",
+   "complete": false,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "Jake Anderson",
+      "Matthew Brigle"
+     ],
+     "a": [
+      "Charles Evans",
+      "Vincent Demarco"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Dev Patel",
+      "Sagar Punjabi"
+     ],
+     "a": [
+      "Eric Markowitz",
+      "Jay Rohatgi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Ernest Kinkel",
+      "Jon Wheel"
+     ],
+     "a": [
+      "Jb Harrington",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Mike Martellacci",
+      "Davis Kahl"
+     ],
+     "a": [
+      "Matthew Berman",
+      "Keith Brown"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Anderson",
+      "Jon Wheel"
+     ],
+     "a": [
+      "Jay Rohatgi",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Cole Neimetz",
+      "Sagar Punjabi"
+     ],
+     "a": [
+      "Vincent Demarco",
+      "Matthew Berman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Dev Patel",
+      "Ernest Kinkel"
+     ],
+     "a": [
+      "Jb Harrington",
+      "Keith Brown"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Luc Legaspi",
+      "Mike Martellacci"
+     ],
+     "a": [
+      "Eric Markowitz",
+      "Evan Grabowski"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Brigle",
+      "Cole Neimetz"
+     ],
+     "a": [
+      "Keith Brown",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Mike Martellacci",
+      "Sagar Punjabi"
+     ],
+     "a": [
+      "Charles Evans",
+      "Vincent Demarco"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Davis Kahl",
+      "Luc Legaspi"
+     ],
+     "a": [
+      "Jay Rohatgi",
+      "Jb Harrington"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Anderson",
+      "Ernest Kinkel"
+     ],
+     "a": [
+      "Evan Grabowski",
+      "Matthew Berman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Luc Legaspi",
+      "Sagar Punjabi"
+     ],
+     "a": [
+      "Eric Markowitz",
+      "Vincent Demarco"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jon Wheel",
+      "Matthew Brigle"
+     ],
+     "a": [
+      "Jay Rohatgi",
+      "Keith Brown"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Davis Kahl",
+      "Dev Patel"
+     ],
+     "a": [
+      "Charles Evans",
+      "Matthew Berman"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Cole Neimetz",
+      "Mike Martellacci"
+     ],
+     "a": [
+      "Evan Grabowski",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Anderson",
+      "Jon Wheel"
+     ],
+     "a": [
+      "Eric Markowitz",
+      "Keith Brown"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Luc Legaspi",
+      "Davis Kahl"
+     ],
+     "a": [
+      "Jb Harrington",
+      "Vic Nguyen"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Dev Patel",
+      "Ernest Kinkel"
+     ],
+     "a": [
+      "Charles Evans",
+      "Jay Rohatgi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Brigle",
+      "Cole Neimetz"
+     ],
+     "a": [
+      "Evan Grabowski",
+      "Matthew Berman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Brigle",
+      "Jon Wheel"
+     ],
+     "a": [
+      "Jay Rohatgi",
+      "Keith Brown"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Anderson",
+      "Ernest Kinkel"
+     ],
+     "a": [
+      "Charles Evans",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Sagar Punjabi",
+      "Dev Patel"
+     ],
+     "a": [
+      "Eric Markowitz",
+      "Jb Harrington"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Davis Kahl",
+      "Mike Martellacci"
+     ],
+     "a": [
+      "Evan Grabowski",
+      "Vincent Demarco"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Sagar Punjabi",
+      "Mike Martellacci"
+     ],
+     "a": [
+      "Eric Markowitz",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Cole Neimetz",
+      "Luc Legaspi"
+     ],
+     "a": [
+      "Vincent Demarco",
+      "Matthew Berman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Anderson",
+      "Dev Patel"
+     ],
+     "a": [
+      "Jb Harrington",
+      "Keith Brown"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Ernest Kinkel",
+      "Jon Wheel"
+     ],
+     "a": [
+      "Charles Evans",
+      "Evan Grabowski"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Anderson",
+      "Matthew Brigle"
+     ],
+     "a": [
+      "Eric Markowitz",
+      "Vincent Demarco"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Sagar Punjabi",
+      "Ernest Kinkel"
+     ],
+     "a": [
+      "Keith Brown",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Davis Kahl",
+      "Cole Neimetz"
+     ],
+     "a": [
+      "Charles Evans",
+      "Jb Harrington"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Luc Legaspi",
+      "Mike Martellacci"
+     ],
+     "a": [
+      "Jay Rohatgi",
+      "Matthew Berman"
+     ]
+    }
+   ]
+  },
+  {
+   "result": null,
+   "week": 1,
+   "home": "Bounce Malvern",
+   "away": "Bounce Philly",
+   "time": "2026-12-07T19:30:00",
+   "complete": false,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Anuj Mehta",
+      "John Price"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Josh Knupp",
+      "Nicolas Ha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Borgia",
+      "Elliott Bauer"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "David Brandolph",
+      "Michael Taylor"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nicolas Ha",
+      "Elliott Bauer"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eshan Kanetkar",
+      "Anuj Mehta"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Taylor",
+      "Ethan Le"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Josh Knupp",
+      "David Brandolph"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Elliott Bauer",
+      "Daniel Borgia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ethan Le",
+      "Michael Taylor"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Josh Knupp",
+      "John Price"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eshan Kanetkar",
+      "Anuj Mehta"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ethan Le",
+      "Nicolas Ha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Elliott Bauer",
+      "John Price"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Anuj Mehta",
+      "David Brandolph"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eshan Kanetkar",
+      "Josh Knupp"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "John Price",
+      "Michael Taylor"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Anuj Mehta",
+      "Daniel Borgia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "David Brandolph",
+      "Ethan Le"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eshan Kanetkar",
+      "Nicolas Ha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Borgia",
+      "Eshan Kanetkar"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "David Brandolph",
+      "Michael Taylor"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Elliott Bauer",
+      "Nicolas Ha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Josh Knupp",
+      "Ethan Le"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Borgia",
+      "Eshan Kanetkar"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Anuj Mehta",
+      "Michael Taylor"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Elliott Bauer",
+      "John Price"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Josh Knupp",
+      "Ethan Le"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Borgia",
+      "Anuj Mehta"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Josh Knupp",
+      "John Price"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eshan Kanetkar",
+      "Nicolas Ha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ethan Le",
+      "David Brandolph"
+     ]
+    }
+   ]
+  },
+  {
+   "result": null,
+   "week": 1,
+   "home": "Pickleball HQ",
+   "away": "Premiere",
+   "time": "2026-12-07T19:30:00",
+   "complete": false,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gary White",
+      "Daniel Antonelli"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Schwartz",
+      "Michael Mazzola"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jason Feldman",
+      "Eden Ksendzovsky"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Friedman",
+      "Michael Rapaglia"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Antonelli",
+      "Gary White"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eden Ksendzovsky",
+      "Jason Feldman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Friedman",
+      "Michael Rapaglia"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Neil Ottrando",
+      "Matthew Schwartz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gary White",
+      "Michael Rapaglia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Mazzola",
+      "Neil Ottrando"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jason Feldman",
+      "Matthew Friedman"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Antonelli",
+      "Matthew Schwartz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gary White",
+      "Michael Rapaglia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Antonelli",
+      "Neil Ottrando"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jason Feldman",
+      "Michael Mazzola"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eden Ksendzovsky",
+      "Matthew Schwartz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gary White",
+      "Neil Ottrando"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Antonelli",
+      "Michael Rapaglia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Friedman",
+      "Eden Ksendzovsky"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Mazzola",
+      "Matthew Schwartz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gary White",
+      "Neil Ottrando"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Antonelli",
+      "Michael Rapaglia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Mazzola",
+      "Jason Feldman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eden Ksendzovsky",
+      "Matthew Friedman"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Rapaglia",
+      "Jason Feldman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Mazzola",
+      "Neil Ottrando"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eden Ksendzovsky",
+      "Matthew Schwartz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Friedman",
+      "Daniel Antonelli"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gary White",
+      "Matthew Schwartz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Eden Ksendzovsky",
+      "Neil Ottrando"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Rapaglia",
+      "Jason Feldman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Mazzola",
+      "Matthew Friedman"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "result": null,
+   "week": 1,
+   "home": "Pickle House",
+   "away": "Pickleball Kingdom Tinton Falls",
+   "time": "2026-12-07T19:30:00",
+   "complete": false,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "Chris Damato",
+      "Vaughn Mcclelland"
+     ],
+     "a": [
+      "Ethan Rosen",
+      "Varun Gurram"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Gage Cvijic",
+      "Al Mancini"
+     ],
+     "a": [
+      "Charlie Wood",
+      "Todd Gasparre"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Christopher Venuto",
+      "Dipen Bhatt"
+     ],
+     "a": [
+      "Eugene Yudelson",
+      "Joseph Mizrahi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Derek Callihan",
+      "Craig Frame"
+     ],
+     "a": [
+      "Sree Harsha Konduru",
+      "Brian O'Neill"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Vaughn Mcclelland",
+      "Craig Frame"
+     ],
+     "a": [
+      "Ethan Rosen",
+      "Charlie Wood"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Dipen Bhatt",
+      "Chris Damato"
+     ],
+     "a": [
+      "Todd Gasparre",
+      "Tayon Hart"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Al Mancini",
+      "Christopher Venuto"
+     ],
+     "a": [
+      "Brian O'Neill",
+      "Sree Harsha Konduru"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Nick Babinsky",
+      "Tusharkant Lenka"
+     ],
+     "a": [
+      "Eugene Yudelson",
+      "Varun Gurram"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Tusharkant Lenka",
+      "Dipen Bhatt"
+     ],
+     "a": [
+      "Ethan Rosen",
+      "Eugene Yudelson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Vaughn Mcclelland",
+      "Nick Babinsky"
+     ],
+     "a": [
+      "Charlie Wood",
+      "Tayon Hart"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Chris Damato",
+      "Christopher Venuto"
+     ],
+     "a": [
+      "Todd Gasparre",
+      "Brian O'Neill"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Gage Cvijic",
+      "Derek Callihan"
+     ],
+     "a": [
+      "Joseph Mizrahi",
+      "Varun Gurram"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Al Mancini",
+      "Dipen Bhatt"
+     ],
+     "a": [
+      "Ethan Rosen",
+      "Varun Gurram"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Brian O'Neill",
+      "Joseph Mizrahi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Vaughn Mcclelland",
+      "Gage Cvijic"
+     ],
+     "a": [
+      "Eugene Yudelson",
+      "Tayon Hart"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Craig Frame",
+      "Nick Babinsky"
+     ],
+     "a": [
+      "Charlie Wood",
+      "Sree Harsha Konduru"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Derek Callihan",
+      "Chris Damato"
+     ],
+     "a": [
+      "Ethan Rosen",
+      "Charlie Wood"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Al Mancini",
+      "Christopher Venuto"
+     ],
+     "a": [
+      "Todd Gasparre",
+      "Eugene Yudelson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Vaughn Mcclelland",
+      "Tusharkant Lenka"
+     ],
+     "a": [
+      "Varun Gurram",
+      "Joseph Mizrahi"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Gage Cvijic",
+      ""
+     ],
+     "a": [
+      "Tayon Hart",
+      "Sree Harsha Konduru"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Gage Cvijic",
+      ""
+     ],
+     "a": [
+      "Ethan Rosen",
+      "Eugene Yudelson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Charlie Wood",
+      "Tayon Hart"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Todd Gasparre",
+      "Varun Gurram"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Al Mancini",
+      "Chris Damato"
+     ],
+     "a": [
+      "Brian O'Neill",
+      "Joseph Mizrahi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Charlie Wood",
+      "Varun Gurram"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Vaughn Mcclelland",
+      ""
+     ],
+     "a": [
+      "Todd Gasparre",
+      "Tayon Hart"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Chris Damato",
+      "Nick Babinsky"
+     ],
+     "a": [
+      "Eugene Yudelson",
+      "Sree Harsha Konduru"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ethan Rosen",
+      "Joseph Mizrahi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Vaughn Mcclelland",
+      ""
+     ],
+     "a": [
+      "Charlie Wood",
+      "Brian O'Neill"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Chris Damato",
+      "Craig Frame"
+     ],
+     "a": [
+      "Eugene Yudelson",
+      "Joseph Mizrahi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sree Harsha Konduru",
+      "Varun Gurram"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ethan Rosen",
+      "Todd Gasparre"
+     ]
+    }
+   ]
+  },
+  {
+   "result": null,
+   "week": 1,
+   "home": "Home Court",
+   "away": "Allstar Pickler",
+   "time": "2026-12-07T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 2,
+   "home": "Premiere",
+   "away": "Pickleball Kingdom Tinton Falls",
+   "time": "2026-12-14T19:00:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 2,
+   "home": "Pickleball HQ",
+   "away": "Pickle House",
+   "time": "2026-12-14T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 2,
+   "home": "Allstar Pickler",
+   "away": "Montville",
+   "time": "2026-12-14T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 2,
+   "home": "Home Court",
+   "away": "Pickleball Kingdom Hillsborough",
+   "time": "2026-12-14T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 2,
+   "home": "Pickle Place",
+   "away": "Bounce Philly",
+   "time": "2026-12-14T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 2,
+   "home": "Forward",
+   "away": "Bounce Malvern",
+   "time": "2026-12-14T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 3,
+   "home": "Pickleball Kingdom Hillsborough",
+   "away": "Allstar Pickler",
+   "time": "2026-12-21T19:00:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 3,
+   "home": "Bounce Malvern",
+   "away": "Pickle Place",
+   "time": "2026-12-21T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 3,
+   "home": "Pickleball Kingdom Tinton Falls",
+   "away": "Pickleball HQ",
+   "time": "2026-12-21T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 3,
+   "home": "Montville",
+   "away": "Home Court",
+   "time": "2026-12-21T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 3,
+   "home": "Pickle House",
+   "away": "Premiere",
+   "time": "2026-12-21T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 3,
+   "home": "Bounce Philly",
+   "away": "Forward",
+   "time": "2026-12-21T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 5,
+   "home": "Premiere",
+   "away": "Pickleball HQ",
+   "time": "2027-01-04T19:00:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 5,
+   "home": "Pickle Place",
+   "away": "Forward",
+   "time": "2027-01-04T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 5,
+   "home": "Bounce Philly",
+   "away": "Bounce Malvern",
+   "time": "2027-01-04T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 5,
+   "home": "Pickleball Kingdom Tinton Falls",
+   "away": "Pickle House",
+   "time": "2027-01-04T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 5,
+   "home": "Montville",
+   "away": "Pickleball Kingdom Hillsborough",
+   "time": "2027-01-04T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 5,
+   "home": "Allstar Pickler",
+   "away": "Home Court",
+   "time": "2027-01-04T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 6,
+   "home": "Pickleball Kingdom Hillsborough",
+   "away": "Home Court",
+   "time": "2027-01-11T19:00:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 6,
+   "home": "Montville",
+   "away": "Allstar Pickler",
+   "time": "2027-01-11T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 6,
+   "home": "Bounce Malvern",
+   "away": "Forward",
+   "time": "2027-01-11T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 6,
+   "home": "Pickleball Kingdom Tinton Falls",
+   "away": "Premiere",
+   "time": "2027-01-11T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 6,
+   "home": "Bounce Philly",
+   "away": "Pickle Place",
+   "time": "2027-01-11T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 6,
+   "home": "Pickle House",
+   "away": "Pickleball HQ",
+   "time": "2027-01-11T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 7,
+   "home": "Premiere",
+   "away": "Pickle House",
+   "time": "2027-01-18T19:00:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 7,
+   "home": "Pickle Place",
+   "away": "Bounce Malvern",
+   "time": "2027-01-18T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 7,
+   "home": "Pickleball HQ",
+   "away": "Pickleball Kingdom Tinton Falls",
+   "time": "2027-01-18T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 7,
+   "home": "Home Court",
+   "away": "Montville",
+   "time": "2027-01-18T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 7,
+   "home": "Allstar Pickler",
+   "away": "Pickleball Kingdom Hillsborough",
+   "time": "2027-01-18T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 7,
+   "home": "Forward",
+   "away": "Bounce Philly",
+   "time": "2027-01-18T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 8,
+   "home": "Pickleball Kingdom Hillsborough",
+   "away": "Montville",
+   "time": "2027-01-25T19:00:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 8,
+   "home": "Home Court",
+   "away": "Allstar Pickler",
+   "time": "2027-01-25T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 8,
+   "home": "Pickleball HQ",
+   "away": "Premiere",
+   "time": "2027-01-25T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 8,
+   "home": "Pickle House",
+   "away": "Pickleball Kingdom Tinton Falls",
+   "time": "2027-01-25T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 8,
+   "home": "Forward",
+   "away": "Pickle Place",
+   "time": "2027-01-25T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 8,
+   "home": "Bounce Malvern",
+   "away": "Bounce Philly",
+   "time": "2027-01-25T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 9,
+   "home": "Premiere",
+   "away": "Pickleball Kingdom Tinton Falls",
+   "time": "2027-02-01T19:00:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 9,
+   "home": "Home Court",
+   "away": "Pickleball Kingdom Hillsborough",
+   "time": "2027-02-01T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 9,
+   "home": "Allstar Pickler",
+   "away": "Montville",
+   "time": "2027-02-01T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 9,
+   "home": "Forward",
+   "away": "Bounce Malvern",
+   "time": "2027-02-01T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 9,
+   "home": "Pickleball HQ",
+   "away": "Pickle House",
+   "time": "2027-02-01T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 9,
+   "home": "Pickle Place",
+   "away": "Bounce Philly",
+   "time": "2027-02-01T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 10,
+   "home": "Pickle House",
+   "away": "Premiere",
+   "time": "2027-02-08T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 10,
+   "home": "Pickleball Kingdom Tinton Falls",
+   "away": "Pickleball HQ",
+   "time": "2027-02-08T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 10,
+   "home": "Montville",
+   "away": "Home Court",
+   "time": "2027-02-08T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 10,
+   "home": "Allstar Pickler",
+   "away": "Pickleball Kingdom Hillsborough",
+   "time": "2027-02-08T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 10,
+   "home": "Bounce Malvern",
+   "away": "Pickle Place",
+   "time": "2027-02-08T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 10,
+   "home": "Bounce Philly",
+   "away": "Forward",
+   "time": "2027-02-08T19:30:00",
+   "complete": false
+  }
+ ],
  "playoffs": [],
  "extraPlayerIds": {
   "Franklin Yiu": "020affa0-bff4-49cb-94c0-a9eb9ba09b77",
+  "Zachary Adler": "1a45849d-879b-40a2-a0df-ec262414d1c3",
   "Joshua Kim": "24c3c526-8dd1-4ed0-adcf-ca7857e8b0ec",
-  "Matthew Friedman": "259fc7aa-7e69-4830-87d8-b9a758ec7fda",
   "Sergey Sprikut": "28b4b9e6-0b25-473c-8386-2876bf60efab",
+  "Umang Pathak": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
+  "Krupesh Ray": "313be714-0a3e-4163-9a5d-eb56c17f638d",
   "Neal Pfeiffenberger": "4248e2e1-3057-4235-9c1a-a722f13176b1",
+  "Vyas Maddukuri": "4c208ee3-c374-413b-8941-b1ad278acfb5",
   "Jonathan Goldner": "5142be9e-adb4-4f40-8632-1f6daa6d824b",
+  "Hany Ibrahim": "5b439439-36f5-421f-afaa-5d8b1a547954",
   "Ricard Benjamin Fuentes": "6162bdd8-43b3-411d-985f-8cdd4f0a4453",
-  "Davis Kahl": "76b19538-3ce3-4569-b273-34c14544ce30",
+  "Alex Ortiz": "6c8439ce-73d5-4395-aa1f-29224af29b89",
   "Ping Peng": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9",
   "Noah Goding": "80138d68-a74a-4f8c-aea1-7d31e682efa8",
   "Brian Barenbaum": "b95f46c6-d374-4e13-a57b-abd171b1c847",
+  "Rodney Sanchez": "baebeba7-cf9d-47cb-b73b-03849bc01a04",
+  "Robert Theryoung": "c18d25ad-f96b-49ee-a9ec-c2cfaad26c01",
   "Matthew Marletta": "c3c6b787-5356-467d-8268-08e5f3cbc450",
   "Pranav Tailor": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
+  "Jason Ilkowitz": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17",
   "Andrew Martin": "e8b51e9c-3814-42e1-8413-2c1734514ea1",
   "Nicholas Brow": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
  },
@@ -3885,6 +6759,14 @@
   {
    "name": "Franklin Yiu",
    "playerId": "020affa0-bff4-49cb-94c0-a9eb9ba09b77",
+   "gender": "Male",
+   "team": "Allstar Pickler",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Zachary Adler",
+   "playerId": "1a45849d-879b-40a2-a0df-ec262414d1c3",
    "gender": "Male",
    "team": "Allstar Pickler",
    "isCaptain": false,
@@ -3915,10 +6797,42 @@
    "outsideSub": true
   },
   {
+   "name": "Umang Pathak",
+   "playerId": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
+   "gender": "Male",
+   "team": "Montville",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Krupesh Ray",
+   "playerId": "313be714-0a3e-4163-9a5d-eb56c17f638d",
+   "gender": "Male",
+   "team": "Montville",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Neal Pfeiffenberger",
    "playerId": "4248e2e1-3057-4235-9c1a-a722f13176b1",
    "gender": "Male",
    "team": "Pickle Place",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Varun Gurram",
+   "playerId": "44864b51-f901-4470-a6bd-891495ffd132",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Vyas Maddukuri",
+   "playerId": "4c208ee3-c374-413b-8941-b1ad278acfb5",
+   "gender": "Male",
+   "team": "Montville",
    "isCaptain": false,
    "outsideSub": true
   },
@@ -3931,10 +6845,26 @@
    "outsideSub": true
   },
   {
+   "name": "Hany Ibrahim",
+   "playerId": "5b439439-36f5-421f-afaa-5d8b1a547954",
+   "gender": "Male",
+   "team": "Home Court",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Ricard Benjamin Fuentes",
    "playerId": "6162bdd8-43b3-411d-985f-8cdd4f0a4453",
    "gender": "Male",
    "team": "Pickleball Kingdom Tinton Falls",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Alex Ortiz",
+   "playerId": "6c8439ce-73d5-4395-aa1f-29224af29b89",
+   "gender": "Male",
+   "team": "Pickle Place",
    "isCaptain": false,
    "outsideSub": true
   },
@@ -3971,6 +6901,22 @@
    "outsideSub": true
   },
   {
+   "name": "Rodney Sanchez",
+   "playerId": "baebeba7-cf9d-47cb-b73b-03849bc01a04",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Robert Theryoung",
+   "playerId": "c18d25ad-f96b-49ee-a9ec-c2cfaad26c01",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Matthew Marletta",
    "playerId": "c3c6b787-5356-467d-8268-08e5f3cbc450",
    "gender": "Male",
@@ -3983,6 +6929,14 @@
    "playerId": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
    "gender": "Male",
    "team": "Montville",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Jason Ilkowitz",
+   "playerId": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17",
+   "gender": "Male",
+   "team": "Premiere",
    "isCaptain": false,
    "outsideSub": true
   },
@@ -4007,11 +6961,11 @@
   "matchesPlayed": 0,
   "provisionalMatches": 0,
   "weeks": "",
-  "totalPlayers": 118,
+  "totalPlayers": 141,
   "ratingHistoryWeeks": [],
   "divisionSlug": "022234f5",
   "hasPlayoffs": false,
-  "typicalDay": null,
+  "typicalDay": "Mondays",
   "detailFile": "compiled/detail-022234f5.js",
   "clubName": "",
   "divisionName": "4.0 Mens",
@@ -4020,13 +6974,13 @@
   "seasonLabel": "Winter 2026",
   "seasonStatus": "upcoming",
   "singleGender": "Male",
-  "podCount": 1,
+  "podCount": 3,
   "podNames": null,
   "podSource": "schedule",
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-11-29T18:01:17.536Z";
+  DATA.meta.asOf = "2026-12-06T17:18:00.398Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["022234f5"] = DATA;

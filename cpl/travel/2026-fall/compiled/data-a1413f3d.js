@@ -100095,11 +100095,365 @@
    "round": 4,
    "home": "Montville",
    "away": "Dill Dinkers Hatboro Aces",
-   "time": null,
+   "time": "2026-12-06T13:00:00",
    "complete": false,
    "homeSeed": 1,
    "awaySeed": 2,
-   "game": 1
+   "game": 1,
+   "games": [
+    {
+     "t": "mixed",
+     "h": [
+      "Mackenzi Furlong",
+      "Jake Maske"
+     ],
+     "a": [
+      "Stephanie George",
+      "Michael Velez"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Alexa Laniado",
+      "Neel Goyal"
+     ],
+     "a": [
+      "Claudya Elefante",
+      "Tejas Goculdas"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Jill Delpozzo",
+      "Iassen Christov"
+     ],
+     "a": [
+      "Daisy Zhang",
+      "Dominic Ferraro"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Maria Franco",
+      "Matthew Marletta"
+     ],
+     "a": [
+      "Paige Metzler",
+      "Anushk Gupta"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Mackenzi Furlong",
+      "Brittany Anghel"
+     ],
+     "a": [
+      "Stephanie George",
+      "Melody Grohotolski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Alexa Laniado",
+      "Kaleigh Tierney"
+     ],
+     "a": [
+      "Claudya Elefante",
+      "Daisy Zhang"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Maske",
+      "Neel Goyal"
+     ],
+     "a": [
+      "Tejas Goculdas",
+      "Michael Velez"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Aadhar Rohila",
+      "Pranav Tailor"
+     ],
+     "a": [
+      "Dominic Ferraro",
+      "Anushk Gupta"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Mackenzi Furlong",
+      "Neel Goyal"
+     ],
+     "a": [
+      "Paige Metzler",
+      "Anushk Gupta"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Alexa Laniado",
+      "Matthew Marletta"
+     ],
+     "a": [
+      "Stephanie George",
+      "Tejas Goculdas"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Kaleigh Tierney",
+      "Aadhar Rohila"
+     ],
+     "a": [
+      "Claudya Elefante",
+      "Michael Velez"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Brittany Anghel",
+      "Pranav Tailor"
+     ],
+     "a": [
+      "Daisy Zhang",
+      "Dominic Ferraro"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Alexa Laniado",
+      "Mackenzi Furlong"
+     ],
+     "a": [
+      "Stephanie George",
+      "Claudya Elefante"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Jill Delpozzo",
+      "Maria Franco"
+     ],
+     "a": [
+      "Daisy Zhang",
+      "Melody Grohotolski"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Marletta",
+      "Aadhar Rohila"
+     ],
+     "a": [
+      "Tejas Goculdas",
+      "Michael Velez"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Maske",
+      "Pranav Tailor"
+     ],
+     "a": [
+      "Anushk Gupta",
+      "Dominic Ferraro"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Alexa Laniado",
+      "Neel Goyal"
+     ],
+     "a": [
+      "Claudya Elefante",
+      "Dominic Ferraro"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Jill Delpozzo",
+      "Matthew Marletta"
+     ],
+     "a": [
+      "Paige Metzler",
+      "Tejas Goculdas"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Mackenzi Furlong",
+      "Jake Maske"
+     ],
+     "a": [
+      "Stephanie George",
+      "Michael Velez"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Brittany Anghel",
+      "Aadhar Rohila"
+     ],
+     "a": [
+      "Melody Grohotolski",
+      "Anushk Gupta"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Brittany Anghel",
+      "Alexa Laniado"
+     ],
+     "a": [
+      "Stephanie George",
+      "Claudya Elefante"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Jill Delpozzo",
+      "Maria Franco"
+     ],
+     "a": [
+      "Daisy Zhang",
+      "Paige Metzler"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Marletta",
+      "Neel Goyal"
+     ],
+     "a": [
+      "Tejas Goculdas",
+      "Dominic Ferraro"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Maske",
+      "Pranav Tailor"
+     ],
+     "a": [
+      "Michael Velez",
+      "Anushk Gupta"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Alexa Laniado",
+      "Matthew Marletta"
+     ],
+     "a": [
+      "Stephanie George",
+      "Tejas Goculdas"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Mackenzi Furlong",
+      "Neel Goyal"
+     ],
+     "a": [
+      "Paige Metzler",
+      "Michael Velez"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Jill Delpozzo",
+      "Iassen Christov"
+     ],
+     "a": [
+      "Melody Grohotolski",
+      "Anushk Gupta"
+     ]
+    },
+    {
+     "t": "mixed",
+     "h": [
+      "Brittany Anghel",
+      "Pranav Tailor"
+     ],
+     "a": [
+      "Claudya Elefante",
+      "Dominic Ferraro"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Alexa Laniado",
+      "Mackenzi Furlong"
+     ],
+     "a": [
+      "Paige Metzler",
+      "Daisy Zhang"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Brittany Anghel",
+      "Jill Delpozzo"
+     ],
+     "a": [
+      "Stephanie George",
+      "Melody Grohotolski"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Maske",
+      "Neel Goyal"
+     ],
+     "a": [
+      "Anushk Gupta",
+      "Tejas Goculdas"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Marletta",
+      "Aadhar Rohila"
+     ],
+     "a": [
+      "Dominic Ferraro",
+      "Michael Velez"
+     ]
+    }
+   ]
   }
  ],
  "extraPlayerIds": {
@@ -101342,7 +101696,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-05T20:45:27.741Z";
+  DATA.meta.asOf = "2026-12-06T17:12:47.114Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a1413f3d"] = DATA;

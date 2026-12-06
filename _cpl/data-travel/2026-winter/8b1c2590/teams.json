@@ -1,11 +1,6 @@
 {
   "$values": [
     {
-      "teamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
-      "teamName": "Dill Dinkers Hatboro",
-      "pod": "TBD"
-    },
-    {
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
       "pod": "TBD"
@@ -13,11 +8,6 @@
     {
       "teamId": "61991753-23b2-4289-96dc-d68ac3b19961",
       "teamName": "Flemington",
-      "pod": "TBD"
-    },
-    {
-      "teamId": "a7d5c302-9ee0-4bd6-9205-971efe6af562",
-      "teamName": "Home Court",
       "pod": "TBD"
     },
     {
@@ -68,11 +58,6 @@
     {
       "teamId": "66b2868d-5c48-432a-8cc2-9a55e07be5b2",
       "teamName": "Picklr Exton",
-      "pod": "TBD"
-    },
-    {
-      "teamId": "c3d0b322-ef5e-4d0a-9da9-152c62260c2f",
-      "teamName": "Picklr Newark",
       "pod": "TBD"
     },
     {
