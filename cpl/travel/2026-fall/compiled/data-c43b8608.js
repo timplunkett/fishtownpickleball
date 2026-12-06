@@ -3014,7 +3014,7 @@
    "ratingGames": 6,
    "confidence": 56,
    "strengthOfPartners": 1.3,
-   "strengthOfOpponents": 2.3,
+   "strengthOfOpponents": 2.2,
    "playerId": "902a9e2d-2ac4-4d19-9ae7-e945ece1da00"
   },
   {
@@ -5478,7 +5478,7 @@
    "rating": 0.8,
    "ratingGames": 99,
    "confidence": 95,
-   "strengthOfPartners": 0.6,
+   "strengthOfPartners": 0.7,
    "strengthOfOpponents": 0.6,
    "playerId": "938658e5-f3f0-4597-8d1b-8d65a9378673"
   },
@@ -7940,7 +7940,7 @@
    "diff": -34,
    "ppg": 17.7,
    "leagueRank": 219,
-   "rating": 0.3,
+   "rating": 0.2,
    "ratingGames": 29,
    "confidence": 86,
    "strengthOfPartners": 0.3,
@@ -13508,7 +13508,7 @@
    "diff": -39,
    "ppg": 16.1,
    "leagueRank": 455,
-   "rating": -1,
+   "rating": -0.9,
    "ratingGames": 8,
    "confidence": 64,
    "strengthOfPartners": -0.5,
@@ -15434,7 +15434,7 @@
    "l": 2,
    "synergy": 1.8,
    "avgActual": 5.8,
-   "avgExpected": 3,
+   "avgExpected": 3.1,
    "aId": "69c075d1-004a-4e82-934c-373878b9c3c0",
    "bId": "cb02b0c7-7df6-481e-aeb2-5f945a9522bc"
   },
@@ -15577,7 +15577,7 @@
    "l": 1,
    "synergy": 1.7,
    "avgActual": 4,
-   "avgExpected": 0.6,
+   "avgExpected": 0.5,
    "aId": "67a7b684-fd3e-4299-b67b-8ba9e8b1c235",
    "bId": "9a0e3b23-efa6-4c87-bc93-f8fa1bbde474"
   },
@@ -16110,7 +16110,7 @@
    "l": 2,
    "synergy": 1.5,
    "avgActual": 0.7,
-   "avgExpected": -2.8,
+   "avgExpected": -2.9,
    "aId": "779942b7-7f8c-45bd-ba33-9c07bd261d23",
    "bId": "7fbaae89-bf6e-441a-b713-9b1db817dc5c"
   },
@@ -18182,19 +18182,6 @@
    "bId": "f03105d3-576a-4955-909a-24c18a087d1e"
   },
   {
-   "a": "Jody Scarano",
-   "b": "Sarah Flynn",
-   "team": "Pickleball Kingdom Tinton Falls",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": 0.9,
-   "avgActual": 3,
-   "avgExpected": 1,
-   "aId": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
-   "bId": "29b01229-f7ed-4692-bdb4-32926b8a7cc5"
-  },
-  {
    "a": "Jennie Diamond",
    "b": "Cheryl Klein",
    "team": "Picklr Fair Lawn",
@@ -18463,9 +18450,22 @@
    "l": 0,
    "synergy": 0.8,
    "avgActual": 5.7,
-   "avgExpected": 3.8,
+   "avgExpected": 3.7,
    "aId": "779942b7-7f8c-45bd-ba33-9c07bd261d23",
    "bId": "7e8fcb9e-d338-4358-9181-f03e57ba5c7c"
+  },
+  {
+   "a": "Jody Scarano",
+   "b": "Sarah Flynn",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 0.8,
+   "avgActual": 3,
+   "avgExpected": 1,
+   "aId": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
+   "bId": "29b01229-f7ed-4692-bdb4-32926b8a7cc5"
   },
   {
    "a": "Nate Brochin",
@@ -19451,7 +19451,7 @@
    "l": 8,
    "synergy": 0.5,
    "avgActual": -3.5,
-   "avgExpected": -4.2,
+   "avgExpected": -4.1,
    "aId": "a9f2a010-b832-4aed-b68e-28fecd6a297d",
    "bId": "e80ce493-2de2-40d5-a94c-ea0d42634f82"
   },
@@ -22597,7 +22597,7 @@
    "l": 1,
    "synergy": -0.1,
    "avgActual": 2.7,
-   "avgExpected": 2.8,
+   "avgExpected": 2.9,
    "aId": "06b66cca-2292-4bbe-962e-1217c4418e18",
    "bId": "a1e0d6a6-b8d4-47b7-bdfc-6cb8670a421d"
   },
@@ -22974,7 +22974,7 @@
    "l": 4,
    "synergy": -0.1,
    "avgActual": -2,
-   "avgExpected": -1.8,
+   "avgExpected": -1.9,
    "aId": "2827e15f-71d2-4ced-9841-c5f224f98339",
    "bId": "779942b7-7f8c-45bd-ba33-9c07bd261d23"
   },
@@ -23484,6 +23484,19 @@
    "avgExpected": -3.1,
    "aId": "2abe95e2-0e73-49b6-aca8-689041f98b94",
    "bId": "d4254f79-f461-4723-9a64-2660985b2702"
+  },
+  {
+   "a": "Lynne Walrod",
+   "b": "Susan Belanger",
+   "team": "One Love",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": -0.2,
+   "avgActual": 2,
+   "avgExpected": 2.5,
+   "aId": "779942b7-7f8c-45bd-ba33-9c07bd261d23",
+   "bId": "864e4dd6-eb0d-46bf-9f15-5a9848251509"
   },
   {
    "a": "Amanda Nguyen",
@@ -24017,19 +24030,6 @@
    "avgExpected": 4.3,
    "aId": "13b0bf6b-9978-4ec3-bfa2-2ea173d47e56",
    "bId": "dbe6ecd1-6aad-4f8f-bc44-702ef0be5667"
-  },
-  {
-   "a": "Lynne Walrod",
-   "b": "Susan Belanger",
-   "team": "One Love",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": -0.3,
-   "avgActual": 2,
-   "avgExpected": 2.6,
-   "aId": "779942b7-7f8c-45bd-ba33-9c07bd261d23",
-   "bId": "864e4dd6-eb0d-46bf-9f15-5a9848251509"
   },
   {
    "a": "Glenn Gelband",
@@ -26281,6 +26281,19 @@
    "bId": "9334d28c-6aab-4669-9297-799876b8ca16"
   },
   {
+   "a": "Christina Rothman-Iliff",
+   "b": "Jocelyn Carney",
+   "team": "Monroe",
+   "n": 8,
+   "w": 6,
+   "l": 2,
+   "synergy": -0.8,
+   "avgActual": 0.9,
+   "avgExpected": 2.2,
+   "aId": "52221bc6-418a-45b2-9e92-5600b5a3040d",
+   "bId": "99f7821f-79d3-4e9e-9a9f-01043edcebee"
+  },
+  {
    "a": "Bart Allgeier",
    "b": "Samuel Sickles",
    "team": "Dill Dinkers Lansdale",
@@ -26561,7 +26574,7 @@
    "w": 6,
    "l": 3,
    "synergy": -0.9,
-   "avgActual": 2.2,
+   "avgActual": 2.1,
    "avgExpected": 3.5,
    "aId": "23bf4ad6-5b88-4d00-93c8-3134ec378f34",
    "bId": "78d7b1d3-6b6c-4dde-a94f-5d4056b33ee7"
@@ -26721,19 +26734,6 @@
    "avgExpected": 0.5,
    "aId": "d19964cc-f176-4f86-9cf9-e7bcb6a694f8",
    "bId": "d9cf59fa-8fad-405c-b881-fa78c3a30968"
-  },
-  {
-   "a": "Christina Rothman-Iliff",
-   "b": "Jocelyn Carney",
-   "team": "Monroe",
-   "n": 8,
-   "w": 6,
-   "l": 2,
-   "synergy": -0.9,
-   "avgActual": 0.8,
-   "avgExpected": 2.1,
-   "aId": "52221bc6-418a-45b2-9e92-5600b5a3040d",
-   "bId": "99f7821f-79d3-4e9e-9a9f-01043edcebee"
   },
   {
    "a": "Robert Goldenberg",
@@ -27108,7 +27108,7 @@
    "l": 7,
    "synergy": -1,
    "avgActual": -1.2,
-   "avgExpected": 0.2,
+   "avgExpected": 0.3,
    "aId": "b4f3fc0d-6166-4726-9180-2a9a698afcdf",
    "bId": "c27bd9a5-be16-49eb-a849-d3a556ab1d75"
   },
@@ -90416,7 +90416,7 @@
    "awaySeed": 2,
    "game": 2,
    "homePoints": 652,
-   "awayPoints": 599,
+   "awayPoints": 600,
    "homeGW": 21,
    "awayGW": 11,
    "games": [
@@ -90704,7 +90704,7 @@
      "t": "female",
      "ff": 0,
      "hs": 15,
-     "as": 20,
+     "as": 21,
      "h": [
       "Janet Bellaran",
       "Kirsten Hinds"
@@ -93268,7 +93268,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-06T17:16:18.248Z";
+  DATA.meta.asOf = "2026-12-06T20:48:13.652Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["c43b8608"] = DATA;

@@ -5682,17 +5682,17 @@
     "opp": "Monroe",
     "homeAway": "H",
     "w": 4,
-    "l": 2,
-    "gp": 6,
-    "pf": 118,
-    "pa": 105,
+    "l": 3,
+    "gp": 7,
+    "pf": 133,
+    "pa": 126,
     "mx": [
      3,
      1
     ],
     "gn": [
      1,
-     1
+     2
     ],
     "cl": [
      1,
@@ -20060,17 +20060,17 @@
     "opp": "Monroe",
     "homeAway": "H",
     "w": 2,
-    "l": 2,
-    "gp": 4,
-    "pf": 80,
-    "pa": 77,
+    "l": 3,
+    "gp": 5,
+    "pf": 95,
+    "pa": 98,
     "mx": [
      1,
      1
     ],
     "gn": [
      1,
-     1
+     2
     ],
     "cl": [
      1,
@@ -24670,7 +24670,7 @@
     "pid": "29b01229-f7ed-4692-bdb4-32926b8a7cc5",
     "name": "Sarah Flynn",
     "n": 3,
-    "synergy": 0.9
+    "synergy": 0.8
    },
    {
     "pid": "07a72050-9445-4192-82f6-7aed7722129f",
@@ -34893,7 +34893,7 @@
     "label": "P3",
     "rating": -1,
     "confidence": 75,
-    "rank": 340,
+    "rank": 341,
     "ratingGames": 15,
     "strengthOfPartners": 1.5,
     "strengthOfOpponents": -1.4
@@ -35928,7 +35928,7 @@
     "rank": 76,
     "ratingGames": 6,
     "strengthOfPartners": 1.3,
-    "strengthOfOpponents": 2.3
+    "strengthOfOpponents": 2.2
    }
   ],
   "partners": []
@@ -38264,17 +38264,17 @@
     "round": 3,
     "opp": "Pickleball Kingdom Tinton Falls",
     "homeAway": "A",
-    "w": 1,
+    "w": 2,
     "l": 6,
-    "gp": 7,
-    "pf": 122,
-    "pa": 145,
+    "gp": 8,
+    "pf": 143,
+    "pa": 160,
     "mx": [
      1,
      3
     ],
     "gn": [
-     0,
+     1,
      3
     ],
     "cl": [
@@ -38457,7 +38457,7 @@
     "pid": "99f7821f-79d3-4e9e-9a9f-01043edcebee",
     "name": "Jocelyn Carney",
     "n": 8,
-    "synergy": -0.9
+    "synergy": -0.8
    }
   ]
  },
@@ -39364,7 +39364,7 @@
     "pid": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
     "name": "Jody Scarano",
     "n": 3,
-    "synergy": 0.9
+    "synergy": 0.8
    },
    {
     "pid": "67a7b684-fd3e-4299-b67b-8ba9e8b1c235",
@@ -40503,7 +40503,7 @@
     "label": "P3",
     "rating": 0.2,
     "confidence": 93,
-    "rank": 230,
+    "rank": 229,
     "ratingGames": 70,
     "strengthOfPartners": 1.8,
     "strengthOfOpponents": 0.1
@@ -43037,17 +43037,17 @@
     "round": 3,
     "opp": "Pickleball Kingdom Tinton Falls",
     "homeAway": "A",
-    "w": 3,
+    "w": 4,
     "l": 4,
-    "gp": 7,
-    "pf": 128,
-    "pa": 137,
+    "gp": 8,
+    "pf": 149,
+    "pa": 152,
     "mx": [
      2,
      2
     ],
     "gn": [
-     1,
+     2,
      2
     ],
     "cl": [
@@ -43275,7 +43275,7 @@
     "pid": "52221bc6-418a-45b2-9e92-5600b5a3040d",
     "name": "Christina Rothman-Iliff",
     "n": 8,
-    "synergy": -0.9
+    "synergy": -0.8
    },
    {
     "pid": "938658e5-f3f0-4597-8d1b-8d65a9378673",
@@ -61764,7 +61764,7 @@
     "label": "P3",
     "rating": -1,
     "confidence": 90,
-    "rank": 334,
+    "rank": 335,
     "ratingGames": 48,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": -0.5
@@ -69644,7 +69644,7 @@
     "confidence": 95,
     "rank": 170,
     "ratingGames": 99,
-    "strengthOfPartners": 0.6,
+    "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.6
    }
   ],
@@ -71568,7 +71568,7 @@
     "label": "P3",
     "rating": -1,
     "confidence": 77,
-    "rank": 339,
+    "rank": 340,
     "ratingGames": 15,
     "strengthOfPartners": 1.6,
     "strengthOfOpponents": 0.1
@@ -76197,7 +76197,7 @@
     "pid": "779942b7-7f8c-45bd-ba33-9c07bd261d23",
     "name": "Lynne Walrod",
     "n": 3,
-    "synergy": -0.3
+    "synergy": -0.2
    },
    {
     "pid": "7fbaae89-bf6e-441a-b713-9b1db817dc5c",
@@ -79170,7 +79170,7 @@
     "label": "P3",
     "rating": 0.2,
     "confidence": 88,
-    "rank": 236,
+    "rank": 235,
     "ratingGames": 37,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": 0
@@ -90379,7 +90379,7 @@
     "label": "P3",
     "rating": 0.2,
     "confidence": 90,
-    "rank": 233,
+    "rank": 232,
     "ratingGames": 48,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.4
@@ -90669,7 +90669,7 @@
     "label": "P3",
     "rating": 0.3,
     "confidence": 83,
-    "rank": 227,
+    "rank": 226,
     "ratingGames": 23,
     "strengthOfPartners": -1.1,
     "strengthOfOpponents": -0.3
@@ -93716,7 +93716,7 @@
     "label": "P3",
     "rating": 0.2,
     "confidence": 89,
-    "rank": 235,
+    "rank": 234,
     "ratingGames": 42,
     "strengthOfPartners": 1.3,
     "strengthOfOpponents": 0.5
@@ -94092,7 +94092,7 @@
     "label": "P3",
     "rating": -1,
     "confidence": 88,
-    "rank": 335,
+    "rank": 336,
     "ratingGames": 37,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": -0.3
@@ -101886,7 +101886,7 @@
     "label": "P3",
     "rating": 0.2,
     "confidence": 92,
-    "rank": 231,
+    "rank": 230,
     "ratingGames": 60,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": 0.2
@@ -102181,9 +102181,9 @@
     "playoffRound": 3,
     "seq": 21,
     "label": "P3",
-    "rating": 0.3,
+    "rating": 0.2,
     "confidence": 86,
-    "rank": 225,
+    "rank": 236,
     "ratingGames": 29,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.9
@@ -102212,7 +102212,7 @@
     "pid": "864e4dd6-eb0d-46bf-9f15-5a9848251509",
     "name": "Susan Belanger",
     "n": 3,
-    "synergy": -0.3
+    "synergy": -0.2
    }
   ]
  },
@@ -103867,7 +103867,7 @@
     "label": "P3",
     "rating": 0.2,
     "confidence": 90,
-    "rank": 234,
+    "rank": 233,
     "ratingGames": 47,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 1.2
@@ -110637,7 +110637,7 @@
     "label": "P3",
     "rating": -1,
     "confidence": 65,
-    "rank": 341,
+    "rank": 342,
     "ratingGames": 8,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": -0.6
@@ -112130,7 +112130,7 @@
     "label": "P3",
     "rating": 0.2,
     "confidence": 91,
-    "rank": 232,
+    "rank": 231,
     "ratingGames": 51,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 0.7
@@ -120866,7 +120866,7 @@
     "label": "P3",
     "rating": -1,
     "confidence": 84,
-    "rank": 336,
+    "rank": 337,
     "ratingGames": 25,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.8
@@ -124206,7 +124206,7 @@
     "label": "P3",
     "rating": 0.3,
     "confidence": 85,
-    "rank": 226,
+    "rank": 225,
     "ratingGames": 27,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 1.3
@@ -125281,7 +125281,7 @@
     "label": "P3",
     "rating": -0.9,
     "confidence": 61,
-    "rank": 333,
+    "rank": 334,
     "ratingGames": 7,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 1.6
@@ -125495,7 +125495,7 @@
     "label": "P3",
     "rating": -1,
     "confidence": 82,
-    "rank": 337,
+    "rank": 338,
     "ratingGames": 21,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.5
@@ -129133,7 +129133,7 @@
     "label": "P3",
     "rating": -0.9,
     "confidence": 63,
-    "rank": 332,
+    "rank": 333,
     "ratingGames": 8,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": 1.3
@@ -132980,7 +132980,7 @@
     "label": "P3",
     "rating": 0.3,
     "confidence": 74,
-    "rank": 228,
+    "rank": 227,
     "ratingGames": 14,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 2.5
@@ -139795,7 +139795,7 @@
     "label": "P3",
     "rating": 0.3,
     "confidence": 73,
-    "rank": 229,
+    "rank": 228,
     "ratingGames": 12,
     "strengthOfPartners": -2.7,
     "strengthOfOpponents": 0.3
@@ -150295,7 +150295,7 @@
     "label": "P3",
     "rating": -1,
     "confidence": 77,
-    "rank": 338,
+    "rank": 339,
     "ratingGames": 16,
     "strengthOfPartners": -1.7,
     "strengthOfOpponents": 1.7
@@ -152048,9 +152048,9 @@
     "playoffRound": 3,
     "seq": 21,
     "label": "P3",
-    "rating": -1,
+    "rating": -0.9,
     "confidence": 64,
-    "rank": 342,
+    "rank": 332,
     "ratingGames": 8,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 1.5
