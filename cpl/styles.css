@@ -757,15 +757,6 @@ select:focus {
   outline-offset: 2px;
 }
 
-/* Standings rows are ranked, not sortable — the header shouldn't invite a click. */
-.stable thead th {
-  cursor: default;
-}
-
-.stable thead th:hover {
-  color: var(--mut);
-}
-
 .stable tbody tr {
   cursor: pointer;
 }
@@ -943,13 +934,19 @@ thead th {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  cursor: pointer;
-  user-select: none;
   background: var(--panel2);
   border-bottom: 1px solid var(--line);
 }
 
-thead th:hover {
+/* Only a header that sorts its table invites a click. Every sortable header
+   carries aria-sort (the player, Top Duos and roster tables, the DUPR audit);
+   the rest (standings, the modal's tables, game logs, the archive) are plain. */
+thead th[aria-sort] {
+  cursor: pointer;
+  user-select: none;
+}
+
+thead th[aria-sort]:hover {
   color: var(--txt);
 }
 
@@ -2746,17 +2743,6 @@ thead th:focus-visible,
 .lineup-roster-table td {
   padding: 7px 9px;
   border-bottom: 1px solid rgb(42 50 61 / 65%);
-}
-
-/* Not a sortable table like the standings/roster ones — the pointer cursor
-   and hover-brightens on a bare `thead th` elsewhere would promise a click
-   this header doesn't do anything with. */
-.lineup-roster-table thead th {
-  cursor: default;
-}
-
-.lineup-roster-table thead th:hover {
-  color: var(--mut);
 }
 
 .lineup-roster-table tbody tr:last-child td {
