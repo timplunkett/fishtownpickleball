@@ -17,7 +17,7 @@
     "field is warned about and ignored rather than being fatal."
   ],
   "travel": {
-    "pin": "2026-fall",
+    "pin": null,
     "archive": []
   },
   "local": {

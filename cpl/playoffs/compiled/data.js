@@ -1,10 +1,94 @@
 window.CPL_PLAYOFFS = {
  "divisions": [
   {
+   "season": "2026-winter",
+   "seasonLabel": "Winter 2026",
+   "order": 20264,
+   "status": "current",
+   "league": "travel",
+   "slug": "8b1c2590",
+   "division": "3.0 Mens",
+   "teams": 13,
+   "asOf": "2026-12-06T17:18:32.700Z",
+   "stage": "regular",
+   "regular": {"played":0,"total":60,"times":["2026-12-10T19:00:00","2026-12-10T19:30:00","2026-12-17T19:00:00","2026-12-17T19:30:00","2026-12-17T19:45:00","2027-01-07T19:00:00","2027-01-07T19:30:00","2027-01-14T19:00:00","2027-01-14T19:30:00","2027-01-14T19:45:00","2027-01-21T19:00:00","2027-01-21T19:30:00","2027-01-23T00:00:00","2027-01-28T19:00:00","2027-01-28T19:30:00","2027-01-28T19:45:00","2027-02-04T19:00:00","2027-02-04T19:30:00","2027-02-11T19:00:00","2027-02-11T19:30:00","2027-02-18T19:00:00","2027-02-18T19:30:00","2027-02-18T19:45:00"]},
+   "leaders": [{"label":"Pod 1","teams":[{"name":"Dill Dinkers Newport","w":0,"l":0,"pw":0,"pl":0},{"name":"Flemington","w":0,"l":0,"pw":0,"pl":0},{"name":"Pickle House","w":0,"l":0,"pw":0,"pl":0},{"name":"Pickleball Kingdom Hamilton","w":0,"l":0,"pw":0,"pl":0}]},{"label":"Pod 2","teams":[{"name":"Jersey Pickleball Club","w":0,"l":0,"pw":0,"pl":0},{"name":"LBF Pickleball Amigos","w":0,"l":0,"pw":0,"pl":0},{"name":"LBF Pickleball Buddies","w":0,"l":0,"pw":0,"pl":0},{"name":"Montville","w":0,"l":0,"pw":0,"pl":0}]}]
+  },
+  {
+   "season": "2026-winter",
+   "seasonLabel": "Winter 2026",
+   "order": 20264,
+   "status": "current",
+   "league": "travel",
+   "slug": "460d2b26",
+   "division": "3.0 Womens",
+   "teams": 20,
+   "asOf": "2026-12-06T17:18:25.974Z",
+   "stage": "regular",
+   "regular": {"played":0,"total":100,"times":["2026-12-13T12:00:00","2026-12-13T12:30:00","2026-12-13T13:00:00","2026-12-13T14:00:00","2026-12-20T12:00:00","2026-12-20T13:00:00","2026-12-20T14:00:00","2026-12-27T12:00:00","2026-12-27T13:00:00","2026-12-27T14:00:00","2027-01-03T12:00:00","2027-01-03T13:00:00","2027-01-03T14:00:00","2027-01-10T12:00:00","2027-01-10T12:30:00","2027-01-10T13:00:00","2027-01-10T14:00:00","2027-01-17T12:00:00","2027-01-17T12:30:00","2027-01-17T13:00:00","2027-01-17T14:00:00","2027-01-24T12:00:00","2027-01-24T13:00:00","2027-01-24T14:00:00","2027-01-31T12:00:00","2027-01-31T13:00:00","2027-01-31T14:00:00","2027-02-07T12:00:00","2027-02-07T12:30:00","2027-02-07T13:00:00","2027-02-07T14:00:00","2027-02-13T12:00:00","2027-02-13T12:30:00","2027-02-13T13:00:00","2027-02-13T14:00:00"]},
+   "leaders": [{"label":"Pod 1","teams":[{"name":"ACE Moorestown","w":0,"l":0,"pw":0,"pl":0},{"name":"Ballers Philly","w":0,"l":0,"pw":0,"pl":0},{"name":"Dill Dinkers Hatboro","w":0,"l":0,"pw":0,"pl":0},{"name":"Dill Dinkers Newport","w":0,"l":0,"pw":0,"pl":0}]},{"label":"Pod 2","teams":[{"name":"Flemington","w":0,"l":0,"pw":0,"pl":0},{"name":"Game On New Jersey","w":0,"l":0,"pw":0,"pl":0},{"name":"Jersey Pickleball Club","w":0,"l":0,"pw":0,"pl":0},{"name":"LBF Pickleball","w":0,"l":0,"pw":0,"pl":0}]}]
+  },
+  {
+   "season": "2026-winter",
+   "seasonLabel": "Winter 2026",
+   "order": 20264,
+   "status": "current",
+   "league": "travel",
+   "slug": "27ab7236",
+   "division": "3.5 Mens",
+   "teams": 9,
+   "asOf": "2026-12-06T17:18:07.098Z",
+   "stage": "regular",
+   "regular": {"played":0,"total":38,"times":["2026-12-08T19:00:00","2026-12-08T19:30:00","2026-12-15T19:00:00","2026-12-15T19:30:00","2026-12-22T19:00:00","2026-12-22T19:30:00","2027-01-05T19:00:00","2027-01-05T19:30:00","2027-01-12T19:30:00","2027-01-19T19:00:00","2027-01-19T19:30:00","2027-01-26T19:00:00","2027-01-26T19:30:00","2027-02-02T19:00:00","2027-02-02T19:30:00","2027-02-09T19:00:00","2027-02-09T19:30:00","2027-02-16T19:00:00","2027-02-16T19:30:00"]},
+   "leaders": [{"label":"Pod 1","teams":[{"name":"Ballers Philly","w":0,"l":0,"pw":0,"pl":0},{"name":"Dill Dinkers Newport","w":0,"l":0,"pw":0,"pl":0},{"name":"Forward","w":0,"l":0,"pw":0,"pl":0},{"name":"Pickle Juice Blackwood","w":0,"l":0,"pw":0,"pl":0}]},{"label":"Pod 2","teams":[{"name":"Flemington","w":0,"l":0,"pw":0,"pl":0},{"name":"Pickle House","w":0,"l":0,"pw":0,"pl":0},{"name":"Pickleball HQ","w":0,"l":0,"pw":0,"pl":0},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":0,"pw":0,"pl":0}]}]
+  },
+  {
+   "season": "2026-winter",
+   "seasonLabel": "Winter 2026",
+   "order": 20264,
+   "status": "current",
+   "league": "travel",
+   "slug": "09475e06",
+   "division": "3.5 Womens",
+   "teams": 7,
+   "asOf": "2026-12-06T17:17:53.490Z",
+   "stage": "regular",
+   "regular": {"played":0,"total":30,"times":["2026-12-09T19:00:00","2026-12-09T19:30:00","2026-12-16T19:00:00","2026-12-16T19:30:00","2026-12-30T19:00:00","2026-12-30T19:30:00","2027-01-06T19:00:00","2027-01-06T19:30:00","2027-01-13T19:00:00","2027-01-13T19:30:00","2027-01-20T19:00:00","2027-01-20T19:30:00","2027-01-27T19:00:00","2027-01-27T19:30:00","2027-02-03T19:00:00","2027-02-03T19:30:00","2027-02-10T19:30:00","2027-02-17T19:00:00","2027-02-17T19:30:00"]},
+   "leaders": [{"label":null,"teams":[{"name":"Ballers Philly","w":0,"l":0,"pw":0,"pl":0},{"name":"Dill Dinkers Hatboro","w":0,"l":0,"pw":0,"pl":0},{"name":"Flemington","w":0,"l":0,"pw":0,"pl":0},{"name":"Montville","w":0,"l":0,"pw":0,"pl":0}]}]
+  },
+  {
+   "season": "2026-winter",
+   "seasonLabel": "Winter 2026",
+   "order": 20264,
+   "status": "current",
+   "league": "travel",
+   "slug": "022234f5",
+   "division": "4.0 Mens",
+   "teams": 12,
+   "asOf": "2026-12-06T17:18:00.398Z",
+   "stage": "regular",
+   "regular": {"played":0,"total":54,"times":["2026-12-07T19:30:00","2026-12-14T19:00:00","2026-12-14T19:30:00","2026-12-21T19:00:00","2026-12-21T19:30:00","2027-01-04T19:00:00","2027-01-04T19:30:00","2027-01-11T19:00:00","2027-01-11T19:30:00","2027-01-18T19:00:00","2027-01-18T19:30:00","2027-01-25T19:00:00","2027-01-25T19:30:00","2027-02-01T19:00:00","2027-02-01T19:30:00","2027-02-08T19:30:00"]},
+   "leaders": [{"label":"Pod 1","teams":[{"name":"Allstar Pickler","w":0,"l":0,"pw":0,"pl":0},{"name":"Home Court","w":0,"l":0,"pw":0,"pl":0},{"name":"Montville","w":0,"l":0,"pw":0,"pl":0},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":0,"pw":0,"pl":0}]},{"label":"Pod 2","teams":[{"name":"Bounce Malvern","w":0,"l":0,"pw":0,"pl":0},{"name":"Bounce Philly","w":0,"l":0,"pw":0,"pl":0},{"name":"Forward","w":0,"l":0,"pw":0,"pl":0},{"name":"Pickle Place","w":0,"l":0,"pw":0,"pl":0}]},{"label":"Pod 3","teams":[{"name":"Pickle House","w":0,"l":0,"pw":0,"pl":0},{"name":"Pickleball HQ","w":0,"l":0,"pw":0,"pl":0},{"name":"Pickleball Kingdom Tinton Falls","w":0,"l":0,"pw":0,"pl":0},{"name":"Premiere","w":0,"l":0,"pw":0,"pl":0}]}]
+  },
+  {
+   "season": "2026-winter",
+   "seasonLabel": "Winter 2026",
+   "order": 20264,
+   "status": "current",
+   "league": "travel",
+   "slug": "a0d5ca8d",
+   "division": "4.0 Womens",
+   "teams": 9,
+   "asOf": "2026-12-06T17:18:13.217Z",
+   "stage": "regular",
+   "regular": {"played":0,"total":36,"times":["2026-12-10T19:30:00","2026-12-17T19:00:00","2026-12-17T19:30:00","2027-01-07T19:30:00","2027-01-07T19:45:00","2027-01-14T19:00:00","2027-01-14T19:30:00","2027-01-14T19:45:00","2027-01-21T19:30:00","2027-01-28T19:00:00","2027-01-28T19:30:00","2027-02-04T19:30:00","2027-02-04T19:45:00","2027-02-11T19:00:00","2027-02-11T19:30:00","2027-02-11T19:45:00","2027-02-18T19:00:00","2027-02-18T19:30:00"]},
+   "leaders": [{"label":null,"teams":[{"name":"Allstar Pickler","w":0,"l":0,"pw":0,"pl":0},{"name":"Bounce Malvern","w":0,"l":0,"pw":0,"pl":0},{"name":"Bounce Philly","w":0,"l":0,"pw":0,"pl":0},{"name":"Jersey Pickleball Club","w":0,"l":0,"pw":0,"pl":0}]}]
+  },
+  {
    "season": "2026-fall",
    "seasonLabel": "Fall 2026",
    "order": 20263,
-   "status": "current",
+   "status": "archived",
    "league": "travel",
    "slug": "e27386b3",
    "division": "3.0",
@@ -16,14 +100,14 @@ window.CPL_PLAYOFFS = {
    "field": [{"name":"Pickleball Kingdom Tinton Falls","seed":1,"w":13,"l":0,"pod":"Northeast A","status":"champion"},{"name":"PickleRage Union County Net Ninjas","seed":2,"w":13,"l":0,"pod":"Northwest B","status":"out","out":"Semifinals"},{"name":"Bounce Philly","seed":3,"w":11,"l":2,"pod":"Southwest","status":"out","out":"Championship","place":2},{"name":"Pickleball Kingdom Lehigh Valley","seed":4,"w":10,"l":3,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"Pickleball Kingdom Hillsborough","seed":5,"w":10,"l":3,"pod":"Northwest B","status":"out","out":"Round of 16"},{"name":"Pickleball Kingdom Hamilton","seed":6,"w":9,"l":4,"pod":"Southwest","status":"out","out":"Quarterfinals"},{"name":"Bounce Tempest","seed":7,"w":9,"l":4,"pod":"Southeast","status":"out","out":"Quarterfinals"},{"name":"ACE Downingtown","seed":8,"w":8,"l":5,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"Players Courtyard","seed":9,"w":8,"l":5,"pod":"Southeast","status":"out","out":"Round of 16"},{"name":"Pickleball Palace","seed":10,"w":8,"l":5,"pod":"Northwest A","status":"out","out":"Quarterfinals"},{"name":"Pickleball HQ","seed":11,"w":7,"l":6,"pod":"Northeast A","status":"out","out":"Round of 16"},{"name":"Flemington","seed":12,"w":7,"l":6,"pod":"Northeast B","status":"out","out":"Quarterfinals"},{"name":"APC Garden State","seed":13,"w":6,"l":7,"pod":"Southeast","status":"out","out":"Semifinals"},{"name":"Monroe","seed":14,"w":6,"l":7,"pod":"Northeast B","status":"out","out":"Round of 16"},{"name":"Home Court","seed":15,"w":6,"l":7,"pod":"Northwest A","status":"out","out":"Round of 16"},{"name":"Picklr Newark","seed":17,"w":2,"l":11,"pod":"Southeast","status":"out","out":"Round of 16"}],
    "rounds": [{"label":"Round of 16","slots":[{"home":"Pickleball Palace","away":"Monroe","time":"2026-11-23T19:30:00","result":"home","homeGW":19,"awayGW":13,"homePoints":611,"awayPoints":546,"homeSeed":10,"awaySeed":14},{"home":"Pickleball Kingdom Tinton Falls","away":"Pickleball Kingdom Hillsborough","time":"2026-11-23T19:30:00","result":"home","homeGW":29,"awayGW":3,"homePoints":657,"awayPoints":468,"homeSeed":1,"awaySeed":5},{"home":"Flemington","away":"Home Court","time":"2026-11-23T19:00:00","result":"home","homeGW":20,"awayGW":12,"homePoints":641,"awayPoints":590,"homeSeed":12,"awaySeed":15},{"home":"PickleRage Union County Net Ninjas","away":"Pickleball HQ","time":"2026-11-23T19:30:00","result":"home","homeGW":22,"awayGW":10,"homePoints":666,"awayPoints":594,"homeSeed":2,"awaySeed":11},{"home":"Bounce Tempest","away":"ACE Downingtown","time":"2026-11-23T19:30:00","result":"home","homeGW":22,"awayGW":10,"homePoints":642,"awayPoints":556,"homeSeed":7,"awaySeed":8},{"home":"Pickleball Kingdom Lehigh Valley","away":"APC Garden State","time":"2026-11-23T19:30:00","result":"away","homeGW":15,"awayGW":17,"homePoints":602,"awayPoints":608,"homeSeed":4,"awaySeed":13},{"home":"Bounce Philly","away":"Picklr Newark","time":"2026-11-23T19:30:00","result":"home","homeGW":27,"awayGW":5,"homePoints":668,"awayPoints":519,"homeSeed":3,"awaySeed":17},{"home":"Players Courtyard","away":"Pickleball Kingdom Hamilton","time":"2026-11-23T19:30:00","result":"away","homeGW":12,"awayGW":20,"homePoints":588,"awayPoints":624,"homeSeed":9,"awaySeed":6}],"round":1},{"label":"Quarterfinals","slots":[{"home":"Pickleball Kingdom Tinton Falls","away":"Pickleball Palace","time":"2026-11-30T19:30:00","result":"home","homeGW":26,"awayGW":6,"homePoints":644,"awayPoints":504,"from":[0,1],"homeSeed":1,"awaySeed":10},{"home":"PickleRage Union County Net Ninjas","away":"Flemington","time":"2026-11-30T19:30:00","result":"home","homeGW":27,"awayGW":5,"homePoints":691,"awayPoints":551,"from":[2,3],"homeSeed":2,"awaySeed":12},{"home":"Bounce Tempest","away":"APC Garden State","time":"2026-11-30T19:30:00","result":"away","homeGW":17,"awayGW":18,"homePoints":660,"awayPoints":674,"from":[4,5],"homeSeed":7,"awaySeed":13},{"home":"Bounce Philly","away":"Pickleball Kingdom Hamilton","time":"2026-11-30T19:30:00","result":"home","homeGW":25,"awayGW":7,"homePoints":676,"awayPoints":608,"from":[6,7],"homeSeed":3,"awaySeed":6}],"round":2},{"label":"Semifinals","slots":[{"home":"Pickleball Kingdom Tinton Falls","away":"PickleRage Union County Net Ninjas","time":"2026-12-05T16:00:00","result":"home","homeGW":23,"awayGW":9,"homePoints":650,"awayPoints":586,"from":[0,1],"homeSeed":1,"awaySeed":2},{"home":"Bounce Philly","away":"APC Garden State","time":"2026-12-05T11:00:00","result":"home","homeGW":21,"awayGW":11,"homePoints":625,"awayPoints":571,"from":[2,3],"homeSeed":3,"awaySeed":13}],"round":3},{"label":"Championship","slots":[{"home":"Pickleball Kingdom Tinton Falls","away":"Bounce Philly","time":"2026-12-06T12:00:00","result":"home","homeGW":22,"awayGW":10,"homePoints":661,"awayPoints":595,"from":[0,1],"homeSeed":1,"awaySeed":3}],"round":4}],
    "linked": true,
-   "drawPending": false,
-   "podium": ["Pickleball Kingdom Tinton Falls","Bounce Philly"]
+   "podium": ["Pickleball Kingdom Tinton Falls","Bounce Philly"],
+   "decidedBy": "playoffs"
   },
   {
    "season": "2026-fall",
    "seasonLabel": "Fall 2026",
    "order": 20263,
-   "status": "current",
+   "status": "archived",
    "league": "travel",
    "slug": "1e12eb3f",
    "division": "3.0 (50+)",
@@ -35,14 +119,14 @@ window.CPL_PLAYOFFS = {
    "field": [{"name":"Pickleball Palace Black","seed":1,"w":12,"l":0,"pod":"Northwest","status":"out","out":"Semifinals"},{"name":"Forward","seed":2,"w":11,"l":1,"pod":"Southwest","status":"out","out":"Quarterfinals"},{"name":"Jersey Devil","seed":3,"w":10,"l":2,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"ACE Moorestown","seed":4,"w":10,"l":2,"pod":"Southeast","status":"out","out":"Quarterfinals"},{"name":"PickleRage Union County","seed":5,"w":9,"l":3,"pod":"Northwest","status":"champion"},{"name":"Pickleball Kingdom Hamilton Strikers","seed":6,"w":9,"l":3,"pod":"Southeast","status":"out","out":"Semifinals"},{"name":"Flemington Blue","seed":7,"w":9,"l":3,"pod":"Southeast","status":"out","out":"Championship","place":2},{"name":"Picklr Fair Lawn","seed":8,"w":9,"l":3,"pod":"Northwest","status":"out","out":"Quarterfinals"},{"name":"Dill Dinkers Hatboro","seed":9,"w":8,"l":4,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"Premiere Dinkers","seed":10,"w":8,"l":4,"pod":"Northeast","status":"out","out":"Round of 16"},{"name":"Life Time Red Bank","seed":11,"w":8,"l":4,"pod":"Northeast","status":"out","out":"Quarterfinals"},{"name":"Monroe","seed":12,"w":7,"l":5,"pod":"Northeast","status":"out","out":"Round of 16"},{"name":"Bounce Malvern","seed":13,"w":6,"l":6,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"Allstar Pickler","seed":14,"w":5,"l":7,"pod":"Northwest","status":"out","out":"Round of 16"},{"name":"PKLD","seed":15,"w":5,"l":7,"pod":"Northeast","status":"out","out":"Round of 16"},{"name":"Pickleball Kingdom Hamilton Prime Time","seed":17,"w":5,"l":7,"pod":"Southeast","status":"out","out":"Round of 16"}],
    "rounds": [{"label":"Round of 16","slots":[{"home":"Pickleball Palace Black","away":"PKLD","time":"2026-11-21T15:00:00","result":"home","homeGW":25,"awayGW":7,"homePoints":631,"awayPoints":480,"homeSeed":1,"awaySeed":15},{"home":"Premiere Dinkers","away":"Picklr Fair Lawn","time":"2026-11-21T15:00:00","result":"away","homeGW":10,"awayGW":22,"homePoints":538,"awayPoints":638,"homeSeed":10,"awaySeed":8},{"home":"PickleRage Union County","away":"Monroe","time":"2026-11-21T13:30:00","result":"home","homeGW":17,"awayGW":15,"homePoints":623,"awayPoints":592,"homeSeed":5,"awaySeed":12},{"home":"Life Time Red Bank","away":"Allstar Pickler","time":"2026-11-21T14:30:00","result":"home","homeGW":21,"awayGW":11,"homePoints":641,"awayPoints":596,"homeSeed":11,"awaySeed":14},{"home":"Forward","away":"Pickleball Kingdom Hamilton Prime Time","time":"2026-11-21T15:00:00","result":"home","homeGW":17,"awayGW":15,"homePoints":617,"awayPoints":603,"homeSeed":2,"awaySeed":17},{"home":"Flemington Blue","away":"Dill Dinkers Hatboro","time":"2026-11-21T13:00:00","result":"home","homeGW":17,"awayGW":15,"homePoints":638,"awayPoints":594,"homeSeed":7,"awaySeed":9},{"home":"Jersey Devil","away":"Pickleball Kingdom Hamilton Strikers","time":"2026-11-21T13:00:00","result":"away","homeGW":16,"awayGW":19,"homePoints":627,"awayPoints":684,"homeSeed":3,"awaySeed":6},{"home":"ACE Moorestown","away":"Bounce Malvern","time":"2026-11-21T15:00:00","result":"home","homeGW":28,"awayGW":4,"homePoints":668,"awayPoints":480,"homeSeed":4,"awaySeed":13}],"round":1},{"label":"Quarterfinals","slots":[{"home":"Pickleball Palace Black","away":"Picklr Fair Lawn","time":"2026-11-28T15:00:00","result":"home","homeGW":23,"awayGW":9,"homePoints":641,"awayPoints":563,"from":[0,1],"homeSeed":1,"awaySeed":8},{"home":"PickleRage Union County","away":"Life Time Red Bank","time":"2026-11-28T13:30:00","result":"home","homeGW":17,"awayGW":15,"homePoints":588,"awayPoints":599,"from":[2,3],"homeSeed":5,"awaySeed":11},{"home":"Forward","away":"Flemington Blue","time":"2026-11-28T15:00:00","result":"away","homeGW":14,"awayGW":18,"homePoints":602,"awayPoints":606,"from":[4,5],"homeSeed":2,"awaySeed":7},{"home":"ACE Moorestown","away":"Pickleball Kingdom Hamilton Strikers","time":"2026-11-28T15:00:00","result":"away","homeGW":14,"awayGW":18,"homePoints":594,"awayPoints":609,"from":[6,7],"homeSeed":4,"awaySeed":6}],"round":2},{"label":"Semifinals","slots":[{"home":"Pickleball Palace Black","away":"PickleRage Union County","time":"2026-12-05T14:00:00","result":"away","homeGW":15,"awayGW":17,"homePoints":575,"awayPoints":599,"from":[0,1],"homeSeed":1,"awaySeed":5},{"home":"Flemington Blue","away":"Pickleball Kingdom Hamilton Strikers","time":"2026-12-05T13:00:00","result":"home","homeGW":19,"awayGW":13,"homePoints":591,"awayPoints":577,"from":[2,3],"homeSeed":7,"awaySeed":6}],"round":3},{"label":"Championship","slots":[{"home":"Flemington Blue","away":"PickleRage Union County","time":"2026-12-06T10:00:00","result":"away","homeGW":11,"awayGW":21,"homePoints":575,"awayPoints":628,"from":[0,1],"homeSeed":7,"awaySeed":5}],"round":4}],
    "linked": true,
-   "drawPending": false,
-   "podium": ["PickleRage Union County","Flemington Blue"]
+   "podium": ["PickleRage Union County","Flemington Blue"],
+   "decidedBy": "playoffs"
   },
   {
    "season": "2026-fall",
    "seasonLabel": "Fall 2026",
    "order": 20263,
-   "status": "current",
+   "status": "archived",
    "league": "travel",
    "slug": "b7ca04e4",
    "division": "3.5",
@@ -54,14 +138,14 @@ window.CPL_PLAYOFFS = {
    "field": [{"name":"Jersey Devil Green","seed":1,"w":14,"l":0,"pod":"Southeast","status":"out","out":"Semifinals"},{"name":"PKLD","seed":2,"w":12,"l":0,"pod":"Northeast","status":"out","out":"Round of 16"},{"name":"Montville","seed":3,"w":12,"l":2,"pod":"Northwest","status":"out","out":"Quarterfinals"},{"name":"Picklr Fair Lawn","seed":4,"w":12,"l":2,"pod":"Northwest","status":"out","out":"Championship","place":2},{"name":"Forward","seed":5,"w":10,"l":2,"pod":"Southwest","status":"champion"},{"name":"Dill Dinkers Hatboro","seed":6,"w":10,"l":2,"pod":"Southwest","status":"out","out":"Quarterfinals"},{"name":"Bounce Philly","seed":7,"w":11,"l":3,"pod":"Southeast","status":"out","out":"Quarterfinals"},{"name":"Premiere","seed":8,"w":9,"l":3,"pod":"Northeast","status":"out","out":"Round of 16"},{"name":"Picklr Manahawkin","seed":9,"w":9,"l":3,"pod":"Northeast","status":"out","out":"Round of 16"},{"name":"Bounce Tempest","seed":10,"w":10,"l":4,"pod":"Southeast","status":"out","out":"Round of 16"},{"name":"Delco Turf & Pickle","seed":11,"w":8,"l":4,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"Pickleball Kingdom Watchung","seed":12,"w":9,"l":5,"pod":"Northwest","status":"out","out":"Semifinals"},{"name":"Pickleball Kingdom Hillsborough","seed":13,"w":9,"l":5,"pod":"Northwest","status":"out","out":"Quarterfinals"},{"name":"Ballers Philly","seed":14,"w":7,"l":7,"pod":"Southeast","status":"out","out":"Round of 16"},{"name":"ACE Downingtown","seed":15,"w":6,"l":6,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"Pickleball Kingdom Tinton Falls","seed":18,"w":5,"l":7,"pod":"Northeast","status":"out","out":"Round of 16"}],
    "rounds": [{"label":"Round of 16","slots":[{"home":"Montville","away":"Pickleball Kingdom Tinton Falls","time":"2026-11-18T19:30:00","result":"home","homeGW":28,"awayGW":4,"homePoints":678,"awayPoints":500,"homeSeed":3,"awaySeed":18},{"home":"Premiere","away":"Pickleball Kingdom Watchung","time":"2026-11-18T19:30:00","result":"away","homeGW":6,"awayGW":26,"homePoints":507,"awayPoints":649,"homeSeed":8,"awaySeed":12},{"home":"Picklr Fair Lawn","away":"Picklr Manahawkin","time":"2026-11-18T19:00:00","result":"home","homeGW":26,"awayGW":6,"homePoints":669,"awayPoints":557,"homeSeed":4,"awaySeed":9},{"home":"PKLD","away":"Pickleball Kingdom Hillsborough","time":"2026-11-18T19:00:00","result":"away","homeGW":14,"awayGW":18,"homePoints":607,"awayPoints":635,"homeSeed":2,"awaySeed":13},{"home":"Jersey Devil Green","away":"ACE Downingtown","time":"2026-11-18T19:30:00","result":"home","homeGW":21,"awayGW":11,"homePoints":630,"awayPoints":560,"homeSeed":1,"awaySeed":15},{"home":"Dill Dinkers Hatboro","away":"Bounce Tempest","time":"2026-11-18T19:30:00","result":"home","homeGW":17,"awayGW":15,"homePoints":623,"awayPoints":605,"homeSeed":6,"awaySeed":10},{"home":"Bounce Philly","away":"Delco Turf & Pickle","time":"2026-11-18T19:30:00","result":"home","homeGW":18,"awayGW":14,"homePoints":629,"awayPoints":606,"homeSeed":7,"awaySeed":11},{"home":"Forward","away":"Ballers Philly","time":"2026-11-18T19:00:00","result":"home","homeGW":31,"awayGW":1,"homePoints":686,"awayPoints":487,"homeSeed":5,"awaySeed":14}],"round":1},{"label":"Quarterfinals","slots":[{"home":"Montville","away":"Pickleball Kingdom Watchung","time":"2026-12-02T19:30:00","result":"away","homeGW":15,"awayGW":17,"homePoints":592,"awayPoints":619,"from":[0,1],"homeSeed":3,"awaySeed":12},{"home":"Picklr Fair Lawn","away":"Pickleball Kingdom Hillsborough","time":"2026-12-02T19:00:00","result":"home","homeGW":18,"awayGW":14,"homePoints":608,"awayPoints":586,"from":[2,3],"homeSeed":4,"awaySeed":13},{"home":"Jersey Devil Green","away":"Dill Dinkers Hatboro","time":"2026-12-02T19:30:00","result":"home","homeGW":22,"awayGW":10,"homePoints":660,"awayPoints":591,"from":[4,5],"homeSeed":1,"awaySeed":6},{"home":"Forward","away":"Bounce Philly","time":"2026-12-02T19:30:00","result":"home","homeGW":17,"awayGW":15,"homePoints":645,"awayPoints":635,"from":[6,7],"homeSeed":5,"awaySeed":7}],"round":2},{"label":"Semifinals","slots":[{"home":"Picklr Fair Lawn","away":"Pickleball Kingdom Watchung","time":"2026-12-05T15:00:00","result":"home","homeGW":20,"awayGW":12,"homePoints":639,"awayPoints":581,"from":[0,1],"homeSeed":4,"awaySeed":12},{"home":"Jersey Devil Green","away":"Forward","time":"2026-12-05T12:00:00","result":"away","homeGW":10,"awayGW":22,"homePoints":604,"awayPoints":656,"from":[2,3],"homeSeed":1,"awaySeed":5}],"round":3},{"label":"Championship","slots":[{"home":"Picklr Fair Lawn","away":"Forward","time":"2026-12-06T09:30:00","result":"away","homeGW":14,"awayGW":18,"homePoints":640,"awayPoints":659,"from":[0,1],"homeSeed":4,"awaySeed":5}],"round":4}],
    "linked": true,
-   "drawPending": false,
-   "podium": ["Forward","Picklr Fair Lawn"]
+   "podium": ["Forward","Picklr Fair Lawn"],
+   "decidedBy": "playoffs"
   },
   {
    "season": "2026-fall",
    "seasonLabel": "Fall 2026",
    "order": 20263,
-   "status": "current",
+   "status": "archived",
    "league": "travel",
    "slug": "c43b8608",
    "division": "3.5 (50+)",
@@ -73,14 +157,14 @@ window.CPL_PLAYOFFS = {
    "field": [{"name":"Montville Rocks","seed":1,"w":12,"l":0,"pod":"Northwest","status":"champion"},{"name":"Pickleball Kingdom Tinton Falls","seed":2,"w":12,"l":0,"pod":"Southeast","status":"out","out":"Championship","place":2},{"name":"Home Court","seed":3,"w":11,"l":1,"pod":"Northeast","status":"out","out":"Semifinals"},{"name":"Picklr Newtown","seed":4,"w":11,"l":1,"pod":"Southwest","status":"out","out":"Quarterfinals"},{"name":"Pickleball Palace","seed":5,"w":10,"l":2,"pod":"Northeast","status":"out","out":"Quarterfinals"},{"name":"Dill Dinkers Lansdale","seed":6,"w":8,"l":4,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"Monroe","seed":7,"w":8,"l":4,"pod":"Southeast","status":"out","out":"Semifinals"},{"name":"Stelton Sports","seed":8,"w":7,"l":5,"pod":"Southeast","status":"out","out":"Quarterfinals"},{"name":"PCKLRAMA","seed":9,"w":7,"l":5,"pod":"Northwest","status":"out","out":"Quarterfinals"},{"name":"PickleRage Union County","seed":10,"w":7,"l":5,"pod":"Northeast","status":"out","out":"Round of 16"},{"name":"APC Garden State","seed":12,"w":6,"l":6,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"Picklr Fair Lawn","seed":13,"w":5,"l":7,"pod":"Northwest","status":"out","out":"Round of 16"}],
    "rounds": [{"label":"Round of 16","slots":[{"home":"Montville Rocks","away":null,"bye":true,"homeSeed":1},{"home":"Pickleball Palace","away":"Picklr Fair Lawn","time":"2026-11-22T14:00:00","result":"home","homeGW":22,"awayGW":10,"homePoints":652,"awayPoints":605,"homeSeed":5,"awaySeed":13},{"home":"Home Court","away":null,"bye":true,"homeSeed":3},{"home":"PCKLRAMA","away":"PickleRage Union County","time":"2026-11-22T14:00:00","result":"home","homeGW":19,"awayGW":16,"homePoints":664,"awayPoints":637,"homeSeed":9,"awaySeed":10},{"home":"Picklr Newtown","away":null,"bye":true,"homeSeed":4},{"home":"Monroe","away":"APC Garden State","time":"2026-11-22T14:00:00","result":"home","homeGW":19,"awayGW":13,"homePoints":630,"awayPoints":584,"homeSeed":7,"awaySeed":12},{"home":"Pickleball Kingdom Tinton Falls","away":null,"bye":true,"homeSeed":2},{"home":"Dill Dinkers Lansdale","away":"Stelton Sports","time":"2026-11-22T14:00:00","result":"away","homeGW":12,"awayGW":20,"homePoints":597,"awayPoints":628,"homeSeed":6,"awaySeed":8}],"round":1},{"label":"Quarterfinals","slots":[{"home":"Montville Rocks","away":"Pickleball Palace","time":"2026-11-29T14:00:00","result":"home","homeGW":18,"awayGW":14,"homePoints":650,"awayPoints":609,"from":[0,1],"homeSeed":1,"awaySeed":5},{"home":"Home Court","away":"PCKLRAMA","time":"2026-11-29T13:00:00","result":"home","homeGW":23,"awayGW":9,"homePoints":667,"awayPoints":577,"from":[2,3],"homeSeed":3,"awaySeed":9},{"home":"Picklr Newtown","away":"Monroe","time":"2026-11-29T12:00:00","result":"away","homeGW":13,"awayGW":19,"homePoints":632,"awayPoints":665,"from":[4,5],"homeSeed":4,"awaySeed":7},{"home":"Pickleball Kingdom Tinton Falls","away":"Stelton Sports","time":"2026-11-29T14:00:00","result":"home","homeGW":20,"awayGW":12,"homePoints":620,"awayPoints":592,"from":[6,7],"homeSeed":2,"awaySeed":8}],"round":2},{"label":"Semifinals","slots":[{"home":"Montville Rocks","away":"Home Court","time":"2026-12-05T16:00:00","result":"home","homeGW":22,"awayGW":10,"homePoints":656,"awayPoints":585,"from":[0,1],"homeSeed":1,"awaySeed":3},{"home":"Pickleball Kingdom Tinton Falls","away":"Monroe","time":"2026-12-05T14:00:00","result":"home","homeGW":21,"awayGW":11,"homePoints":652,"awayPoints":600,"from":[2,3],"homeSeed":2,"awaySeed":7}],"round":3},{"label":"Championship","slots":[{"home":"Montville Rocks","away":"Pickleball Kingdom Tinton Falls","time":"2026-12-06T12:30:00","result":"home","homeGW":20,"awayGW":12,"homePoints":642,"awayPoints":571,"from":[0,1],"homeSeed":1,"awaySeed":2}],"round":4}],
    "linked": true,
-   "drawPending": false,
-   "podium": ["Montville Rocks","Pickleball Kingdom Tinton Falls"]
+   "podium": ["Montville Rocks","Pickleball Kingdom Tinton Falls"],
+   "decidedBy": "playoffs"
   },
   {
    "season": "2026-fall",
    "seasonLabel": "Fall 2026",
    "order": 20263,
-   "status": "current",
+   "status": "archived",
    "league": "travel",
    "slug": "a1413f3d",
    "division": "4.0",
@@ -92,14 +176,14 @@ window.CPL_PLAYOFFS = {
    "field": [{"name":"Bounce Malvern","seed":1,"w":12,"l":0,"pod":"Southwest","status":"out","out":"Semifinals"},{"name":"Montville","seed":2,"w":9,"l":1,"pod":"Northwest","status":"out","out":"Championship","place":2},{"name":"Pickleball Kingdom Watchung","seed":3,"w":9,"l":1,"pod":"Northwest","status":"out","out":"Quarterfinals"},{"name":"Dill Dinkers Hatboro Aces","seed":4,"w":10,"l":2,"pod":"Southwest","status":"champion"},{"name":"Monroe","seed":5,"w":10,"l":2,"pod":"Northeast","status":"out","out":"Semifinals"},{"name":"Jersey Devil","seed":6,"w":10,"l":2,"pod":"Southeast","status":"out","out":"Quarterfinals"},{"name":"Pickleball Kingdom Hillsborough","seed":7,"w":9,"l":3,"pod":"Northeast","status":"out","out":"Quarterfinals"},{"name":"Bounce Philly","seed":8,"w":7,"l":5,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"Ballers Philly","seed":9,"w":7,"l":5,"pod":"Southeast","status":"out","out":"Quarterfinals"},{"name":"Pickleball Kingdom Tinton Falls","seed":10,"w":6,"l":6,"pod":"Northeast","status":"out","out":"Round of 16"},{"name":"ACE Moorestown","seed":11,"w":6,"l":6,"pod":"Southeast","status":"out","out":"Round of 16"},{"name":"Bounce Tempest","seed":12,"w":6,"l":6,"pod":"Southeast","status":"out","out":"Round of 16"},{"name":"Picklr Newark","seed":13,"w":6,"l":6,"pod":"Southwest","status":"out","out":"Round of 16"},{"name":"Pickleball Palace","seed":14,"w":5,"l":5,"pod":"Northwest","status":"out","out":"Round of 16"},{"name":"Premiere","seed":15,"w":5,"l":7,"pod":"Northeast","status":"out","out":"Round of 16"},{"name":"Flemington Green","seed":16,"w":4,"l":6,"pod":"Northwest","status":"out","out":"Round of 16"}],
    "rounds": [{"label":"Round of 16","slots":[{"home":"Montville","away":"Premiere","time":"2026-11-19T19:30:00","result":"home","homeGW":29,"awayGW":3,"homePoints":673,"awayPoints":498,"homeSeed":2,"awaySeed":15},{"home":"Pickleball Kingdom Hillsborough","away":"Pickleball Palace","time":"2026-11-19T19:00:00","result":"home","homeGW":17,"awayGW":15,"homePoints":595,"awayPoints":569,"homeSeed":7,"awaySeed":14},{"home":"Pickleball Kingdom Watchung","away":"Pickleball Kingdom Tinton Falls","time":"2026-11-19T19:30:00","result":"home","homeGW":18,"awayGW":14,"homePoints":620,"awayPoints":586,"homeSeed":3,"awaySeed":10},{"home":"Monroe","away":"Flemington Green","time":"2026-11-19T19:30:00","result":"home","homeGW":26,"awayGW":6,"homePoints":663,"awayPoints":537,"homeSeed":5,"awaySeed":16},{"home":"Bounce Malvern","away":"ACE Moorestown","time":"2026-11-19T19:30:00","result":"home","homeGW":26,"awayGW":6,"homePoints":661,"awayPoints":568,"homeSeed":1,"awaySeed":11},{"home":"Ballers Philly","away":"Bounce Philly","time":"2026-11-19T19:30:00","result":"home","homeGW":17,"awayGW":15,"homePoints":625,"awayPoints":613,"homeSeed":9,"awaySeed":8},{"home":"Dill Dinkers Hatboro Aces","away":"Bounce Tempest","time":"2026-11-19T19:30:00","result":"home","homeGW":29,"awayGW":3,"homePoints":674,"awayPoints":464,"homeSeed":4,"awaySeed":12},{"home":"Jersey Devil","away":"Picklr Newark","time":"2026-11-19T19:30:00","result":"home","homeGW":29,"awayGW":3,"homePoints":653,"awayPoints":477,"homeSeed":6,"awaySeed":13}],"round":1},{"label":"Quarterfinals","slots":[{"home":"Montville","away":"Pickleball Kingdom Hillsborough","time":"2026-12-03T19:30:00","result":"home","homeGW":25,"awayGW":7,"homePoints":660,"awayPoints":524,"from":[0,1],"homeSeed":2,"awaySeed":7},{"home":"Pickleball Kingdom Watchung","away":"Monroe","time":"2026-12-03T19:30:00","result":"away","homeGW":9,"awayGW":23,"homePoints":550,"awayPoints":574,"from":[2,3],"homeSeed":3,"awaySeed":5},{"home":"Bounce Malvern","away":"Ballers Philly","time":"2026-12-03T19:30:00","result":"home","homeGW":17,"awayGW":15,"homePoints":611,"awayPoints":593,"from":[4,5],"homeSeed":1,"awaySeed":9},{"home":"Jersey Devil","away":"Dill Dinkers Hatboro Aces","time":"2026-12-03T19:30:00","result":"away","homeGW":12,"awayGW":20,"homePoints":564,"awayPoints":650,"from":[6,7],"homeSeed":6,"awaySeed":4}],"round":2},{"label":"Semifinals","slots":[{"home":"Montville","away":"Monroe","time":"2026-12-05T12:00:00","result":"home","homeGW":19,"awayGW":13,"homePoints":648,"awayPoints":581,"from":[0,1],"homeSeed":2,"awaySeed":5},{"home":"Bounce Malvern","away":"Dill Dinkers Hatboro Aces","time":"2026-12-05T12:15:00","result":"away","homeGW":13,"awayGW":19,"homePoints":581,"awayPoints":599,"from":[2,3],"homeSeed":1,"awaySeed":4}],"round":3},{"label":"Championship","slots":[{"home":"Montville","away":"Dill Dinkers Hatboro Aces","time":"2026-12-06T13:00:00","result":"away","homeGW":14,"awayGW":18,"homePoints":593,"awayPoints":636,"from":[0,1],"homeSeed":2,"awaySeed":4}],"round":4}],
    "linked": true,
-   "drawPending": false,
-   "podium": ["Dill Dinkers Hatboro Aces","Montville"]
+   "podium": ["Dill Dinkers Hatboro Aces","Montville"],
+   "decidedBy": "playoffs"
   },
   {
    "season": "2026-fall",
    "seasonLabel": "Fall 2026",
    "order": 20263,
-   "status": "current",
+   "status": "archived",
    "league": "travel",
    "slug": "2edc44e7",
    "division": "4.0 (50+)",
@@ -111,14 +195,14 @@ window.CPL_PLAYOFFS = {
    "field": [{"name":"Pickleball Palace","seed":1,"w":12,"l":0,"pod":"North","status":"out","out":"Semifinals"},{"name":"ACE Moorestown","seed":2,"w":10,"l":2,"pod":"South","status":"out","out":"Semifinals"},{"name":"Bounce Malvern Black","seed":3,"w":10,"l":2,"pod":"South","status":"champion"},{"name":"Flemington Blue","seed":4,"w":7,"l":5,"pod":"North","status":"out","out":"Championship","place":2},{"name":"Flemington Green","seed":5,"w":7,"l":5,"pod":"South","status":"out","out":"Quarterfinals"},{"name":"Stelton Sports","seed":6,"w":7,"l":5,"pod":"North","status":"out","out":"Quarterfinals"},{"name":"Pickle Place","seed":7,"w":6,"l":6,"pod":"South","status":"out","out":"Quarterfinals"},{"name":"Jersey Pickleball Club","seed":8,"w":6,"l":6,"pod":"North","status":"out","out":"Quarterfinals"}],
    "rounds": [{"label":"Quarterfinals","slots":[{"home":"Pickleball Palace","away":"Stelton Sports","time":"2026-11-14T15:00:00","result":"home","homeGW":27,"awayGW":5,"homePoints":674,"awayPoints":520,"homeSeed":1,"awaySeed":6},{"home":"Jersey Pickleball Club","away":"Flemington Blue","time":"2026-11-14T10:30:00","result":"away","homeGW":9,"awayGW":23,"homePoints":512,"awayPoints":558,"homeSeed":8,"awaySeed":4},{"home":"ACE Moorestown","away":"Pickle Place","time":"2026-11-14T14:00:00","result":"home","homeGW":22,"awayGW":10,"homePoints":657,"awayPoints":535,"homeSeed":2,"awaySeed":7},{"home":"Bounce Malvern Black","away":"Flemington Green","time":"2026-11-14T13:00:00","result":"home","homeGW":28,"awayGW":4,"homePoints":670,"awayPoints":549,"homeSeed":3,"awaySeed":5}],"round":1},{"label":"Semifinals","slots":[{"home":"Pickleball Palace","away":"Flemington Blue","time":"2026-11-21T12:00:00","result":"away","homeGW":17,"awayGW":18,"homePoints":681,"awayPoints":663,"from":[0,1],"homeSeed":1,"awaySeed":4},{"home":"ACE Moorestown","away":"Bounce Malvern Black","time":"2026-11-21T14:00:00","result":"away","homeGW":17,"awayGW":18,"homePoints":681,"awayPoints":683,"from":[2,3],"homeSeed":2,"awaySeed":3}],"round":2},{"label":"Championship","slots":[{"home":"Bounce Malvern Black","away":"Flemington Blue","time":"2026-12-05T12:00:00","result":"home","homeGW":22,"awayGW":10,"homePoints":637,"awayPoints":555,"from":[0,1],"homeSeed":3,"awaySeed":4}],"round":3}],
    "linked": true,
-   "drawPending": false,
-   "podium": ["Bounce Malvern Black","Flemington Blue"]
+   "podium": ["Bounce Malvern Black","Flemington Blue"],
+   "decidedBy": "playoffs"
   },
   {
    "season": "2026-fall",
    "seasonLabel": "Fall 2026",
    "order": 20263,
-   "status": "current",
+   "status": "archived",
    "league": "travel",
    "slug": "6619816f",
    "division": "4.5",
@@ -130,14 +214,14 @@ window.CPL_PLAYOFFS = {
    "field": [{"name":"Pickleball Kingdom Hillsborough","seed":1,"w":11,"l":2,"pod":"North","status":"out","out":"Semifinals"},{"name":"Bounce Malvern","seed":2,"w":10,"l":3,"pod":"South","status":"champion"},{"name":"Pickle House","seed":3,"w":9,"l":3,"pod":"North","status":"out","out":"Championship","place":2},{"name":"Dill Dinkers Hatboro The Factory","seed":4,"w":9,"l":4,"pod":"South","status":"out","out":"Semifinals"},{"name":"Bounce Philly","seed":5,"w":9,"l":4,"pod":"South","status":"out","out":"Quarterfinals"},{"name":"ACE Moorestown","seed":6,"w":7,"l":6,"pod":"South","status":"out","out":"Quarterfinals"},{"name":"Monroe","seed":7,"w":6,"l":7,"pod":"North","status":"out","out":"Quarterfinals"},{"name":"Flemington","seed":9,"w":4,"l":9,"pod":"North","status":"out","out":"Quarterfinals"}],
    "rounds": [{"label":"Quarterfinals","slots":[{"home":"Pickleball Kingdom Hillsborough","away":"Flemington","time":"2026-11-18T19:00:00","result":"home","homeGW":26,"awayGW":6,"homePoints":650,"awayPoints":492,"homeSeed":1,"awaySeed":9},{"home":"Pickle House","away":"Monroe","time":"2026-11-18T19:30:00","result":"home","homeGW":25,"awayGW":7,"homePoints":637,"awayPoints":561,"homeSeed":3,"awaySeed":7},{"home":"Dill Dinkers Hatboro The Factory","away":"ACE Moorestown","time":"2026-11-18T19:30:00","result":"home","homeGW":20,"awayGW":12,"homePoints":668,"awayPoints":594,"homeSeed":4,"awaySeed":6},{"home":"Bounce Malvern","away":"Bounce Philly","time":"2026-11-18T19:30:00","result":"home","homeGW":20,"awayGW":12,"homePoints":633,"awayPoints":592,"homeSeed":2,"awaySeed":5}],"round":1},{"label":"Semifinals","slots":[{"home":"Pickleball Kingdom Hillsborough","away":"Pickle House","time":"2026-12-02T19:00:00","result":"away","homeGW":14,"awayGW":18,"homePoints":585,"awayPoints":608,"from":[0,1],"homeSeed":1,"awaySeed":3},{"home":"Dill Dinkers Hatboro The Factory","away":"Bounce Malvern","time":"2026-12-02T19:30:00","result":"away","homeGW":15,"awayGW":17,"homePoints":622,"awayPoints":625,"from":[2,3],"homeSeed":4,"awaySeed":2}],"round":2},{"label":"Championship","slots":[{"home":"Pickle House","away":"Bounce Malvern","time":"2026-12-06T12:00:00","result":"away","homeGW":8,"awayGW":24,"homePoints":590,"awayPoints":641,"provisional":true,"from":[0,1],"homeSeed":3,"awaySeed":2}],"round":3}],
    "linked": true,
-   "drawPending": false,
-   "podium": ["Bounce Malvern","Pickle House"]
+   "podium": ["Bounce Malvern","Pickle House"],
+   "decidedBy": "playoffs"
   },
   {
    "season": "2026-fall",
    "seasonLabel": "Fall 2026",
    "order": 20263,
-   "status": "current",
+   "status": "archived",
    "league": "travel",
    "slug": "ad44e3bd",
    "division": "3.25 Womens",
@@ -149,14 +233,14 @@ window.CPL_PLAYOFFS = {
    "field": [{"name":"Flemington Green","seed":1,"w":12,"l":1,"pod":"West","status":"out","out":"Semifinals"},{"name":"Montville","seed":2,"w":11,"l":2,"pod":"West","status":"champion"},{"name":"Pickleball Kingdom Tinton Falls","seed":3,"w":10,"l":3,"pod":"East","status":"out","out":"Semifinals"},{"name":"Life Time Red Bank","seed":4,"w":9,"l":4,"pod":"East","status":"out","out":"Championship","place":2},{"name":"Flemington Blue","seed":5,"w":9,"l":4,"pod":"West","status":"out","out":"Quarterfinals"},{"name":"PKLD","seed":6,"w":5,"l":8,"pod":"East","status":"out","out":"Quarterfinals"}],
    "rounds": [{"label":"Quarterfinals","slots":[{"home":"Pickleball Kingdom Tinton Falls","away":null,"bye":true,"homeSeed":3},{"home":"Life Time Red Bank","away":"PKLD","time":"2026-11-19T11:30:00","result":"home","homeGW":23,"awayGW":9,"homePoints":655,"awayPoints":524,"homeSeed":4,"awaySeed":6},{"home":"Flemington Green","away":null,"bye":true,"homeSeed":1},{"home":"Montville","away":"Flemington Blue","time":"2026-11-19T10:30:00","result":"home","homeGW":25,"awayGW":7,"homePoints":659,"awayPoints":553,"homeSeed":2,"awaySeed":5}],"round":1},{"label":"Semifinals","slots":[{"home":"Pickleball Kingdom Tinton Falls","away":"Life Time Red Bank","time":"2026-12-03T12:00:00","result":"away","homeGW":12,"awayGW":20,"homePoints":611,"awayPoints":654,"from":[0,1],"homeSeed":3,"awaySeed":4},{"home":"Flemington Green","away":"Montville","time":"2026-12-03T11:00:00","result":"away","homeGW":7,"awayGW":25,"homePoints":494,"awayPoints":660,"from":[2,3],"homeSeed":1,"awaySeed":2}],"round":2},{"label":"Championship","slots":[{"home":"Montville","away":"Life Time Red Bank","time":"2026-12-05T11:00:00","result":"home","homeGW":25,"awayGW":7,"homePoints":664,"awayPoints":513,"from":[0,1],"homeSeed":2,"awaySeed":4}],"round":3}],
    "linked": true,
-   "drawPending": false,
-   "podium": ["Montville","Life Time Red Bank"]
+   "podium": ["Montville","Life Time Red Bank"],
+   "decidedBy": "playoffs"
   },
   {
    "season": "2026-fall",
    "seasonLabel": "Fall 2026",
    "order": 20263,
-   "status": "current",
+   "status": "archived",
    "league": "travel",
    "slug": "c118b8e9",
    "division": "3.75 Mens",
@@ -168,14 +252,14 @@ window.CPL_PLAYOFFS = {
    "field": [{"name":"Bounce Malvern","seed":1,"w":12,"l":0,"pod":"South","status":"out","out":"Semifinals"},{"name":"Montville","seed":2,"w":11,"l":1,"pod":"North","status":"champion"},{"name":"Pickleball Kingdom Lehigh Valley","seed":3,"w":10,"l":2,"pod":"North","status":"out","out":"Quarterfinals"},{"name":"Pickleball HQ","seed":4,"w":10,"l":2,"pod":"East","status":"out","out":"Championship","place":2},{"name":"Premiere","seed":5,"w":10,"l":2,"pod":"East","status":"out","out":"Quarterfinals"},{"name":"Bounce Tempest","seed":6,"w":8,"l":4,"pod":"South","status":"out","out":"Semifinals"},{"name":"Home Court","seed":7,"w":8,"l":4,"pod":"North","status":"out","out":"Round of 16"},{"name":"Pickle House","seed":8,"w":7,"l":5,"pod":"East","status":"out","out":"Quarterfinals"},{"name":"Pickleball Kingdom Hillsborough","seed":9,"w":7,"l":5,"pod":"North","status":"out","out":"Round of 16"},{"name":"Pickleball Kingdom Hamilton","seed":10,"w":6,"l":6,"pod":"East","status":"out","out":"Quarterfinals"},{"name":"APC Garden State","seed":11,"w":6,"l":6,"pod":"South","status":"out","out":"Round of 16"},{"name":"Jersey Devil","seed":12,"w":5,"l":7,"pod":"South","status":"out","out":"Round of 16"}],
    "rounds": [{"label":"Round of 16","slots":[{"home":"Bounce Malvern","away":null,"bye":true,"homeSeed":1},{"home":"Pickleball Kingdom Hillsborough","away":"Pickle House","time":"2026-11-17T19:00:00","result":"away","homeGW":12,"awayGW":20,"homePoints":585,"awayPoints":621,"homeSeed":9,"awaySeed":8},{"home":"Pickleball Kingdom Lehigh Valley","away":null,"bye":true,"homeSeed":3},{"home":"Pickleball HQ","away":"Jersey Devil","time":"2026-11-17T19:30:00","result":"home","homeGW":29,"awayGW":3,"homePoints":665,"awayPoints":523,"homeSeed":4,"awaySeed":12},{"home":"Montville","away":null,"bye":true,"homeSeed":2},{"home":"Home Court","away":"Pickleball Kingdom Hamilton","time":"2026-11-17T19:30:00","result":"away","homeGW":17,"awayGW":18,"homePoints":681,"awayPoints":675,"homeSeed":7,"awaySeed":10},{"home":"Premiere","away":null,"bye":true,"homeSeed":5},{"home":"Bounce Tempest","away":"APC Garden State","time":"2026-11-17T19:30:00","result":"home","homeGW":19,"awayGW":13,"homePoints":630,"awayPoints":610,"homeSeed":6,"awaySeed":11}],"round":1},{"label":"Quarterfinals","slots":[{"home":"Bounce Malvern","away":"Pickle House","time":"2026-11-24T19:00:00","result":"home","homeGW":18,"awayGW":14,"homePoints":656,"awayPoints":582,"from":[0,1],"homeSeed":1,"awaySeed":8},{"home":"Pickleball Kingdom Lehigh Valley","away":"Pickleball HQ","time":"2026-11-24T19:00:00","result":"away","homeGW":13,"awayGW":19,"homePoints":572,"awayPoints":613,"from":[2,3],"homeSeed":3,"awaySeed":4},{"home":"Montville","away":"Pickleball Kingdom Hamilton","time":"2026-11-24T19:30:00","result":"home","homeGW":22,"awayGW":10,"homePoints":641,"awayPoints":600,"from":[4,5],"homeSeed":2,"awaySeed":10},{"home":"Premiere","away":"Bounce Tempest","time":"2026-11-24T19:30:00","result":"away","homeGW":17,"awayGW":18,"homePoints":661,"awayPoints":657,"from":[6,7],"homeSeed":5,"awaySeed":6}],"round":2},{"label":"Semifinals","slots":[{"home":"Bounce Malvern","away":"Pickleball HQ","time":"2026-12-01T19:30:00","result":"away","homeGW":10,"awayGW":22,"homePoints":587,"awayPoints":641,"from":[0,1],"homeSeed":1,"awaySeed":4},{"home":"Montville","away":"Bounce Tempest","time":"2026-12-01T19:30:00","result":"home","homeGW":18,"awayGW":14,"homePoints":643,"awayPoints":615,"from":[2,3],"homeSeed":2,"awaySeed":6}],"round":3},{"label":"Championship","slots":[{"home":"Montville","away":"Pickleball HQ","time":"2026-12-05T10:00:00","result":"home","homeGW":22,"awayGW":10,"homePoints":652,"awayPoints":558,"from":[0,1],"homeSeed":2,"awaySeed":4}],"round":4}],
    "linked": true,
-   "drawPending": false,
-   "podium": ["Montville","Pickleball HQ"]
+   "podium": ["Montville","Pickleball HQ"],
+   "decidedBy": "playoffs"
   },
   {
    "season": "2026-fall",
    "seasonLabel": "Fall 2026",
    "order": 20263,
-   "status": "current",
+   "status": "archived",
    "league": "travel",
    "slug": "cca69ab9",
    "division": "4.5 Mens",
@@ -187,8 +271,8 @@ window.CPL_PLAYOFFS = {
    "field": [{"name":"Bounce Malvern","seed":1,"w":10,"l":2,"pod":"Southwest","status":"champion"},{"name":"Pickleball Kingdom Hillsborough","seed":2,"w":10,"l":2,"pod":"North","status":"out","out":"Quarterfinals"},{"name":"Pickleball Kingdom Watchung","seed":3,"w":10,"l":2,"pod":"North","status":"out","out":"Quarterfinals"},{"name":"Premiere","seed":4,"w":8,"l":4,"pod":"North","status":"out","out":"Semifinals"},{"name":"Pickle House","seed":5,"w":8,"l":4,"pod":"Southeast","status":"out","out":"Semifinals"},{"name":"Dill Dinkers Freehold","seed":6,"w":7,"l":5,"pod":"North","status":"out","out":"Championship","place":2},{"name":"Bounce Tempest","seed":7,"w":7,"l":5,"pod":"Southwest","status":"out","out":"Quarterfinals"},{"name":"Jersey Devil","seed":8,"w":5,"l":7,"pod":"Southeast","status":"out","out":"Quarterfinals"}],
    "rounds": [{"label":"Quarterfinals","slots":[{"home":"Pickleball Kingdom Hillsborough","away":"Dill Dinkers Freehold","time":"2026-11-23T19:00:00","result":"away","homeGW":14,"awayGW":18,"homePoints":638,"awayPoints":625,"homeSeed":2,"awaySeed":6},{"home":"Pickleball Kingdom Watchung","away":"Premiere","time":"2026-11-23T19:30:00","result":"away","homeGW":17,"awayGW":18,"homePoints":657,"awayPoints":661,"homeSeed":3,"awaySeed":4},{"home":"Bounce Malvern","away":"Jersey Devil","time":"2026-11-23T19:30:00","result":"home","homeGW":24,"awayGW":8,"homePoints":648,"awayPoints":534,"homeSeed":1,"awaySeed":8},{"home":"Pickle House","away":"Bounce Tempest","time":"2026-11-23T19:30:00","result":"home","homeGW":18,"awayGW":14,"homePoints":623,"awayPoints":609,"homeSeed":5,"awaySeed":7}],"round":1},{"label":"Semifinals","slots":[{"home":"Premiere","away":"Dill Dinkers Freehold","time":"2026-11-30T19:00:00","result":"away","homeGW":17,"awayGW":18,"homePoints":653,"awayPoints":649,"from":[0,1],"homeSeed":4,"awaySeed":6},{"home":"Bounce Malvern","away":"Pickle House","time":"2026-11-30T19:30:00","result":"home","homeGW":21,"awayGW":11,"homePoints":624,"awayPoints":535,"from":[2,3],"homeSeed":1,"awaySeed":5}],"round":2},{"label":"Championship","slots":[{"home":"Bounce Malvern","away":"Dill Dinkers Freehold","time":"2026-12-06T09:00:00","result":"home","homeGW":20,"awayGW":12,"homePoints":640,"awayPoints":592,"from":[0,1],"homeSeed":1,"awaySeed":6}],"round":3}],
    "linked": true,
-   "drawPending": false,
-   "podium": ["Bounce Malvern","Dill Dinkers Freehold"]
+   "podium": ["Bounce Malvern","Dill Dinkers Freehold"],
+   "decidedBy": "playoffs"
   },
   {
    "season": "2026-spring",

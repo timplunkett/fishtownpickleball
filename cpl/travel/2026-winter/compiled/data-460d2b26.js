@@ -8619,7 +8619,7 @@
   "leagueType": "travel",
   "seasonSlug": "2026-winter",
   "seasonLabel": "Winter 2026",
-  "seasonStatus": "upcoming",
+  "seasonStatus": "current",
   "singleGender": "Female",
   "podCount": 2,
   "podNames": null,

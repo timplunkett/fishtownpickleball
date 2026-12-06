@@ -117006,7 +117006,7 @@
   "leagueType": "travel",
   "seasonSlug": "2026-fall",
   "seasonLabel": "Fall 2026",
-  "seasonStatus": "current",
+  "seasonStatus": "archived",
   "podCount": 3,
   "podNames": [
    "Northwest",

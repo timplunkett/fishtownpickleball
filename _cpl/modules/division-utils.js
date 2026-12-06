@@ -30,7 +30,7 @@ function getSeasonDataDir(league, seasonSlug) {
 // a page nobody lands on without a ?d=.
 const LEAGUE_LANDING_SLUGS = {
   local: '3e9b6a58', // Bounce - Philly / 3.5 - 4.0
-  travel: 'b7ca04e4', // 3.5
+  travel: 'a0d5ca8d', // 4.0 Womens
 };
 
 // Falls back to the first division so an inactive/renamed landing division
