@@ -248,10 +248,11 @@
   // tonight", and the answer used to take a visit to each division's dashboard
   // in turn.
   //
-  // Grouped by day, then by division within the day, then by time. Division
-  // order is the page's own (the catalog's, the same as the tiles and sections
-  // below), not the label's alphabetical order or the clock: sorted by time
-  // first, two divisions playing the same evening interleaved row by row.
+  // Grouped by day, then ordered by start time within the day, then by
+  // division for matches that start together. A reader scanning a playoff
+  // night reads it top to bottom as the evening runs; grouping by division
+  // first put a late-starting division above an early one. Division order is
+  // the page's own (the catalog's, the same as the tiles and sections below).
 
   // The local calendar day a match falls on, as a sortable key. Everything
   // already past without a result shares one key that sorts ahead of the rest,
@@ -282,8 +283,8 @@
     // same division can't swap places from one load to the next.
     return list.sort(function (a, b) {
       return a.day.localeCompare(b.day)
-        || a.order - b.order
         || String(a.slot.time).localeCompare(String(b.slot.time))
+        || a.order - b.order
         || String(a.slot.home).localeCompare(String(b.slot.home));
     });
   }
@@ -294,9 +295,9 @@
   }
 
   function upcomingRow(entry, firstInDivision, firstInDay) {
-    // The division is named once, on the first of its rows; a rule above that
-    // row separates it from the division before. The day's own heading row
-    // already does that for the first division of a day.
+    // The division is named once at the start of each run of its rows; a rule
+    // above that row separates it from the division before. The day's own
+    // heading row already does that for the first run of a day.
     var classes = firstInDivision && !firstInDay ? ' class="po-div-start"' : '';
     var division = firstInDivision
       ? '<a class="app-link" href="#' + sectionId(entry.row) + '">' + escapeHtml(divisionLabel(entry.row)) + '</a>'

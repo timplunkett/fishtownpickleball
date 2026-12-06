@@ -668,10 +668,11 @@ test('only linked team names answer a hover in the bracket', () => {
   });
 });
 
-// Coming up is grouped by day, then by division in the page's own order, then
-// by time. Sorted by time first, two divisions playing the same evening
-// interleaved row by row.
-test('Coming up groups each day by division, in page order, then by time', () => {
+// Coming up is grouped by day, then ordered by start time, then by division in
+// the page's own order for matches that start together. Ordered by division
+// first, a division listed first on the page but starting later sat above the
+// one already on court.
+test('Coming up groups each day, ordered by time, then by division in page order', () => {
   const at = (times) => CROSSED_ROUND_1.map((m, index) => ({ ...m, time: times[index] }));
   const divisions = [
     // Listed first on the page, but its matches start later in the evening.
@@ -698,16 +699,57 @@ test('Coming up groups each day by division, in page order, then by time', () =>
   });
   assert.deepEqual(lines, [
     '[Wed, Jan 7]',
-    // The division is named on its first row only.
-    'aaaa0001 7:30 PM A1',
+    // Earliest first, though its division is listed second on the page. The
+    // division is named at the start of each run of its rows only.
+    'aaaa0002 7:00 PM B1',
+    '7:00 PM B2',
+    // A rule opens each new run; the day heading opened the first.
+    '— aaaa0001 7:30 PM A1',
     '7:30 PM A2',
     '7:30 PM B1',
-    // A rule opens the next division; the day heading opened the first.
-    '— aaaa0002 7:00 PM B1',
-    '7:00 PM B2',
-    '8:00 PM A1',
+    '— aaaa0002 8:00 PM A1',
     '9:00 PM A2',
     '[Thu, Jan 8]',
     'aaaa0001 7:00 PM B2',
+  ]);
+});
+
+// Two divisions starting at the same time fall back to the page's division
+// order. The home teams sort the other way (B1 in the first division, A1 in
+// the second), so only the division tiebreak puts them in this order.
+test('Coming up breaks a tie in start time by division, in page order', () => {
+  const at = (times) => CROSSED_ROUND_1.map((m, index) => ({ ...m, time: times[index] }));
+  const divisions = [
+    row({
+      slug: 'aaaa0001',
+      division: '3.0',
+      ...divisionPlayoffs({ teams: CROSSED_TEAMS, matches: [], playoffs: at(['2026-01-07T20:00:00', '2026-01-07T19:00:00', '2026-01-07T20:00:00', '2026-01-07T20:00:00']) }),
+    }),
+    row({
+      slug: 'aaaa0002',
+      division: '3.5',
+      ...divisionPlayoffs({ teams: CROSSED_TEAMS, matches: [], playoffs: at(['2026-01-07T19:00:00', '2026-01-07T20:00:00', '2026-01-07T20:00:00', '2026-01-07T20:00:00']) }),
+    }),
+  ];
+  const { html } = runPage(divisions);
+  const table = /<table class="arch-table po-upcoming">([^]*?)<\/table>/.exec(html);
+  assert.ok(table, 'no Coming up table');
+  const lines = table[1].match(/<tr[^>]*>[^]*?<\/tr>/g).slice(1)
+    .filter((tr) => !tr.includes('arch-group'))
+    .map((tr) => {
+      const division = /href="#division-([^"]+)"/.exec(tr);
+      const time = /<td class="po-time">([^<]*)<\/td>/.exec(tr)[1];
+      const home = /title="([^"]+)"/.exec(tr)[1];
+      return `${division ? division[1] + ' ' : ''}${time} ${home}`;
+    });
+  assert.deepEqual(lines, [
+    'aaaa0001 7:00 PM B1',
+    'aaaa0002 7:00 PM A1',
+    'aaaa0001 8:00 PM A1',
+    '8:00 PM A2',
+    '8:00 PM B2',
+    'aaaa0002 8:00 PM A2',
+    '8:00 PM B1',
+    '8:00 PM B2',
   ]);
 });
