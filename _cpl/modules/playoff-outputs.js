@@ -480,9 +480,39 @@ function podLeadersOf(data) {
   }));
 }
 
+// The seeds the page shows: each team's rank in its division's standings.
+//
+// The league's seeds are pod rankings (homePodRanking / awayPodRanking), so a
+// match between two pod winners read "#1 v #1". buildBracket still reads those
+// to pair matches and find the medal round — that is what they are for — but
+// once the bracket is drawn the pods no longer matter, and the division rank is
+// the number a reader can compare. Projected slots carry no seeds, as before.
+function withDivisionRanks(bracket, rankOf) {
+  const relabel = (slot) => {
+    if (slot.projected) return slot;
+    const out = { ...slot };
+    delete out.homeSeed;
+    delete out.awaySeed;
+    const home = slot.home != null ? rankOf(slot.home) : null;
+    const away = slot.away != null ? rankOf(slot.away) : null;
+    if (home != null) out.homeSeed = home;
+    if (away != null) out.awaySeed = away;
+    return out;
+  };
+  return {
+    ...bracket,
+    rounds: bracket.rounds.map((round) => ({ ...round, slots: round.slots.map(relabel) })),
+    ...(bracket.bronze ? { bronze: relabel(bracket.bronze) } : {}),
+  };
+}
+
 function divisionPlayoffs(data) {
   const regular = regularSeasonOf(data);
-  const bracket = buildBracket(data);
+  // Regular-season standings order, which is how DATA.teams arrives.
+  const standing = new Map((data.teams || []).map((team, index) => [team.name, { team, index }]));
+  const rankOf = (name) => (standing.has(name) ? standing.get(name).index + 1 : null);
+  const drawn = buildBracket(data);
+  const bracket = drawn && withDivisionRanks(drawn, rankOf);
   if (!bracket) {
     const remaining = regular.total - regular.played;
     return {
@@ -498,9 +528,7 @@ function divisionPlayoffs(data) {
   const champion = finalSlot ? winnerOf(finalSlot) : null;
 
   // Everyone the bracket has seen, and how far each got.
-  const standing = new Map((data.teams || []).map((team, index) => [team.name, { team, index }]));
   const fieldNames = [];
-  const seedByName = new Map();
   // The bronze match counts too: in a medal round it is the only place two of
   // the four teams appear.
   const playedSlots = [
@@ -509,10 +537,8 @@ function divisionPlayoffs(data) {
   ];
   playedSlots.forEach((slot) => {
     if (slot.projected) return;
-    [[slot.home, slot.homeSeed], [slot.away, slot.awaySeed]].forEach(([name, seed]) => {
-      if (name == null) return;
-      if (!fieldNames.includes(name)) fieldNames.push(name);
-      if (!seedByName.has(name) && seed != null) seedByName.set(name, seed);
+    [slot.home, slot.away].forEach((name) => {
+      if (name != null && !fieldNames.includes(name)) fieldNames.push(name);
     });
   });
   const outIn = new Map();
@@ -529,7 +555,8 @@ function divisionPlayoffs(data) {
       const entry = standing.get(name);
       const team = entry ? entry.team : {};
       const row = { name };
-      if (seedByName.has(name)) row.seed = seedByName.get(name);
+      const seed = rankOf(name);
+      if (seed != null) row.seed = seed;
       if (team.w != null) row.w = team.w;
       if (team.l != null) row.l = team.l;
       const pod = team.reportedPod || team.podName;

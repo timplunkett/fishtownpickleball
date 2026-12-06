@@ -451,6 +451,47 @@ test('a pod is ranked by record against pod opponents before overall record', ()
   assert.deepEqual(leaders.map((t) => [t.pw, t.pl]), [[2, 0], [1, 1], [0, 2]]);
 });
 
+// --- Seeds as the page shows them ----------------------------------------------------
+//
+// The league seeds by pod, so its numbers put two pod winners on "#1 v #1".
+// The page shows each team's rank in the division's standings instead, while
+// the bracket is still drawn from the league's pod seeds.
+
+test('the page\'s seeds are division ranks, not the league\'s pod seeds', () => {
+  // Standings that interleave the pods, so no team's pod seed is its rank.
+  const teams = ['A1', 'B1', 'A2', 'B2', 'A3', 'B3', 'A4', 'B4'].map((name) => team(name, name[0]));
+  const out = divisionPlayoffs({ teams, matches: [], playoffs: CROSSED_ROUND_1 });
+  const first = out.rounds[0].slots.map((slot) => `${slot.homeSeed} ${slot.home} v ${slot.awaySeed} ${slot.away}`);
+  assert.deepEqual(first, ['1 A1 v 8 B4', '2 B1 v 7 A4', '4 B2 v 5 A3', '3 A2 v 6 B3']);
+  // Still drawn forward by the pod crossover, which reads the pod seeds.
+  assert.equal(out.drawPending, false);
+  assert.equal(out.rounds.length, 3);
+  assert.equal(pairsOf(out.rounds[1]), '0-2 1-3');
+  for (const slot of out.rounds[1].slots) {
+    assert.ok(!('homeSeed' in slot) && !('awaySeed' in slot), 'a projected slot has a seed');
+  }
+  assert.deepEqual(out.field.map((entry) => `${entry.seed} ${entry.name}`), [
+    '1 A1', '2 B1', '3 A2', '4 B2', '5 A3', '6 B3', '7 A4', '8 B4',
+  ]);
+});
+
+test('a medal round\'s bronze match shows division ranks too', () => {
+  // Pod seeds T1..T4; standings T3, T1, T4, T2.
+  const teams = ['T3', 'T1', 'T4', 'T2'].map((name) => team(name, 'A'));
+  const playoffs = [
+    match(1, 'T1', 'T4', 'home', 1, 4),
+    match(1, 'T2', 'T3', 'away', 2, 3),
+    match(2, 'T1', 'T3', 'home', 1, 2),
+    match(2, 'T4', 'T2', 'home', 3, 4),
+  ];
+  const out = divisionPlayoffs({ teams, matches: [], playoffs });
+  assert.deepEqual(out.podium, ['T1', 'T3', 'T4']);
+  const final = out.rounds[out.rounds.length - 1].slots[0];
+  assert.deepEqual([final.homeSeed, final.awaySeed], [2, 1]);
+  assert.deepEqual([out.bronze.homeSeed, out.bronze.awaySeed], [3, 4]);
+  assert.deepEqual(out.rounds[0].slots.map((slot) => [slot.homeSeed, slot.awaySeed]), [[2, 3], [4, 1]]);
+});
+
 // --- The page ------------------------------------------------------------------------
 
 function makeElement() {

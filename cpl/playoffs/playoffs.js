@@ -544,7 +544,7 @@
     return '<details class="po-field">' +
       '<summary>Playoff field · ' + escapeHtml(row.alive + ' of ' + row.field.length + ' still alive') + '</summary>' +
       '<div class="arch-scroll"><table class="arch-table">' +
-      '<thead><tr><th scope="col" title="First-round seed, as the league published it">Seed</th><th scope="col">Team</th>' +
+      '<thead><tr><th scope="col" title="Regular-season rank in the division">Seed</th><th scope="col">Team</th>' +
       (hasPods ? '<th scope="col">Pod</th>' : '') +
       '<th scope="col" title="Regular-season record">W–L</th><th scope="col">Status</th></tr></thead>' +
       '<tbody>' + body + '</tbody></table></div></details>';
