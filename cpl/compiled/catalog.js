@@ -27,16 +27,16 @@ window.CPL_CATALOG = {
      "order": 20263,
      "landingSlug": "b7ca04e4",
      "divisions": [
-      {"slug":"e27386b3","divisionName":"3.0","asOf":"2026-12-01T14:42:56.798Z"},
-      {"slug":"1e12eb3f","divisionName":"3.0 (50+)","asOf":"2026-12-05T14:43:16.850Z"},
-      {"slug":"b7ca04e4","divisionName":"3.5","asOf":"2026-12-05T20:47:13.102Z"},
-      {"slug":"c43b8608","divisionName":"3.5 (50+)","asOf":"2026-12-05T02:48:23.980Z"},
+      {"slug":"e27386b3","divisionName":"3.0","asOf":"2026-12-06T02:43:05.741Z"},
+      {"slug":"1e12eb3f","divisionName":"3.0 (50+)","asOf":"2026-12-06T02:44:32.693Z"},
+      {"slug":"b7ca04e4","divisionName":"3.5","asOf":"2026-12-06T02:46:06.964Z"},
+      {"slug":"c43b8608","divisionName":"3.5 (50+)","asOf":"2026-12-06T02:47:50.788Z"},
       {"slug":"a1413f3d","divisionName":"4.0","asOf":"2026-12-05T20:45:27.741Z"},
-      {"slug":"2edc44e7","divisionName":"4.0 (50+)","asOf":"2026-12-04T14:42:18.992Z"},
+      {"slug":"2edc44e7","divisionName":"4.0 (50+)","asOf":"2026-12-06T02:42:05.442Z"},
       {"slug":"6619816f","divisionName":"4.5","asOf":"2026-12-05T20:47:58.286Z"},
-      {"slug":"ad44e3bd","divisionName":"3.25 Womens","asOf":"2026-12-05T02:49:23.809Z"},
+      {"slug":"ad44e3bd","divisionName":"3.25 Womens","asOf":"2026-12-06T02:48:40.985Z"},
       {"slug":"c118b8e9","divisionName":"3.75 Mens","asOf":"2026-12-05T20:51:16.775Z"},
-      {"slug":"cca69ab9","divisionName":"4.5 Mens","asOf":"2026-12-05T08:11:51.242Z"}
+      {"slug":"cca69ab9","divisionName":"4.5 Mens","asOf":"2026-12-06T02:48:18.763Z"}
      ]
     },
     {

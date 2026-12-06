@@ -54419,7 +54419,7 @@
      "t": "male",
      "h": [
       "Shashank Kamdar",
-      "Anushk Gupta"
+      "Austin Gow"
      ],
      "a": [
       "Eugene Zaslavsky",
@@ -54506,8 +54506,8 @@
     {
      "t": "male",
      "h": [
-      "Jordan Long",
-      "Anushk Gupta"
+      "Shashank Kamdar",
+      "Shawn Ganow"
      ],
      "a": [
       "Eugene Zaslavsky",
@@ -54517,8 +54517,8 @@
     {
      "t": "male",
      "h": [
-      "Shashank Kamdar",
-      "Shawn Ganow"
+      "Scott Bohrer",
+      "Jordan Long"
      ],
      "a": [
       "Adam Weinstock",
@@ -54617,7 +54617,7 @@
      "t": "male",
      "h": [
       "Austin Gow",
-      "Anushk Gupta"
+      "Jordan Long"
      ],
      "a": [
       "Chenfei Gao",
@@ -54705,7 +54705,7 @@
      "t": "male",
      "h": [
       "Jordan Long",
-      "Austin Gow"
+      "Shawn Ganow"
      ],
      "a": [
       "Nicholas Lagrua",
@@ -55623,7 +55623,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-05T08:11:51.242Z";
+  DATA.meta.asOf = "2026-12-06T02:48:18.763Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["cca69ab9"] = DATA;
