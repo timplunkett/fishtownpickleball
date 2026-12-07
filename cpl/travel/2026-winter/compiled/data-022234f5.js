@@ -22,7 +22,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 132,
+   "leagueRank": 134,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -51,7 +51,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 111,
+   "leagueRank": 113,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -80,7 +80,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 99,
+   "leagueRank": 100,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -109,7 +109,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 147,
+   "leagueRank": 149,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -167,7 +167,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 89,
+   "leagueRank": 90,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -196,7 +196,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 79,
+   "leagueRank": 80,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -234,6 +234,35 @@
    "playerId": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8"
   },
   {
+   "name": "Allan Orchard",
+   "gender": "Male",
+   "team": "Allstar Pickler",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 111,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "4f34c672-f457-467f-98d8-7d5d6c8add16"
+  },
+  {
    "name": "Andrew Lin",
    "gender": "Male",
    "team": "Allstar Pickler",
@@ -254,7 +283,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 83,
+   "leagueRank": 84,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -283,7 +312,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 138,
+   "leagueRank": 140,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -312,7 +341,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 100,
+   "leagueRank": 101,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -399,7 +428,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 154,
+   "leagueRank": 156,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -428,7 +457,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 110,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -457,7 +486,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 98,
+   "leagueRank": 99,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -515,7 +544,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 86,
+   "leagueRank": 87,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -544,7 +573,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 157,
+   "leagueRank": 159,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -660,7 +689,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 150,
+   "leagueRank": 152,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -689,7 +718,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 107,
+   "leagueRank": 108,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -834,7 +863,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 122,
+   "leagueRank": 124,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -921,7 +950,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 160,
+   "leagueRank": 162,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -979,7 +1008,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 115,
+   "leagueRank": 117,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1066,7 +1095,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 143,
+   "leagueRank": 145,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1153,7 +1182,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 91,
+   "leagueRank": 92,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1182,7 +1211,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 129,
+   "leagueRank": 131,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1269,7 +1298,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 78,
+   "leagueRank": 79,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1298,7 +1327,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 133,
+   "leagueRank": 135,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1327,7 +1356,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 163,
+   "leagueRank": 165,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1414,7 +1443,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 153,
+   "leagueRank": 155,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1501,7 +1530,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 102,
+   "leagueRank": 103,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1559,7 +1588,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 135,
+   "leagueRank": 137,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1588,7 +1617,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 162,
+   "leagueRank": 164,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1646,7 +1675,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 95,
+   "leagueRank": 96,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1733,7 +1762,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 149,
+   "leagueRank": 151,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1762,7 +1791,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 131,
+   "leagueRank": 133,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1820,7 +1849,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 76,
+   "leagueRank": 77,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1849,7 +1878,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 158,
+   "leagueRank": 160,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1878,7 +1907,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 106,
+   "leagueRank": 107,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1936,7 +1965,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 113,
+   "leagueRank": 115,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1965,7 +1994,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 125,
+   "leagueRank": 127,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2023,7 +2052,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 123,
+   "leagueRank": 125,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2052,7 +2081,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 152,
+   "leagueRank": 154,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2168,7 +2197,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 103,
+   "leagueRank": 104,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2255,7 +2284,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 140,
+   "leagueRank": 142,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2284,7 +2313,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 101,
+   "leagueRank": 102,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2313,7 +2342,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 145,
+   "leagueRank": 147,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2429,13 +2458,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 84,
+   "leagueRank": 85,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "55816295-00f5-4b9b-bec7-6192da7c66c2"
+  },
+  {
+   "name": "Krupesh Ray",
+   "gender": "Male",
+   "team": "Montville",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 130,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "313be714-0a3e-4163-9a5d-eb56c17f638d"
   },
   {
    "name": "Kyle Korman",
@@ -2487,7 +2545,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 155,
+   "leagueRank": 157,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2516,7 +2574,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 164,
+   "leagueRank": 166,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2545,7 +2603,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 80,
+   "leagueRank": 81,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2632,7 +2690,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 118,
+   "leagueRank": 120,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2815,6 +2873,35 @@
    "playerId": "259fc7aa-7e69-4830-87d8-b9a758ec7fda"
   },
   {
+   "name": "Matthew Marletta",
+   "gender": "Male",
+   "team": "Montville",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 93,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "c3c6b787-5356-467d-8268-08e5f3cbc450"
+  },
+  {
    "name": "Matthew Schwartz",
    "gender": "Male",
    "team": "Premiere",
@@ -2835,7 +2922,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 137,
+   "leagueRank": 139,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2922,7 +3009,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 96,
+   "leagueRank": 97,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2951,7 +3038,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 126,
+   "leagueRank": 128,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2980,7 +3067,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 146,
+   "leagueRank": 148,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3009,7 +3096,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 151,
+   "leagueRank": 153,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3038,7 +3125,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 93,
+   "leagueRank": 94,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3067,7 +3154,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 88,
+   "leagueRank": 89,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3096,7 +3183,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 112,
+   "leagueRank": 114,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3154,7 +3241,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 77,
+   "leagueRank": 78,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3183,7 +3270,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 105,
+   "leagueRank": 106,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3221,6 +3308,35 @@
    "playerId": "78c6db04-57fc-4d21-ada7-80390f74e5c4"
   },
   {
+   "name": "Noah Goding",
+   "gender": "Male",
+   "team": "Home Court",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 47,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "80138d68-a74a-4f8c-aea1-7d31e682efa8"
+  },
+  {
    "name": "Noah Ludwigsen",
    "gender": "Male",
    "team": "Pickleball HQ",
@@ -3241,7 +3357,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 85,
+   "leagueRank": 86,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3270,7 +3386,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 156,
+   "leagueRank": 158,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3299,13 +3415,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 130,
+   "leagueRank": 132,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "ee29072a-5c5e-4f43-8589-0d53ee5b5f50"
+  },
+  {
+   "name": "Pranav Tailor",
+   "gender": "Male",
+   "team": "Montville",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 146,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7"
   },
   {
    "name": "Raaj Singh",
@@ -3328,7 +3473,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 139,
+   "leagueRank": 141,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3386,7 +3531,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 116,
+   "leagueRank": 118,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3415,7 +3560,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 114,
+   "leagueRank": 116,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3473,7 +3618,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 90,
+   "leagueRank": 91,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3560,7 +3705,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 134,
+   "leagueRank": 136,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3589,7 +3734,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 124,
+   "leagueRank": 126,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3618,7 +3763,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 104,
+   "leagueRank": 105,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3676,7 +3821,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 82,
+   "leagueRank": 83,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3705,7 +3850,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 142,
+   "leagueRank": 144,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3763,7 +3908,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 127,
+   "leagueRank": 129,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3821,7 +3966,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 120,
+   "leagueRank": 122,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3908,7 +4053,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 81,
+   "leagueRank": 82,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3966,7 +4111,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 97,
+   "leagueRank": 98,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3995,7 +4140,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 108,
+   "leagueRank": 109,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4053,7 +4198,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 159,
+   "leagueRank": 161,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4458,8 +4603,12 @@
       "Josh Fink"
      ],
      "a": [
-      "",
-      ""
+      "Pranav Tailor",
+      "Jake Maske"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4469,8 +4618,12 @@
       "Jun Zhi Tan"
      ],
      "a": [
-      "",
-      ""
+      "Matthew Marletta",
+      "Aadhar Rohila"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4480,8 +4633,8 @@
       "Nick Lavalette"
      ],
      "a": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Jesse Mynahan"
      ]
     },
     {
@@ -4491,8 +4644,8 @@
       "Mark Bernstein"
      ],
      "a": [
-      "",
-      ""
+      "Iassen Christov",
+      "Jeff Laniado"
      ]
     },
     {
@@ -4502,8 +4655,12 @@
       "Nick Lavalette"
      ],
      "a": [
-      "",
-      ""
+      "Pranav Tailor",
+      "Jake Maske"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4513,8 +4670,12 @@
       "Josh Fink"
      ],
      "a": [
-      "",
-      ""
+      "Matthew Marletta",
+      "Aadhar Rohila"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4524,8 +4685,8 @@
       "Jun Zhi Tan"
      ],
      "a": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Jesse Mynahan"
      ]
     },
     {
@@ -4535,8 +4696,12 @@
       "Paul Ricciardi"
      ],
      "a": [
-      "",
-      ""
+      "Krupesh Ray",
+      "Jeff Laniado"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4546,8 +4711,12 @@
       "John Fallone"
      ],
      "a": [
-      "",
-      ""
+      "Pranav Tailor",
+      "Aadhar Rohila"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4557,8 +4726,12 @@
       "Nick Lavalette"
      ],
      "a": [
-      "",
-      ""
+      "Krupesh Ray",
+      "Jesse Mynahan"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4568,8 +4741,12 @@
       "Ritesh Patel"
      ],
      "a": [
-      "",
-      ""
+      "Matthew Marletta",
+      "Jake Maske"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4579,8 +4756,8 @@
       "Josh Fink"
      ],
      "a": [
-      "",
-      ""
+      "Iassen Christov",
+      "Jeff Laniado"
      ]
     },
     {
@@ -4590,8 +4767,12 @@
       "Corey Chen"
      ],
      "a": [
-      "",
-      ""
+      "Pranav Tailor",
+      "Aadhar Rohila"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4601,8 +4782,8 @@
       "Mark Bernstein"
      ],
      "a": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Jake Maske"
      ]
     },
     {
@@ -4612,8 +4793,12 @@
       "Josh Fink"
      ],
      "a": [
-      "",
-      ""
+      "Iassen Christov",
+      "Matthew Marletta"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -4623,8 +4808,12 @@
       "Nick Lavalette"
      ],
      "a": [
-      "",
-      ""
+      "Krupesh Ray",
+      "Jesse Mynahan"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4634,8 +4823,12 @@
       "Paul Ricciardi"
      ],
      "a": [
-      "",
-      ""
+      "Pranav Tailor",
+      "Jeff Laniado"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4645,8 +4838,12 @@
       "Eric Berlinger"
      ],
      "a": [
-      "",
-      ""
+      "Krupesh Ray",
+      "Aadhar Rohila"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4656,8 +4853,12 @@
       "Mark Bernstein"
      ],
      "a": [
-      "",
-      ""
+      "Iassen Christov",
+      "Matthew Marletta"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -4667,8 +4868,8 @@
       "Ritesh Patel"
      ],
      "a": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Jake Maske"
      ]
     },
     {
@@ -4678,8 +4879,12 @@
       "Ritesh Patel"
      ],
      "a": [
-      "",
-      ""
+      "Pranav Tailor",
+      "Jeff Laniado"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4689,8 +4894,12 @@
       "Nick Lavalette"
      ],
      "a": [
-      "",
-      ""
+      "Krupesh Ray",
+      "Aadhar Rohila"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4700,8 +4909,12 @@
       "Jun Zhi Tan"
      ],
      "a": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Matthew Marletta"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -4711,8 +4924,8 @@
       "John Fallone"
      ],
      "a": [
-      "",
-      ""
+      "Iassen Christov",
+      "Jesse Mynahan"
      ]
     },
     {
@@ -4722,8 +4935,12 @@
       "Nick Lavalette"
      ],
      "a": [
-      "",
-      ""
+      "Pranav Tailor",
+      "Jesse Mynahan"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4733,8 +4950,12 @@
       "Jun Zhi Tan"
      ],
      "a": [
-      "",
-      ""
+      "Jeff Laniado",
+      "Matthew Marletta"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -4744,8 +4965,12 @@
       "Ritesh Patel"
      ],
      "a": [
-      "",
-      ""
+      "Krupesh Ray",
+      "Jake Maske"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4755,8 +4980,8 @@
       "Paul Ricciardi"
      ],
      "a": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Iassen Christov"
      ]
     },
     {
@@ -4766,8 +4991,12 @@
       "Eric Berlinger"
      ],
      "a": [
-      "",
-      ""
+      "Pranav Tailor",
+      "Jesse Mynahan"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4777,8 +5006,12 @@
       "Josh Fink"
      ],
      "a": [
-      "",
-      ""
+      "Krupesh Ray",
+      "Jake Maske"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -4788,8 +5021,8 @@
       "Paul Ricciardi"
      ],
      "a": [
-      "",
-      ""
+      "Jeff Laniado",
+      "Aadhar Rohila"
      ]
     },
     {
@@ -4799,8 +5032,12 @@
       "Nick Lavalette"
      ],
      "a": [
-      "",
-      ""
+      "Xhulio Kola",
+      "Matthew Marletta"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     }
    ]
@@ -5101,7 +5338,7 @@
      "t": "male",
      "h": [
       "Sagar Punjabi",
-      "Mike Martellacci"
+      "Luc Legaspi"
      ],
      "a": [
       "Eric Markowitz",
@@ -5112,7 +5349,7 @@
      "t": "male",
      "h": [
       "Cole Neimetz",
-      "Luc Legaspi"
+      "Mike Martellacci"
      ],
      "a": [
       "Vincent Demarco",
@@ -5202,8 +5439,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Austin Gow"
      ],
      "a": [
       "Anuj Mehta",
@@ -5213,8 +5450,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Keith Goldberg"
      ],
      "a": [
       "Josh Knupp",
@@ -5224,8 +5461,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Scott Bohrer",
+      "Jordan Demcher"
      ],
      "a": [
       "Daniel Borgia",
@@ -5235,8 +5472,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Michael Finkelstein"
      ],
      "a": [
       "David Brandolph",
@@ -5246,8 +5483,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Jordan Demcher"
      ],
      "a": [
       "Nicolas Ha",
@@ -5257,8 +5494,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anushk Gupta",
+      "Austin Gow"
      ],
      "a": [
       "Eshan Kanetkar",
@@ -5268,8 +5505,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Scott Bohrer",
+      "Keith Goldberg"
      ],
      "a": [
       "Michael Taylor",
@@ -5279,8 +5516,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Harrison Bohrer"
      ],
      "a": [
       "Josh Knupp",
@@ -5290,8 +5527,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Michael Finkelstein"
      ],
      "a": [
       "Elliott Bauer",
@@ -5301,8 +5538,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Jordan Demcher"
      ],
      "a": [
       "Ethan Le",
@@ -5312,8 +5549,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Gow",
+      "Harrison Bohrer"
      ],
      "a": [
       "Josh Knupp",
@@ -5323,8 +5560,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Anushk Gupta"
      ],
      "a": [
       "Eshan Kanetkar",
@@ -5334,8 +5571,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Michael Finkelstein"
      ],
      "a": [
       "Ethan Le",
@@ -5345,8 +5582,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anushk Gupta",
+      "Harrison Bohrer"
      ],
      "a": [
       "Elliott Bauer",
@@ -5356,8 +5593,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Scott Bohrer"
      ],
      "a": [
       "Anuj Mehta",
@@ -5367,8 +5604,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Keith Goldberg"
      ],
      "a": [
       "Eshan Kanetkar",
@@ -5378,8 +5615,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Harrison Bohrer"
      ],
      "a": [
       "John Price",
@@ -5389,8 +5626,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anushk Gupta",
+      "Michael Finkelstein"
      ],
      "a": [
       "Anuj Mehta",
@@ -5400,8 +5637,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Gow",
+      "Keith Goldberg"
      ],
      "a": [
       "David Brandolph",
@@ -5411,8 +5648,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Jordan Demcher"
      ],
      "a": [
       "Eshan Kanetkar",
@@ -5422,8 +5659,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Harvey Mitchell"
      ],
      "a": [
       "Daniel Borgia",
@@ -5433,8 +5670,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Harrison Bohrer"
      ],
      "a": [
       "David Brandolph",
@@ -5444,8 +5681,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anushk Gupta",
+      "Jordan Demcher"
      ],
      "a": [
       "Elliott Bauer",
@@ -5455,8 +5692,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Scott Bohrer"
      ],
      "a": [
       "Josh Knupp",
@@ -5466,8 +5703,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Gow",
+      "Jordan Demcher"
      ],
      "a": [
       "Daniel Borgia",
@@ -5477,8 +5714,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Harvey Mitchell",
+      "Harrison Bohrer"
      ],
      "a": [
       "Anuj Mehta",
@@ -5488,8 +5725,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Michael Finkelstein"
      ],
      "a": [
       "Elliott Bauer",
@@ -5499,8 +5736,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Keith Goldberg"
      ],
      "a": [
       "Josh Knupp",
@@ -5510,8 +5747,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Harvey Mitchell"
      ],
      "a": [
       "Daniel Borgia",
@@ -5521,8 +5758,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Scott Bohrer"
      ],
      "a": [
       "Josh Knupp",
@@ -5532,8 +5769,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anushk Gupta",
+      "Keith Goldberg"
      ],
      "a": [
       "Eshan Kanetkar",
@@ -5543,8 +5780,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Austin Gow"
      ],
      "a": [
       "Ethan Le",
@@ -5564,8 +5801,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Hendrickson",
+      "Anthony Simonetti"
      ],
      "a": [
       "Gary White",
@@ -5575,8 +5812,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luca Hendrickson",
+      "Noah Ludwigsen"
      ],
      "a": [
       "Matthew Schwartz",
@@ -5586,8 +5823,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kyle Korman",
+      "Juan Millan"
      ],
      "a": [
       "Jason Feldman",
@@ -5597,8 +5834,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Daniel Phillips",
+      "Jacob Rosengarten"
      ],
      "a": [
       "Matthew Friedman",
@@ -5612,8 +5849,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Hendrickson",
+      "Anthony Simonetti"
      ],
      "a": [
       "Daniel Antonelli",
@@ -5623,8 +5860,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luca Hendrickson",
+      "Noah Ludwigsen"
      ],
      "a": [
       "Eden Ksendzovsky",
@@ -5634,8 +5871,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Daniel Phillips",
+      "Jacob Rosengarten"
      ],
      "a": [
       "Matthew Friedman",
@@ -5649,8 +5886,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jimmy Ramja",
+      "Juan Millan"
      ],
      "a": [
       "Neil Ottrando",
@@ -5660,8 +5897,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Noah Ludwigsen",
+      "Daniel Phillips"
      ],
      "a": [
       "Gary White",
@@ -5671,8 +5908,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luca Hendrickson",
+      "Anthony Simonetti"
      ],
      "a": [
       "Michael Mazzola",
@@ -5682,8 +5919,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Hendrickson",
+      "Jimmy Ramja"
      ],
      "a": [
       "Jason Feldman",
@@ -5697,8 +5934,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacob Rosengarten",
+      "Kyle Korman"
      ],
      "a": [
       "Daniel Antonelli",
@@ -5708,8 +5945,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Noah Ludwigsen",
+      "Daniel Phillips"
      ],
      "a": [
       "Gary White",
@@ -5719,8 +5956,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacob Rosengarten",
+      "Kyle Korman"
      ],
      "a": [
       "Daniel Antonelli",
@@ -5730,8 +5967,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Hendrickson",
+      "Jimmy Ramja"
      ],
      "a": [
       "Jason Feldman",
@@ -5741,8 +5978,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luca Hendrickson",
+      "Anthony Simonetti"
      ],
      "a": [
       "Eden Ksendzovsky",
@@ -5752,8 +5989,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Daniel Phillips",
+      "Anthony Simonetti"
      ],
      "a": [
       "Gary White",
@@ -5763,8 +6000,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Hendrickson",
+      "Luca Hendrickson"
      ],
      "a": [
       "Daniel Antonelli",
@@ -5774,8 +6011,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jimmy Ramja",
+      "Noah Ludwigsen"
      ],
      "a": [
       "Matthew Friedman",
@@ -5789,8 +6026,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacob Rosengarten",
+      "Juan Millan"
      ],
      "a": [
       "Michael Mazzola",
@@ -5800,8 +6037,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Daniel Phillips",
+      "Kyle Korman"
      ],
      "a": [
       "Gary White",
@@ -5811,8 +6048,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Hendrickson",
+      "Luca Hendrickson"
      ],
      "a": [
       "Daniel Antonelli",
@@ -5822,8 +6059,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Juan Millan",
+      "Jacob Rosengarten"
      ],
      "a": [
       "Michael Mazzola",
@@ -5833,8 +6070,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jimmy Ramja",
+      "Noah Ludwigsen"
      ],
      "a": [
       "Eden Ksendzovsky",
@@ -5848,8 +6085,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Hendrickson",
+      "Noah Ludwigsen"
      ],
      "a": [
       "Michael Rapaglia",
@@ -5859,8 +6096,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luca Hendrickson",
+      "Kyle Korman"
      ],
      "a": [
       "Michael Mazzola",
@@ -5870,8 +6107,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Juan Millan",
+      "Anthony Simonetti"
      ],
      "a": [
       "Eden Ksendzovsky",
@@ -5881,8 +6118,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jimmy Ramja",
+      "Jacob Rosengarten"
      ],
      "a": [
       "Matthew Friedman",
@@ -5896,8 +6133,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Hendrickson",
+      "Daniel Phillips"
      ],
      "a": [
       "Gary White",
@@ -5907,8 +6144,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Juan Millan",
+      "Anthony Simonetti"
      ],
      "a": [
       "Eden Ksendzovsky",
@@ -5918,8 +6155,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jimmy Ramja",
+      "Jacob Rosengarten"
      ],
      "a": [
       "Michael Rapaglia",
@@ -5929,8 +6166,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luca Hendrickson",
+      "Kyle Korman"
      ],
      "a": [
       "Michael Mazzola",
@@ -6343,7 +6580,389 @@
    "home": "Home Court",
    "away": "Allstar Pickler",
    "time": "2026-12-07T19:30:00",
-   "complete": false
+   "complete": false,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "Austin Williams",
+      "Pat Wilson"
+     ],
+     "a": [
+      "Kevin Lo",
+      "Nathan Malhotra"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Elliot Stevens",
+      "Noah Goding"
+     ],
+     "a": [
+      "Abraham Telechanski",
+      "Alexander King"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Kyle Wilson",
+      "Matthew Carrington"
+     ],
+     "a": [
+      "Roberto Marcillo",
+      "Andrew Lin"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Bryan Mccourt",
+      "Ryan Johnson"
+     ],
+     "a": [
+      "Liangjie Zhu",
+      "Saif Mohamed"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Kyle Wilson",
+      "Ryan Johnson"
+     ],
+     "a": [
+      "Kevin Lo",
+      "Alexander King"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Austin Williams",
+      "Noah Goding"
+     ],
+     "a": [
+      "Abraham Telechanski",
+      "Nathan Malhotra"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Elliot Stevens",
+      "Jacob Yoo"
+     ],
+     "a": [
+      "Liangjie Zhu",
+      "Andrew Lin"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Bryan Mccourt",
+      "Michael Vincent"
+     ],
+     "a": [
+      "Roberto Marcillo",
+      "Saif Mohamed"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Austin Williams",
+      "Bryan Mccourt"
+     ],
+     "a": [
+      "Kevin Lo",
+      "Nathan Malhotra"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Carrington",
+      "Pat Wilson"
+     ],
+     "a": [
+      "Charley Ma",
+      "Alexander King"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Elliot Stevens",
+      "Jacob Yoo"
+     ],
+     "a": [
+      "Abraham Telechanski",
+      "Andrew Lin"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Kyle Wilson",
+      "Noah Goding"
+     ],
+     "a": [
+      "Liangjie Zhu",
+      "Roberto Marcillo"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Bryan Mccourt",
+      "Ryan Johnson"
+     ],
+     "a": [
+      "Saif Mohamed",
+      "Roberto Marcillo"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Pat Wilson",
+      "Michael Vincent"
+     ],
+     "a": [
+      "Abraham Telechanski",
+      "Nathan Malhotra"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Austin Williams",
+      "Noah Goding"
+     ],
+     "a": [
+      "Liangjie Zhu",
+      "Charley Ma"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Elliot Stevens",
+      "Matthew Carrington"
+     ],
+     "a": [
+      "Alexander King",
+      "Andrew Lin"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Kyle Wilson",
+      "Ryan Johnson"
+     ],
+     "a": [
+      "Kevin Lo",
+      "Alexander King"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Carrington",
+      "Michael Vincent"
+     ],
+     "a": [
+      "Abraham Telechanski",
+      "Charley Ma"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Austin Williams",
+      "Elliot Stevens"
+     ],
+     "a": [
+      "Liangjie Zhu",
+      "Nathan Malhotra"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jacob Yoo",
+      "Pat Wilson"
+     ],
+     "a": [
+      "Andrew Lin",
+      "Saif Mohamed"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Bryan Mccourt",
+      "Noah Goding"
+     ],
+     "a": [
+      "Kevin Lo",
+      "Andrew Lin"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Carrington",
+      "Michael Vincent"
+     ],
+     "a": [
+      "Abraham Telechanski",
+      "Alexander King"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Austin Williams",
+      "Elliot Stevens"
+     ],
+     "a": [
+      "Liangjie Zhu",
+      "Nathan Malhotra"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jacob Yoo",
+      "Pat Wilson"
+     ],
+     "a": [
+      "Charley Ma",
+      "Saif Mohamed"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Bryan Mccourt",
+      "Elliot Stevens"
+     ],
+     "a": [
+      "Kevin Lo",
+      "Liangjie Zhu"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Ryan Johnson",
+      "Michael Vincent"
+     ],
+     "a": [
+      "Alexander King",
+      "Charley Ma"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Austin Williams",
+      "Jacob Yoo"
+     ],
+     "a": [
+      "Andrew Lin",
+      "Nathan Malhotra"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Kyle Wilson",
+      "Noah Goding"
+     ],
+     "a": [
+      "Abraham Telechanski",
+      "Roberto Marcillo"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Elliot Stevens",
+      "Noah Goding"
+     ],
+     "a": [
+      "Kevin Lo",
+      "Liangjie Zhu"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jacob Yoo",
+      "Ryan Johnson"
+     ],
+     "a": [
+      "Alexander King",
+      "Saif Mohamed"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Kyle Wilson",
+      "Matthew Carrington"
+     ],
+     "a": [
+      "Charley Ma",
+      "Nathan Malhotra"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Austin Williams",
+      "Pat Wilson"
+     ],
+     "a": [
+      "Abraham Telechanski",
+      "Roberto Marcillo"
+     ]
+    }
+   ]
   },
   {
    "result": null,
@@ -6737,20 +7356,17 @@
   "Joshua Kim": "24c3c526-8dd1-4ed0-adcf-ca7857e8b0ec",
   "Sergey Sprikut": "28b4b9e6-0b25-473c-8386-2876bf60efab",
   "Umang Pathak": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
-  "Krupesh Ray": "313be714-0a3e-4163-9a5d-eb56c17f638d",
   "Neal Pfeiffenberger": "4248e2e1-3057-4235-9c1a-a722f13176b1",
   "Vyas Maddukuri": "4c208ee3-c374-413b-8941-b1ad278acfb5",
   "Jonathan Goldner": "5142be9e-adb4-4f40-8632-1f6daa6d824b",
   "Hany Ibrahim": "5b439439-36f5-421f-afaa-5d8b1a547954",
   "Ricard Benjamin Fuentes": "6162bdd8-43b3-411d-985f-8cdd4f0a4453",
   "Alex Ortiz": "6c8439ce-73d5-4395-aa1f-29224af29b89",
+  "Nicholas Lagrua": "6f1df3a0-bfc7-4d3b-a5f5-0ee9f40da488",
   "Ping Peng": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9",
-  "Noah Goding": "80138d68-a74a-4f8c-aea1-7d31e682efa8",
   "Brian Barenbaum": "b95f46c6-d374-4e13-a57b-abd171b1c847",
   "Rodney Sanchez": "baebeba7-cf9d-47cb-b73b-03849bc01a04",
   "Robert Theryoung": "c18d25ad-f96b-49ee-a9ec-c2cfaad26c01",
-  "Matthew Marletta": "c3c6b787-5356-467d-8268-08e5f3cbc450",
-  "Pranav Tailor": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
   "Jason Ilkowitz": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17",
   "Andrew Martin": "e8b51e9c-3814-42e1-8413-2c1734514ea1",
   "Nicholas Brow": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
@@ -6869,6 +7485,14 @@
    "outsideSub": true
   },
   {
+   "name": "Nicholas Lagrua",
+   "playerId": "6f1df3a0-bfc7-4d3b-a5f5-0ee9f40da488",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Davis Kahl",
    "playerId": "76b19538-3ce3-4569-b273-34c14544ce30",
    "gender": "Male",
@@ -6961,7 +7585,7 @@
   "matchesPlayed": 0,
   "provisionalMatches": 0,
   "weeks": "",
-  "totalPlayers": 141,
+  "totalPlayers": 146,
   "ratingHistoryWeeks": [],
   "divisionSlug": "022234f5",
   "hasPlayoffs": false,
@@ -6980,7 +7604,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-06T17:18:00.398Z";
+  DATA.meta.asOf = "2026-12-07T08:38:23.643Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["022234f5"] = DATA;

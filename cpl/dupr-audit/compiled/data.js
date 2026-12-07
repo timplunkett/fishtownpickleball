@@ -289,6 +289,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Allan Orchard",
+   "playerId": "4f34c672-f457-467f-98d8-7d5d6c8add16",
+   "team": "Allstar Pickler",
+   "slug": "022234f5",
+   "gender": "Male"
+  },
+  {
    "name": "Allison Sobieski",
    "playerId": "7a2cb26b-6e52-4dbd-bab4-83536f4500bb",
    "team": "Pickleball Kingdom Tinton Falls",
@@ -642,6 +649,13 @@ window.DUPR_AUDIT = {
    "name": "Ben CortéS",
    "playerId": "4d89659f-a86c-4416-93f2-5c868fe0e984",
    "team": "Pickle House",
+   "slug": "27ab7236",
+   "gender": "Male"
+  },
+  {
+   "name": "Ben Junker",
+   "playerId": "f7020873-ee62-47ff-b080-f28aa19bf56b",
+   "team": "Forward",
    "slug": "27ab7236",
    "gender": "Male"
   },
