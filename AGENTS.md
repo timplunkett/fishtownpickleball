@@ -123,6 +123,13 @@ every run recompiles every season. The API's season `active` flag is always
 `pin` there silently stops a league updating. `/cpl/<league>/` is a redirect
 stub, not a dashboard.
 
+**Rating starting points.** From Winter 2026 a travel season's ratings start
+from last season and DUPR (README "Ratings across seasons"). Each season's
+`_cpl/data-travel/<season>/duprSnapshot.json` is append-only: never regenerate,
+re-sort by value or edit an entry, or every rating in that season moves. A new
+input to `divisionPriors` has to go into `seasonStartFingerprint` too, or the
+incremental compile won't notice it change.
+
 **`cpl/app.js` path depth.** It's shared by every division and has hand-written
 relative paths inside it. If `cpl/` gains or loses a directory level,
 `grep "'\.\./" cpl/app.js`; `_cpl/test/other-leagues.test.js` guards the known

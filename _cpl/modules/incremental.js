@@ -44,6 +44,8 @@ const TRACKED_MODULE_FILES = [
   'shared.js',
   'dupr-rating-values.js',
   'lineup-format.js',
+  'rating-priors.js',
+  'seasons.js',
 ];
 
 // Every file compileDivision reads out of a division's cache directory. Order
@@ -82,8 +84,12 @@ function computeModuleHash(modulesDir = __dirname, files = TRACKED_MODULE_FILES)
 // of anything under the division's own data directory, e.g. a renamed
 // division). A missing file hashes as a fixed sentinel rather than being
 // skipped, so "the file used to exist and now doesn't" still changes the hash.
-function computeDivisionInputHash(divDataDir, manifestEntry, files = DIVISION_INPUT_FILES) {
-  const parts = [Buffer.from(JSON.stringify(manifestEntry || {}))];
+//
+// `seasonInputs` is whatever else every division of the season reads — the
+// rating carryover's inputs (seasonStartFingerprint in rating-priors.js) — as
+// a string, folded into each division's hash.
+function computeDivisionInputHash(divDataDir, manifestEntry, files = DIVISION_INPUT_FILES, seasonInputs = '') {
+  const parts = [Buffer.from(JSON.stringify(manifestEntry || {})), Buffer.from(seasonInputs)];
   for (const file of files) {
     const filePath = path.join(divDataDir, file);
     parts.push(Buffer.from(file));

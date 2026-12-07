@@ -147,6 +147,47 @@ together and moves a little each time. Each player also gets a `playoffLog` and
 the regular season's game-by-game log. A sub who played only in the playoffs
 gets a player row. See `computeWeeklyRatingHistory` in `_cpl/modules/ratings.js`.
 
+### Ratings across seasons
+
+A rating shrinks every player toward a starting point until their games say
+otherwise. Up to Fall 2026 that was 0 — an average player — for everyone, every
+season. From **Winter 2026, travel only**, a player starts from what was known
+about them before their first game (`_cpl/modules/rating-priors.js`):
+
+- **Last season's rating**, if they played it: one fit across all of that
+  season's travel divisions, moved 4 points/game per full level between their
+  main division then and this one, re-centred on this division's returning
+  players, and scaled by 0.75.
+- **Their DUPR**, centred on this division and converted the way the
+  dashboard's DUPR stand-in is (3.8 points/game per point of DUPR).
+- **Half of each** where both exist, whichever exists otherwise, 0 where
+  neither does. A player with a starting point is held to it with λ = 8
+  instead of 4, so their games take over across the season.
+
+Partner chemistry is not carried. A player with no games yet still has no
+rating — the dashboard's DUPR stand-in covers them, as before.
+
+The numbers come from a backtest on the finished travel seasons, refitting each
+division week by week and scoring the next week's games. Against starting from 0
+with the DUPR stand-in, the blend called the winner of weeks 2–3 games 70% of
+the time instead of 66%, and the season 71.7% instead of 70.4%; chemistry made
+predictions worse.
+
+The rules that keep this honest:
+
+- **One season back, never further.** The previous season's part is fitted from
+  its own games, never from its ratings, which would carry the season before it
+  along too.
+- **Only from an archived season.** While the previous season is still current
+  or pinned, nothing is carried and the compile log says so.
+- **Seasons before Winter 2026 are untouched**, so recompiling an archive changes
+  nothing. `FIRST_CARRYOVER_SEASON` sets this.
+- **DUPR is frozen per player.** `_cpl/data-travel/<season>/duprSnapshot.json`
+  holds each player's DUPR from the first time the pipeline saw them on the
+  season's roster. `run-pipeline.js` adds newcomers to it just before
+  compiling and never changes an entry, so a DUPR refresh doesn't rewrite every
+  rating in the season. `compile.js` only reads it.
+
 ### The playoff overview
 
 `/cpl/playoffs/` is every division of a season on one page, for every season

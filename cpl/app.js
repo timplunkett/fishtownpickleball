@@ -1704,7 +1704,9 @@ function renderSummary() {
     `game above an average player, controlling for partner and opponent strength. The ` +
     `"Conf" column shows how much of each rating is backed by real game evidence ` +
     `(0–100%) — early-season ratings are low-confidence and will shift as more ` +
-    `games are played.`;
+    `games are played.` +
+    (ratingStartSources() ? ` Ratings this season started from ${ratingStartSources()} rather than from average.` : '');
+  renderRatingStartNote();
 
   // The bootstrap sets this when neither the division's DUPR shard nor the
   // league-wide table loaded. Without a note, an entire division reads as though
@@ -1985,14 +1987,46 @@ function renderTeamCell(teamName) {
   `;
 }
 
+// Where a player's rating started this season, for a season that carries
+// ratings over (DATA.meta.ratingStart; see _cpl/modules/rating-priors.js), as
+// a phrase to finish a tooltip with. Empty for anyone who started at average.
+function ratingStartPhrase(player) {
+  if (player.ratingStart == null) return '';
+  return `started the season at ${formatSignedValue(player.ratingStart, 1)}`;
+}
+
+// What a season's starting ratings came from, in words: "Fall 2026 ratings
+// and DUPR", "DUPR", …
+function ratingStartSources() {
+  const start = DATA.meta.ratingStart;
+  if (!start) return '';
+  const from = start.from && start.from.label ? `${start.from.label} ratings` : '';
+  return [from, start.dupr ? 'DUPR' : ''].filter(Boolean).join(' and ');
+}
+
+function renderRatingStartNote() {
+  const note = document.getElementById('rating-start-note');
+  if (!note) return;
+  const sources = ratingStartSources();
+  note.hidden = !sources;
+  if (!sources) return;
+  note.textContent = `This season's ratings don't start from scratch. Before their first game, each player ` +
+    `starts from what was already known about them: ${sources}` +
+    (DATA.meta.ratingStart.from && DATA.meta.ratingStart.dupr ? ', half each, or whichever one they have' : '') +
+    (DATA.meta.ratingStart.from ? ', with last season adjusted for a move up or down a level' : '') +
+    `. Anyone new to the league starts at average. Their games here take over as the season goes on, ` +
+    `and Conf here is how much of a rating rests on those games rather than on where it started.`;
+}
+
 function renderRatingCell(player) {
   if (isMissing(player.rating)) {
     return EMPTY_VALUE;
   }
 
   const className = player.rating >= 0 ? 'pos-diff' : 'neg-diff';
+  const start = ratingStartPhrase(player);
   return `
-    <span class="rating ${className}" title="${player.ratingGames} games">
+    <span class="rating ${className}" title="${player.ratingGames} games${start ? ` · ${start}` : ''}">
       ${formatSignedValue(player.rating, 1)}
     </span>
   `;
@@ -2006,7 +2040,10 @@ function renderConfidenceCell(player) {
   const matchLabel = pluralize(player.matches, 'match');
   const title =
     `${player.confidence}% confidence — share of this rating driven by real game evidence ` +
-    `(${player.matches} ${matchLabel}, ${player.ratingGames} games) vs. the average-player prior`;
+    `(${player.matches} ${matchLabel}, ${player.ratingGames} games) vs. ` +
+    (player.ratingStart != null
+      ? `where it started (${ratingStartSources()}: ${formatSignedValue(player.ratingStart, 1)})`
+      : 'the average-player prior');
 
   return `
     <span class="confwrap" title="${escapeHtml(title)}">

@@ -366,12 +366,20 @@ function invertMatrix(A) {
 //   rating      = ridge-APM net points/game vs. an average player.
 //   ratingGames = games contributing to the fit.
 //   confidence  = 0..100, the fraction of the estimate driven by real game
-//                 evidence rather than the average-player prior. Derived from
-//                 the posterior variance: conf_i = 1 - λ·[(XᵀX + λI)⁻¹]_ii.
-//                 (Data only ever shrinks variance below the prior 1/λ, so this
-//                 is guaranteed to land in [0, 1].)
+//                 evidence rather than the prior. Derived from the posterior
+//                 variance: conf_i = 1 - λ_i·[(XᵀX + Λ)⁻¹]_ii. (Data only ever
+//                 shrinks variance below the prior 1/λ_i, so this is
+//                 guaranteed to land in [0, 1].)
 // `detailByMatchupId` is a Map of matchupId -> matchup details.
-function computeRatings(completed, detailByMatchupId, lambda = RIDGE_LAMBDA) {
+//
+// `prior`, when given, is where players start instead of 0: { mean: Map of
+// playerId → starting rating, lambda }. A player in `mean` is shrunk toward
+// their own starting point with `prior.lambda`; everyone else toward 0 with
+// `lambda`, as without one. The normal equations become
+// (XᵀX + Λ)β = Xᵀy + Λm. Only players with games are rated either way — a
+// starting point alone is not a rating. See rating-priors.js for where a
+// season's starting points come from.
+function computeRatings(completed, detailByMatchupId, lambda = RIDGE_LAMBDA, { prior = null } = {}) {
   // Collect one row per game: +1 home pair, -1 away pair, target = home margin.
   const rows = []; // each: { plus: [id,id], minus: [id,id], margin }
   const gamesPlayedCount = {};
@@ -406,7 +414,13 @@ function computeRatings(completed, detailByMatchupId, lambda = RIDGE_LAMBDA) {
       for (const [idJ, sJ] of signed) AtA[i][idx[idJ]] += sI * sJ;
     }
   }
-  for (let i = 0; i < n; i++) AtA[i][i] += lambda;
+  const lambdaOf = new Array(n);
+  ids.forEach((id, i) => {
+    const start = prior && prior.mean.has(id) ? prior.mean.get(id) : null;
+    lambdaOf[i] = start == null ? lambda : prior.lambda;
+    AtA[i][i] += lambdaOf[i];
+    if (start != null) Atb[i] += lambdaOf[i] * start;
+  });
 
   // β = (XᵀX + λI)⁻¹ Xᵀy, and confidence from the inverse's diagonal.
   const inv = invertMatrix(AtA);
@@ -436,7 +450,7 @@ function computeRatings(completed, detailByMatchupId, lambda = RIDGE_LAMBDA) {
 
   const out = {};
   ids.forEach((id, i) => {
-    const conf = Math.max(0, Math.min(1, 1 - lambda * inv[i][i]));
+    const conf = Math.max(0, Math.min(1, 1 - lambdaOf[i] * inv[i][i]));
     out[id] = {
       rating: Math.round(beta[i] * 10) / 10,
       ratingGames: gamesPlayedCount[id],
@@ -564,7 +578,7 @@ function collapsePlayerHistory(rawEntries, finalRoundByWeek, lastWeek) {
 // regular season's last, labelled "Pn" and carrying `playoffRound: n` instead
 // of a `week` (that week number is only an ordering key and isn't shipped).
 // `detailByMatchupId` has to hold their details too.
-function computeWeeklyRatingHistory(completed, detailByMatchupId, playersById, { playoffs = [] } = {}) {
+function computeWeeklyRatingHistory(completed, detailByMatchupId, playersById, { playoffs = [], prior = null } = {}) {
   const lastRegularWeek = Math.max(0, ...completed.map((matchup) => matchup.weekNumber || 0));
   const rated = [
     ...completed,
@@ -582,6 +596,8 @@ function computeWeeklyRatingHistory(completed, detailByMatchupId, playersById, {
     const snapshotRatings = computeRatings(
       rated.filter((matchup) => seqByRoundKey.get(roundKeyOf(matchup)) <= round.seq),
       detailByMatchupId,
+      RIDGE_LAMBDA,
+      { prior },
     );
     const ratedPlayers = Object.entries(snapshotRatings)
       .sort(([pidA, ratingA], [pidB, ratingB]) => (

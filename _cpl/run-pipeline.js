@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+const fs = require('fs');
+const path = require('path');
 const { downloadLatestApiData } = require('./modules/fetcher');
 const { compileDashboardHtml, buildPlayerIndex } = require('./modules/compiler');
 const {
@@ -10,6 +12,17 @@ const {
   selectDueDivisionSlugs,
 } = require('./modules/refresh-selector');
 const { summarizeMatchedDivisionNames, unmatchedDivisionSlugs } = require('./modules/division-utils');
+const { readLeagueSeasons } = require('./modules/catalog');
+const { recordDuprSnapshots } = require('./modules/rating-priors');
+
+// The DUPR table the dashboards read, for recordDuprSnapshots.
+function readDuprRatings() {
+  const ratingsPath = path.join(__dirname, '..', 'cpl', 'compiled', 'dupr-ratings.js');
+  if (!fs.existsSync(ratingsPath)) return {};
+  const scope = {};
+  new Function('window', fs.readFileSync(ratingsPath, 'utf8'))(scope);
+  return scope.DUPR_RATINGS || {};
+}
 
 function parseArgs(argv) {
   const out = {
@@ -73,6 +86,16 @@ async function runPipeline(league, options) {
     divisionSlugs,
     seasonSlugs: options.seasonSlugs,
   });
+
+  // 1b. Freeze the DUPR of anyone new on a carryover season's roster, before
+  //     compiling from it (rating-priors.js). Here rather than in compile.js,
+  //     which only reads it: a compile has to be a pure function of what is
+  //     committed, or the pre-push drift check could never pass, and a commit
+  //     from this run carries the snapshot together with the output built
+  //     from it.
+  for (const { season, added } of recordDuprSnapshots(league, readLeagueSeasons(league), readDuprRatings())) {
+    console.log(`\n${league} ${season}: froze the DUPR of ${added} new player(s) for their starting rating.`);
+  }
 
   // 2. Load the cached files, compute stats, and write
   //    cpl/<league>/<season>/data-<slug>.js.

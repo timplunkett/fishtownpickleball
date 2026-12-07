@@ -46,6 +46,9 @@ function lineupFormatMeta(divisionMeta, matches) {
   return format ? { lineupFormat: format } : {};
 }
 const {
+  carryoverScope, divisionPriors, previousSeasonRatings, readDuprSnapshot,
+} = require('./rating-priors');
+const {
   isForfeit,
   isPlayed,
   isTiebreakIndex,
@@ -512,7 +515,9 @@ function computeTypicalDay(matchups) {
   return DAY_NAMES[topDay];
 }
 
-function compileDivision(slug, divDataDir, outPath, detailOutPath, divisionMeta) {
+// `ratingStart` is the season's carryover context, worked out once per season
+// in compileSeason, or null for a division whose ratings start from 0.
+function compileDivision(slug, divDataDir, outPath, detailOutPath, divisionMeta, { ratingStart = null } = {}) {
   const asOf = readFetchedAt(divDataDir, path.dirname(outPath), slug);
   const feed = JSON.parse(fs.readFileSync(path.join(divDataDir, "matchups.json"), "utf8"));
   const playerListJson = JSON.parse(fs.readFileSync(path.join(divDataDir, "players.json"), "utf8"));
@@ -1177,12 +1182,27 @@ function compileDivision(slug, divDataDir, outPath, detailOutPath, divisionMeta)
     console.warn("⚠️ League rank extraction encountered anomalies:", e.message);
   }
 
+  // Where this division's ratings start: last season's rating and DUPR for a
+  // season that carries them over (rating-priors.js), else 0 for everyone.
+  // Everyone the division knows about is in the roster here, subs who have
+  // played included, so each one's starting point is re-centred on the same
+  // field.
+  const start = ratingStart
+    ? divisionPriors({
+      roster: [...players.keys()].sort(),
+      divisionName: divisionMeta.divisionName,
+      previous: ratingStart.previous,
+      dupr: ratingStart.dupr,
+    })
+    : null;
+  const prior = start ? start.prior : null;
+
   // Ridge-APM ratings: partner/opponent-adjusted net points per game.
   // Playoff matches count like any other week, so a run through the bracket
   // shows up in the rating, its weekly history and pair chemistry.
-  const ratings = computeRatings(ratedMatchups, ratingDetailById);
+  const ratings = computeRatings(ratedMatchups, ratingDetailById, undefined, { prior });
   const { historyByPid, weeks: ratingHistoryWeeks } = computeWeeklyRatingHistory(
-    completed, ratingDetailById, players, { playoffs: completedPlayoffs },
+    completed, ratingDetailById, players, { playoffs: completedPlayoffs, prior },
   );
   // Teammate-pair chemistry (over/under-performance vs. rating-expected result).
   const { duos, partnersByPid } = computePairSynergy(ratedMatchups, ratingDetailById, ratings, homeTeamByPid, nameById);
@@ -1198,6 +1218,9 @@ function compileDivision(slug, divDataDir, outPath, detailOutPath, divisionMeta)
     P.confidence = ratings[pid] ? ratings[pid].confidence : 0;
     P.strengthOfPartners = ratings[pid] ? ratings[pid].strengthOfPartners : null;
     P.strengthOfOpponents = ratings[pid] ? ratings[pid].strengthOfOpponents : null;
+    // Where the rating started, shown beside it: only for a rated player, the
+    // one place it explains anything.
+    if (ratings[pid] && prior && prior.mean.has(pid)) P.ratingStart = Math.round(prior.mean.get(pid) * 10) / 10;
     P.ratingHistory = historyByPid[pid] || [];
     P.partners = partnersByPid[pid] || [];
     P.isCaptain = captainTeamByPid[pid] === P.team;
@@ -1432,6 +1455,14 @@ function compileDivision(slug, divDataDir, outPath, detailOutPath, divisionMeta)
       ratingHistoryWeeks, divisionSlug: slug,
       hasPlayoffs: playoffs.length > 0,
       typicalDay,
+      // What the ratings started from, for the dashboard to say: the season
+      // carried over (null when only DUPR was), and whether DUPR was used.
+      ...(start ? {
+        ratingStart: {
+          from: ratingStart.previous ? ratingStart.previousSeason : null,
+          dupr: start.summary.dupr > 0,
+        },
+      } : {}),
       // detailOutPath is inside compiledDir, a sibling of index.html — the
       // page app.js runs on — so the value it needs is that relative
       // fragment, not the bare filename basename() alone would give.
@@ -1487,6 +1518,20 @@ function compileSeason(league, season, { divisionSlugs = null } = {}) {
   const divisionsToCompile = filterDivisions(allDivisions, { divisionSlugs });
   console.log(`\n${league} ${season.slug} (${season.status}): compiling ${divisionsToCompile.length} / ${allDivisions.length} divisions.`);
 
+  // Where this season's ratings start (rating-priors.js): read once here,
+  // since every division of the season shares last season's fit and the DUPR
+  // snapshot. Null for a season that starts from 0.
+  const scope = carryoverScope(league, season.slug, readLeagueSeasons(league));
+  const ratingStart = scope ? {
+    previous: scope.usable ? previousSeasonRatings(league, scope.previous.slug) : null,
+    previousSeason: scope.usable ? { slug: scope.previous.slug, label: scope.previous.label } : null,
+    dupr: readDuprSnapshot(league, season.slug),
+  } : null;
+  if (scope) {
+    const from = [ratingStart.previous ? scope.previous.label : null, ratingStart.dupr.size ? 'DUPR' : null].filter(Boolean);
+    console.log(`  Ratings start from ${from.length ? from.join(' and ') : 'nothing yet'}${scope.previous && !scope.usable ? ` (${scope.previous.label} is not archived yet, so not carried)` : ''}.`);
+  }
+
   const failedDivisions = [];
   const asOfBySlug = new Map();
   const ratingsBySlug = new Map();
@@ -1521,7 +1566,7 @@ function compileSeason(league, season, { divisionSlugs = null } = {}) {
         seasonStatus: season.status,
         ...(league === 'travel' && div.regionName ? { regionName: div.regionName } : {}),
         ...(singleGender ? { singleGender } : {}),
-      });
+      }, { ratingStart });
       if (asOf) asOfBySlug.set(`${league}/${season.slug}/${div.slug}`, asOf);
       ratingsBySlug.set(`${league}/${season.slug}/${div.slug}`, ratingByPid);
     } catch (err) {

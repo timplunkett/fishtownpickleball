@@ -2,7 +2,8 @@
 const path = require('path');
 const { compileDashboardHtml, buildPlayerIndex } = require('./modules/compiler');
 const { unmatchedDivisionSlugs } = require('./modules/division-utils');
-const { eachLeagueSeason, seasonCacheDir } = require('./modules/catalog');
+const { eachLeagueSeason, readLeagueSeasons, seasonCacheDir } = require('./modules/catalog');
+const { seasonStartFingerprint } = require('./modules/rating-priors');
 const {
   loadCache, saveCache, computeModuleHash, computeDivisionInputHash, partitionByHash,
 } = require('./modules/incremental');
@@ -41,12 +42,14 @@ function selectChangedDivisions(league, { seasonSlugs = null, cache, moduleHash 
 
   const entries = [];
   const hashesByKey = new Map();
+  const seasons = readLeagueSeasons(league);
   for (const { season, divisions } of eachLeagueSeason([league])) {
     if (requestedSeasons && !requestedSeasons.has(season.slug)) continue;
     const dataDir = seasonCacheDir(league, season.slug);
+    const seasonInputs = seasonStartFingerprint(league, season.slug, seasons);
     for (const div of divisions) {
       const key = `${league}/${season.slug}/${div.slug}`;
-      const hash = computeDivisionInputHash(path.join(dataDir, div.slug), div);
+      const hash = computeDivisionInputHash(path.join(dataDir, div.slug), div, undefined, seasonInputs);
       hashesByKey.set(key, hash);
       entries.push({ key, slug: div.slug, hash });
     }
