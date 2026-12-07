@@ -6970,6 +6970,346 @@
   {
     "matchupId": "f05929ef-be29-4560-9220-6997d00ffbb9",
     "details": {
+      "matchupPlayerStats": {
+        "$values": [
+          {
+            "playerId": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
+            "teamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+            "isSub": false,
+            "gamesPlayed": 7,
+            "wins": 2,
+            "losses": 5,
+            "pointsWon": 113,
+            "totalPointsAgainst": 143,
+            "clutchWins": 2,
+            "clutchLosses": 0,
+            "mixedWins": 1,
+            "mixedLosses": 2,
+            "genderWins": 1,
+            "genderLosses": 3
+          },
+          {
+            "playerId": "07a72050-9445-4192-82f6-7aed7722129f",
+            "teamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+            "isSub": false,
+            "gamesPlayed": 6,
+            "wins": 2,
+            "losses": 4,
+            "pointsWon": 91,
+            "totalPointsAgainst": 119,
+            "clutchWins": 1,
+            "clutchLosses": 1,
+            "mixedWins": 1,
+            "mixedLosses": 2,
+            "genderWins": 1,
+            "genderLosses": 2
+          },
+          {
+            "playerId": "1a34ae87-9a09-4766-bdeb-dc8638846f24",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 4,
+            "wins": 1,
+            "losses": 3,
+            "pointsWon": 76,
+            "totalPointsAgainst": 79,
+            "clutchWins": 0,
+            "clutchLosses": 2,
+            "mixedWins": 1,
+            "mixedLosses": 2,
+            "genderWins": 0,
+            "genderLosses": 1
+          },
+          {
+            "playerId": "2279ed76-ddf7-4ed7-aeef-e2bc83db3ed4",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 8,
+            "wins": 5,
+            "losses": 3,
+            "pointsWon": 162,
+            "totalPointsAgainst": 119,
+            "clutchWins": 0,
+            "clutchLosses": 3,
+            "mixedWins": 3,
+            "mixedLosses": 1,
+            "genderWins": 2,
+            "genderLosses": 2
+          },
+          {
+            "playerId": "2ec82ce9-5de9-4bee-9f84-b28c2f6c0f2c",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 4,
+            "wins": 3,
+            "losses": 1,
+            "pointsWon": 80,
+            "totalPointsAgainst": 77,
+            "clutchWins": 2,
+            "clutchLosses": 0,
+            "mixedWins": 1,
+            "mixedLosses": 1,
+            "genderWins": 2,
+            "genderLosses": 0
+          },
+          {
+            "playerId": "32208805-a6c4-402d-bdf6-b44c29c35ba6",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 7,
+            "wins": 4,
+            "losses": 3,
+            "pointsWon": 138,
+            "totalPointsAgainst": 135,
+            "clutchWins": 2,
+            "clutchLosses": 2,
+            "mixedWins": 1,
+            "mixedLosses": 2,
+            "genderWins": 3,
+            "genderLosses": 1
+          },
+          {
+            "playerId": "3e6d0ced-4c54-4733-8fd5-c685729f66ae",
+            "teamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+            "isSub": false,
+            "gamesPlayed": 7,
+            "wins": 3,
+            "losses": 4,
+            "pointsWon": 120,
+            "totalPointsAgainst": 133,
+            "clutchWins": 2,
+            "clutchLosses": 1,
+            "mixedWins": 1,
+            "mixedLosses": 2,
+            "genderWins": 2,
+            "genderLosses": 2
+          },
+          {
+            "playerId": "5a5c19dd-0788-4c96-975f-18c91f580210",
+            "teamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+            "isSub": false,
+            "gamesPlayed": 6,
+            "wins": 3,
+            "losses": 3,
+            "pointsWon": 118,
+            "totalPointsAgainst": 112,
+            "clutchWins": 2,
+            "clutchLosses": 2,
+            "mixedWins": 2,
+            "mixedLosses": 1,
+            "genderWins": 1,
+            "genderLosses": 2
+          },
+          {
+            "playerId": "78d7b1d3-6b6c-4dde-a94f-5d4056b33ee7",
+            "teamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+            "isSub": false,
+            "gamesPlayed": 7,
+            "wins": 2,
+            "losses": 5,
+            "pointsWon": 112,
+            "totalPointsAgainst": 138,
+            "clutchWins": 0,
+            "clutchLosses": 1,
+            "mixedWins": 2,
+            "mixedLosses": 2,
+            "genderWins": 0,
+            "genderLosses": 3
+          },
+          {
+            "playerId": "869705bd-7c6f-4515-a1a4-d214c92fabb4",
+            "teamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+            "isSub": false,
+            "gamesPlayed": 4,
+            "wins": 3,
+            "losses": 1,
+            "pointsWon": 80,
+            "totalPointsAgainst": 71,
+            "clutchWins": 2,
+            "clutchLosses": 0,
+            "mixedWins": 2,
+            "mixedLosses": 1,
+            "genderWins": 1,
+            "genderLosses": 0
+          },
+          {
+            "playerId": "90204557-bb5d-4892-abfe-d2530aa1ac3a",
+            "teamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+            "isSub": false,
+            "gamesPlayed": 7,
+            "wins": 2,
+            "losses": 5,
+            "pointsWon": 113,
+            "totalPointsAgainst": 143,
+            "clutchWins": 2,
+            "clutchLosses": 2,
+            "mixedWins": 1,
+            "mixedLosses": 2,
+            "genderWins": 1,
+            "genderLosses": 3
+          },
+          {
+            "playerId": "91f844b2-dd13-45a0-b66d-9b7ea751037a",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 8,
+            "wins": 6,
+            "losses": 2,
+            "pointsWon": 164,
+            "totalPointsAgainst": 128,
+            "clutchWins": 1,
+            "clutchLosses": 2,
+            "mixedWins": 3,
+            "mixedLosses": 1,
+            "genderWins": 3,
+            "genderLosses": 1
+          },
+          {
+            "playerId": "9334d28c-6aab-4669-9297-799876b8ca16",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 6,
+            "wins": 5,
+            "losses": 1,
+            "pointsWon": 124,
+            "totalPointsAgainst": 98,
+            "clutchWins": 1,
+            "clutchLosses": 1,
+            "mixedWins": 2,
+            "mixedLosses": 1,
+            "genderWins": 3,
+            "genderLosses": 0
+          },
+          {
+            "playerId": "a1e0d6a6-b8d4-47b7-bdfc-6cb8670a421d",
+            "teamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+            "isSub": false,
+            "gamesPlayed": 7,
+            "wins": 3,
+            "losses": 4,
+            "pointsWon": 134,
+            "totalPointsAgainst": 139,
+            "clutchWins": 2,
+            "clutchLosses": 1,
+            "mixedWins": 2,
+            "mixedLosses": 2,
+            "genderWins": 1,
+            "genderLosses": 2
+          },
+          {
+            "playerId": "a6f156e3-7dfa-42ec-8c69-a73c25e55833",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 3,
+            "wins": 2,
+            "losses": 1,
+            "pointsWon": 61,
+            "totalPointsAgainst": 53,
+            "clutchWins": 1,
+            "clutchLosses": 1,
+            "mixedWins": 1,
+            "mixedLosses": 1,
+            "genderWins": 1,
+            "genderLosses": 0
+          },
+          {
+            "playerId": "adcdbc67-29b2-4411-9d74-919d1c7abf0b",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 3,
+            "wins": 1,
+            "losses": 2,
+            "pointsWon": 52,
+            "totalPointsAgainst": 60,
+            "clutchWins": 0,
+            "clutchLosses": 1,
+            "mixedWins": 0,
+            "mixedLosses": 0,
+            "genderWins": 1,
+            "genderLosses": 2
+          },
+          {
+            "playerId": "ce26642b-bd69-4cbc-a478-95e060c2b0a8",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 8,
+            "wins": 5,
+            "losses": 3,
+            "pointsWon": 144,
+            "totalPointsAgainst": 142,
+            "clutchWins": 1,
+            "clutchLosses": 0,
+            "mixedWins": 2,
+            "mixedLosses": 2,
+            "genderWins": 3,
+            "genderLosses": 1
+          },
+          {
+            "playerId": "e05ce193-53c0-4251-8a44-734c522f7a75",
+            "teamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+            "isSub": false,
+            "gamesPlayed": 7,
+            "wins": 3,
+            "losses": 4,
+            "pointsWon": 126,
+            "totalPointsAgainst": 134,
+            "clutchWins": 2,
+            "clutchLosses": 1,
+            "mixedWins": 1,
+            "mixedLosses": 2,
+            "genderWins": 2,
+            "genderLosses": 2
+          },
+          {
+            "playerId": "e9147f78-5bc3-4cab-9b59-6f830a44337c",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 6,
+            "wins": 4,
+            "losses": 2,
+            "pointsWon": 122,
+            "totalPointsAgainst": 98,
+            "clutchWins": 1,
+            "clutchLosses": 2,
+            "mixedWins": 2,
+            "mixedLosses": 1,
+            "genderWins": 2,
+            "genderLosses": 1
+          },
+          {
+            "playerId": "ecf2cd14-2d76-4e21-9e99-e86aff72c356",
+            "teamId": "0596c85b-5ecd-4439-936f-7293c49e7a0a",
+            "isSub": false,
+            "gamesPlayed": 7,
+            "wins": 4,
+            "losses": 3,
+            "pointsWon": 133,
+            "totalPointsAgainst": 125,
+            "clutchWins": 1,
+            "clutchLosses": 2,
+            "mixedWins": 2,
+            "mixedLosses": 2,
+            "genderWins": 2,
+            "genderLosses": 1
+          },
+          {
+            "playerId": "fe7754f9-404d-4b6d-8499-552ee9f237fa",
+            "teamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
+            "isSub": false,
+            "gamesPlayed": 6,
+            "wins": 1,
+            "losses": 5,
+            "pointsWon": 107,
+            "totalPointsAgainst": 124,
+            "clutchWins": 1,
+            "clutchLosses": 1,
+            "mixedWins": 1,
+            "mixedLosses": 2,
+            "genderWins": 0,
+            "genderLosses": 3
+          }
+        ]
+      },
       "lineups": {
         "lineups": {
           "$values": [
@@ -6979,8 +7319,8 @@
               "homePlayerId2": "32208805-a6c4-402d-bdf6-b44c29c35ba6",
               "awayPlayerId1": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
               "awayPlayerId2": "a1e0d6a6-b8d4-47b7-bdfc-6cb8670a421d",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 16,
               "matchType": "mixed"
             },
             {
@@ -6989,8 +7329,8 @@
               "homePlayerId2": "e9147f78-5bc3-4cab-9b59-6f830a44337c",
               "awayPlayerId1": "e05ce193-53c0-4251-8a44-734c522f7a75",
               "awayPlayerId2": "90204557-bb5d-4892-abfe-d2530aa1ac3a",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 19,
               "matchType": "mixed"
             },
             {
@@ -6999,8 +7339,8 @@
               "homePlayerId2": "91f844b2-dd13-45a0-b66d-9b7ea751037a",
               "awayPlayerId1": "78d7b1d3-6b6c-4dde-a94f-5d4056b33ee7",
               "awayPlayerId2": "07a72050-9445-4192-82f6-7aed7722129f",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 10,
               "matchType": "mixed"
             },
             {
@@ -7009,8 +7349,8 @@
               "homePlayerId2": "ecf2cd14-2d76-4e21-9e99-e86aff72c356",
               "awayPlayerId1": "3e6d0ced-4c54-4733-8fd5-c685729f66ae",
               "awayPlayerId2": "5a5c19dd-0788-4c96-975f-18c91f580210",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 19,
               "matchType": "mixed"
             },
             {
@@ -7019,8 +7359,8 @@
               "homePlayerId2": "9334d28c-6aab-4669-9297-799876b8ca16",
               "awayPlayerId1": "78d7b1d3-6b6c-4dde-a94f-5d4056b33ee7",
               "awayPlayerId2": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 14,
               "matchType": "female"
             },
             {
@@ -7029,8 +7369,8 @@
               "homePlayerId2": "adcdbc67-29b2-4411-9d74-919d1c7abf0b",
               "awayPlayerId1": "e05ce193-53c0-4251-8a44-734c522f7a75",
               "awayPlayerId2": "3e6d0ced-4c54-4733-8fd5-c685729f66ae",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 20,
+              "awayScore": 22,
               "matchType": "female"
             },
             {
@@ -7039,8 +7379,8 @@
               "homePlayerId2": "ecf2cd14-2d76-4e21-9e99-e86aff72c356",
               "awayPlayerId1": "a1e0d6a6-b8d4-47b7-bdfc-6cb8670a421d",
               "awayPlayerId2": "90204557-bb5d-4892-abfe-d2530aa1ac3a",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 18,
               "matchType": "male"
             },
             {
@@ -7049,8 +7389,8 @@
               "homePlayerId2": "91f844b2-dd13-45a0-b66d-9b7ea751037a",
               "awayPlayerId1": "fe7754f9-404d-4b6d-8499-552ee9f237fa",
               "awayPlayerId2": "5a5c19dd-0788-4c96-975f-18c91f580210",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 17,
               "matchType": "male"
             },
             {
@@ -7059,8 +7399,8 @@
               "homePlayerId2": "91f844b2-dd13-45a0-b66d-9b7ea751037a",
               "awayPlayerId1": "e05ce193-53c0-4251-8a44-734c522f7a75",
               "awayPlayerId2": "90204557-bb5d-4892-abfe-d2530aa1ac3a",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 20,
+              "awayScore": 22,
               "matchType": "mixed"
             },
             {
@@ -7069,8 +7409,8 @@
               "homePlayerId2": "e9147f78-5bc3-4cab-9b59-6f830a44337c",
               "awayPlayerId1": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
               "awayPlayerId2": "a1e0d6a6-b8d4-47b7-bdfc-6cb8670a421d",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 19,
+              "awayScore": 21,
               "matchType": "mixed"
             },
             {
@@ -7079,8 +7419,8 @@
               "homePlayerId2": "ecf2cd14-2d76-4e21-9e99-e86aff72c356",
               "awayPlayerId1": "869705bd-7c6f-4515-a1a4-d214c92fabb4",
               "awayPlayerId2": "fe7754f9-404d-4b6d-8499-552ee9f237fa",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 26,
+              "awayScore": 28,
               "matchType": "mixed"
             },
             {
@@ -7089,8 +7429,8 @@
               "homePlayerId2": "32208805-a6c4-402d-bdf6-b44c29c35ba6",
               "awayPlayerId1": "78d7b1d3-6b6c-4dde-a94f-5d4056b33ee7",
               "awayPlayerId2": "07a72050-9445-4192-82f6-7aed7722129f",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 16,
+              "awayScore": 21,
               "matchType": "mixed"
             },
             {
@@ -7099,8 +7439,8 @@
               "homePlayerId2": "1a34ae87-9a09-4766-bdeb-dc8638846f24",
               "awayPlayerId1": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
               "awayPlayerId2": "3e6d0ced-4c54-4733-8fd5-c685729f66ae",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 19,
+              "awayScore": 21,
               "matchType": "female"
             },
             {
@@ -7109,8 +7449,8 @@
               "homePlayerId2": "adcdbc67-29b2-4411-9d74-919d1c7abf0b",
               "awayPlayerId1": "e05ce193-53c0-4251-8a44-734c522f7a75",
               "awayPlayerId2": "869705bd-7c6f-4515-a1a4-d214c92fabb4",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 12,
+              "awayScore": 21,
               "matchType": "female"
             },
             {
@@ -7119,8 +7459,8 @@
               "homePlayerId2": "e9147f78-5bc3-4cab-9b59-6f830a44337c",
               "awayPlayerId1": "07a72050-9445-4192-82f6-7aed7722129f",
               "awayPlayerId2": "90204557-bb5d-4892-abfe-d2530aa1ac3a",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 8,
               "matchType": "male"
             },
             {
@@ -7129,8 +7469,8 @@
               "homePlayerId2": "32208805-a6c4-402d-bdf6-b44c29c35ba6",
               "awayPlayerId1": "fe7754f9-404d-4b6d-8499-552ee9f237fa",
               "awayPlayerId2": "5a5c19dd-0788-4c96-975f-18c91f580210",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 19,
               "matchType": "male"
             },
             {
@@ -7139,8 +7479,8 @@
               "homePlayerId2": "2ec82ce9-5de9-4bee-9f84-b28c2f6c0f2c",
               "awayPlayerId1": "78d7b1d3-6b6c-4dde-a94f-5d4056b33ee7",
               "awayPlayerId2": "a1e0d6a6-b8d4-47b7-bdfc-6cb8670a421d",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 23,
+              "awayScore": 21,
               "matchType": "mixed"
             },
             {
@@ -7149,8 +7489,8 @@
               "homePlayerId2": "e9147f78-5bc3-4cab-9b59-6f830a44337c",
               "awayPlayerId1": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
               "awayPlayerId2": "07a72050-9445-4192-82f6-7aed7722129f",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 12,
               "matchType": "mixed"
             },
             {
@@ -7159,8 +7499,8 @@
               "homePlayerId2": "91f844b2-dd13-45a0-b66d-9b7ea751037a",
               "awayPlayerId1": "869705bd-7c6f-4515-a1a4-d214c92fabb4",
               "awayPlayerId2": "fe7754f9-404d-4b6d-8499-552ee9f237fa",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 17,
               "matchType": "mixed"
             },
             {
@@ -7169,8 +7509,8 @@
               "homePlayerId2": "ecf2cd14-2d76-4e21-9e99-e86aff72c356",
               "awayPlayerId1": "3e6d0ced-4c54-4733-8fd5-c685729f66ae",
               "awayPlayerId2": "5a5c19dd-0788-4c96-975f-18c91f580210",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 11,
+              "awayScore": 21,
               "matchType": "mixed"
             },
             {
@@ -7179,8 +7519,8 @@
               "homePlayerId2": "9334d28c-6aab-4669-9297-799876b8ca16",
               "awayPlayerId1": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
               "awayPlayerId2": "78d7b1d3-6b6c-4dde-a94f-5d4056b33ee7",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 11,
               "matchType": "female"
             },
             {
@@ -7189,8 +7529,8 @@
               "homePlayerId2": "a6f156e3-7dfa-42ec-8c69-a73c25e55833",
               "awayPlayerId1": "e05ce193-53c0-4251-8a44-734c522f7a75",
               "awayPlayerId2": "3e6d0ced-4c54-4733-8fd5-c685729f66ae",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 13,
               "matchType": "female"
             },
             {
@@ -7199,8 +7539,8 @@
               "homePlayerId2": "91f844b2-dd13-45a0-b66d-9b7ea751037a",
               "awayPlayerId1": "07a72050-9445-4192-82f6-7aed7722129f",
               "awayPlayerId2": "90204557-bb5d-4892-abfe-d2530aa1ac3a",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 19,
               "matchType": "male"
             },
             {
@@ -7209,8 +7549,8 @@
               "homePlayerId2": "2ec82ce9-5de9-4bee-9f84-b28c2f6c0f2c",
               "awayPlayerId1": "a1e0d6a6-b8d4-47b7-bdfc-6cb8670a421d",
               "awayPlayerId2": "fe7754f9-404d-4b6d-8499-552ee9f237fa",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 18,
               "matchType": "male"
             },
             {
@@ -7219,8 +7559,8 @@
               "homePlayerId2": "2ec82ce9-5de9-4bee-9f84-b28c2f6c0f2c",
               "awayPlayerId1": "78d7b1d3-6b6c-4dde-a94f-5d4056b33ee7",
               "awayPlayerId2": "a1e0d6a6-b8d4-47b7-bdfc-6cb8670a421d",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 17,
+              "awayScore": 21,
               "matchType": "mixed"
             },
             {
@@ -7229,8 +7569,8 @@
               "homePlayerId2": "91f844b2-dd13-45a0-b66d-9b7ea751037a",
               "awayPlayerId1": "e05ce193-53c0-4251-8a44-734c522f7a75",
               "awayPlayerId2": "fe7754f9-404d-4b6d-8499-552ee9f237fa",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 15,
               "matchType": "mixed"
             },
             {
@@ -7239,8 +7579,8 @@
               "homePlayerId2": "32208805-a6c4-402d-bdf6-b44c29c35ba6",
               "awayPlayerId1": "869705bd-7c6f-4515-a1a4-d214c92fabb4",
               "awayPlayerId2": "5a5c19dd-0788-4c96-975f-18c91f580210",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 19,
+              "awayScore": 21,
               "matchType": "mixed"
             },
             {
@@ -7249,8 +7589,8 @@
               "homePlayerId2": "ecf2cd14-2d76-4e21-9e99-e86aff72c356",
               "awayPlayerId1": "3e6d0ced-4c54-4733-8fd5-c685729f66ae",
               "awayPlayerId2": "90204557-bb5d-4892-abfe-d2530aa1ac3a",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 7,
               "matchType": "mixed"
             },
             {
@@ -7259,8 +7599,8 @@
               "homePlayerId2": "adcdbc67-29b2-4411-9d74-919d1c7abf0b",
               "awayPlayerId1": "059a8d88-00ba-4f5b-add3-7a4bb09441f8",
               "awayPlayerId2": "3e6d0ced-4c54-4733-8fd5-c685729f66ae",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 18,
               "matchType": "female"
             },
             {
@@ -7269,8 +7609,8 @@
               "homePlayerId2": "9334d28c-6aab-4669-9297-799876b8ca16",
               "awayPlayerId1": "78d7b1d3-6b6c-4dde-a94f-5d4056b33ee7",
               "awayPlayerId2": "e05ce193-53c0-4251-8a44-734c522f7a75",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 21,
+              "awayScore": 16,
               "matchType": "female"
             },
             {
@@ -7279,8 +7619,8 @@
               "homePlayerId2": "e9147f78-5bc3-4cab-9b59-6f830a44337c",
               "awayPlayerId1": "90204557-bb5d-4892-abfe-d2530aa1ac3a",
               "awayPlayerId2": "a1e0d6a6-b8d4-47b7-bdfc-6cb8670a421d",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 22,
+              "awayScore": 24,
               "matchType": "male"
             },
             {
@@ -7289,8 +7629,8 @@
               "homePlayerId2": "ecf2cd14-2d76-4e21-9e99-e86aff72c356",
               "awayPlayerId1": "5a5c19dd-0788-4c96-975f-18c91f580210",
               "awayPlayerId2": "07a72050-9445-4192-82f6-7aed7722129f",
-              "homeScore": null,
-              "awayScore": null,
+              "homeScore": 19,
+              "awayScore": 21,
               "matchType": "male"
             }
           ]

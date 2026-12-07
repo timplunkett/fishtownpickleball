@@ -30,13 +30,13 @@ window.CPL_CATALOG = {
       {"slug":"e27386b3","divisionName":"3.0","asOf":"2026-12-06T20:42:30.858Z","bracket":true},
       {"slug":"1e12eb3f","divisionName":"3.0 (50+)","asOf":"2026-12-06T20:43:55.057Z","bracket":true},
       {"slug":"b7ca04e4","divisionName":"3.5","asOf":"2026-12-06T20:46:43.873Z","bracket":true},
-      {"slug":"c43b8608","divisionName":"3.5 (50+)","asOf":"2026-12-06T20:48:13.652Z","bracket":true},
+      {"slug":"c43b8608","divisionName":"3.5 (50+)","asOf":"2026-12-07T02:43:03.313Z","bracket":true},
       {"slug":"a1413f3d","divisionName":"4.0","asOf":"2026-12-07T00:14:18.588Z","bracket":true},
       {"slug":"2edc44e7","divisionName":"4.0 (50+)","asOf":"2026-12-06T14:42:01.730Z","bracket":true},
       {"slug":"6619816f","divisionName":"4.5","asOf":"2026-12-06T20:47:15.351Z","bracket":true},
       {"slug":"ad44e3bd","divisionName":"3.25 Womens","asOf":"2026-12-06T02:48:40.985Z","bracket":true},
       {"slug":"c118b8e9","divisionName":"3.75 Mens","asOf":"2026-12-05T20:51:16.775Z","bracket":true},
-      {"slug":"cca69ab9","divisionName":"4.5 Mens","asOf":"2026-12-06T20:48:44.041Z","bracket":true}
+      {"slug":"cca69ab9","divisionName":"4.5 Mens","asOf":"2026-12-07T02:43:29.905Z","bracket":true}
      ]
     },
     {
