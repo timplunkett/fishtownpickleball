@@ -3124,9 +3124,35 @@ function lineupPairFromMatch(match, teamName, gameIndex) {
 // a playoff match still to be played whose posted games stop short of one gets
 // the borrowed round's games appended, blank, since its captains are expected
 // to set those pairs too and the posted lineup just doesn't have them yet.
+// Last season's match format (DATA.meta.lineupFormat, see
+// _cpl/modules/lineup-format.js), standing in for a posted lineup until the
+// division has one: before then there is nothing in it to copy the games
+// from. Null once any lineup is posted, or for a format the compiler did not
+// supply.
+function lineupAssumedFormat() {
+  const format = DATA.meta.lineupFormat;
+  if (!format || !Array.isArray(format.games) || !format.games.length) return null;
+  const posted = [...(DATA.matches || []), ...(DATA.playoffs || [])].some((m) => m.games?.length);
+  return posted ? null : format;
+}
+
+const LINEUP_GAME_TYPE_WORDS = { mixed: 'mixed', female: "women's", male: "men's" };
+
+// "16 mixed, 8 women's and 8 men's games", in the order the types first appear.
+function describeLineupFormat(games) {
+  const counts = new Map();
+  for (const type of games) counts.set(type, (counts.get(type) || 0) + 1);
+  const parts = [...counts].map(([type, count]) => `${count} ${LINEUP_GAME_TYPE_WORDS[type] || type}`);
+  const list = parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts[parts.length - 1]}` : parts[0];
+  return `${list} games`;
+}
+
 function lineupGamesFromMatchup(match, teamA, teamB) {
   const donors = match?.playoff ? [...(DATA.playoffs || []), ...(DATA.matches || [])] : (DATA.matches || []);
-  const shape = match?.games?.length ? match : donors.find((m) => m.games?.length) || null;
+  const assumed = lineupAssumedFormat();
+  const shape = match?.games?.length ? match
+    : donors.find((m) => m.games?.length)
+      || (assumed ? { games: assumed.games.map((t) => ({ t })) } : null);
   if (!shape) return [];
   const games = shape.games.map((game, index) => ({
     type: game.t,
@@ -4747,7 +4773,12 @@ function lineupMatchupDescription() {
   const match = matchupIndex == null ? null : lineupSeasonMatchesForTeam(teamA)[matchupIndex];
   if (!match) return `${teamA}: no matchup found.`;
   const status = match.complete ? 'final' : match.games?.length ? 'posted, not yet played' : 'not yet posted';
-  return `${lineupMatchLabel(match)}: ${teamA} vs ${teamB} (${status}).`;
+  const assumed = !match.games?.length && lineupAssumedFormat();
+  const format = assumed
+    ? ` No lineup has been posted in this division yet, so the games follow ${assumed.from?.label || 'last season'}'s format: `
+      + `${describeLineupFormat(assumed.games)}. They switch to the league's own once the first lineup is posted.`
+    : '';
+  return `${lineupMatchLabel(match)}: ${teamA} vs ${teamB} (${status}).${format}`;
 }
 
 function renderLineupLab({ scroll = true } = {}) {

@@ -43,6 +43,7 @@ const TRACKED_MODULE_FILES = [
   'division-utils.js',
   'shared.js',
   'dupr-rating-values.js',
+  'lineup-format.js',
 ];
 
 // Every file compileDivision reads out of a division's cache directory. Order

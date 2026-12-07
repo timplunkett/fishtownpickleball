@@ -28,6 +28,23 @@ const { assignPods } = require('./pods');
 const { writeDuprShards } = require('./dupr-outputs');
 const { writePlayoffData } = require('./playoff-outputs');
 const { expandJson } = require('./json-utils');
+const { previousLineupFormat } = require('./lineup-format');
+
+// Last season's match format for a division no lineup has been posted in yet
+// (lineup-format.js), for the Lineup Lab to lay a matchup out with. Spread
+// into DATA.meta; empty when there is no such format. Cached per kind of
+// division, since every division of a season asks for the same few.
+const lineupFormatCache = new Map();
+function lineupFormatMeta(divisionMeta, matches) {
+  if (!divisionMeta || matches.some((m) => m.games && m.games.length)) return {};
+  const { leagueType, seasonSlug, singleGender } = divisionMeta;
+  const key = `${leagueType}/${seasonSlug}/${singleGender || 'mixed'}`;
+  if (!lineupFormatCache.has(key)) {
+    lineupFormatCache.set(key, previousLineupFormat(leagueType, seasonSlug, singleGender, readLeagueSeasons(leagueType)));
+  }
+  const format = lineupFormatCache.get(key);
+  return format ? { lineupFormat: format } : {};
+}
 const {
   isForfeit,
   isPlayed,
@@ -911,6 +928,7 @@ function compileDivision(slug, divDataDir, outPath, detailOutPath, divisionMeta)
         // fragment, not the bare filename basename() alone would give.
         detailFile: `compiled/${path.basename(detailOutPath)}`,
         ...(divisionMeta || {}),
+        ...lineupFormatMeta(divisionMeta, matches),
       },
     };
     writeDataScript(outPath, DATA);
@@ -1419,6 +1437,7 @@ function compileDivision(slug, divDataDir, outPath, detailOutPath, divisionMeta)
       // fragment, not the bare filename basename() alone would give.
       detailFile: `compiled/${path.basename(detailOutPath)}`,
       ...(divisionMeta || {}),
+      ...lineupFormatMeta(divisionMeta, [...matches, ...playoffs]),
     },
   };
 
