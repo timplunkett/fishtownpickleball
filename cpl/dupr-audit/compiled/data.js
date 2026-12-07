@@ -779,6 +779,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Brandyn Schuchart",
+   "playerId": "9d821d34-4af3-4e4a-999d-25308b75ca0f",
+   "team": "Bounce Malvern",
+   "slug": "022234f5",
+   "gender": "Male"
+  },
+  {
    "name": "Brenton Pham",
    "playerId": "8302852a-f3d0-449f-a45f-efa2757b56e0",
    "team": "Ballers Philly",
@@ -2778,6 +2785,13 @@ window.DUPR_AUDIT = {
    "playerId": "b49f166d-9cd4-4b86-961d-380dd8189a87",
    "team": "Players Courtyard",
    "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
+   "name": "Joseph Lynskey",
+   "playerId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
+   "team": "Premiere",
+   "slug": "022234f5",
    "gender": "Male"
   },
   {

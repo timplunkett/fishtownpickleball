@@ -3902,8 +3902,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Landis",
+      "Brad Landis"
      ],
      "a": [
       "Aleks Mirkovic",
@@ -3913,8 +3913,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Tjio",
+      "Jayadeep Reddy Kamireddy"
      ],
      "a": [
       "Jesse Pettit",
@@ -3924,8 +3924,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Prithvi Arora"
      ],
      "a": [
       "Henry Brenes",
@@ -3935,8 +3935,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Keith Brittingham",
+      "Leland Weinert"
      ],
      "a": [
       "Simon Darlington",
@@ -3946,8 +3946,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Tjio",
+      "Savan Patel"
      ],
      "a": [
       "Jesse Pettit",
@@ -3957,8 +3957,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jayadeep Reddy Kamireddy",
+      "Felipe Tellez"
      ],
      "a": [
       "Aleks Mirkovic",
@@ -3968,8 +3968,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Landis",
+      "Prithvi Arora"
      ],
      "a": [
       "David Aliquo",
@@ -3979,8 +3979,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Keith Brittingham",
+      "Leland Weinert"
      ],
      "a": [
       "Mike Esfahani",
@@ -3990,8 +3990,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Landis",
+      "Felipe Tellez"
      ],
      "a": [
       "Nickolas Noone",
@@ -4001,8 +4001,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Savan Patel",
+      "Dylan Tjio"
      ],
      "a": [
       "Aleks Mirkovic",
@@ -4012,8 +4012,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Brad Landis"
      ],
      "a": [
       "David Aliquo",
@@ -4023,8 +4023,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Willie Simmons",
+      "Leland Weinert"
      ],
      "a": [
       "Kevin Zhang",
@@ -4034,8 +4034,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Landis",
+      "Prithvi Arora"
      ],
      "a": [
       "Anthony Oliver",
@@ -4045,8 +4045,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Willie Simmons",
+      "Leland Weinert"
      ],
      "a": [
       "Nickolas Noone",
@@ -4056,8 +4056,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jayadeep Reddy Kamireddy",
+      "Savan Patel"
      ],
      "a": [
       "Henry Brenes",
@@ -4067,8 +4067,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Keith Brittingham"
      ],
      "a": [
       "Mike Esfahani",
@@ -4078,8 +4078,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Leland Weinert",
+      "Dylan Tjio"
      ],
      "a": [
       "Kevin Zhang",
@@ -4089,8 +4089,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Savan Patel"
      ],
      "a": [
       "Simon Darlington",
@@ -4100,8 +4100,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Prithvi Arora",
+      "Brad Landis"
      ],
      "a": [
       "David Aliquo",
@@ -4111,8 +4111,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jayadeep Reddy Kamireddy",
+      "Felipe Tellez"
      ],
      "a": [
       "Jesse Pettit",
@@ -4122,8 +4122,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Willie Simmons",
+      "Keith Brittingham"
      ],
      "a": [
       "Simon Darlington",
@@ -4133,8 +4133,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Felipe Tellez",
+      "Savan Patel"
      ],
      "a": [
       "Henry Brenes",
@@ -4144,8 +4144,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brad Landis",
+      "Matthew Landis"
      ],
      "a": [
       "David Aliquo",
@@ -4155,8 +4155,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Tjio",
+      "Jayadeep Reddy Kamireddy"
      ],
      "a": [
       "Mike Esfahani",
@@ -4166,8 +4166,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Prithvi Arora",
+      "Felipe Tellez"
      ],
      "a": [
       "Jesse Pettit",
@@ -4177,8 +4177,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Leland Weinert",
+      "Dylan Tjio"
      ],
      "a": [
       "Kevin Zhang",
@@ -4188,8 +4188,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Willie Simmons",
+      "Keith Brittingham"
      ],
      "a": [
       "Aleks Mirkovic",
@@ -4199,8 +4199,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Brad Landis"
      ],
      "a": [
       "Anthony Oliver",
@@ -4210,8 +4210,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Willie Simmons"
      ],
      "a": [
       "Kevin Zhang",
@@ -4221,8 +4221,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Prithvi Arora",
+      "Brad Landis"
      ],
      "a": [
       "Aleks Mirkovic",
@@ -4232,8 +4232,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Landis",
+      "Felipe Tellez"
      ],
      "a": [
       "David Aliquo",
@@ -4243,8 +4243,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Savan Patel",
+      "Jayadeep Reddy Kamireddy"
      ],
      "a": [
       "Mike Esfahani",
@@ -4264,8 +4264,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Laurence Whittam",
+      "Nesip Cengiz"
      ],
      "a": [
       "Corey Chen",
@@ -4275,8 +4275,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shawn Mayer",
+      "Shymon Pankajakshan"
      ],
      "a": [
       "George Vega Jr",
@@ -4286,8 +4286,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aseem Sharma",
+      "Matthew Rafaniello"
      ],
      "a": [
       "Ed Villaverde",
@@ -4297,8 +4297,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Lew",
+      "Niman Ahmeti"
      ],
      "a": [
       "Lou Gomez",
@@ -4308,8 +4308,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jose Campos",
+      "Kevin Lew"
      ],
      "a": [
       "Corey Chen",
@@ -4319,8 +4319,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Laurence Whittam",
+      "Nesip Cengiz"
      ],
      "a": [
       "George Vega Jr",
@@ -4330,8 +4330,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aseem Sharma",
+      "Shymon Pankajakshan"
      ],
      "a": [
       "Ryan Peixoto",
@@ -4341,8 +4341,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Rafaniello",
+      "Shawn Mayer"
      ],
      "a": [
       "Ed Villaverde",
@@ -4352,8 +4352,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Lew",
+      "Laurence Whittam"
      ],
      "a": [
       "George Vega Jr",
@@ -4363,8 +4363,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jose Campos",
+      "Shymon Pankajakshan"
      ],
      "a": [
       "Matthew Wolkofsky",
@@ -4374,8 +4374,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Rafaniello",
+      "Shawn Mayer"
      ],
      "a": [
       "Ed Villaverde",
@@ -4385,8 +4385,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Niman Ahmeti",
+      "Nesip Cengiz"
      ],
      "a": [
       "Lou Gomez",
@@ -4396,8 +4396,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shymon Pankajakshan",
+      "Jose Campos"
      ],
      "a": [
       "George Vega Jr",
@@ -4407,8 +4407,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Laurence Whittam",
+      "Aseem Sharma"
      ],
      "a": [
       "Jonathan Ye",
@@ -4418,8 +4418,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Lew",
+      "Matthew Rafaniello"
      ],
      "a": [
       "Lou Gomez",
@@ -4429,8 +4429,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Niman Ahmeti",
+      "Nesip Cengiz"
      ],
      "a": [
       "Christopher Monzon",
@@ -4440,8 +4440,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shawn Mayer",
+      "Jose Campos"
      ],
      "a": [
       "Corey Chen",
@@ -4451,8 +4451,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Laurence Whittam",
+      "Aseem Sharma"
      ],
      "a": [
       "Christopher Monzon",
@@ -4462,8 +4462,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shymon Pankajakshan",
+      "Niman Ahmeti"
      ],
      "a": [
       "Ryan Peixoto",
@@ -4473,8 +4473,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Lew",
+      "Nesip Cengiz"
      ],
      "a": [
       "Lou Gomez",
@@ -4484,8 +4484,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Rafaniello",
+      "Nesip Cengiz"
      ],
      "a": [
       "George Vega Jr",
@@ -4495,8 +4495,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shymon Pankajakshan",
+      "Shawn Mayer"
      ],
      "a": [
       "Ritesh Patel",
@@ -4506,8 +4506,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jose Campos",
+      "Niman Ahmeti"
      ],
      "a": [
       "Corey Chen",
@@ -4517,8 +4517,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aseem Sharma",
+      "Kevin Lew"
      ],
      "a": [
       "Jonathan Ye",
@@ -4528,8 +4528,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Rafaniello",
+      "Nesip Cengiz"
      ],
      "a": [
       "Corey Chen",
@@ -4539,8 +4539,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Niman Ahmeti",
+      "Shymon Pankajakshan"
      ],
      "a": [
       "Ritesh Patel",
@@ -4550,8 +4550,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jose Campos",
+      "Laurence Whittam"
      ],
      "a": [
       "Ed Villaverde",
@@ -4561,8 +4561,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aseem Sharma",
+      "Shawn Mayer"
      ],
      "a": [
       "Matthew Wolkofsky",
@@ -4572,8 +4572,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shymon Pankajakshan",
+      "Laurence Whittam"
      ],
      "a": [
       "Corey Chen",
@@ -4583,8 +4583,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shawn Mayer",
+      "Aseem Sharma"
      ],
      "a": [
       "Ritesh Patel",
@@ -4594,8 +4594,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Rafaniello",
+      "Niman Ahmeti"
      ],
      "a": [
       "Lou Gomez",
@@ -4605,8 +4605,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jose Campos",
+      "Kevin Lew"
      ],
      "a": [
       "Ed Villaverde",
@@ -4979,7 +4979,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-07T08:38:28.274Z";
+  DATA.meta.asOf = "2026-12-07T20:41:52.709Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;
