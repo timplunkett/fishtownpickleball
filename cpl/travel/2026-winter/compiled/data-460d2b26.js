@@ -8624,7 +8624,47 @@
   "podCount": 2,
   "podNames": null,
   "podSource": "schedule",
-  "reportedPods": null
+  "reportedPods": null,
+  "lineupFormat": {
+   "from": {
+    "slug": "2026-fall",
+    "label": "Fall 2026"
+   },
+   "games": [
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female",
+    "female"
+   ]
+  }
  }
 };
   DATA.meta.asOf = "2026-12-06T17:18:25.974Z";
