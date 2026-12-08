@@ -36514,7 +36514,7 @@
     "lastName": "Capone",
     "dupr": "16RLGK",
     "duprRating": "3.339",
-    "lastSeen": "2026-09-01",
+    "lastSeen": "2026-12",
     "duprNumericId": 5967406893,
     "duprProvisional": false
   },
@@ -51442,6 +51442,16 @@
     "duprRating": "3.319",
     "lastSeen": "2026-12",
     "duprNumericId": 7308968931,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "2bd6809a-4764-4edc-a79d-4f625bf9470d",
+    "firstName": "Sam",
+    "lastName": "junker",
+    "dupr": "E24M7M",
+    "duprRating": "2.991",
+    "lastSeen": "2026-12",
+    "duprNumericId": 6424824515,
     "duprProvisional": false
   }
 ]

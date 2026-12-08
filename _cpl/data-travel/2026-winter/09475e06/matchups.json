@@ -27,14 +27,14 @@
     {
       "matchupId": "ab2900f3-3435-4a5b-9e2f-46285ea6cbe0",
       "weekNumber": 1,
-      "homeTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
-      "awayTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "homeTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "awayTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
       "homePoints": 0,
       "awayPoints": 0,
       "endResult": null,
-      "scheduledTime": "2026-12-09T19:30:00",
-      "homeName": "Montville",
-      "awayName": "Premiere"
+      "scheduledTime": "2026-12-09T20:00:00",
+      "homeName": "Premiere",
+      "awayName": "Montville"
     },
     {
       "matchupId": "633fb1ec-0324-468c-940f-03bd98b37955",
@@ -253,18 +253,6 @@
       "awayName": "Picklr Newtown"
     },
     {
-      "matchupId": "44c61ffc-eb3d-460d-b6ee-bd74a52e3bda",
-      "weekNumber": 9,
-      "homeTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
-      "awayTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-02-03T19:00:00",
-      "homeName": "Premiere",
-      "awayName": "Montville"
-    },
-    {
       "matchupId": "7b105644-a2d0-4552-92c7-06abc4ddc453",
       "weekNumber": 9,
       "homeTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
@@ -287,6 +275,18 @@
       "scheduledTime": "2027-02-03T19:30:00",
       "homeName": "Ballers Philly",
       "awayName": "Dill Dinkers Hatboro"
+    },
+    {
+      "matchupId": "44c61ffc-eb3d-460d-b6ee-bd74a52e3bda",
+      "weekNumber": 9,
+      "homeTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
+      "awayTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-02-03T19:30:00",
+      "homeName": "Montville",
+      "awayName": "Premiere"
     },
     {
       "matchupId": "46cfb458-8596-4bed-ab0c-5640afcb4c7e",

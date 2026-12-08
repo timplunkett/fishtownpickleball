@@ -4083,6 +4083,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Michael Capone",
+   "playerId": "97cffaba-9558-4b66-be2a-d117631f33ef",
+   "team": "Flemington",
+   "slug": "27ab7236",
+   "gender": "Male"
+  },
+  {
    "name": "Michael Dyba",
    "playerId": "c81acb97-fe8a-46b2-a6f5-611133095f5b",
    "team": "Forward",
@@ -4919,6 +4926,13 @@ window.DUPR_AUDIT = {
    "name": "Sam Forin",
    "playerId": "02ee33bb-1cb7-4890-8af1-1ef99a62ddcd",
    "team": "Premiere",
+   "slug": "27ab7236",
+   "gender": "Male"
+  },
+  {
+   "name": "Sam Junker",
+   "playerId": "2bd6809a-4764-4edc-a79d-4f625bf9470d",
+   "team": "Forward",
    "slug": "27ab7236",
    "gender": "Male"
   },
