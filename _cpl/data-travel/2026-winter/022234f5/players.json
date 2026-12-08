@@ -113,7 +113,7 @@
       "mixedLosses": 0,
       "genderWins": 7,
       "genderLosses": 0,
-      "ranking": 8
+      "ranking": 7
     },
     {
       "playerId": "06d52e99-941a-4ced-9968-f56e6075105a",
@@ -884,18 +884,18 @@
       "isSub": true,
       "teamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
       "teamName": "Montville",
-      "wins": 5,
+      "wins": 6,
       "losses": 2,
-      "gamesPlayed": 7,
-      "pointsWon": 142,
-      "totalPointsAgainst": 116,
+      "gamesPlayed": 8,
+      "pointsWon": 163,
+      "totalPointsAgainst": 127,
       "clutchWins": 0,
       "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 5,
+      "genderWins": 6,
       "genderLosses": 2,
-      "ranking": 27
+      "ranking": 24
     },
     {
       "playerId": "37355d05-aa6b-42d5-a4a2-874c8774bb5d",
@@ -1309,7 +1309,7 @@
       "mixedLosses": 0,
       "genderWins": 6,
       "genderLosses": 2,
-      "ranking": 32
+      "ranking": 33
     },
     {
       "playerId": "4f34c672-f457-467f-98d8-7d5d6c8add16",
@@ -1700,7 +1700,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 2,
-      "ranking": 33
+      "ranking": 32
     },
     {
       "playerId": "67f9503a-202f-4982-8e97-9b3383a35aee",
@@ -2034,16 +2034,16 @@
       "isSub": false,
       "teamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
       "teamName": "Montville",
-      "wins": 7,
+      "wins": 5,
       "losses": 0,
-      "gamesPlayed": 7,
-      "pointsWon": 147,
-      "totalPointsAgainst": 95,
+      "gamesPlayed": 5,
+      "pointsWon": 105,
+      "totalPointsAgainst": 66,
       "clutchWins": 0,
       "clutchLosses": 0,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 7,
+      "genderWins": 5,
       "genderLosses": 0,
       "ranking": 6
     },
@@ -2321,7 +2321,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 2,
-      "ranking": 24
+      "ranking": 25
     },
     {
       "playerId": "80208c7c-8a40-4f68-b43f-e0c0d5f87ad3",
@@ -2367,7 +2367,7 @@
       "mixedLosses": 0,
       "genderWins": 4,
       "genderLosses": 1,
-      "ranking": 25
+      "ranking": 26
     },
     {
       "playerId": "8a4095e6-2a3e-4a88-a6d2-8c1da135ce42",
@@ -2666,7 +2666,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 2,
-      "ranking": 26
+      "ranking": 27
     },
     {
       "playerId": "9d821d34-4af3-4e4a-999d-25308b75ca0f",
@@ -3667,18 +3667,18 @@
       "isSub": false,
       "teamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
       "teamName": "Montville",
-      "wins": 6,
+      "wins": 7,
       "losses": 0,
-      "gamesPlayed": 6,
-      "pointsWon": 126,
-      "totalPointsAgainst": 89,
+      "gamesPlayed": 7,
+      "pointsWon": 147,
+      "totalPointsAgainst": 107,
       "clutchWins": 1,
       "clutchLosses": 0,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 6,
+      "genderWins": 7,
       "genderLosses": 0,
-      "ranking": 7
+      "ranking": 8
     },
     {
       "playerId": "f1012c67-b6ba-4270-8d7a-53a9aa34b7df",

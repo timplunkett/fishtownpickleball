@@ -5,9 +5,9 @@
       "weekNumber": 1,
       "homeTeamId": "cf00671f-332a-44e4-a466-cfc010cd3699",
       "awayTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
+      "homePoints": 492,
+      "awayPoints": 668,
+      "endResult": "away",
       "scheduledTime": "2026-12-07T19:30:00",
       "homeName": "Pickleball Kingdom Hillsborough",
       "awayName": "Montville"
