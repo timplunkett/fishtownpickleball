@@ -3655,7 +3655,7 @@
     {
      "t": "male",
      "h": [
-      "Seth Kaufmann",
+      "Aaron Sanchez",
       "Jeffrey Cooper"
      ],
      "a": [
@@ -3666,7 +3666,7 @@
     {
      "t": "male",
      "h": [
-      "Matt Demarco",
+      "Sam Junker",
       "Ben Junker"
      ],
      "a": [
@@ -3677,7 +3677,7 @@
     {
      "t": "male",
      "h": [
-      "Aaron Sanchez",
+      "Matt Demarco",
       "Joseph Walton"
      ],
      "a": [
@@ -3700,7 +3700,7 @@
      "t": "male",
      "h": [
       "Giacomo Ward",
-      "Joseph Walton"
+      "Seth Kaufmann"
      ],
      "a": [
       "Tang Vu",
@@ -3710,8 +3710,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jack Schmidt",
+      "Ben Junker"
      ],
      "a": [
       "Josh Mermelstein",
@@ -3721,8 +3721,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rosenberg",
+      "Joseph Walton"
      ],
      "a": [
       "Carlos Lichty",
@@ -3732,8 +3732,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Hernandez",
+      "Matt Demarco"
      ],
      "a": [
       "Jeffrey Mcshane",
@@ -3743,8 +3743,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matt Demarco",
+      "Seth Kaufmann"
      ],
      "a": [
       "Brenton Pham",
@@ -3754,8 +3754,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jack Schmidt",
+      "Michael Dyba"
      ],
      "a": [
       "Ben Van Handel",
@@ -3765,8 +3765,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Hernandez",
+      "Joseph Walton"
      ],
      "a": [
       "Dung Pham",
@@ -3776,8 +3776,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aaron Sanchez",
+      "Giacomo Ward"
      ],
      "a": [
       "Zach Strickland",
@@ -3787,8 +3787,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Cooper",
+      "Ben Junker"
      ],
      "a": [
       "Dung Pham",
@@ -3798,8 +3798,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sam Junker",
+      "Jack Schmidt"
      ],
      "a": [
       "Josh Mermelstein",
@@ -3809,8 +3809,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rosenberg",
+      "Joseph Walton"
      ],
      "a": [
       "Ben Van Handel",
@@ -3820,8 +3820,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Hernandez",
+      "Giacomo Ward"
      ],
      "a": [
       "Vi Quach",
@@ -3831,8 +3831,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matt Demarco",
+      "Ben Junker"
      ],
      "a": [
       "Brenton Pham",
@@ -3842,8 +3842,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Dyba",
+      "Joseph Walton"
      ],
      "a": [
       "Carlos Lichty",
@@ -3853,8 +3853,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Cooper",
+      "Seth Kaufmann"
      ],
      "a": [
       "Zach Strickland",
@@ -3864,8 +3864,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aaron Sanchez",
+      "Jack Schmidt"
      ],
      "a": [
       "Dung Pham",
@@ -3875,8 +3875,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sam Junker",
+      "Giacomo Ward"
      ],
      "a": [
       "Hamad Rashid",
@@ -3886,8 +3886,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rosenberg",
+      "Jeffrey Cooper"
      ],
      "a": [
       "Josh Mermelstein",
@@ -3897,8 +3897,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Seth Kaufmann",
+      "Ben Junker"
      ],
      "a": [
       "Carlos Lichty",
@@ -3908,8 +3908,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jack Schmidt",
+      "Michael Dyba"
      ],
      "a": [
       "Tang Vu",
@@ -3919,8 +3919,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matt Demarco",
+      "Joseph Walton"
      ],
      "a": [
       "Zach Strickland",
@@ -3930,8 +3930,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Hernandez",
+      "Jason Rosenberg"
      ],
      "a": [
       "Josh Mermelstein",
@@ -3941,8 +3941,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Giacomo Ward",
+      "Seth Kaufmann"
      ],
      "a": [
       "Brenton Pham",
@@ -3952,8 +3952,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ben Junker",
+      "Jeffrey Cooper"
      ],
      "a": [
       "Ben Van Handel",
@@ -3963,8 +3963,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Seth Kaufmann",
+      "Joseph Walton"
      ],
      "a": [
       "Carlos Lichty",
@@ -3974,8 +3974,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Cooper",
+      "Matt Demarco"
      ],
      "a": [
       "Dung Pham",
@@ -3985,8 +3985,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ben Junker",
+      "Jason Rosenberg"
      ],
      "a": [
       "Zach Strickland",
@@ -3996,8 +3996,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Dyba",
+      "Aaron Sanchez"
      ],
      "a": [
       "Brenton Pham",
@@ -5093,7 +5093,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-08T02:21:46.800Z";
+  DATA.meta.asOf = "2026-12-08T08:41:49.817Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;
