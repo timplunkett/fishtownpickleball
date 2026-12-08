@@ -65,7 +65,7 @@ window.CPL_PLAYOFFS = {
    "slug": "022234f5",
    "division": "4.0 Mens",
    "teams": 12,
-   "asOf": "2026-12-08T08:41:45.148Z",
+   "asOf": "2026-12-08T14:41:50.139Z",
    "stage": "regular",
    "regular": {"played":6,"total":54,"times":["2026-12-14T19:00:00","2026-12-14T19:30:00","2026-12-21T19:00:00","2026-12-21T19:30:00","2027-01-04T19:00:00","2027-01-04T19:30:00","2027-01-11T19:00:00","2027-01-11T19:30:00","2027-01-18T19:00:00","2027-01-18T19:30:00","2027-01-25T19:00:00","2027-01-25T19:30:00","2027-02-01T19:00:00","2027-02-01T19:30:00","2027-02-08T19:30:00"]},
    "leaders": [{"label":"Pod 1","teams":[{"name":"Montville","w":1,"l":0,"pw":1,"pl":0},{"name":"Allstar Pickler","w":1,"l":0,"pw":1,"pl":0},{"name":"Home Court","w":0,"l":1,"pw":0,"pl":1},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":1,"pw":0,"pl":1}]},{"label":"Pod 2","teams":[{"name":"Forward","w":1,"l":0,"pw":1,"pl":0},{"name":"Bounce Malvern","w":1,"l":0,"pw":1,"pl":0},{"name":"Bounce Philly","w":0,"l":1,"pw":0,"pl":1},{"name":"Pickle Place","w":0,"l":1,"pw":0,"pl":1}]},{"label":"Pod 3","teams":[{"name":"Premiere","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickle House","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickleball Kingdom Tinton Falls","w":0,"l":1,"pw":0,"pl":1},{"name":"Pickleball HQ","w":0,"l":1,"pw":0,"pl":1}]}]
