@@ -29,7 +29,7 @@
    "strengthOfPartners": 1.3,
    "strengthOfOpponents": 0.2,
    "playerId": "df50b777-55ba-476a-bff9-12f1f19a539b",
-   "ratingStart": 0.5
+   "ratingStart": 0.6
   },
   {
    "name": "Brad Landis",
@@ -117,9 +117,9 @@
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": 0.7,
-   "strengthOfOpponents": -0.3,
+   "strengthOfOpponents": -0.2,
    "playerId": "cfd1cb28-21ad-43c7-bbac-fa013f72aba4",
-   "ratingStart": 0.5
+   "ratingStart": 0.6
   },
   {
    "name": "Willie Simmons",
@@ -173,7 +173,7 @@
    "diff": 9,
    "ppg": 19.1,
    "leagueRank": 6,
-   "rating": -0.6,
+   "rating": -0.5,
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": 0.7,
@@ -237,7 +237,7 @@
    "ratingGames": 6,
    "confidence": 28,
    "strengthOfPartners": 0.7,
-   "strengthOfOpponents": -0.6,
+   "strengthOfOpponents": -0.5,
    "playerId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
    "ratingStart": 0.2
   },
@@ -297,9 +297,9 @@
    "ratingGames": 5,
    "confidence": 31,
    "strengthOfPartners": 0.9,
-   "strengthOfOpponents": -0.7,
+   "strengthOfOpponents": -0.6,
    "playerId": "c9f0e72d-9f24-4740-ae4e-79fb3628e2f0",
-   "ratingStart": -0.6
+   "ratingStart": -0.5
   },
   {
    "name": "Matthew Rafaniello",
@@ -329,7 +329,7 @@
    "strengthOfPartners": -0.1,
    "strengthOfOpponents": -0.1,
    "playerId": "021fbd88-6b98-47eb-aa92-96ed959d8a4b",
-   "ratingStart": -0.8
+   "ratingStart": -0.7
   },
   {
    "name": "Kevin Lew",
@@ -353,7 +353,7 @@
    "diff": 7,
    "ppg": 19.1,
    "leagueRank": 10,
-   "rating": 0.9,
+   "rating": 1,
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": -0.1,
@@ -417,7 +417,7 @@
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": 1.1,
-   "strengthOfOpponents": 0.2,
+   "strengthOfOpponents": 0.3,
    "playerId": "e2f86c8b-755e-42a0-8828-f2965f4fbbe7",
    "ratingStart": 1.2
   },
@@ -443,7 +443,7 @@
    "diff": 7,
    "ppg": 19,
    "leagueRank": 13,
-   "rating": -0.7,
+   "rating": -0.6,
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": 0.7,
@@ -476,7 +476,7 @@
    "rating": 1.4,
    "ratingGames": 7,
    "confidence": 38,
-   "strengthOfPartners": -0.2,
+   "strengthOfPartners": -0.1,
    "strengthOfOpponents": 1.1,
    "playerId": "0950b24a-62d0-4b35-9b74-8dcb3b61f818",
    "ratingStart": 0.8
@@ -509,7 +509,7 @@
    "strengthOfPartners": 0.3,
    "strengthOfOpponents": 0.6,
    "playerId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f",
-   "ratingStart": 0.3
+   "ratingStart": 0.4
   },
   {
    "name": "Prithvi Arora",
@@ -539,7 +539,7 @@
    "strengthOfPartners": 0.9,
    "strengthOfOpponents": 0.7,
    "playerId": "91a1f6e0-eb47-44ff-957d-2b2120ecaa28",
-   "ratingStart": 1.3
+   "ratingStart": 1.4
   },
   {
    "name": "Matthew Wolkofsky",
@@ -569,7 +569,7 @@
    "strengthOfPartners": -0.7,
    "strengthOfOpponents": 0,
    "playerId": "ff459940-e11e-4582-9096-185af859dfc0",
-   "ratingStart": 0.1
+   "ratingStart": 0.2
   },
   {
    "name": "Jayadeep Reddy Kamireddy",
@@ -593,10 +593,10 @@
    "diff": -1,
    "ppg": 18.5,
    "leagueRank": 26,
-   "rating": 0,
+   "rating": 0.1,
    "ratingGames": 6,
    "confidence": 35,
-   "strengthOfPartners": 0.5,
+   "strengthOfPartners": 0.6,
    "strengthOfOpponents": 0.1,
    "playerId": "93805af5-9ac7-4fa5-8761-b7dab7f9dd9b",
    "ratingStart": 0.5
@@ -687,7 +687,7 @@
    "ratingGames": 6,
    "confidence": 33,
    "strengthOfPartners": 0.5,
-   "strengthOfOpponents": -0.4,
+   "strengthOfOpponents": -0.3,
    "playerId": "95fdba0f-fc53-412d-b050-19808558761f",
    "ratingStart": 0.3
   },
@@ -779,7 +779,7 @@
    "strengthOfPartners": -0.3,
    "strengthOfOpponents": 0.5,
    "playerId": "6d960ed5-a7da-4345-b1ee-4ffe7e49675e",
-   "ratingStart": 1
+   "ratingStart": 1.1
   },
   {
    "name": "Mike Esfahani",
@@ -836,7 +836,7 @@
    "rating": -0.3,
    "ratingGames": 6,
    "confidence": 31,
-   "strengthOfPartners": 1.1,
+   "strengthOfPartners": 1.2,
    "strengthOfOpponents": 0.8,
    "playerId": "ec3a5b94-4b3c-4467-a3fa-f23141cb8f69",
    "ratingStart": 0.3
@@ -926,7 +926,7 @@
    "rating": 0.5,
    "ratingGames": 7,
    "confidence": 36,
-   "strengthOfPartners": 0,
+   "strengthOfPartners": 0.1,
    "strengthOfOpponents": 1.3,
    "playerId": "6a5e3aab-f58c-4083-8d31-e9b4492ec1e1",
    "ratingStart": 0.9
@@ -1019,7 +1019,7 @@
    "strengthOfPartners": 0,
    "strengthOfOpponents": 0.1,
    "playerId": "40681083-620d-4293-829f-91121323135c",
-   "ratingStart": -0.6
+   "ratingStart": -0.5
   },
   {
    "name": "Aleks Mirkovic",
@@ -1076,7 +1076,7 @@
    "rating": -0.2,
    "ratingGames": 8,
    "confidence": 41,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": 0,
    "strengthOfOpponents": 0.7,
    "playerId": "46bf7843-5d6d-4db2-a255-774126c2017a",
    "ratingStart": 1.5
@@ -3067,7 +3067,7 @@
    "gl": 11,
    "diff": 54,
    "gameDiff": 10,
-   "power": 0.7,
+   "power": 0.8,
    "powerRank": 1,
    "pod": 1,
    "reportedPod": "South",
