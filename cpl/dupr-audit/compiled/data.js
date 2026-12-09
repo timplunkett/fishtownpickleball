@@ -4888,13 +4888,6 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
-   "name": "Rob Stever",
-   "playerId": "519426b7-932a-4dd5-9865-ebaadb3d226d",
-   "team": "Pickleball Kingdom Hillsborough",
-   "slug": "27ab7236",
-   "gender": "Male"
-  },
-  {
    "name": "Robert Block",
    "playerId": "23d1d322-f31d-46b3-bf95-d86faab58b06",
    "team": "Pickle Place",

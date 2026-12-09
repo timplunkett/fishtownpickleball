@@ -1,5 +1,140 @@
 (function () {
   const DETAILS = {
+ "1e9cfa27-aa4b-4a04-a260-100b90d1d2e6": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Flemington",
+    "homeAway": "A",
+    "w": 8,
+    "l": 0,
+    "gp": 8,
+    "pf": 168,
+    "pa": 101,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     8,
+     0
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 29,
+    "teamGL": 3,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 3.1,
+    "confidence": 40,
+    "rank": 2,
+    "ratingGames": 8,
+    "strengthOfPartners": 1.9,
+    "strengthOfOpponents": -0.5
+   }
+  ],
+  "partners": []
+ },
+ "77cbf169-63d7-4ce8-a5b7-9e930e1a9846": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Flemington",
+    "homeAway": "A",
+    "w": 8,
+    "l": 0,
+    "gp": 8,
+    "pf": 168,
+    "pa": 110,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     8,
+     0
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 29,
+    "teamGL": 3,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 3.1,
+    "confidence": 40,
+    "rank": 1,
+    "ratingGames": 8,
+    "strengthOfPartners": 1.8,
+    "strengthOfOpponents": -0.7
+   }
+  ],
+  "partners": []
+ },
+ "2d37c246-0ab5-45ca-bb7b-c869e24452b5": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Flemington",
+    "homeAway": "A",
+    "w": 8,
+    "l": 0,
+    "gp": 8,
+    "pf": 168,
+    "pa": 113,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     8,
+     0
+    ],
+    "cl": [
+     3,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 29,
+    "teamGL": 3,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 2.1,
+    "confidence": 41,
+    "rank": 6,
+    "ratingGames": 8,
+    "strengthOfPartners": 1.9,
+    "strengthOfOpponents": -1
+   }
+  ],
+  "partners": []
+ },
  "5c5c0d00-e20c-456e-b53e-890845310916": {
   "log": [
    {
@@ -37,9 +172,54 @@
     "label": "1",
     "rating": 2.1,
     "confidence": 37,
-    "rank": 5,
+    "rank": 7,
     "ratingGames": 7,
     "strengthOfPartners": -0.3,
+    "strengthOfOpponents": -0.8
+   }
+  ],
+  "partners": []
+ },
+ "5715e0bd-d15e-40e7-9719-de638108b00b": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Flemington",
+    "homeAway": "A",
+    "w": 6,
+    "l": 0,
+    "gp": 6,
+    "pf": 126,
+    "pa": 98,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     0
+    ],
+    "cl": [
+     3,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 29,
+    "teamGL": 3,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.9,
+    "confidence": 33,
+    "rank": 21,
+    "ratingGames": 6,
+    "strengthOfPartners": 1.6,
     "strengthOfOpponents": -0.8
    }
   ],
@@ -80,42 +260,42 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.8,
+    "rating": 1.9,
     "confidence": 37,
-    "rank": 10,
+    "rank": 8,
     "ratingGames": 6,
-    "strengthOfPartners": 1.3,
-    "strengthOfOpponents": 0.2
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": []
  },
- "f162d414-3460-4952-bfa7-2448415fdb32": {
+ "02ee33bb-1cb7-4890-8af1-1ef99a62ddcd": {
   "log": [
    {
     "week": 1,
-    "opp": "Pickle Juice Blackwood",
-    "homeAway": "H",
-    "w": 6,
-    "l": 0,
-    "gp": 6,
-    "pf": 126,
-    "pa": 101,
+    "opp": "Flemington",
+    "homeAway": "A",
+    "w": 7,
+    "l": 1,
+    "gp": 8,
+    "pf": 166,
+    "pa": 129,
     "mx": [
      0,
      0
     ],
     "gn": [
-     6,
-     0
+     7,
+     1
     ],
     "cl": [
      2,
-     0
+     1
     ],
     "teamRes": "W",
-    "teamGW": 21,
-    "teamGL": 11,
+    "teamGW": 29,
+    "teamGL": 3,
     "sub": 0,
     "subFor": null
    }
@@ -125,12 +305,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 2.2,
-    "confidence": 34,
-    "rank": 4,
-    "ratingGames": 6,
-    "strengthOfPartners": 1.1,
-    "strengthOfOpponents": 0.3
+    "rating": 1.6,
+    "confidence": 42,
+    "rank": 11,
+    "ratingGames": 8,
+    "strengthOfPartners": 2.3,
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": []
@@ -172,10 +352,235 @@
     "label": "1",
     "rating": 2.6,
     "confidence": 40,
-    "rank": 2,
+    "rank": 3,
     "ratingGames": 8,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.3
+   }
+  ],
+  "partners": []
+ },
+ "76ed2cc0-dd44-484b-80ad-27ce53e644d1": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Flemington",
+    "homeAway": "A",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 145,
+    "pa": 116,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 29,
+    "teamGL": 3,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.8,
+    "confidence": 36,
+    "rank": 26,
+    "ratingGames": 7,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": -1
+   }
+  ],
+  "partners": []
+ },
+ "0834d1b4-cca5-4633-9ed9-41b158ee8132": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Flemington",
+    "homeAway": "A",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 143,
+    "pa": 115,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 29,
+    "teamGL": 3,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.9,
+    "confidence": 37,
+    "rank": 20,
+    "ratingGames": 7,
+    "strengthOfPartners": 1.4,
+    "strengthOfOpponents": -0.7
+   }
+  ],
+  "partners": []
+ },
+ "dcd4414c-5981-4a70-a4dc-fd943d6d5e17": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Flemington",
+    "homeAway": "A",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 145,
+    "pa": 120,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     3,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 29,
+    "teamGL": 3,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.9,
+    "confidence": 39,
+    "rank": 19,
+    "ratingGames": 7,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": -0.5
+   }
+  ],
+  "partners": []
+ },
+ "f162d414-3460-4952-bfa7-2448415fdb32": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickle Juice Blackwood",
+    "homeAway": "H",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 145,
+    "pa": 122,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 21,
+    "teamGL": 11,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 1.8,
+    "confidence": 39,
+    "rank": 10,
+    "ratingGames": 7,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": 0.1
+   }
+  ],
+  "partners": []
+ },
+ "cfd1cb28-21ad-43c7-bbac-fa013f72aba4": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickle Juice Blackwood",
+    "homeAway": "H",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 141,
+    "pa": 124,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 21,
+    "teamGL": 11,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.8,
+    "confidence": 36,
+    "rank": 27,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": []
@@ -217,7 +622,7 @@
     "label": "1",
     "rating": 0.8,
     "confidence": 35,
-    "rank": 26,
+    "rank": 28,
     "ratingGames": 6,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": -1.7
@@ -262,7 +667,7 @@
     "label": "1",
     "rating": 1.9,
     "confidence": 33,
-    "rank": 7,
+    "rank": 9,
     "ratingGames": 6,
     "strengthOfPartners": -1.4,
     "strengthOfOpponents": -0.7
@@ -307,55 +712,10 @@
     "label": "1",
     "rating": 0.2,
     "confidence": 36,
-    "rank": 36,
+    "rank": 37,
     "ratingGames": 6,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": -1.5
-   }
-  ],
-  "partners": []
- },
- "cfd1cb28-21ad-43c7-bbac-fa013f72aba4": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickle Juice Blackwood",
-    "homeAway": "H",
-    "w": 5,
-    "l": 1,
-    "gp": 6,
-    "pf": 120,
-    "pa": 106,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     1
-    ],
-    "cl": [
-     2,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 21,
-    "teamGL": 11,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.8,
-    "confidence": 34,
-    "rank": 27,
-    "ratingGames": 6,
-    "strengthOfPartners": 0.7,
-    "strengthOfOpponents": -0.2
    }
   ],
   "partners": []
@@ -395,9 +755,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.1,
+    "rating": 0,
     "confidence": 31,
-    "rank": 41,
+    "rank": 42,
     "ratingGames": 5,
     "strengthOfPartners": -1.5,
     "strengthOfOpponents": -2.3
@@ -440,12 +800,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.2,
+    "rating": 1.1,
     "confidence": 31,
     "rank": 17,
     "ratingGames": 5,
-    "strengthOfPartners": 0.3,
-    "strengthOfOpponents": -0.4
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": []
@@ -487,7 +847,7 @@
     "label": "1",
     "rating": -1.5,
     "confidence": 32,
-    "rank": 69,
+    "rank": 67,
     "ratingGames": 5,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": -1.7
@@ -530,57 +890,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.5,
+    "rating": -0.6,
     "confidence": 37,
-    "rank": 50,
+    "rank": 48,
     "ratingGames": 7,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": -0.3
-   }
-  ],
-  "partners": []
- },
- "5715e0bd-d15e-40e7-9719-de638108b00b": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Flemington",
-    "homeAway": "A",
-    "w": 4,
-    "l": 0,
-    "gp": 6,
-    "pf": 84,
-    "pa": 66,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     4,
-     0
-    ],
-    "cl": [
-     2,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 17,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.1,
-    "confidence": 26,
-    "rank": 18,
-    "ratingGames": 4,
-    "strengthOfPartners": 1.3,
-    "strengthOfOpponents": -0.4
    }
   ],
   "partners": []
@@ -620,12 +935,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.4,
+    "rating": 1.5,
     "confidence": 36,
-    "rank": 14,
+    "rank": 13,
     "ratingGames": 6,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -0.2
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": []
@@ -665,11 +980,11 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.2,
-    "confidence": 28,
-    "rank": 38,
+    "rating": 0.1,
+    "confidence": 29,
+    "rank": 40,
     "ratingGames": 6,
-    "strengthOfPartners": 0.7,
+    "strengthOfPartners": 1.3,
     "strengthOfOpponents": -0.5
    }
   ],
@@ -712,9 +1027,9 @@
     "label": "1",
     "rating": -1.8,
     "confidence": 34,
-    "rank": 73,
+    "rank": 72,
     "ratingGames": 6,
-    "strengthOfPartners": -0.4,
+    "strengthOfPartners": -0.5,
     "strengthOfOpponents": -1.3
    }
   ],
@@ -757,145 +1072,10 @@
     "label": "1",
     "rating": -1.6,
     "confidence": 33,
-    "rank": 70,
+    "rank": 69,
     "ratingGames": 6,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": -1.2
-   }
-  ],
-  "partners": []
- },
- "77cbf169-63d7-4ce8-a5b7-9e930e1a9846": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Flemington",
-    "homeAway": "A",
-    "w": 5,
-    "l": 0,
-    "gp": 8,
-    "pf": 105,
-    "pa": 73,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     0
-    ],
-    "cl": [
-     1,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 17,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 2.8,
-    "confidence": 32,
-    "rank": 1,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.6,
-    "strengthOfOpponents": -0.6
-   }
-  ],
-  "partners": []
- },
- "1e9cfa27-aa4b-4a04-a260-100b90d1d2e6": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Flemington",
-    "homeAway": "A",
-    "w": 5,
-    "l": 0,
-    "gp": 8,
-    "pf": 105,
-    "pa": 74,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     0
-    ],
-    "cl": [
-     1,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 17,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.9,
-    "confidence": 30,
-    "rank": 8,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.9,
-    "strengthOfOpponents": -0.2
-   }
-  ],
-  "partners": []
- },
- "2d37c246-0ab5-45ca-bb7b-c869e24452b5": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Flemington",
-    "homeAway": "A",
-    "w": 5,
-    "l": 0,
-    "gp": 8,
-    "pf": 105,
-    "pa": 75,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     0
-    ],
-    "cl": [
-     2,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 17,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.9,
-    "confidence": 30,
-    "rank": 9,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.7,
-    "strengthOfOpponents": -0.7
    }
   ],
   "partners": []
@@ -937,10 +1117,55 @@
     "label": "1",
     "rating": 2.2,
     "confidence": 41,
-    "rank": 3,
+    "rank": 4,
     "ratingGames": 8,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.1
+   }
+  ],
+  "partners": []
+ },
+ "ca6af12a-17d5-44b7-a137-49789e9eac2c": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Flemington",
+    "homeAway": "A",
+    "w": 3,
+    "l": 2,
+    "gp": 5,
+    "pf": 99,
+    "pa": 78,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     2
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 29,
+    "teamGL": 3,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.9,
+    "confidence": 30,
+    "rank": 22,
+    "ratingGames": 5,
+    "strengthOfPartners": 1.7,
+    "strengthOfOpponents": -0.7
    }
   ],
   "partners": []
@@ -982,32 +1207,32 @@
     "label": "1",
     "rating": -1.1,
     "confidence": 30,
-    "rank": 63,
+    "rank": 62,
     "ratingGames": 5,
-    "strengthOfPartners": 0.3,
+    "strengthOfPartners": 0.2,
     "strengthOfOpponents": -2
    }
   ],
   "partners": []
  },
- "c9f0e72d-9f24-4740-ae4e-79fb3628e2f0": {
+ "91a1f6e0-eb47-44ff-957d-2b2120ecaa28": {
   "log": [
    {
     "week": 1,
     "opp": "Pickle Juice Blackwood",
     "homeAway": "H",
-    "w": 3,
-    "l": 2,
-    "gp": 5,
-    "pf": 101,
-    "pa": 91,
+    "w": 4,
+    "l": 3,
+    "gp": 7,
+    "pf": 137,
+    "pa": 119,
     "mx": [
      0,
      0
     ],
     "gn": [
-     3,
-     2
+     4,
+     3
     ],
     "cl": [
      0,
@@ -1025,102 +1250,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.4,
-    "confidence": 31,
-    "rank": 48,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.9,
-    "strengthOfOpponents": -0.6
-   }
-  ],
-  "partners": []
- },
- "0834d1b4-cca5-4633-9ed9-41b158ee8132": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Flemington",
-    "homeAway": "A",
-    "w": 4,
-    "l": 1,
-    "gp": 7,
-    "pf": 101,
-    "pa": 82,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     4,
-     1
-    ],
-    "cl": [
-     1,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 17,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.9,
-    "confidence": 30,
-    "rank": 21,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.2,
-    "strengthOfOpponents": -0.6
-   }
-  ],
-  "partners": []
- },
- "76ed2cc0-dd44-484b-80ad-27ce53e644d1": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Flemington",
-    "homeAway": "A",
-    "w": 4,
-    "l": 1,
-    "gp": 7,
-    "pf": 103,
-    "pa": 84,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     4,
-     1
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 17,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.7,
-    "confidence": 29,
-    "rank": 29,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.2,
-    "strengthOfOpponents": -1
+    "rating": 2.2,
+    "confidence": 38,
+    "rank": 5,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": []
@@ -1205,9 +1340,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1,
+    "rating": 0.9,
     "confidence": 40,
-    "rank": 19,
+    "rank": 18,
     "ratingGames": 7,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.5
@@ -1252,7 +1387,7 @@
     "label": "1",
     "rating": 0.7,
     "confidence": 36,
-    "rank": 28,
+    "rank": 30,
     "ratingGames": 7,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": -0.3
@@ -1300,7 +1435,7 @@
     "rank": 24,
     "ratingGames": 7,
     "strengthOfPartners": 1.1,
-    "strengthOfOpponents": 0.3
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": []
@@ -1340,7 +1475,7 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.6,
+    "rating": -0.7,
     "confidence": 37,
     "rank": 52,
     "ratingGames": 7,
@@ -1387,9 +1522,9 @@
     "label": "1",
     "rating": 1.4,
     "confidence": 38,
-    "rank": 13,
+    "rank": 15,
     "ratingGames": 7,
-    "strengthOfPartners": -0.1,
+    "strengthOfPartners": -0.2,
     "strengthOfOpponents": 1.1
    }
   ],
@@ -1436,96 +1571,6 @@
     "ratingGames": 7,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.6
-   }
-  ],
-  "partners": []
- },
- "02ee33bb-1cb7-4890-8af1-1ef99a62ddcd": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Flemington",
-    "homeAway": "A",
-    "w": 4,
-    "l": 1,
-    "gp": 8,
-    "pf": 103,
-    "pa": 79,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     4,
-     1
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 17,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 2.1,
-    "confidence": 32,
-    "rank": 6,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.6,
-    "strengthOfOpponents": -0.1
-   }
-  ],
-  "partners": []
- },
- "91a1f6e0-eb47-44ff-957d-2b2120ecaa28": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickle Juice Blackwood",
-    "homeAway": "H",
-    "w": 3,
-    "l": 3,
-    "gp": 6,
-    "pf": 116,
-    "pa": 105,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     3
-    ],
-    "cl": [
-     0,
-     2
-    ],
-    "teamRes": "W",
-    "teamGW": 21,
-    "teamGL": 11,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.8,
-    "confidence": 34,
-    "rank": 11,
-    "ratingGames": 6,
-    "strengthOfPartners": 0.9,
-    "strengthOfOpponents": 0.7
    }
   ],
   "partners": []
@@ -1612,10 +1657,10 @@
     "label": "1",
     "rating": -1.7,
     "confidence": 36,
-    "rank": 72,
+    "rank": 71,
     "ratingGames": 6,
     "strengthOfPartners": 0.9,
-    "strengthOfOpponents": -0.5
+    "strengthOfOpponents": -0.6
    }
   ],
   "partners": []
@@ -1657,7 +1702,7 @@
     "label": "1",
     "rating": 0.7,
     "confidence": 28,
-    "rank": 30,
+    "rank": 31,
     "ratingGames": 4,
     "strengthOfPartners": -2.5,
     "strengthOfOpponents": -0.3
@@ -1700,9 +1745,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.1,
+    "rating": 0,
     "confidence": 35,
-    "rank": 40,
+    "rank": 41,
     "ratingGames": 6,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.1
@@ -1747,7 +1792,7 @@
     "label": "1",
     "rating": -0.7,
     "confidence": 41,
-    "rank": 56,
+    "rank": 51,
     "ratingGames": 8,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": -0.1
@@ -1792,7 +1837,7 @@
     "label": "1",
     "rating": -0.1,
     "confidence": 35,
-    "rank": 42,
+    "rank": 43,
     "ratingGames": 6,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -0.5
@@ -1835,12 +1880,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.5,
+    "rating": 1.4,
     "confidence": 44,
-    "rank": 12,
+    "rank": 14,
     "ratingGames": 8,
     "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0.8
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": []
@@ -1882,54 +1927,9 @@
     "label": "1",
     "rating": -0.6,
     "confidence": 33,
-    "rank": 54,
+    "rank": 50,
     "ratingGames": 6,
     "strengthOfPartners": 0.5,
-    "strengthOfOpponents": -0.3
-   }
-  ],
-  "partners": []
- },
- "dcd4414c-5981-4a70-a4dc-fd943d6d5e17": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Flemington",
-    "homeAway": "A",
-    "w": 3,
-    "l": 1,
-    "gp": 7,
-    "pf": 82,
-    "pa": 67,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     1
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 17,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.9,
-    "confidence": 27,
-    "rank": 23,
-    "ratingGames": 4,
-    "strengthOfPartners": 1.2,
     "strengthOfOpponents": -0.4
    }
   ],
@@ -1972,9 +1972,9 @@
     "label": "1",
     "rating": 0.4,
     "confidence": 39,
-    "rank": 33,
+    "rank": 34,
     "ratingGames": 7,
-    "strengthOfPartners": -0.9,
+    "strengthOfPartners": -1,
     "strengthOfOpponents": -0.3
    }
   ],
@@ -2060,12 +2060,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.3,
-    "confidence": 40,
-    "rank": 15,
+    "rating": 1.5,
+    "confidence": 39,
+    "rank": 12,
     "ratingGames": 7,
-    "strengthOfPartners": -0.5,
-    "strengthOfOpponents": 0.7
+    "strengthOfPartners": -0.4,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": []
@@ -2105,12 +2105,57 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.9,
-    "confidence": 39,
-    "rank": 20,
+    "rating": 0.8,
+    "confidence": 40,
+    "rank": 23,
     "ratingGames": 7,
     "strengthOfPartners": -0.3,
-    "strengthOfOpponents": 0.5
+    "strengthOfOpponents": 0.4
+   }
+  ],
+  "partners": []
+ },
+ "2ce370f9-8949-4f1d-8f43-f5a80f285a92": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickle Juice Blackwood",
+    "homeAway": "H",
+    "w": 3,
+    "l": 4,
+    "gp": 7,
+    "pf": 125,
+    "pa": 134,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     4
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 21,
+    "teamGL": 11,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.4,
+    "confidence": 39,
+    "rank": 46,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": []
@@ -2150,12 +2195,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.9,
-    "confidence": 38,
-    "rank": 60,
+    "rating": -0.8,
+    "confidence": 40,
+    "rank": 57,
     "ratingGames": 7,
     "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.5
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": []
@@ -2197,7 +2242,7 @@
     "label": "1",
     "rating": -2.1,
     "confidence": 29,
-    "rank": 75,
+    "rank": 74,
     "ratingGames": 5,
     "strengthOfPartners": -2.1,
     "strengthOfOpponents": -0.4
@@ -2242,7 +2287,7 @@
     "label": "1",
     "rating": 0.2,
     "confidence": 34,
-    "rank": 37,
+    "rank": 38,
     "ratingGames": 6,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": -0.8
@@ -2287,55 +2332,10 @@
     "label": "1",
     "rating": -0.7,
     "confidence": 36,
-    "rank": 57,
+    "rank": 55,
     "ratingGames": 6,
     "strengthOfPartners": -1.9,
     "strengthOfOpponents": -0.4
-   }
-  ],
-  "partners": []
- },
- "ec3a5b94-4b3c-4467-a3fa-f23141cb8f69": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickle Juice Blackwood",
-    "homeAway": "H",
-    "w": 2,
-    "l": 4,
-    "gp": 6,
-    "pf": 108,
-    "pa": 117,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     2,
-     4
-    ],
-    "cl": [
-     1,
-     2
-    ],
-    "teamRes": "W",
-    "teamGW": 21,
-    "teamGL": 11,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.3,
-    "confidence": 31,
-    "rank": 44,
-    "ratingGames": 6,
-    "strengthOfPartners": 1.2,
-    "strengthOfOpponents": 0.8
    }
   ],
   "partners": []
@@ -2377,55 +2377,10 @@
     "label": "1",
     "rating": -0.7,
     "confidence": 36,
-    "rank": 58,
+    "rank": 56,
     "ratingGames": 6,
     "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 0.1
-   }
-  ],
-  "partners": []
- },
- "2ce370f9-8949-4f1d-8f43-f5a80f285a92": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickle Juice Blackwood",
-    "homeAway": "H",
-    "w": 2,
-    "l": 4,
-    "gp": 6,
-    "pf": 104,
-    "pa": 117,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     2,
-     4
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 21,
-    "teamGL": 11,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.6,
-    "confidence": 35,
-    "rank": 53,
-    "ratingGames": 6,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": 0.5
+    "strengthOfOpponents": 0
    }
   ],
   "partners": []
@@ -2465,12 +2420,57 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.4,
+    "rating": 0.3,
     "confidence": 39,
-    "rank": 34,
+    "rank": 36,
     "ratingGames": 7,
     "strengthOfPartners": 0.3,
-    "strengthOfOpponents": 1
+    "strengthOfOpponents": 0.9
+   }
+  ],
+  "partners": []
+ },
+ "ec3a5b94-4b3c-4467-a3fa-f23141cb8f69": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickle Juice Blackwood",
+    "homeAway": "H",
+    "w": 2,
+    "l": 5,
+    "gp": 7,
+    "pf": 127,
+    "pa": 138,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     5
+    ],
+    "cl": [
+     1,
+     3
+    ],
+    "teamRes": "W",
+    "teamGW": 21,
+    "teamGL": 11,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.7,
+    "confidence": 36,
+    "rank": 54,
+    "ratingGames": 7,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -2511,10 +2511,10 @@
     "seq": 0,
     "label": "1",
     "rating": 0.5,
-    "confidence": 36,
-    "rank": 32,
+    "confidence": 37,
+    "rank": 33,
     "ratingGames": 7,
-    "strengthOfPartners": 0.1,
+    "strengthOfPartners": 0,
     "strengthOfOpponents": 1.3
    }
   ],
@@ -2555,12 +2555,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -1.1,
+    "rating": -0.9,
     "confidence": 32,
-    "rank": 62,
+    "rank": 60,
     "ratingGames": 7,
     "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 0.6
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": []
@@ -2602,7 +2602,7 @@
     "label": "1",
     "rating": -1.2,
     "confidence": 38,
-    "rank": 65,
+    "rank": 64,
     "ratingGames": 7,
     "strengthOfPartners": -1.1,
     "strengthOfOpponents": 0.2
@@ -2645,7 +2645,7 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.4,
+    "rating": -0.5,
     "confidence": 36,
     "rank": 47,
     "ratingGames": 7,
@@ -2692,7 +2692,7 @@
     "label": "1",
     "rating": -1.7,
     "confidence": 37,
-    "rank": 71,
+    "rank": 70,
     "ratingGames": 7,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.1
@@ -2735,12 +2735,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -1.1,
+    "rating": -1.2,
     "confidence": 40,
-    "rank": 61,
+    "rank": 63,
     "ratingGames": 7,
     "strengthOfPartners": 0.4,
-    "strengthOfOpponents": 0.6
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -2782,55 +2782,10 @@
     "label": "1",
     "rating": -0.2,
     "confidence": 41,
-    "rank": 43,
+    "rank": 44,
     "ratingGames": 8,
-    "strengthOfPartners": 0,
+    "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.7
-   }
-  ],
-  "partners": []
- },
- "faab88e7-d3ba-4516-bdd0-e37c622ce5de": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Premiere",
-    "homeAway": "H",
-    "w": 1,
-    "l": 2,
-    "gp": 5,
-    "pf": 49,
-    "pa": 59,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     1,
-     2
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.6,
-    "confidence": 22,
-    "rank": 55,
-    "ratingGames": 3,
-    "strengthOfPartners": -0.9,
-    "strengthOfOpponents": 1.5
    }
   ],
   "partners": []
@@ -2872,100 +2827,10 @@
     "label": "1",
     "rating": -2.8,
     "confidence": 31,
-    "rank": 77,
+    "rank": 76,
     "ratingGames": 5,
     "strengthOfPartners": -1.9,
     "strengthOfOpponents": -0.9
-   }
-  ],
-  "partners": []
- },
- "5eb63fde-a52b-4ec5-a771-a1a8c3776732": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Premiere",
-    "homeAway": "H",
-    "w": 1,
-    "l": 3,
-    "gp": 6,
-    "pf": 65,
-    "pa": 82,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     1,
-     3
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -1.2,
-    "confidence": 25,
-    "rank": 67,
-    "ratingGames": 4,
-    "strengthOfPartners": -0.7,
-    "strengthOfOpponents": 1.7
-   }
-  ],
-  "partners": []
- },
- "87637937-3a92-4bbd-bc21-627094ef39c5": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Premiere",
-    "homeAway": "H",
-    "w": 1,
-    "l": 3,
-    "gp": 6,
-    "pf": 63,
-    "pa": 80,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     1,
-     3
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.5,
-    "confidence": 27,
-    "rank": 51,
-    "ratingGames": 4,
-    "strengthOfPartners": -0.6,
-    "strengthOfOpponents": 1.4
    }
   ],
   "partners": []
@@ -3007,10 +2872,55 @@
     "label": "1",
     "rating": -1.4,
     "confidence": 37,
-    "rank": 68,
+    "rank": 65,
     "ratingGames": 6,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": -0.4
+   }
+  ],
+  "partners": []
+ },
+ "87637937-3a92-4bbd-bc21-627094ef39c5": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Premiere",
+    "homeAway": "H",
+    "w": 1,
+    "l": 5,
+    "gp": 6,
+    "pf": 92,
+    "pa": 122,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     5
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 3,
+    "teamGL": 29,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.6,
+    "confidence": 35,
+    "rank": 49,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.4,
+    "strengthOfOpponents": 1.8
    }
   ],
   "partners": []
@@ -3022,25 +2932,25 @@
     "opp": "Premiere",
     "homeAway": "H",
     "w": 1,
-    "l": 3,
+    "l": 5,
     "gp": 6,
-    "pf": 57,
-    "pa": 82,
+    "pf": 91,
+    "pa": 124,
     "mx": [
      0,
      0
     ],
     "gn": [
      1,
-     3
+     5
     ],
     "cl": [
      1,
-     0
+     1
     ],
     "teamRes": "L",
     "teamGW": 3,
-    "teamGL": 17,
+    "teamGL": 29,
     "sub": 0,
     "subFor": null
    }
@@ -3051,43 +2961,43 @@
     "seq": 0,
     "label": "1",
     "rating": -1.1,
-    "confidence": 27,
-    "rank": 64,
-    "ratingGames": 4,
-    "strengthOfPartners": -1,
+    "confidence": 37,
+    "rank": 61,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.7,
     "strengthOfOpponents": 1.4
    }
   ],
   "partners": []
  },
- "3ad66345-8802-4489-b13c-e5d5dc89dd5d": {
+ "faab88e7-d3ba-4516-bdd0-e37c622ce5de": {
   "log": [
    {
     "week": 1,
     "opp": "Premiere",
     "homeAway": "H",
     "w": 1,
-    "l": 3,
-    "gp": 7,
-    "pf": 75,
-    "pa": 82,
+    "l": 5,
+    "gp": 6,
+    "pf": 84,
+    "pa": 122,
     "mx": [
      0,
      0
     ],
     "gn": [
      1,
-     3
+     5
     ],
     "cl": [
-     1,
-     2
+     0,
+     0
     ],
     "teamRes": "L",
     "teamGW": 3,
-    "teamGL": 17,
-    "sub": 1,
-    "subFor": "Flemington"
+    "teamGL": 29,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -3095,12 +3005,57 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.9,
-    "confidence": 27,
-    "rank": 22,
-    "ratingGames": 4,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 1.2
+    "rating": -1.4,
+    "confidence": 35,
+    "rank": 66,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.8,
+    "strengthOfOpponents": 1.8
+   }
+  ],
+  "partners": []
+ },
+ "5eb63fde-a52b-4ec5-a771-a1a8c3776732": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Premiere",
+    "homeAway": "H",
+    "w": 1,
+    "l": 5,
+    "gp": 6,
+    "pf": 85,
+    "pa": 124,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     5
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 3,
+    "teamGL": 29,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -1.6,
+    "confidence": 35,
+    "rank": 68,
+    "ratingGames": 6,
+    "strengthOfPartners": -1.1,
+    "strengthOfOpponents": 1.9
    }
   ],
   "partners": []
@@ -3140,12 +3095,57 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -1.2,
-    "confidence": 38,
-    "rank": 66,
+    "rating": -0.9,
+    "confidence": 37,
+    "rank": 59,
     "ratingGames": 7,
     "strengthOfPartners": 0.5,
-    "strengthOfOpponents": 0.9
+    "strengthOfOpponents": 1.2
+   }
+  ],
+  "partners": []
+ },
+ "3ad66345-8802-4489-b13c-e5d5dc89dd5d": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Premiere",
+    "homeAway": "H",
+    "w": 1,
+    "l": 6,
+    "gp": 7,
+    "pf": 126,
+    "pa": 145,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     6
+    ],
+    "cl": [
+     1,
+     3
+    ],
+    "teamRes": "L",
+    "teamGW": 3,
+    "teamGL": 29,
+    "sub": 1,
+    "subFor": "Flemington"
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.7,
+    "confidence": 39,
+    "rank": 29,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.7,
+    "strengthOfOpponents": 1.2
    }
   ],
   "partners": []
@@ -3157,115 +3157,25 @@
     "opp": "Premiere",
     "homeAway": "H",
     "w": 1,
-    "l": 4,
-    "gp": 8,
-    "pf": 71,
-    "pa": 103,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     1,
-     4
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.3,
-    "confidence": 31,
-    "rank": 45,
-    "ratingGames": 5,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 1.7
-   }
-  ],
-  "partners": []
- },
- "ca6af12a-17d5-44b7-a137-49789e9eac2c": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Flemington",
-    "homeAway": "A",
-    "w": 0,
-    "l": 2,
-    "gp": 5,
-    "pf": 36,
-    "pa": 42,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     0,
-     2
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 17,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.3,
-    "confidence": 16,
-    "rank": 46,
-    "ratingGames": 2,
-    "strengthOfPartners": 1.5,
-    "strengthOfOpponents": -0.1
-   }
-  ],
-  "partners": []
- },
- "cc8cfbf1-a6d3-40d7-99a9-eb20343774eb": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Premiere",
-    "homeAway": "H",
-    "w": 0,
-    "l": 4,
+    "l": 6,
     "gp": 7,
-    "pf": 72,
-    "pa": 84,
+    "pf": 98,
+    "pa": 145,
     "mx": [
      0,
      0
     ],
     "gn": [
-     0,
-     4
+     1,
+     6
     ],
     "cl": [
-     0,
-     2
+     1,
+     1
     ],
     "teamRes": "L",
     "teamGW": 3,
-    "teamGL": 17,
+    "teamGL": 29,
     "sub": 0,
     "subFor": null
    }
@@ -3275,12 +3185,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.4,
-    "confidence": 26,
-    "rank": 49,
-    "ratingGames": 4,
-    "strengthOfPartners": -0.2,
-    "strengthOfOpponents": 1.1
+    "rating": -0.3,
+    "confidence": 37,
+    "rank": 45,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.6,
+    "strengthOfOpponents": 2
    }
   ],
   "partners": []
@@ -3322,100 +3232,10 @@
     "label": "1",
     "rating": -2.9,
     "confidence": 23,
-    "rank": 78,
+    "rank": 77,
     "ratingGames": 3,
     "strengthOfPartners": -1.5,
-    "strengthOfOpponents": -0.4
-   }
-  ],
-  "partners": []
- },
- "a614a6ea-fcba-464e-afbd-d57c043d4582": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Premiere",
-    "homeAway": "H",
-    "w": 0,
-    "l": 4,
-    "gp": 6,
-    "pf": 67,
-    "pa": 84,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     0,
-     4
-    ],
-    "cl": [
-     0,
-     2
-    ],
-    "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.7,
-    "confidence": 27,
-    "rank": 59,
-    "ratingGames": 4,
-    "strengthOfPartners": -0.6,
-    "strengthOfOpponents": 1.5
-   }
-  ],
-  "partners": []
- },
- "b925cfcd-a7a4-4c6c-a604-5b7997bceebb": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Premiere",
-    "homeAway": "H",
-    "w": 0,
-    "l": 4,
-    "gp": 7,
-    "pf": 66,
-    "pa": 84,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     0,
-     4
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.7,
-    "confidence": 27,
-    "rank": 31,
-    "ratingGames": 4,
-    "strengthOfPartners": -0.4,
-    "strengthOfOpponents": 1.9
+    "strengthOfOpponents": -0.5
    }
   ],
   "partners": []
@@ -3455,9 +3275,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -4.3,
+    "rating": -4.4,
     "confidence": 32,
-    "rank": 79,
+    "rank": 78,
     "ratingGames": 5,
     "strengthOfPartners": -1.1,
     "strengthOfOpponents": -0.3
@@ -3500,9 +3320,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -4.4,
+    "rating": -4.5,
     "confidence": 28,
-    "rank": 80,
+    "rank": 79,
     "ratingGames": 4,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": -0.6
@@ -3510,32 +3330,32 @@
   ],
   "partners": []
  },
- "97cffaba-9558-4b66-be2a-d117631f33ef": {
+ "cc8cfbf1-a6d3-40d7-99a9-eb20343774eb": {
   "log": [
    {
     "week": 1,
     "opp": "Premiere",
     "homeAway": "H",
     "w": 0,
-    "l": 4,
-    "gp": 6,
-    "pf": 57,
-    "pa": 84,
+    "l": 7,
+    "gp": 7,
+    "pf": 118,
+    "pa": 147,
     "mx": [
      0,
      0
     ],
     "gn": [
      0,
-     4
+     7
     ],
     "cl": [
      0,
-     0
+     3
     ],
     "teamRes": "L",
     "teamGW": 3,
-    "teamGL": 17,
+    "teamGL": 29,
     "sub": 0,
     "subFor": null
    }
@@ -3545,12 +3365,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -1.8,
-    "confidence": 27,
-    "rank": 74,
-    "ratingGames": 4,
-    "strengthOfPartners": -0.4,
-    "strengthOfOpponents": 1.4
+    "rating": -0.7,
+    "confidence": 37,
+    "rank": 53,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.6,
+    "strengthOfOpponents": 1.1
    }
   ],
   "partners": []
@@ -3592,10 +3412,145 @@
     "label": "1",
     "rating": -2.4,
     "confidence": 37,
-    "rank": 76,
+    "rank": 75,
     "ratingGames": 7,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.4
+   }
+  ],
+  "partners": []
+ },
+ "a614a6ea-fcba-464e-afbd-d57c043d4582": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Premiere",
+    "homeAway": "H",
+    "w": 0,
+    "l": 6,
+    "gp": 6,
+    "pf": 93,
+    "pa": 126,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     6
+    ],
+    "cl": [
+     0,
+     3
+    ],
+    "teamRes": "L",
+    "teamGW": 3,
+    "teamGL": 29,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.8,
+    "confidence": 35,
+    "rank": 58,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.9,
+    "strengthOfOpponents": 1.8
+   }
+  ],
+  "partners": []
+ },
+ "b925cfcd-a7a4-4c6c-a604-5b7997bceebb": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Premiere",
+    "homeAway": "H",
+    "w": 0,
+    "l": 7,
+    "gp": 7,
+    "pf": 109,
+    "pa": 147,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     7
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 3,
+    "teamGL": 29,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.6,
+    "confidence": 37,
+    "rank": 32,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.8,
+    "strengthOfOpponents": 2.3
+   }
+  ],
+  "partners": []
+ },
+ "97cffaba-9558-4b66-be2a-d117631f33ef": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Premiere",
+    "homeAway": "H",
+    "w": 0,
+    "l": 6,
+    "gp": 6,
+    "pf": 84,
+    "pa": 126,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     6
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 3,
+    "teamGL": 29,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -2.1,
+    "confidence": 35,
+    "rank": 73,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.3,
+    "strengthOfOpponents": 1.5
    }
   ],
   "partners": []

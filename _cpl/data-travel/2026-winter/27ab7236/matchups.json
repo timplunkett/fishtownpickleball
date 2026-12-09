@@ -5,9 +5,9 @@
       "weekNumber": 1,
       "homeTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
       "awayTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
+      "homePoints": 499,
+      "awayPoints": 673,
+      "endResult": "away",
       "scheduledTime": "2026-12-08T19:00:00",
       "homeName": "Flemington",
       "awayName": "Premiere"
