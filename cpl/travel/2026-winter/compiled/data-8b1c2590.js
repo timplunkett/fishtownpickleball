@@ -22,7 +22,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 128,
+   "leagueRank": 129,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -51,7 +51,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 108,
+   "leagueRank": 109,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -80,7 +80,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 161,
+   "leagueRank": 162,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -109,7 +109,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 61,
+   "leagueRank": 62,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -138,7 +138,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 82,
+   "leagueRank": 83,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -167,13 +167,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 121,
+   "leagueRank": 122,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "0802bd55-cb97-4bf4-a326-9437b49202a7"
+  },
+  {
+   "name": "Andre Castillo",
+   "gender": "Male",
+   "team": "Picklr Exton",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 25,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "4ea447d5-e8c8-4adb-99c5-8f66ccfa823f"
   },
   {
    "name": "Andre Illipronti",
@@ -196,7 +225,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 72,
+   "leagueRank": 73,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -225,7 +254,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 87,
+   "leagueRank": 88,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -254,7 +283,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 153,
+   "leagueRank": 154,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -283,7 +312,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 129,
+   "leagueRank": 130,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -341,7 +370,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 45,
+   "leagueRank": 46,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -370,7 +399,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 55,
+   "leagueRank": 56,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -428,7 +457,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 116,
+   "leagueRank": 117,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -457,7 +486,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 97,
+   "leagueRank": 98,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -486,7 +515,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 118,
+   "leagueRank": 119,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -544,7 +573,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 73,
+   "leagueRank": 74,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -573,7 +602,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 164,
+   "leagueRank": 165,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -602,7 +631,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 50,
+   "leagueRank": 51,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -631,7 +660,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 62,
+   "leagueRank": 63,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -660,7 +689,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 130,
+   "leagueRank": 131,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -689,7 +718,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 65,
+   "leagueRank": 66,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -747,7 +776,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 37,
+   "leagueRank": 38,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -776,7 +805,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 69,
+   "leagueRank": 70,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -805,7 +834,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 140,
+   "leagueRank": 141,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -834,7 +863,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 148,
+   "leagueRank": 149,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -863,7 +892,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 154,
+   "leagueRank": 155,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -921,7 +950,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 28,
+   "leagueRank": 29,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -950,7 +979,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 57,
+   "leagueRank": 58,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -979,7 +1008,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 151,
+   "leagueRank": 152,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1008,7 +1037,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 113,
+   "leagueRank": 114,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1037,7 +1066,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 117,
+   "leagueRank": 118,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1066,7 +1095,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 92,
+   "leagueRank": 93,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1095,7 +1124,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 103,
+   "leagueRank": 104,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1153,7 +1182,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 33,
+   "leagueRank": 34,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1182,7 +1211,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 74,
+   "leagueRank": 75,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1269,7 +1298,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 101,
+   "leagueRank": 102,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1298,7 +1327,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 111,
+   "leagueRank": 112,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1327,7 +1356,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 39,
+   "leagueRank": 40,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1356,7 +1385,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 46,
+   "leagueRank": 47,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1385,7 +1414,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 143,
+   "leagueRank": 144,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1414,7 +1443,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 77,
+   "leagueRank": 78,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1443,7 +1472,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 35,
+   "leagueRank": 36,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1472,7 +1501,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 58,
+   "leagueRank": 59,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1501,7 +1530,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 27,
+   "leagueRank": 28,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1530,7 +1559,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 54,
+   "leagueRank": 55,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1559,7 +1588,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 152,
+   "leagueRank": 153,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1617,7 +1646,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 90,
+   "leagueRank": 91,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1646,7 +1675,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 159,
+   "leagueRank": 160,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1675,7 +1704,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 89,
+   "leagueRank": 90,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1704,7 +1733,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 43,
+   "leagueRank": 44,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1733,7 +1762,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 110,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1762,7 +1791,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 66,
+   "leagueRank": 67,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1820,7 +1849,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 119,
+   "leagueRank": 120,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1849,7 +1878,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 47,
+   "leagueRank": 48,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1907,7 +1936,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 34,
+   "leagueRank": 35,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1936,7 +1965,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 127,
+   "leagueRank": 128,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1965,7 +1994,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 30,
+   "leagueRank": 31,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1994,7 +2023,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 132,
+   "leagueRank": 133,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2023,7 +2052,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 40,
+   "leagueRank": 41,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2052,7 +2081,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 134,
+   "leagueRank": 135,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2110,7 +2139,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 38,
+   "leagueRank": 39,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2139,7 +2168,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 42,
+   "leagueRank": 43,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2168,7 +2197,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 48,
+   "leagueRank": 49,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2197,7 +2226,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 81,
+   "leagueRank": 82,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2226,7 +2255,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 157,
+   "leagueRank": 158,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2255,7 +2284,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 112,
+   "leagueRank": 113,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2284,7 +2313,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 160,
+   "leagueRank": 161,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2313,7 +2342,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 26,
+   "leagueRank": 27,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2342,7 +2371,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 63,
+   "leagueRank": 64,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2371,7 +2400,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 78,
+   "leagueRank": 79,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2400,7 +2429,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 80,
+   "leagueRank": 81,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2429,7 +2458,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 133,
+   "leagueRank": 134,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2458,7 +2487,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 131,
+   "leagueRank": 132,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2487,7 +2516,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 155,
+   "leagueRank": 156,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2516,7 +2545,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 150,
+   "leagueRank": 151,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2545,7 +2574,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 149,
+   "leagueRank": 150,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2574,7 +2603,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 52,
+   "leagueRank": 53,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2603,7 +2632,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 95,
+   "leagueRank": 96,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2632,7 +2661,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 64,
+   "leagueRank": 65,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2690,7 +2719,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 137,
+   "leagueRank": 138,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2719,7 +2748,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 29,
+   "leagueRank": 30,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2748,7 +2777,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 51,
+   "leagueRank": 52,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2777,7 +2806,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 98,
+   "leagueRank": 99,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2806,7 +2835,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 105,
+   "leagueRank": 106,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2835,7 +2864,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 86,
+   "leagueRank": 87,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2864,7 +2893,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 59,
+   "leagueRank": 60,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2893,7 +2922,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 70,
+   "leagueRank": 71,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2922,7 +2951,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 125,
+   "leagueRank": 126,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2980,7 +3009,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 32,
+   "leagueRank": 33,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3009,7 +3038,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 83,
+   "leagueRank": 84,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3038,7 +3067,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 94,
+   "leagueRank": 95,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3067,7 +3096,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 120,
+   "leagueRank": 121,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3096,7 +3125,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 162,
+   "leagueRank": 163,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3125,7 +3154,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 145,
+   "leagueRank": 146,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3154,7 +3183,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 104,
+   "leagueRank": 105,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3183,7 +3212,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 110,
+   "leagueRank": 111,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3212,7 +3241,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 56,
+   "leagueRank": 57,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3241,7 +3270,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 158,
+   "leagueRank": 159,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3299,7 +3328,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 68,
+   "leagueRank": 69,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3328,7 +3357,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 156,
+   "leagueRank": 157,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3357,7 +3386,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 76,
+   "leagueRank": 77,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3386,7 +3415,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 126,
+   "leagueRank": 127,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3473,7 +3502,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 136,
+   "leagueRank": 137,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3502,7 +3531,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 79,
+   "leagueRank": 80,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3531,7 +3560,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 99,
+   "leagueRank": 100,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3560,7 +3589,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 122,
+   "leagueRank": 123,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3589,7 +3618,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 123,
+   "leagueRank": 124,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3618,7 +3647,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 107,
+   "leagueRank": 108,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3647,7 +3676,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 88,
+   "leagueRank": 89,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3676,7 +3705,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 144,
+   "leagueRank": 145,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3705,7 +3734,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 106,
+   "leagueRank": 107,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3734,7 +3763,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 165,
+   "leagueRank": 166,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3763,7 +3792,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 102,
+   "leagueRank": 103,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3792,7 +3821,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 44,
+   "leagueRank": 45,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3879,7 +3908,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 100,
+   "leagueRank": 101,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3908,7 +3937,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 49,
+   "leagueRank": 50,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3937,7 +3966,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 146,
+   "leagueRank": 147,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3995,7 +4024,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 71,
+   "leagueRank": 72,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4024,7 +4053,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 36,
+   "leagueRank": 37,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4082,7 +4111,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 75,
+   "leagueRank": 76,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4111,7 +4140,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 114,
+   "leagueRank": 115,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4140,7 +4169,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 93,
+   "leagueRank": 94,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4169,7 +4198,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 147,
+   "leagueRank": 148,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4198,7 +4227,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 25,
+   "leagueRank": 26,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4227,7 +4256,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 41,
+   "leagueRank": 42,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4256,7 +4285,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 84,
+   "leagueRank": 85,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4285,7 +4314,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 91,
+   "leagueRank": 92,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4343,7 +4372,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 141,
+   "leagueRank": 142,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4372,7 +4401,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 53,
+   "leagueRank": 54,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4401,7 +4430,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 85,
+   "leagueRank": 86,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4430,7 +4459,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 135,
+   "leagueRank": 136,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6527,8 +6556,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Danny Jiang",
+      "Andrew Tayag"
      ],
      "a": [
       "Froilan Sunga",
@@ -6538,8 +6567,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Thomas Lum",
+      "Bill Dower"
      ],
      "a": [
       "Joseph Riel",
@@ -6549,8 +6578,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Cohen",
+      "Mike Fede"
      ],
      "a": [
       "Dino Del Rosario",
@@ -6560,12 +6589,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joseph Hailstone",
+      "Manuel Duarte"
      ],
      "a": [
       "Karthik Duraiyappan",
       "John Dailey"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       1,
@@ -6575,8 +6608,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Simon Burns",
+      "Julian Stamper"
      ],
      "a": [
       "Anshuman Bagaria",
@@ -6586,8 +6619,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Danny Jiang",
+      "Thomas Lum"
      ],
      "a": [
       "John Dailey",
@@ -6597,8 +6630,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mark Pleasanton",
+      "Mike Fede"
      ],
      "a": [
       "Dino Del Rosario",
@@ -6612,19 +6645,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joseph Hailstone",
+      "Matthew Cohen"
      ],
      "a": [
       "John Kossmann",
       "Froilan Sunga"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Julian Stamper",
+      "Andrew Tayag"
      ],
      "a": [
       "John Dailey",
@@ -6638,8 +6675,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Manuel Duarte",
+      "Simon Burns"
      ],
      "a": [
       "Thomas Davis",
@@ -6649,8 +6686,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Bill Dower",
+      "Matthew Cohen"
      ],
      "a": [
       "Joseph Riel",
@@ -6660,12 +6697,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joseph Hailstone",
+      "Mark Pleasanton"
      ],
      "a": [
       "Dino Del Rosario",
       "Froilan Sunga"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     }
    ]
@@ -6676,7 +6717,361 @@
    "home": "Montville",
    "away": "LBF Pickleball Buddies",
    "time": "2026-12-10T19:30:00",
-   "complete": false
+   "complete": false,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Juri Solano",
+      "Jonathan Weisbrod"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ian Miguel De Los Reyes",
+      "Sudeep Sinha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Kwok",
+      "Thomas Kwok"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Joshua Reyes",
+      "Bharat Yadav"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Juri Solano",
+      "Ian Miguel De Los Reyes"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Alexey Kudymov",
+      "Bharat Yadav"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Kwok",
+      "Joshua Reyes"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sudeep Sinha",
+      "Thomas Kwok"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Juri Solano",
+      "Joshua Reyes"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ian Miguel De Los Reyes",
+      "Matthew Kwok"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Thomas Kwok",
+      "Jonathan Weisbrod"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Bharat Yadav",
+      "Sudeep Sinha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Juri Solano",
+      "Thomas Kwok"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Kwok",
+      "Sudeep Sinha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ian Miguel De Los Reyes",
+      "Joshua Reyes"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Bharat Yadav",
+      "Jonathan Weisbrod"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Juri Solano",
+      "Ian Miguel De Los Reyes"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Kwok",
+      "Jonathan Weisbrod"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Joshua Reyes",
+      "Thomas Kwok"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Alexey Kudymov",
+      "Bharat Yadav"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Juri Solano",
+      "Sudeep Sinha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ian Miguel De Los Reyes",
+      "Matthew Kwok"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Joshua Reyes",
+      "Alexey Kudymov"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jonathan Weisbrod",
+      "Thomas Kwok"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Juri Solano",
+      "Thomas Kwok"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ian Miguel De Los Reyes",
+      "Bharat Yadav"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Kwok",
+      "Sudeep Sinha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jonathan Weisbrod",
+      "Joshua Reyes"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Juri Solano",
+      "Jonathan Weisbrod"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ian Miguel De Los Reyes",
+      "Sudeep Sinha"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Kwok",
+      "Thomas Kwok"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Joshua Reyes",
+      "Alexey Kudymov"
+     ]
+    }
+   ]
   },
   {
    "result": null,
@@ -7244,7 +7639,7 @@
   "matchesPlayed": 0,
   "provisionalMatches": 0,
   "weeks": "",
-  "totalPlayers": 153,
+  "totalPlayers": 154,
   "ratingHistoryWeeks": [],
   "divisionSlug": "8b1c2590",
   "hasPlayoffs": false,
@@ -7314,7 +7709,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-09T02:41:54.438Z";
+  DATA.meta.asOf = "2026-12-09T08:41:54.240Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["8b1c2590"] = DATA;

@@ -401,6 +401,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Andre Castillo",
+   "playerId": "4ea447d5-e8c8-4adb-99c5-8f66ccfa823f",
+   "team": "Picklr Exton",
+   "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
    "name": "Andre Illipronti",
    "playerId": "ee105674-dae7-4275-b99a-df2775178111",
    "team": "Pickleball Kingdom Watchung",
@@ -2939,6 +2946,13 @@ window.DUPR_AUDIT = {
    "playerId": "2b5ef7ee-a894-44c4-bc05-180b5d913ee0",
    "team": "LBF Pickleball Buddies",
    "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
+   "name": "Justin Pollock",
+   "playerId": "c0accbf8-5c7d-4af4-8f1b-6ebda068a52a",
+   "team": "Pickle Juice Blackwood",
+   "slug": "27ab7236",
    "gender": "Male"
   },
   {

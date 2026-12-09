@@ -51473,5 +51473,25 @@
     "lastSeen": "2026-12",
     "duprNumericId": 8035905048,
     "duprProvisional": false
+  },
+  {
+    "playerId": "c0accbf8-5c7d-4af4-8f1b-6ebda068a52a",
+    "firstName": "Justin",
+    "lastName": "Pollock",
+    "dupr": "VYJJO7",
+    "duprRating": "2.869",
+    "lastSeen": "2026-12",
+    "duprNumericId": 6589692900,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "4ea447d5-e8c8-4adb-99c5-8f66ccfa823f",
+    "firstName": "Andre",
+    "lastName": "Castillo",
+    "dupr": "XWOJ75",
+    "duprRating": "NR",
+    "lastSeen": "2026-12",
+    "duprNumericId": 7914259546,
+    "duprProvisional": false
   }
 ]

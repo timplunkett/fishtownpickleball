@@ -3250,6 +3250,35 @@
    "playerId": "50c55e9f-2b0a-49f0-bbf8-6b8e3eab9c82"
   },
   {
+   "name": "Tessa Arendt",
+   "gender": "Female",
+   "team": "Bounce Philly",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 4,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc"
+  },
+  {
    "name": "Vicki Main",
    "gender": "Female",
    "team": "Bounce Malvern",
@@ -3555,8 +3584,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kaylee Ritchie",
+      "Gabrielle Padilla"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -3566,8 +3595,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Olivia Iacono",
+      "Sophia Kaufmann"
      ],
      "a": [
       "Alexa Laniado",
@@ -3577,8 +3606,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cameron Barraco",
+      "Taylor Regenwether"
      ],
      "a": [
       "Mel Crane",
@@ -3588,8 +3617,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Krenek",
+      "Hayley Yandoli"
      ],
      "a": [
       "Joanne Na",
@@ -3603,8 +3632,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Michelle Sciarillo",
+      "Olivia Iacono"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -3614,8 +3643,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabrielle Padilla",
+      "Cameron Barraco"
      ],
      "a": [
       "Alexa Laniado",
@@ -3625,8 +3654,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tara Lombardo",
+      "Taylor Regenwether"
      ],
      "a": [
       "Joanne Na",
@@ -3640,8 +3669,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sophia Kaufmann",
+      "Hayley Yandoli"
      ],
      "a": [
       "Danielle Burgess",
@@ -3651,8 +3680,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kaylee Ritchie",
+      "Olivia Iacono"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -3662,8 +3691,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabrielle Padilla",
+      "Alyssa Krenek"
      ],
      "a": [
       "Alexa Laniado",
@@ -3673,8 +3702,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sophia Kaufmann",
+      "Hayley Yandoli"
      ],
      "a": [
       "Mel Crane",
@@ -3684,8 +3713,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Taylor Regenwether",
+      "Michelle Sciarillo"
      ],
      "a": [
       "Ana Bautista",
@@ -3699,8 +3728,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cameron Barraco",
+      "Sophia Kaufmann"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -3710,8 +3739,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Olivia Iacono",
+      "Kaylee Ritchie"
      ],
      "a": [
       "Alexa Laniado",
@@ -3721,8 +3750,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tara Lombardo",
+      "Michelle Sciarillo"
      ],
      "a": [
       "Mel Crane",
@@ -3732,8 +3761,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabrielle Padilla",
+      "Taylor Regenwether"
      ],
      "a": [
       "Ana Bautista",
@@ -3747,8 +3776,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabrielle Padilla",
+      "Taylor Regenwether"
      ],
      "a": [
       "Alexa Laniado",
@@ -3758,8 +3787,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cameron Barraco",
+      "Hayley Yandoli"
      ],
      "a": [
       "Danielle Burgess",
@@ -3769,8 +3798,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tara Lombardo",
+      "Olivia Iacono"
      ],
      "a": [
       "Mel Crane",
@@ -3780,8 +3809,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Krenek",
+      "Michelle Sciarillo"
      ],
      "a": [
       "Ana Bautista",
@@ -3795,8 +3824,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cameron Barraco",
+      "Sophia Kaufmann"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -3806,8 +3835,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Michelle Sciarillo",
+      "Taylor Regenwether"
      ],
      "a": [
       "Danielle Burgess",
@@ -3817,8 +3846,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tara Lombardo",
+      "Alyssa Krenek"
      ],
      "a": [
       "Kelly Sacchetti",
@@ -3832,8 +3861,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kaylee Ritchie",
+      "Hayley Yandoli"
      ],
      "a": [
       "Ana Bautista",
@@ -3847,8 +3876,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabrielle Padilla",
+      "Kaylee Ritchie"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -3858,8 +3887,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Olivia Iacono",
+      "Sophia Kaufmann"
      ],
      "a": [
       "Jill Delpozzo",
@@ -3869,8 +3898,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Krenek",
+      "Tara Lombardo"
      ],
      "a": [
       "Sarah Law",
@@ -3880,8 +3909,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cameron Barraco",
+      "Hayley Yandoli"
      ],
      "a": [
       "Danielle Burgess",
@@ -3891,8 +3920,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cameron Barraco",
+      "Olivia Iacono"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -3902,8 +3931,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sophia Kaufmann",
+      "Kaylee Ritchie"
      ],
      "a": [
       "Jill Delpozzo",
@@ -3913,8 +3942,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Krenek",
+      "Gabrielle Padilla"
      ],
      "a": [
       "Sarah Law",
@@ -3924,8 +3953,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tara Lombardo",
+      "Michelle Sciarillo"
      ],
      "a": [
       "Joreen Sun",
@@ -4311,8 +4340,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Tung",
+      "Kristin Hui"
      ],
      "a": [
       "Emily Ocasio",
@@ -4322,19 +4351,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tessa Arendt",
+      "Maeve Mcgowan"
      ],
      "a": [
       "Nam Barsh",
       "Megan Harvey"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cait Kearney",
+      "Anh Nguyen"
      ],
      "a": [
       "Paige Metzler",
@@ -4344,8 +4377,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarina Manetta",
+      "Mickey Ma"
      ],
      "a": [
       "Kathleen Dougherty",
@@ -4355,19 +4388,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tessa Arendt",
+      "Jingru Du"
      ],
      "a": [
       "Mara Boast",
       "Megan Harvey"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maeve Mcgowan",
+      "Kristin Hui"
      ],
      "a": [
       "Nam Barsh",
@@ -4377,8 +4414,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gianna Medeiros",
+      "Sarina Manetta"
      ],
      "a": [
       "Kathleen Dougherty",
@@ -4388,8 +4425,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cait Kearney",
+      "Mickey Ma"
      ],
      "a": [
       "Daisy Zhang",
@@ -4399,19 +4436,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maeve Mcgowan",
+      "Tessa Arendt"
      ],
      "a": [
       "Emily Ocasio",
       "Taina Wesner"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarina Manetta",
+      "Gianna Medeiros"
      ],
      "a": [
       "Mara Boast",
@@ -4421,8 +4462,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jingru Du",
+      "Mickey Ma"
      ],
      "a": [
       "Nam Barsh",
@@ -4432,8 +4473,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kristin Hui",
+      "Angela Tung"
      ],
      "a": [
       "Paige Metzler",
@@ -4443,19 +4484,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kristin Hui",
+      "Tessa Arendt"
      ],
      "a": [
       "Emily Ocasio",
       "Megan Harvey"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cait Kearney",
+      "Anh Nguyen"
      ],
      "a": [
       "Taina Wesner",
@@ -4465,8 +4510,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maeve Mcgowan",
+      "Angela Tung"
      ],
      "a": [
       "Daisy Zhang",
@@ -4476,8 +4521,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jingru Du",
+      "Gianna Medeiros"
      ],
      "a": [
       "Mara Boast",
@@ -4487,8 +4532,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jingru Du",
+      "Maeve Mcgowan"
      ],
      "a": [
       "Emily Ocasio",
@@ -4498,8 +4543,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cait Kearney",
+      "Gianna Medeiros"
      ],
      "a": [
       "Vicki Main",
@@ -4509,19 +4554,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sarina Manetta",
+      "Tessa Arendt"
      ],
      "a": [
       "Lindsay Henzes",
       "Kathleen Dougherty"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anh Nguyen",
+      "Mickey Ma"
      ],
      "a": [
       "Nam Barsh",
@@ -4531,8 +4580,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Tung",
+      "Cait Kearney"
      ],
      "a": [
       "Megan Harvey",
@@ -4542,8 +4591,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maeve Mcgowan",
+      "Kristin Hui"
      ],
      "a": [
       "Paige Metzler",
@@ -4553,8 +4602,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anh Nguyen",
+      "Sarina Manetta"
      ],
      "a": [
       "Taina Wesner",
@@ -4564,8 +4613,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jingru Du",
+      "Mickey Ma"
      ],
      "a": [
       "Lindsay Henzes",
@@ -4575,8 +4624,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anh Nguyen",
+      "Kristin Hui"
      ],
      "a": [
       "Taina Wesner",
@@ -4586,8 +4635,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maeve Mcgowan",
+      "Angela Tung"
      ],
      "a": [
       "Nam Barsh",
@@ -4597,8 +4646,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gianna Medeiros",
+      "Jingru Du"
      ],
      "a": [
       "Mara Boast",
@@ -4608,30 +4657,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Mickey Ma",
+      "Tessa Arendt"
      ],
      "a": [
       "Lindsay Henzes",
       "Megan Harvey"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Tung",
+      "Tessa Arendt"
      ],
      "a": [
       "Megan Harvey",
       "Emily Ocasio"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Mickey Ma",
+      "Kristin Hui"
      ],
      "a": [
       "Nam Barsh",
@@ -4641,8 +4698,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anh Nguyen",
+      "Gianna Medeiros"
      ],
      "a": [
       "Lindsay Henzes",
@@ -4652,8 +4709,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cait Kearney",
+      "Sarina Manetta"
      ],
      "a": [
       "Kathleen Dougherty",
@@ -5353,7 +5410,6 @@
   "Julia Manetta": "4977544e-0c7f-4151-815c-51f68473862f",
   "Hien Do": "5fe741a3-6764-46ca-a3c4-6130303ab075",
   "Caitlin Hall": "6774a445-ef5d-478f-a7ca-d77c9217d1aa",
-  "Tessa Arendt": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc",
   "Alexandra Sierer": "7d8c7d39-daa6-486b-9439-c19d71815565",
   "Raneeta Sawhney-Rigby": "8ee2191e-34c1-4f6b-b366-5a1bbc5bcb36",
   "Meryl Nadler": "90987b97-d181-4c15-9c7c-e0bebff4e9b0",
@@ -5520,7 +5576,7 @@
   "matchesPlayed": 0,
   "provisionalMatches": 0,
   "weeks": "",
-  "totalPlayers": 113,
+  "totalPlayers": 114,
   "ratingHistoryWeeks": [],
   "divisionSlug": "a0d5ca8d",
   "hasPlayoffs": false,
@@ -5539,7 +5595,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-09T02:41:46.678Z";
+  DATA.meta.asOf = "2026-12-09T08:41:46.781Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a0d5ca8d"] = DATA;
