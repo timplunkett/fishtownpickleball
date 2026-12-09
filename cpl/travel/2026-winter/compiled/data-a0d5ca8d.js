@@ -611,6 +611,35 @@
    "playerId": "b104bb38-14f6-40b1-8666-faf327d5f415"
   },
   {
+   "name": "Caitlin Hall",
+   "gender": "Female",
+   "team": "Pickle House",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 45,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "6774a445-ef5d-478f-a7ca-d77c9217d1aa"
+  },
+  {
    "name": "Cameron Barraco",
    "gender": "Female",
    "team": "Premiere",
@@ -4463,7 +4492,7 @@
      "t": "female",
      "h": [
       "Jingru Du",
-      "Mickey Ma"
+      "Anh Nguyen"
      ],
      "a": [
       "Nam Barsh",
@@ -4786,12 +4815,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kerrin Maurer",
+      "Emily Babinsky"
      ],
      "a": [
       "Lynda Tomaru",
       "Elisangela Harrington"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       0,
@@ -4801,8 +4834,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lindsey Allumbaugh",
+      "Lauren Mammano"
      ],
      "a": [
       "Jennifer Hansen",
@@ -4812,19 +4845,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Suzi Battison",
+      "Caitlin Hall"
      ],
      "a": [
       "Kelly Hanson Word",
       "Nicole Niver"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Lissa Eagles"
      ],
      "a": [
       "Kristin Rinaldi",
@@ -4838,12 +4875,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kerrin Maurer",
+      "Suzi Battison"
      ],
      "a": [
       "Lynda Tomaru",
       "Elisangela Harrington"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       0,
@@ -4853,8 +4894,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Babinsky",
+      "Lauren Mammano"
      ],
      "a": [
       "Dana Sun",
@@ -4868,8 +4909,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Rachel Berger"
      ],
      "a": [
       "Kelly Hanson Word",
@@ -4879,30 +4920,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lindsey Allumbaugh",
+      "Caitlin Hall"
      ],
      "a": [
       "Nicole Niver",
       "Ronnie Yin"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kerrin Maurer",
+      "Lissa Eagles"
      ],
      "a": [
       "Lynda Tomaru",
       "Kelly Hanson Word"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Lindsey Allumbaugh"
      ],
      "a": [
       "Jennifer Hansen",
@@ -4916,8 +4965,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Babinsky",
+      "Lauren Mammano"
      ],
      "a": [
       "Ronnie Yin",
@@ -4931,8 +4980,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Suzi Battison",
+      "Rachel Berger"
      ],
      "a": [
       "Dana Sun",
@@ -4942,8 +4991,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Rachel Berger"
      ],
      "a": [
       "Lynda Tomaru",
@@ -4953,12 +5002,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kerrin Maurer",
+      "Lindsey Allumbaugh"
      ],
      "a": [
       "Kelly Hanson Word",
       "Ariana Rizvani"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       0,
@@ -4968,8 +5021,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Babinsky",
+      "Lissa Eagles"
      ],
      "a": [
       "Kristin Rinaldi",
@@ -4983,30 +5036,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Caitlin Hall",
+      "Lauren Mammano"
      ],
      "a": [
       "Nicole Niver",
       "Dana Sun"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kerrin Maurer",
+      "Caitlin Hall"
      ],
      "a": [
       "Lynda Tomaru",
       "Jennifer Hansen"
+     ],
+     "hSub": [
+      1,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Lindsey Allumbaugh"
      ],
      "a": [
       "Kelly Hanson Word",
@@ -5016,8 +5077,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Babinsky",
+      "Rachel Berger"
      ],
      "a": [
       "Ariana Rizvani",
@@ -5031,8 +5092,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lissa Eagles",
+      "Suzi Battison"
      ],
      "a": [
       "Ronnie Yin",
@@ -5042,8 +5103,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lissa Eagles",
+      "Rachel Berger"
      ],
      "a": [
       "Jennifer Hansen",
@@ -5053,12 +5114,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Kerrin Maurer"
      ],
      "a": [
       "Kelly Hanson Word",
       "Elisangela Harrington"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       0,
@@ -5068,19 +5133,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lauren Mammano",
+      "Caitlin Hall"
      ],
      "a": [
       "Kristin Rinaldi",
       "Dana Sun"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Babinsky",
+      "Suzi Battison"
      ],
      "a": [
       "Ariana Rizvani",
@@ -5094,8 +5163,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Rachel Berger",
+      "Lindsey Allumbaugh"
      ],
      "a": [
       "Lynda Tomaru",
@@ -5105,8 +5174,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lissa Eagles",
+      "Alyssa Boyle"
      ],
      "a": [
       "Jennifer Hansen",
@@ -5116,12 +5185,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kerrin Maurer",
+      "Emily Babinsky"
      ],
      "a": [
       "Kelly Hanson Word",
       "Ariana Rizvani"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       0,
@@ -5131,8 +5204,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Suzi Battison",
+      "Lauren Mammano"
      ],
      "a": [
       "Ronnie Yin",
@@ -5409,7 +5482,6 @@
   "Aurora Lewis": "3fe06711-5561-47b8-ad95-382cd0bcff9a",
   "Julia Manetta": "4977544e-0c7f-4151-815c-51f68473862f",
   "Hien Do": "5fe741a3-6764-46ca-a3c4-6130303ab075",
-  "Caitlin Hall": "6774a445-ef5d-478f-a7ca-d77c9217d1aa",
   "Alexandra Sierer": "7d8c7d39-daa6-486b-9439-c19d71815565",
   "Raneeta Sawhney-Rigby": "8ee2191e-34c1-4f6b-b366-5a1bbc5bcb36",
   "Meryl Nadler": "90987b97-d181-4c15-9c7c-e0bebff4e9b0",
@@ -5576,7 +5648,7 @@
   "matchesPlayed": 0,
   "provisionalMatches": 0,
   "weeks": "",
-  "totalPlayers": 114,
+  "totalPlayers": 115,
   "ratingHistoryWeeks": [],
   "divisionSlug": "a0d5ca8d",
   "hasPlayoffs": false,
@@ -5595,7 +5667,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-09T08:41:46.781Z";
+  DATA.meta.asOf = "2026-12-09T14:41:48.751Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a0d5ca8d"] = DATA;

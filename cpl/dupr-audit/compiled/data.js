@@ -240,6 +240,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Alexander Lemaster",
+   "playerId": "d8b040fa-d79a-48ab-9f8a-7e7d9eb3f480",
+   "team": "Picklr Exton",
+   "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
    "name": "Alexandra Pond",
    "playerId": "ca2c7d14-de39-45a1-805a-ff1ab5be31d9",
    "team": "Ballers Philly",
