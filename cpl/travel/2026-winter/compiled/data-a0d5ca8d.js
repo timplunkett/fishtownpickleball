@@ -22,7 +22,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 55,
+   "leagueRank": 59,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -51,7 +51,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 39,
+   "leagueRank": 40,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -80,7 +80,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 84,
+   "leagueRank": 88,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -109,7 +109,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 108,
+   "leagueRank": 114,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -138,7 +138,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 112,
+   "leagueRank": 118,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -167,7 +167,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 92,
+   "leagueRank": 96,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -225,7 +225,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 54,
+   "leagueRank": 58,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -254,7 +254,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 56,
+   "leagueRank": 60,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -312,7 +312,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 51,
+   "leagueRank": 55,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -341,13 +341,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 73,
+   "leagueRank": 77,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "9aa220fa-3161-4faa-ac70-8dfaf3ac3192"
+  },
+  {
+   "name": "Ana Bautista",
+   "gender": "Female",
+   "team": "Montville",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 10,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "33692212-f6ed-47f3-bac2-e19da564c0c6"
   },
   {
    "name": "Angela Luo",
@@ -370,7 +399,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 63,
+   "leagueRank": 67,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -399,7 +428,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 114,
+   "leagueRank": 121,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -428,13 +457,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 87,
+   "leagueRank": 91,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "3478a097-ab58-413c-b90e-aef96e00fbfa"
+  },
+  {
+   "name": "Ariana Rizvani",
+   "gender": "Female",
+   "team": "Allstar Pickler",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 103,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "1c7e9745-06f1-4486-9b14-5f4205128867"
   },
   {
    "name": "Beth Osipowitz",
@@ -457,7 +515,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 90,
+   "leagueRank": 94,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -515,7 +573,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 60,
+   "leagueRank": 64,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -544,7 +602,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 53,
+   "leagueRank": 57,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -602,7 +660,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 115,
+   "leagueRank": 122,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -631,7 +689,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 46,
+   "leagueRank": 50,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -689,7 +747,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 93,
+   "leagueRank": 97,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -718,7 +776,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 35,
+   "leagueRank": 36,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -747,7 +805,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 120,
+   "leagueRank": 127,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -776,7 +834,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 115,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -834,13 +892,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 79,
+   "leagueRank": 83,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "87358255-41e8-42ed-a7bd-97cf151f43c8"
+  },
+  {
+   "name": "Elisangela Harrington",
+   "gender": "Female",
+   "team": "Allstar Pickler",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 48,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "55bbe71c-1181-4875-b16d-f121f3a133e0"
   },
   {
    "name": "Elizabeth Cole",
@@ -921,7 +1008,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 89,
+   "leagueRank": 93,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -950,7 +1037,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 94,
+   "leagueRank": 98,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -979,7 +1066,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 100,
+   "leagueRank": 105,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1037,7 +1124,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 42,
+   "leagueRank": 44,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1066,7 +1153,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 91,
+   "leagueRank": 95,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1095,7 +1182,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 76,
+   "leagueRank": 80,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1124,7 +1211,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 48,
+   "leagueRank": 52,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1153,7 +1240,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 58,
+   "leagueRank": 62,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1182,7 +1269,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 118,
+   "leagueRank": 125,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1240,7 +1327,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 43,
+   "leagueRank": 46,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1298,7 +1385,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 32,
+   "leagueRank": 33,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1327,7 +1414,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 82,
+   "leagueRank": 86,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1394,6 +1481,35 @@
    "playerId": "6035850e-af27-40db-bb81-f5787f344871"
   },
   {
+   "name": "Joreen Sun",
+   "gender": "Female",
+   "team": "Montville",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 116,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "d6b1f30d-fc49-4927-9868-73955559d98a"
+  },
+  {
    "name": "Julianna Rodrigues",
    "gender": "Female",
    "team": "Pickleball Kingdom Tinton Falls",
@@ -1414,13 +1530,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 99,
+   "leagueRank": 104,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "77c32d66-d466-4308-9c45-1639e1925b70"
+  },
+  {
+   "name": "Kaleigh Tierney",
+   "gender": "Female",
+   "team": "Montville",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 119,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed"
   },
   {
    "name": "Katherine Maruyama",
@@ -1443,13 +1588,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 71,
+   "leagueRank": 75,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "b83bd6a7-2706-4a28-af7b-2b5da3d7281a"
+  },
+  {
+   "name": "Kathleen Dougherty",
+   "gender": "Female",
+   "team": "Bounce Malvern",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 32,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "c929f42d-6fd4-4034-888e-ad456cda3063"
   },
   {
    "name": "Kathy Cripps",
@@ -1501,7 +1675,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 98,
+   "leagueRank": 102,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1530,7 +1704,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 44,
+   "leagueRank": 47,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1559,7 +1733,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 101,
+   "leagueRank": 107,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1588,13 +1762,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 78,
+   "leagueRank": 82,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "218e6e5d-e016-4509-9642-c40f2304d76b"
+  },
+  {
+   "name": "Kerrin Maurer",
+   "gender": "Female",
+   "team": "Pickle House",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 76,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "1d63ce3d-20c2-40ae-94ca-e8e6e458004e"
   },
   {
    "name": "Kim Bohrer",
@@ -1646,7 +1849,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 49,
+   "leagueRank": 53,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1675,7 +1878,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 97,
+   "leagueRank": 101,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1704,13 +1907,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 64,
+   "leagueRank": 68,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "9b4b88bf-1f87-46cd-829a-84b82a424b82"
+  },
+  {
+   "name": "Lauren Gnapp",
+   "gender": "Female",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 42,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "be531df0-e305-4ae2-b203-becfa490f719"
   },
   {
    "name": "Lauren Mammano",
@@ -1733,7 +1965,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 67,
+   "leagueRank": 71,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1791,7 +2023,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 102,
+   "leagueRank": 108,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1820,7 +2052,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 47,
+   "leagueRank": 51,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1878,7 +2110,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 75,
+   "leagueRank": 79,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1907,7 +2139,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 34,
+   "leagueRank": 35,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1936,7 +2168,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 33,
+   "leagueRank": 34,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1965,7 +2197,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 113,
+   "leagueRank": 120,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1994,7 +2226,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 40,
+   "leagueRank": 41,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2023,7 +2255,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 74,
+   "leagueRank": 78,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2110,7 +2342,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 45,
+   "leagueRank": 49,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2197,7 +2429,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 105,
+   "leagueRank": 111,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2226,7 +2458,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 65,
+   "leagueRank": 69,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2284,7 +2516,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 38,
+   "leagueRank": 39,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2320,6 +2552,35 @@
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "fa43af77-3cd1-4e61-a8dc-bd714b65d517"
+  },
+  {
+   "name": "Natalie Ruiz",
+   "gender": "Female",
+   "team": "Montville",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": true,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 106,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "15beb650-644a-4445-ae84-86c0cdeaa1bc"
   },
   {
    "name": "Natasha De Carvalho",
@@ -2371,7 +2632,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 88,
+   "leagueRank": 92,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2400,7 +2661,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 50,
+   "leagueRank": 54,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2429,7 +2690,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 77,
+   "leagueRank": 81,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2487,7 +2748,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 41,
+   "leagueRank": 43,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2516,7 +2777,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 85,
+   "leagueRank": 89,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2574,7 +2835,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 59,
+   "leagueRank": 63,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2603,7 +2864,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 106,
+   "leagueRank": 112,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2632,7 +2893,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 119,
+   "leagueRank": 126,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2661,7 +2922,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 111,
+   "leagueRank": 117,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2690,7 +2951,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 57,
+   "leagueRank": 61,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2719,7 +2980,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 86,
+   "leagueRank": 90,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2748,7 +3009,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 69,
+   "leagueRank": 73,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2777,7 +3038,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 96,
+   "leagueRank": 100,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2806,7 +3067,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 70,
+   "leagueRank": 74,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2835,7 +3096,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 52,
+   "leagueRank": 56,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2864,7 +3125,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 81,
+   "leagueRank": 85,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2922,7 +3183,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 116,
+   "leagueRank": 123,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2951,7 +3212,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 62,
+   "leagueRank": 66,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2980,42 +3241,13 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 95,
+   "leagueRank": 99,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "50c55e9f-2b0a-49f0-bbf8-6b8e3eab9c82"
-  },
-  {
-   "name": "Tessa Arendt",
-   "gender": "Female",
-   "team": "Bounce Philly",
-   "matches": 0,
-   "outsideSub": false,
-   "isCaptain": false,
-   "gamesPlayed": 0,
-   "wins": 0,
-   "losses": 0,
-   "pointsWon": 0,
-   "totalPointsAgainst": 0,
-   "mixedWins": 0,
-   "mixedLosses": 0,
-   "genderWins": 0,
-   "genderLosses": 0,
-   "clutchWins": 0,
-   "clutchLosses": 0,
-   "winPct": 0,
-   "diff": 0,
-   "ppg": 0,
-   "leagueRank": 4,
-   "rating": null,
-   "ratingGames": 0,
-   "confidence": 0,
-   "strengthOfPartners": null,
-   "strengthOfOpponents": null,
-   "playerId": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc"
   },
   {
    "name": "Vicki Main",
@@ -3038,7 +3270,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 66,
+   "leagueRank": 70,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3315,10 +3547,396 @@
   {
    "result": null,
    "week": 1,
-   "home": "Montville",
-   "away": "Premiere",
-   "time": "2026-12-10T19:30:00",
-   "complete": false
+   "home": "Premiere",
+   "away": "Montville",
+   "time": "2026-12-10T19:00:00",
+   "complete": false,
+   "games": [
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mackenzi Furlong",
+      "Kelly Sacchetti"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Alexa Laniado",
+      "Jill Delpozzo"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mel Crane",
+      "Kaleigh Tierney"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Joanne Na",
+      "Joreen Sun"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mackenzi Furlong",
+      "Kelly Sacchetti"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Alexa Laniado",
+      "Jill Delpozzo"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Joanne Na",
+      "Ana Bautista"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Danielle Burgess",
+      "Sarah Law"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mackenzi Furlong",
+      "Danielle Burgess"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Alexa Laniado",
+      "Sarah Law"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mel Crane",
+      "Kaleigh Tierney"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ana Bautista",
+      "Joreen Sun"
+     ],
+     "aSub": [
+      1,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mackenzi Furlong",
+      "Kaleigh Tierney"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Alexa Laniado",
+      "Sarah Law"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mel Crane",
+      "Danielle Burgess"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ana Bautista",
+      "Jill Delpozzo"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Alexa Laniado",
+      "Joanne Na"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Danielle Burgess",
+      "Sarah Law"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mel Crane",
+      "Kelly Sacchetti"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ana Bautista",
+      "Joreen Sun"
+     ],
+     "aSub": [
+      1,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mackenzi Furlong",
+      "Kaleigh Tierney"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Danielle Burgess",
+      "Joanne Na"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kelly Sacchetti",
+      "Joreen Sun"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ana Bautista",
+      "Jill Delpozzo"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mackenzi Furlong",
+      "Alexa Laniado"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jill Delpozzo",
+      "Kaleigh Tierney"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sarah Law",
+      "Kelly Sacchetti"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Danielle Burgess",
+      "Joanne Na"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mackenzi Furlong",
+      "Alexa Laniado"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jill Delpozzo",
+      "Kaleigh Tierney"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Sarah Law",
+      "Kelly Sacchetti"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Joreen Sun",
+      "Joanne Na"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    }
+   ]
   },
   {
    "result": null,
@@ -3326,7 +3944,361 @@
    "home": "The Club at Marlboro",
    "away": "Pickleball Kingdom Tinton Falls",
    "time": "2026-12-10T19:30:00",
-   "complete": false
+   "complete": false,
+   "games": [
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kelsey Miller",
+      "Cj Pineda"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gabby Gonzalez",
+      "Allison Sobieski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lauren Gnapp",
+      "Chelsea Convissar"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Molly Mae Almora",
+      "Allyssa Perez"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kelsey Miller",
+      "Cj Pineda"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Julianna Rodrigues",
+      "Allison Sobieski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chelsea Convissar",
+      "Lauren Gnapp"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Beth Osipowitz",
+      "Allyssa Perez"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Molly Mae Almora",
+      "Allyssa Perez"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chelsea Convissar",
+      "Cj Pineda"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gabby Gonzalez",
+      "Kelsey Miller"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Julianna Rodrigues",
+      "Beth Osipowitz"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lauren Gnapp",
+      "Allison Sobieski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Julianna Rodrigues",
+      "Beth Osipowitz"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gabby Gonzalez",
+      "Molly Mae Almora"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Allyssa Perez",
+      "Cj Pineda"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gabby Gonzalez",
+      "Chelsea Convissar"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Molly Mae Almora",
+      "Julianna Rodrigues"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lauren Gnapp",
+      "Kelsey Miller"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Allison Sobieski",
+      "Allyssa Perez"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Cj Pineda",
+      "Allison Sobieski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lauren Gnapp",
+      "Molly Mae Almora"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chelsea Convissar",
+      "Beth Osipowitz"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Allyssa Perez",
+      "Kelsey Miller"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chelsea Convissar",
+      "Gabby Gonzalez"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lauren Gnapp",
+      "Cj Pineda"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Julianna Rodrigues",
+      "Allyssa Perez"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kelsey Miller",
+      "Beth Osipowitz"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Julianna Rodrigues",
+      "Molly Mae Almora"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gabby Gonzalez",
+      "Allison Sobieski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chelsea Convissar",
+      "Beth Osipowitz"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lauren Gnapp",
+      "Kelsey Miller"
+     ]
+    }
+   ]
   },
   {
    "result": null,
@@ -3334,7 +4306,361 @@
    "home": "Bounce Philly",
    "away": "Bounce Malvern",
    "time": "2026-12-10T19:30:00",
-   "complete": false
+   "complete": false,
+   "games": [
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Emily Ocasio",
+      "Taina Wesner"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nam Barsh",
+      "Megan Harvey"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Paige Metzler",
+      "Daisy Zhang"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kathleen Dougherty",
+      "Lindsay Henzes"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mara Boast",
+      "Megan Harvey"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nam Barsh",
+      "Emily Ocasio"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kathleen Dougherty",
+      "Taina Wesner"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daisy Zhang",
+      "Vicki Main"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Emily Ocasio",
+      "Taina Wesner"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mara Boast",
+      "Lindsay Henzes"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nam Barsh",
+      "Vicki Main"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Paige Metzler",
+      "Megan Harvey"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Emily Ocasio",
+      "Megan Harvey"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Taina Wesner",
+      "Nam Barsh"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daisy Zhang",
+      "Paige Metzler"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mara Boast",
+      "Kathleen Dougherty"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Emily Ocasio",
+      "Paige Metzler"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Vicki Main",
+      "Mara Boast"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lindsay Henzes",
+      "Kathleen Dougherty"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nam Barsh",
+      "Daisy Zhang"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Megan Harvey",
+      "Daisy Zhang"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Paige Metzler",
+      "Kathleen Dougherty"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Taina Wesner",
+      "Mara Boast"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lindsay Henzes",
+      "Vicki Main"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Taina Wesner",
+      "Paige Metzler"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nam Barsh",
+      "Emily Ocasio"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Mara Boast",
+      "Daisy Zhang"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lindsay Henzes",
+      "Megan Harvey"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Megan Harvey",
+      "Emily Ocasio"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nam Barsh",
+      "Taina Wesner"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lindsay Henzes",
+      "Vicki Main"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kathleen Dougherty",
+      "Daisy Zhang"
+     ]
+    }
+   ]
   },
   {
    "result": null,
@@ -3342,7 +4668,425 @@
    "home": "Pickle House",
    "away": "Allstar Pickler",
    "time": "2026-12-10T19:30:00",
-   "complete": false
+   "complete": false,
+   "games": [
+    {
+     "t": "female",
+     "h": [
+      "Kerrin Maurer",
+      "Lissa Eagles"
+     ],
+     "a": [
+      "Lynda Tomaru",
+      "Kelly Hanson Word"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Alyssa Boyle",
+      "Emily Babinsky"
+     ],
+     "a": [
+      "Jennifer Hansen",
+      "Ariana Rizvani"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Suzi Battison",
+      "Rachel Berger"
+     ],
+     "a": [
+      "Kristin Rinaldi",
+      "Ronnie Yin"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Lindsey Allumbaugh",
+      "Lauren Mammano"
+     ],
+     "a": [
+      "Elisangela Harrington",
+      "Dana Sun"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lynda Tomaru",
+      "Elisangela Harrington"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jennifer Hansen",
+      "Ronnie Yin"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kelly Hanson Word",
+      "Nicole Niver"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kristin Rinaldi",
+      "Ariana Rizvani"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lynda Tomaru",
+      "Elisangela Harrington"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Dana Sun",
+      "Ariana Rizvani"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kelly Hanson Word",
+      "Kristin Rinaldi"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nicole Niver",
+      "Ronnie Yin"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lynda Tomaru",
+      "Kelly Hanson Word"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jennifer Hansen",
+      "Elisangela Harrington"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ronnie Yin",
+      "Ariana Rizvani"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Dana Sun",
+      "Nicole Niver"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lynda Tomaru",
+      "Jennifer Hansen"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kelly Hanson Word",
+      "Ariana Rizvani"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kristin Rinaldi",
+      "Elisangela Harrington"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nicole Niver",
+      "Dana Sun"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lynda Tomaru",
+      "Jennifer Hansen"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kelly Hanson Word",
+      "Kristin Rinaldi"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ariana Rizvani",
+      "Elisangela Harrington"
+     ],
+     "aSub": [
+      1,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ronnie Yin",
+      "Dana Sun"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jennifer Hansen",
+      "Ronnie Yin"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kelly Hanson Word",
+      "Elisangela Harrington"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kristin Rinaldi",
+      "Dana Sun"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ariana Rizvani",
+      "Nicole Niver"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Lynda Tomaru",
+      "Kristin Rinaldi"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jennifer Hansen",
+      "Nicole Niver"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kelly Hanson Word",
+      "Ariana Rizvani"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ronnie Yin",
+      "Elisangela Harrington"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    }
+   ]
   },
   {
    "result": null,
@@ -3475,14 +5219,6 @@
   {
    "result": null,
    "week": 8,
-   "home": "Premiere",
-   "away": "Montville",
-   "time": "2027-01-28T19:00:00",
-   "complete": false
-  },
-  {
-   "result": null,
-   "week": 8,
    "home": "Bounce Malvern",
    "away": "Bounce Philly",
    "time": "2027-01-28T19:00:00",
@@ -3493,6 +5229,14 @@
    "week": 8,
    "home": "Allstar Pickler",
    "away": "Jersey Pickleball Club",
+   "time": "2027-01-28T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 8,
+   "home": "Montville",
+   "away": "Premiere",
    "time": "2027-01-28T19:30:00",
    "complete": false
   },
@@ -3603,23 +5347,30 @@
  ],
  "playoffs": [],
  "extraPlayerIds": {
-  "Kerrin Maurer": "1d63ce3d-20c2-40ae-94ca-e8e6e458004e",
   "Adrienne Butrymowicz": "279df046-e022-4adf-a5ea-4072a29d9622",
-  "Ana Bautista": "33692212-f6ed-47f3-bac2-e19da564c0c6",
   "Julia Evernham": "3b266168-bee9-42c0-96d0-93ade18a2448",
   "Aurora Lewis": "3fe06711-5561-47b8-ad95-382cd0bcff9a",
   "Julia Manetta": "4977544e-0c7f-4151-815c-51f68473862f",
   "Hien Do": "5fe741a3-6764-46ca-a3c4-6130303ab075",
+  "Caitlin Hall": "6774a445-ef5d-478f-a7ca-d77c9217d1aa",
+  "Tessa Arendt": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc",
   "Alexandra Sierer": "7d8c7d39-daa6-486b-9439-c19d71815565",
   "Raneeta Sawhney-Rigby": "8ee2191e-34c1-4f6b-b366-5a1bbc5bcb36",
   "Meryl Nadler": "90987b97-d181-4c15-9c7c-e0bebff4e9b0",
   "Yufei Wu": "9307461c-c0db-4ca0-bd88-fee91de52460",
   "Christine Sandella": "bd30e236-1c20-4fa1-b9ad-f56c8613d22b",
   "Sara Mizrahi": "c190d722-7f9c-49a7-88ae-cbba5f19e7d0",
-  "Joreen Sun": "d6b1f30d-fc49-4927-9868-73955559d98a",
   "Christine Ferraez": "ffe0a04b-eb97-4dda-8bc0-0ebe0fd1089e"
  },
  "availableSubs": [
+  {
+   "name": "Ariana Rizvani",
+   "playerId": "1c7e9745-06f1-4486-9b14-5f4205128867",
+   "gender": "Female",
+   "team": "Allstar Pickler",
+   "isCaptain": false,
+   "outsideSub": true
+  },
   {
    "name": "Kerrin Maurer",
    "playerId": "1d63ce3d-20c2-40ae-94ca-e8e6e458004e",
@@ -3669,8 +5420,32 @@
    "outsideSub": true
   },
   {
+   "name": "Elisangela Harrington",
+   "playerId": "55bbe71c-1181-4875-b16d-f121f3a133e0",
+   "gender": "Female",
+   "team": "Allstar Pickler",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Hien Do",
    "playerId": "5fe741a3-6764-46ca-a3c4-6130303ab075",
+   "gender": "Female",
+   "team": "Bounce Philly",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Caitlin Hall",
+   "playerId": "6774a445-ef5d-478f-a7ca-d77c9217d1aa",
+   "gender": "Female",
+   "team": "Pickle House",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Tessa Arendt",
+   "playerId": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc",
    "gender": "Female",
    "team": "Bounce Philly",
    "isCaptain": false,
@@ -3745,7 +5520,7 @@
   "matchesPlayed": 0,
   "provisionalMatches": 0,
   "weeks": "",
-  "totalPlayers": 105,
+  "totalPlayers": 113,
   "ratingHistoryWeeks": [],
   "divisionSlug": "a0d5ca8d",
   "hasPlayoffs": false,
@@ -3761,50 +5536,10 @@
   "podCount": 1,
   "podNames": null,
   "podSource": "schedule",
-  "reportedPods": null,
-  "lineupFormat": {
-   "from": {
-    "slug": "2026-fall",
-    "label": "Fall 2026"
-   },
-   "games": [
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female",
-    "female"
-   ]
-  }
+  "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-06T17:18:13.217Z";
+  DATA.meta.asOf = "2026-12-09T02:41:46.678Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a0d5ca8d"] = DATA;

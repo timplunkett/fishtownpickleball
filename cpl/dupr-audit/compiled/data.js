@@ -296,6 +296,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Allan Persicano",
+   "playerId": "0802bd55-cb97-4bf4-a326-9437b49202a7",
+   "team": "Pickleball Kingdom Watchung",
+   "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
    "name": "Allison Sobieski",
    "playerId": "7a2cb26b-6e52-4dbd-bab4-83536f4500bb",
    "team": "Pickleball Kingdom Tinton Falls",
@@ -1878,6 +1885,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Froilan Sunga",
+   "playerId": "af6465d2-7a02-4dc5-a6b4-62cee62fe93a",
+   "team": "Pickleball Kingdom Hamilton",
+   "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
    "name": "Gabby Frieder",
    "playerId": "b3e8de81-d69a-4912-b366-f6b66ea6dd8e",
    "team": "Dill Dinkers Hatboro",
@@ -1944,6 +1958,13 @@ window.DUPR_AUDIT = {
    "name": "Geoffrey Baird",
    "playerId": "98d6ec7e-e3ac-47ce-a2a2-a000399c9e4f",
    "team": "Montville",
+   "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
+   "name": "George Lucas",
+   "playerId": "a39cc9a4-bfde-4b0e-a554-728bf4c3dc79",
+   "team": "Pickle House",
    "slug": "8b1c2590",
    "gender": "Male"
   },
@@ -2051,6 +2072,13 @@ window.DUPR_AUDIT = {
    "team": "Premiere",
    "slug": "a0d5ca8d",
    "gender": "Female"
+  },
+  {
+   "name": "Hector Lopez",
+   "playerId": "e02b2266-0586-4da7-9451-b90445d145bf",
+   "team": "Flemington",
+   "slug": "8b1c2590",
+   "gender": "Male"
   },
   {
    "name": "Heidi Lipton",
@@ -2662,6 +2690,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Joe Carson",
+   "playerId": "447b08ee-f4b1-4b43-b2ff-bdc780b908b5",
+   "team": "Pickleball Palace",
+   "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
    "name": "Joey Angelson",
    "playerId": "6035850e-af27-40db-bb81-f5787f344871",
    "team": "Jersey Pickleball Club",
@@ -2788,6 +2823,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Joseph Korom",
+   "playerId": "f014daaa-0b2e-4e20-b820-79741affdbcd",
+   "team": "Pickleball Palace",
+   "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
    "name": "Joseph Lynskey",
    "playerId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
    "team": "Premiere",
@@ -2907,6 +2949,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Kaleigh Tierney",
+   "playerId": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
+   "team": "Montville",
+   "slug": "a0d5ca8d",
+   "gender": "Female"
+  },
+  {
    "name": "Kali Lerner",
    "playerId": "0dbb0642-fc0f-4763-98e1-cdd1815b470d",
    "team": "One Love",
@@ -2953,6 +3002,13 @@ window.DUPR_AUDIT = {
    "playerId": "304fa353-a564-41f6-ba23-ed9c19ace5b9",
    "team": "Pickleball Kingdom Watchung",
    "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
+   "name": "Kathleen Dougherty",
+   "playerId": "c929f42d-6fd4-4034-888e-ad456cda3063",
+   "team": "Bounce Malvern",
+   "slug": "a0d5ca8d",
    "gender": "Female"
   },
   {
@@ -3275,6 +3331,13 @@ window.DUPR_AUDIT = {
    "playerId": "fee0899c-870f-49f7-b07b-d34ed516a9f9",
    "team": "Pickleball Kingdom Hillsborough",
    "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
+   "name": "Lauren Gnapp",
+   "playerId": "be531df0-e305-4ae2-b203-becfa490f719",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "slug": "a0d5ca8d",
    "gender": "Female"
   },
   {
@@ -4307,6 +4370,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Natalie Ruiz",
+   "playerId": "15beb650-644a-4445-ae84-86c0cdeaa1bc",
+   "team": "Montville",
+   "slug": "a0d5ca8d",
+   "gender": "Female"
+  },
+  {
    "name": "Natasha De Carvalho",
    "playerId": "462f3a15-22ed-4fa3-b698-78678a5d6966",
    "team": "Jersey Pickleball Club",
@@ -4332,6 +4402,13 @@ window.DUPR_AUDIT = {
    "playerId": "4de9fd52-8910-4c2f-9aad-e2e55a0e33a1",
    "team": "Premiere",
    "slug": "022234f5",
+   "gender": "Male"
+  },
+  {
+   "name": "Neil Policastro",
+   "playerId": "618972bd-6bdd-4987-8711-35eb77ec2b03",
+   "team": "Jersey Pickleball Club",
+   "slug": "8b1c2590",
    "gender": "Male"
   },
   {
@@ -5446,13 +5523,6 @@ window.DUPR_AUDIT = {
    "team": "Pickleball Kingdom Tinton Falls",
    "slug": "022234f5",
    "gender": "Male"
-  },
-  {
-   "name": "Tessa Arendt",
-   "playerId": "78d27fdd-25fb-4fe7-8f3e-9ff1f67fb2bc",
-   "team": "Bounce Philly",
-   "slug": "a0d5ca8d",
-   "gender": "Female"
   },
   {
    "name": "Thania Padova",

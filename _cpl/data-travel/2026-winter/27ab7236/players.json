@@ -205,7 +205,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 104
+      "ranking": 105
     },
     {
       "playerId": "0adc78f0-0318-418d-bae1-f92d3ca5443d",
@@ -389,7 +389,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 107
+      "ranking": 108
     },
     {
       "playerId": "2bd6809a-4764-4edc-a79d-4f625bf9470d",
@@ -504,7 +504,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 103
+      "ranking": 104
     },
     {
       "playerId": "33baac8e-fe7f-4c97-8443-0687777b2ed2",
@@ -619,7 +619,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 108
+      "ranking": 109
     },
     {
       "playerId": "40681083-620d-4293-829f-91121323135c",
@@ -987,7 +987,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 106
+      "ranking": 107
     },
     {
       "playerId": "6c182803-54c7-439a-b269-17b063a0b3a7",
@@ -1217,7 +1217,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 101
+      "ranking": 102
     },
     {
       "playerId": "89d7275a-1425-4d35-b75a-d2d5f93f99a6",
@@ -1241,6 +1241,29 @@
       "genderWins": 0,
       "genderLosses": 0,
       "ranking": 12
+    },
+    {
+      "playerId": "8aaeb517-ab68-4f67-9b9b-e347909f52e7",
+      "firstName": "William",
+      "lastName": "Waggenspack",
+      "gender": "Male",
+      "dupr": "P5LJOZ",
+      "isCaptain": false,
+      "isSub": true,
+      "teamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
+      "teamName": "Ballers Philly",
+      "wins": 0,
+      "losses": 0,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
+      "clutchWins": 0,
+      "clutchLosses": 0,
+      "mixedWins": 0,
+      "mixedLosses": 0,
+      "genderWins": 0,
+      "genderLosses": 0,
+      "ranking": 101
     },
     {
       "playerId": "8c5b8075-b7ba-47b5-bee1-1e11cee6c905",
@@ -1516,7 +1539,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 109
+      "ranking": 110
     },
     {
       "playerId": "abb4e0e1-709f-425f-ac7d-b6209b29ddd0",
@@ -1677,7 +1700,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 102
+      "ranking": 103
     },
     {
       "playerId": "b925cfcd-a7a4-4c6c-a604-5b7997bceebb",
@@ -2505,7 +2528,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 105
+      "ranking": 106
     }
   ]
 }

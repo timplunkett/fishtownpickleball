@@ -1568,6 +1568,35 @@
    "playerId": "66df26d7-8f8c-44ee-8294-7501f7ce0760"
   },
   {
+   "name": "Marina Mounelasy",
+   "gender": "Female",
+   "team": "Dill Dinkers Hatboro",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 69,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "8a8e0b35-1b88-44c9-914d-643787dc3ccd"
+  },
+  {
    "name": "Maritoni Agatep",
    "gender": "Female",
    "team": "Montville",
@@ -2322,6 +2351,35 @@
    "playerId": "bfbefe4a-fa83-4446-9693-067b414321a5"
   },
   {
+   "name": "Thanh Dang",
+   "gender": "Female",
+   "team": "Dill Dinkers Hatboro",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 21,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "cc4dfaac-afe0-4769-874a-e5209bad2e8a"
+  },
+  {
    "name": "Thania Padova",
    "gender": "Female",
    "team": "Dill Dinkers Hatboro",
@@ -2801,8 +2859,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Esha Gajjar",
+      "Andria Hinton"
      ],
      "a": [
       "Lisa Viola",
@@ -2812,8 +2870,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Krystal Johnson",
+      "Carolyn Coonan"
      ],
      "a": [
       "Tammy Dragon",
@@ -2823,8 +2881,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lori Wild",
+      "Virginie Boutin"
      ],
      "a": [
       "Jessica Wormeck",
@@ -2834,8 +2892,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ina Shuaipi",
+      "Rachel Mcgowan"
      ],
      "a": [
       "Elizabeth Biehl",
@@ -2845,8 +2903,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Esha Gajjar",
+      "Andria Hinton"
      ],
      "a": [
       "Mary Brashier",
@@ -2856,8 +2914,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Krystal Johnson",
+      "Carolyn Coonan"
      ],
      "a": [
       "Tammy Dragon",
@@ -2867,8 +2925,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lori Wild",
+      "Virginie Boutin"
      ],
      "a": [
       "Jessica Wormeck",
@@ -2878,8 +2936,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Rachel Mcgowan",
+      "Missy Fox Decker"
      ],
      "a": [
       "Sherri Falsetti",
@@ -2889,8 +2947,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sheila Ash",
+      "Carolyn Coonan"
      ],
      "a": [
       "Lisa Viola",
@@ -2900,8 +2958,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ina Shuaipi",
+      "Andria Hinton"
      ],
      "a": [
       "Mary Brashier",
@@ -2911,8 +2969,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Virginie Boutin",
+      "Krystal Johnson"
      ],
      "a": [
       "Elizabeth Biehl",
@@ -2922,8 +2980,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Rachel Mcgowan",
+      "Missy Fox Decker"
      ],
      "a": [
       "Jessica Wormeck",
@@ -2933,8 +2991,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Esha Gajjar",
+      "Ina Shuaipi"
      ],
      "a": [
       "Sherri Falsetti",
@@ -2944,8 +3002,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Missy Fox Decker",
+      "Sheila Ash"
      ],
      "a": [
       "Tammy Dragon",
@@ -2955,8 +3013,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Krystal Johnson",
+      "Jodi De Waal"
      ],
      "a": [
       "Jessica Wormeck",
@@ -2966,8 +3024,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Rachel Mcgowan",
+      "Holli Lish"
      ],
      "a": [
       "Sarah Stangota",
@@ -2977,8 +3035,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Missy Fox Decker",
+      "Holli Lish"
      ],
      "a": [
       "Elizabeth Biehl",
@@ -2988,8 +3046,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Andria Hinton",
+      "Carolyn Coonan"
      ],
      "a": [
       "Tammy Dragon",
@@ -2999,8 +3057,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Rachel Mcgowan",
+      "Lori Wild"
      ],
      "a": [
       "Sarah Stangota",
@@ -3010,8 +3068,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Krystal Johnson",
+      "Jodi De Waal"
      ],
      "a": [
       "Maureen Dazzo",
@@ -3021,8 +3079,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Missy Fox Decker",
+      "Sheila Ash"
      ],
      "a": [
       "Elizabeth Biehl",
@@ -3032,8 +3090,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Virginie Boutin",
+      "Carolyn Coonan"
      ],
      "a": [
       "Maureen Dazzo",
@@ -3043,8 +3101,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Andria Hinton",
+      "Ina Shuaipi"
      ],
      "a": [
       "Mary Brashier",
@@ -3054,8 +3112,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jodi De Waal",
+      "Holli Lish"
      ],
      "a": [
       "Jessica Wormeck",
@@ -3065,8 +3123,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Andria Hinton",
+      "Virginie Boutin"
      ],
      "a": [
       "Maureen Dazzo",
@@ -3076,8 +3134,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Esha Gajjar",
+      "Krystal Johnson"
      ],
      "a": [
       "Mary Brashier",
@@ -3087,8 +3145,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lori Wild",
+      "Jodi De Waal"
      ],
      "a": [
       "Sarah Stangota",
@@ -3098,8 +3156,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sheila Ash",
+      "Holli Lish"
      ],
      "a": [
       "Jessica Wormeck",
@@ -3109,8 +3167,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lori Wild",
+      "Esha Gajjar"
      ],
      "a": [
       "Elizabeth Biehl",
@@ -3120,8 +3178,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ina Shuaipi",
+      "Carolyn Coonan"
      ],
      "a": [
       "Mary Brashier",
@@ -3131,8 +3189,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Virginie Boutin",
+      "Sheila Ash"
      ],
      "a": [
       "Tammy Dragon",
@@ -3142,8 +3200,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jodi De Waal",
+      "Holli Lish"
      ],
      "a": [
       "Maureen Dazzo",
@@ -3163,8 +3221,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tatiana Gaban",
+      "Thania Padova"
      ],
      "a": [
       "Laura Casey",
@@ -3174,8 +3232,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabby Frieder",
+      "Jennifer Minehan"
      ],
      "a": [
       "Susan Belanger",
@@ -3185,8 +3243,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Bronwen Henry",
+      "Vanessa Rhoades"
      ],
      "a": [
       "Karen Kelly",
@@ -3196,30 +3254,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jennifer Kinkel",
+      "Marina Mounelasy"
      ],
      "a": [
       "Heidi Lipton",
       "Virginia Kenny"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marina Mounelasy",
+      "Thania Padova"
      ],
      "a": [
       "Karen Kelly",
       "Sally Webb"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabby Frieder",
+      "Jennifer Kinkel"
      ],
      "a": [
       "Susan Belanger",
@@ -3229,8 +3295,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Adele Hackney",
+      "Vanessa Rhoades"
      ],
      "a": [
       "Laura Casey",
@@ -3240,30 +3306,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Thanh Dang",
+      "Bronwen Henry"
      ],
      "a": [
       "Virginia Kenny",
       "Amy Wondrack"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Thanh Dang",
+      "Adele Hackney"
      ],
      "a": [
       "Susan Belanger",
       "Karen Kelly"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tatiana Gaban",
+      "Jennifer Minehan"
      ],
      "a": [
       "Vanessa Tortorice",
@@ -3273,8 +3347,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Bronwen Henry",
+      "Thania Padova"
      ],
      "a": [
       "Laura Casey",
@@ -3284,19 +3358,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabby Frieder",
+      "Marina Mounelasy"
      ],
      "a": [
       "Virginia Kenny",
       "Sally Webb"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tatiana Gaban",
+      "Vanessa Rhoades"
      ],
      "a": [
       "Susan Belanger",
@@ -3306,8 +3384,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Bronwen Henry",
+      "Jennifer Minehan"
      ],
      "a": [
       "Vanessa Tortorice",
@@ -3317,30 +3395,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jennifer Kinkel",
+      "Marina Mounelasy"
      ],
      "a": [
       "Laura Casey",
       "Heidi Lipton"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Thanh Dang",
+      "Adele Hackney"
      ],
      "a": [
       "Karen Kelly",
       "Virginia Kenny"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jennifer Minehan",
+      "Adele Hackney"
      ],
      "a": [
       "Susan Belanger",
@@ -3350,8 +3436,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Bronwen Henry",
+      "Vanessa Rhoades"
      ],
      "a": [
       "Virginia Kenny",
@@ -3361,30 +3447,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Thania Padova",
+      "Marina Mounelasy"
      ],
      "a": [
       "Sally Webb",
       "Zyanya Flores"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Thanh Dang",
+      "Gabby Frieder"
      ],
      "a": [
       "Heidi Lipton",
       "Amy Wondrack"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabby Frieder",
+      "Jennifer Kinkel"
      ],
      "a": [
       "Susan Belanger",
@@ -3394,8 +3488,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tatiana Gaban",
+      "Thania Padova"
      ],
      "a": [
       "Amy Wondrack",
@@ -3405,8 +3499,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jennifer Minehan",
+      "Bronwen Henry"
      ],
      "a": [
       "Heidi Lipton",
@@ -3416,19 +3510,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Vanessa Rhoades",
+      "Thanh Dang"
      ],
      "a": [
       "Karen Kelly",
       "Vanessa Tortorice"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jennifer Kinkel",
+      "Jennifer Minehan"
      ],
      "a": [
       "Laura Casey",
@@ -3438,19 +3536,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tatiana Gaban",
+      "Marina Mounelasy"
      ],
      "a": [
       "Vanessa Tortorice",
       "Amy Wondrack"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Adele Hackney",
+      "Vanessa Rhoades"
      ],
      "a": [
       "Susan Belanger",
@@ -3460,8 +3562,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabby Frieder",
+      "Thania Padova"
      ],
      "a": [
       "Sally Webb",
@@ -3471,8 +3573,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Adele Hackney",
+      "Thania Padova"
      ],
      "a": [
       "Karen Kelly",
@@ -3482,8 +3584,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jennifer Minehan",
+      "Vanessa Rhoades"
      ],
      "a": [
       "Laura Casey",
@@ -3493,8 +3595,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabby Frieder",
+      "Tatiana Gaban"
      ],
      "a": [
       "Heidi Lipton",
@@ -3504,12 +3606,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Thanh Dang",
+      "Bronwen Henry"
      ],
      "a": [
       "Susan Belanger",
       "Vanessa Tortorice"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     }
    ]
@@ -4100,9 +4206,7 @@
   "Quynh Nguyen": "4b57327b-cf8c-41d3-8b29-6884a8d927f1",
   "Tina Cros": "56a497f1-828c-4bec-ad2f-1ed1add39788",
   "Emily Sheetz": "7760e8c7-d01f-488c-8944-cbf18b8f6952",
-  "Marina Mounelasy": "8a8e0b35-1b88-44c9-914d-643787dc3ccd",
   "Natalia Koontz": "ae015f4e-a359-406a-a394-b04d1ec288b7",
-  "Thanh Dang": "cc4dfaac-afe0-4769-874a-e5209bad2e8a",
   "Jenny Miller": "d014337a-9f8c-4b82-832f-76a3b66856fa",
   "Shanasia Bagnol": "d183236f-85a1-41a3-a26a-2f9bc04c3b07",
   "Julia Barskiy": "df9c862e-77bf-4719-9c64-9d5716907ea2"
@@ -4201,7 +4305,7 @@
   "matchesPlayed": 0,
   "provisionalMatches": 0,
   "weeks": "",
-  "totalPlayers": 89,
+  "totalPlayers": 91,
   "ratingHistoryWeeks": [],
   "divisionSlug": "09475e06",
   "hasPlayoffs": false,
@@ -4220,7 +4324,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-08T08:41:37.725Z";
+  DATA.meta.asOf = "2026-12-09T02:41:37.255Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["09475e06"] = DATA;

@@ -3,14 +3,14 @@
     {
       "matchupId": "47b0d40a-3389-48e5-bc00-6293fb93e36f",
       "weekNumber": 1,
-      "homeTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
-      "awayTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "homeTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "awayTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
       "homePoints": 0,
       "awayPoints": 0,
       "endResult": null,
-      "scheduledTime": "2026-12-10T19:30:00",
-      "homeName": "Montville",
-      "awayName": "Premiere"
+      "scheduledTime": "2026-12-10T19:00:00",
+      "homeName": "Premiere",
+      "awayName": "Montville"
     },
     {
       "matchupId": "65756e33-07a2-4b9a-a493-4e3937c6794a",
@@ -241,18 +241,6 @@
       "awayName": "Bounce Malvern"
     },
     {
-      "matchupId": "77d042c6-09c2-476f-bc5d-bd02f9f118fc",
-      "weekNumber": 8,
-      "homeTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
-      "awayTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-01-28T19:00:00",
-      "homeName": "Premiere",
-      "awayName": "Montville"
-    },
-    {
       "matchupId": "be3b7e0a-12ee-44d6-ae7f-09b622615910",
       "weekNumber": 8,
       "homeTeamId": "ce06a1b8-0a97-474c-ae78-6425313a0a7f",
@@ -275,6 +263,18 @@
       "scheduledTime": "2027-01-28T19:30:00",
       "homeName": "Allstar Pickler",
       "awayName": "Jersey Pickleball Club"
+    },
+    {
+      "matchupId": "77d042c6-09c2-476f-bc5d-bd02f9f118fc",
+      "weekNumber": 8,
+      "homeTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
+      "awayTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-28T19:30:00",
+      "homeName": "Montville",
+      "awayName": "Premiere"
     },
     {
       "matchupId": "8092e6c1-8615-420b-a99b-167bfd4d360a",

@@ -660,7 +660,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 107,
+   "leagueRank": 108,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1066,7 +1066,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 102,
+   "leagueRank": 103,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1414,7 +1414,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 108,
+   "leagueRank": 109,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1472,7 +1472,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 101,
+   "leagueRank": 102,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1617,7 +1617,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 110,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1675,7 +1675,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 104,
+   "leagueRank": 105,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1704,7 +1704,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 103,
+   "leagueRank": 104,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1965,7 +1965,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 105,
+   "leagueRank": 106,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3016,8 +3016,8 @@
    },
    "power": null,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null
+   "reportedPod": "South",
+   "podName": "South"
   },
   {
    "name": "Dill Dinkers Newport",
@@ -3045,8 +3045,8 @@
    },
    "power": null,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null
+   "reportedPod": "South",
+   "podName": "South"
   },
   {
    "name": "Flemington",
@@ -3074,8 +3074,8 @@
    },
    "power": null,
    "pod": 2,
-   "reportedPod": null,
-   "podName": null
+   "reportedPod": "North",
+   "podName": "North"
   },
   {
    "name": "Forward",
@@ -3103,8 +3103,8 @@
    },
    "power": null,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null
+   "reportedPod": "South",
+   "podName": "South"
   },
   {
    "name": "Pickle House",
@@ -3132,8 +3132,8 @@
    },
    "power": null,
    "pod": 2,
-   "reportedPod": null,
-   "podName": null
+   "reportedPod": "North",
+   "podName": "North"
   },
   {
    "name": "Pickle Juice Blackwood",
@@ -3161,8 +3161,8 @@
    },
    "power": null,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null
+   "reportedPod": "South",
+   "podName": "South"
   },
   {
    "name": "Pickleball HQ",
@@ -3190,8 +3190,8 @@
    },
    "power": null,
    "pod": 2,
-   "reportedPod": null,
-   "podName": null
+   "reportedPod": "North",
+   "podName": "North"
   },
   {
    "name": "Pickleball Kingdom Hillsborough",
@@ -3219,8 +3219,8 @@
    },
    "power": null,
    "pod": 2,
-   "reportedPod": null,
-   "podName": null
+   "reportedPod": "North",
+   "podName": "North"
   },
   {
    "name": "Premiere",
@@ -3248,8 +3248,8 @@
    },
    "power": null,
    "pod": 2,
-   "reportedPod": null,
-   "podName": null
+   "reportedPod": "North",
+   "podName": "North"
   }
  ],
  "duos": [],
@@ -5010,6 +5010,7 @@
   "Christopher Balan": "5fa834df-5bb9-4aac-9980-66962cb6f0a1",
   "Jonathan Wong": "6bc511e7-c686-4a9b-866a-d109aed9104d",
   "Robert Maticchio": "730f2b12-9d9b-4016-accb-05a7a74f5244",
+  "William Waggenspack": "8aaeb517-ab68-4f67-9b9b-e347909f52e7",
   "Richard Damacela": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e"
  },
  "availableSubs": [
@@ -5062,6 +5063,14 @@
    "outsideSub": true
   },
   {
+   "name": "William Waggenspack",
+   "playerId": "8aaeb517-ab68-4f67-9b9b-e347909f52e7",
+   "gender": "Male",
+   "team": "Ballers Philly",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Richard Damacela",
    "playerId": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e",
    "gender": "Male",
@@ -5088,12 +5097,18 @@
   "seasonStatus": "current",
   "singleGender": "Male",
   "podCount": 2,
-  "podNames": null,
-  "podSource": "schedule",
-  "reportedPods": null
+  "podNames": [
+   "South",
+   "North"
+  ],
+  "podSource": "api",
+  "reportedPods": [
+   "North",
+   "South"
+  ]
  }
 };
-  DATA.meta.asOf = "2026-12-08T08:41:49.817Z";
+  DATA.meta.asOf = "2026-12-09T02:41:41.717Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;

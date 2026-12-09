@@ -157,18 +157,6 @@
       "awayName": "Jersey Pickleball Club"
     },
     {
-      "matchupId": "bd10ea53-68cc-4db3-9f87-81d83201fdd5",
-      "weekNumber": 5,
-      "homeTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
-      "awayTeamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-01-07T19:00:00",
-      "homeName": "Flemington",
-      "awayName": "Dill Dinkers Newport"
-    },
-    {
       "matchupId": "03728144-881b-4680-a3ab-176cd6499360",
       "weekNumber": 5,
       "homeTeamId": "590bf1c2-ff12-4521-9241-5a23a4261b71",
@@ -215,6 +203,18 @@
       "scheduledTime": "2027-01-07T19:30:00",
       "homeName": "Pickle House",
       "awayName": "Players Courtyard"
+    },
+    {
+      "matchupId": "bd10ea53-68cc-4db3-9f87-81d83201fdd5",
+      "weekNumber": 5,
+      "homeTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
+      "awayTeamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-07T19:30:00",
+      "homeName": "Flemington",
+      "awayName": "Dill Dinkers Newport"
     },
     {
       "matchupId": "c9a450ce-7072-4cef-aaf7-0c77fb519cb4",
