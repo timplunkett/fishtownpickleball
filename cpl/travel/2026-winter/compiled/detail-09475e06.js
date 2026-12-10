@@ -10,7 +10,7 @@
     "l": 0,
     "gp": 6,
     "pf": 126,
-    "pa": 89,
+    "pa": 90,
     "mx": [
      0,
      0
@@ -25,7 +25,7 @@
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -70,7 +70,7 @@
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -80,7 +80,7 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.6,
+    "rating": 1.7,
     "confidence": 33,
     "rank": 3,
     "ratingGames": 6,
@@ -115,7 +115,7 @@
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -127,7 +127,7 @@
     "label": "1",
     "rating": 0.3,
     "confidence": 32,
-    "rank": 12,
+    "rank": 11,
     "ratingGames": 5,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.2
@@ -145,7 +145,7 @@
     "l": 2,
     "gp": 7,
     "pf": 136,
-    "pa": 119,
+    "pa": 120,
     "mx": [
      0,
      0
@@ -159,7 +159,7 @@
      1
     ],
     "teamRes": "L",
-    "teamGW": 14,
+    "teamGW": 15,
     "teamGL": 17,
     "sub": 0,
     "subFor": null
@@ -172,7 +172,7 @@
     "label": "1",
     "rating": 0.3,
     "confidence": 35,
-    "rank": 11,
+    "rank": 10,
     "ratingGames": 7,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": -0.8
@@ -205,7 +205,7 @@
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -250,7 +250,7 @@
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -260,7 +260,7 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.1,
+    "rating": 0.2,
     "confidence": 35,
     "rank": 13,
     "ratingGames": 6,
@@ -295,7 +295,7 @@
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -305,12 +305,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.4,
+    "rating": 0.3,
     "confidence": 31,
-    "rank": 9,
+    "rank": 12,
     "ratingGames": 5,
     "strengthOfPartners": -0.7,
-    "strengthOfOpponents": -0.1
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": []
@@ -340,7 +340,7 @@
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -350,7 +350,7 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.3,
+    "rating": -0.4,
     "confidence": 32,
     "rank": 14,
     "ratingGames": 5,
@@ -384,7 +384,7 @@
      1
     ],
     "teamRes": "L",
-    "teamGW": 14,
+    "teamGW": 15,
     "teamGL": 17,
     "sub": 0,
     "subFor": null
@@ -429,7 +429,7 @@
      1
     ],
     "teamRes": "L",
-    "teamGW": 14,
+    "teamGW": 15,
     "teamGL": 17,
     "sub": 0,
     "subFor": null
@@ -450,6 +450,51 @@
   ],
   "partners": []
  },
+ "b3448785-cc93-4aed-9940-a4cc2e7a66d9": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Picklr Newtown",
+    "homeAway": "A",
+    "w": 4,
+    "l": 4,
+    "gp": 8,
+    "pf": 143,
+    "pa": 144,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     4
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -1.1,
+    "confidence": 40,
+    "rank": 15,
+    "ratingGames": 8,
+    "strengthOfPartners": -0.6,
+    "strengthOfOpponents": -0.9
+   }
+  ],
+  "partners": []
+ },
  "63946930-2dca-489e-8158-028722c045f5": {
   "log": [
    {
@@ -460,7 +505,7 @@
     "l": 4,
     "gp": 8,
     "pf": 140,
-    "pa": 148,
+    "pa": 149,
     "mx": [
      0,
      0
@@ -474,7 +519,7 @@
      0
     ],
     "teamRes": "L",
-    "teamGW": 14,
+    "teamGW": 15,
     "teamGL": 17,
     "sub": 0,
     "subFor": null
@@ -485,11 +530,11 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -1.3,
+    "rating": -1.4,
     "confidence": 42,
     "rank": 16,
     "ratingGames": 8,
-    "strengthOfPartners": 0.3,
+    "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0
    }
   ],
@@ -519,7 +564,7 @@
      1
     ],
     "teamRes": "L",
-    "teamGW": 14,
+    "teamGW": 15,
     "teamGL": 17,
     "sub": 0,
     "subFor": null
@@ -564,7 +609,7 @@
      1
     ],
     "teamRes": "L",
-    "teamGW": 14,
+    "teamGW": 15,
     "teamGL": 17,
     "sub": 0,
     "subFor": null
@@ -592,25 +637,25 @@
     "opp": "Flemington",
     "homeAway": "H",
     "w": 2,
-    "l": 2,
+    "l": 3,
     "gp": 5,
-    "pf": 69,
-    "pa": 68,
+    "pf": 89,
+    "pa": 90,
     "mx": [
      0,
      0
     ],
     "gn": [
      2,
-     2
+     3
     ],
     "cl": [
      0,
-     0
+     1
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -621,11 +666,11 @@
     "seq": 0,
     "label": "1",
     "rating": -1.6,
-    "confidence": 26,
+    "confidence": 29,
     "rank": 17,
-    "ratingGames": 4,
-    "strengthOfPartners": 0,
-    "strengthOfOpponents": -0.9
+    "ratingGames": 5,
+    "strengthOfPartners": -0.6,
+    "strengthOfOpponents": -1
    }
   ],
   "partners": []
@@ -655,7 +700,7 @@
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -665,57 +710,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.2,
+    "rating": 1.3,
     "confidence": 31,
     "rank": 5,
     "ratingGames": 5,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": 0.4
-   }
-  ],
-  "partners": []
- },
- "b3448785-cc93-4aed-9940-a4cc2e7a66d9": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Picklr Newtown",
-    "homeAway": "A",
-    "w": 3,
-    "l": 4,
-    "gp": 8,
-    "pf": 121,
-    "pa": 125,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     4
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 14,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -1.2,
-    "confidence": 39,
-    "rank": 15,
-    "ratingGames": 7,
-    "strengthOfPartners": -0.4,
-    "strengthOfOpponents": -0.7
    }
   ],
   "partners": []
@@ -744,7 +744,7 @@
      3
     ],
     "teamRes": "L",
-    "teamGW": 14,
+    "teamGW": 15,
     "teamGL": 17,
     "sub": 0,
     "subFor": null
@@ -757,7 +757,7 @@
     "label": "1",
     "rating": 0.3,
     "confidence": 36,
-    "rank": 10,
+    "rank": 9,
     "ratingGames": 6,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": -0.2
@@ -774,7 +774,7 @@
     "w": 1,
     "l": 4,
     "gp": 5,
-    "pf": 86,
+    "pf": 87,
     "pa": 103,
     "mx": [
      0,
@@ -790,7 +790,7 @@
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -800,7 +800,7 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -2.7,
+    "rating": -2.6,
     "confidence": 29,
     "rank": 20,
     "ratingGames": 5,
@@ -816,25 +816,25 @@
     "week": 1,
     "opp": "Picklr Newtown",
     "homeAway": "A",
-    "w": 0,
+    "w": 1,
     "l": 6,
     "gp": 7,
-    "pf": 102,
-    "pa": 126,
+    "pf": 124,
+    "pa": 145,
     "mx": [
      0,
      0
     ],
     "gn": [
-     0,
+     1,
      6
     ],
     "cl": [
-     0,
+     1,
      1
     ],
     "teamRes": "L",
-    "teamGW": 14,
+    "teamGW": 15,
     "teamGL": 17,
     "sub": 0,
     "subFor": null
@@ -845,12 +845,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -1.9,
-    "confidence": 35,
+    "rating": -1.8,
+    "confidence": 39,
     "rank": 18,
-    "ratingGames": 6,
-    "strengthOfPartners": 1,
-    "strengthOfOpponents": 0.8
+    "ratingGames": 7,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": []
@@ -862,25 +862,25 @@
     "opp": "Flemington",
     "homeAway": "H",
     "w": 0,
-    "l": 4,
+    "l": 5,
     "gp": 5,
-    "pf": 55,
-    "pa": 84,
+    "pf": 74,
+    "pa": 105,
     "mx": [
      0,
      0
     ],
     "gn": [
      0,
-     4
+     5
     ],
     "cl": [
      0,
-     1
+     2
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -891,11 +891,11 @@
     "seq": 0,
     "label": "1",
     "rating": -2.8,
-    "confidence": 28,
+    "confidence": 31,
     "rank": 21,
-    "ratingGames": 4,
-    "strengthOfPartners": -0.5,
-    "strengthOfOpponents": 0.1
+    "ratingGames": 5,
+    "strengthOfPartners": -0.8,
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": []
@@ -925,7 +925,7 @@
     ],
     "teamRes": "W",
     "teamGW": 17,
-    "teamGL": 14,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
