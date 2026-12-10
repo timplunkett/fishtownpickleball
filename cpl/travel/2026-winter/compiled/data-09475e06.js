@@ -3910,7 +3910,6 @@
    "away": "Montville",
    "time": "2026-12-09T20:00:00",
    "complete": true,
-   "provisional": true,
    "homePoints": 543,
    "awayPoints": 640,
    "homeGW": 8,
@@ -4696,7 +4695,7 @@
  ],
  "meta": {
   "matchesPlayed": 3,
-  "provisionalMatches": 1,
+  "provisionalMatches": 0,
   "weeks": "1",
   "totalPlayers": 93,
   "ratingHistoryWeeks": [
@@ -4730,7 +4729,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-10T20:41:36.337Z";
+  DATA.meta.asOf = "2026-12-10T23:11:24.505Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["09475e06"] = DATA;
