@@ -4244,6 +4244,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Michael-John Van Rhyn",
+   "playerId": "9d3946e6-1bab-4f1c-911c-81e21eb6caf1",
+   "team": "Montville",
+   "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
    "name": "Michele Latwis",
    "playerId": "4badaa4b-ba4d-4e2b-8bb3-b9d10864142b",
    "team": "PKLD",

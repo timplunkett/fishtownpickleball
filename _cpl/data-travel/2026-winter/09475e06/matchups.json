@@ -17,9 +17,9 @@
       "weekNumber": 1,
       "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
       "awayTeamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
+      "homePoints": 638,
+      "awayPoints": 573,
+      "endResult": "home",
       "scheduledTime": "2026-12-09T19:30:00",
       "homeName": "Dill Dinkers Hatboro",
       "awayName": "Pickleball Kingdom Tinton Falls"
