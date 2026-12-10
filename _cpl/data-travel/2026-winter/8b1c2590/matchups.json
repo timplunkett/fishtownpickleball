@@ -85,18 +85,6 @@
       "awayName": "Pickleball Kingdom Watchung"
     },
     {
-      "matchupId": "fc806d3e-ac65-40c7-9a4a-98f3cbccf74a",
-      "weekNumber": 2,
-      "homeTeamId": "66b2868d-5c48-432a-8cc2-9a55e07be5b2",
-      "awayTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2026-12-17T19:00:00",
-      "homeName": "Picklr Exton",
-      "awayName": "Flemington"
-    },
-    {
       "matchupId": "09e69fcc-48f2-48ee-bd15-f8218b4a9f9c",
       "weekNumber": 2,
       "homeTeamId": "d35ca898-9222-4202-90c6-e0ae2c00b2c7",
@@ -131,6 +119,18 @@
       "scheduledTime": "2026-12-17T19:30:00",
       "homeName": "Dill Dinkers Newport",
       "awayName": "Pickle House"
+    },
+    {
+      "matchupId": "fc806d3e-ac65-40c7-9a4a-98f3cbccf74a",
+      "weekNumber": 2,
+      "homeTeamId": "66b2868d-5c48-432a-8cc2-9a55e07be5b2",
+      "awayTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2026-12-17T19:30:00",
+      "homeName": "Picklr Exton",
+      "awayName": "Flemington"
     },
     {
       "matchupId": "c6089113-93ad-4c37-a733-914377742918",
@@ -313,18 +313,6 @@
       "awayName": "LBF Pickleball Buddies"
     },
     {
-      "matchupId": "e2c7a695-5a05-4a39-9f2a-8d3c23bd1be8",
-      "weekNumber": 7,
-      "homeTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
-      "awayTeamId": "66b2868d-5c48-432a-8cc2-9a55e07be5b2",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-01-21T19:00:00",
-      "homeName": "Flemington",
-      "awayName": "Picklr Exton"
-    },
-    {
       "matchupId": "5084fbf4-7b52-442a-861d-6614112d2b57",
       "weekNumber": 7,
       "homeTeamId": "18572eac-af06-4d02-bcce-d41735f743dd",
@@ -359,6 +347,18 @@
       "scheduledTime": "2027-01-21T19:30:00",
       "homeName": "Pickleball Kingdom Watchung",
       "awayName": "Jersey Pickleball Club"
+    },
+    {
+      "matchupId": "e2c7a695-5a05-4a39-9f2a-8d3c23bd1be8",
+      "weekNumber": 7,
+      "homeTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
+      "awayTeamId": "66b2868d-5c48-432a-8cc2-9a55e07be5b2",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-21T19:30:00",
+      "homeName": "Flemington",
+      "awayName": "Picklr Exton"
     },
     {
       "matchupId": "01d799c9-9b92-4b1b-a3c4-8e81bdca65ef",

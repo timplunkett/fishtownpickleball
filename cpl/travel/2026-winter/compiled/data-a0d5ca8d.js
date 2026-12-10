@@ -4007,8 +4007,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Serena Martz"
      ],
      "a": [
       "Kelsey Miller",
@@ -4018,8 +4018,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Morgan Fishman"
      ],
      "a": [
       "Gabby Gonzalez",
@@ -4029,8 +4029,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Reckenbeil",
+      "Sara Synn"
      ],
      "a": [
       "Lauren Gnapp",
@@ -4040,8 +4040,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Jodie Bennett"
      ],
      "a": [
       "Molly Mae Almora",
@@ -4051,8 +4051,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Sara Synn"
      ],
      "a": [
       "Kelsey Miller",
@@ -4062,8 +4062,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Reckenbeil",
+      "Jodie Bennett"
      ],
      "a": [
       "Julianna Rodrigues",
@@ -4073,8 +4073,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Morgan Fishman"
      ],
      "a": [
       "Chelsea Convissar",
@@ -4084,8 +4084,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Serena Martz"
      ],
      "a": [
       "Beth Osipowitz",
@@ -4095,8 +4095,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jodie Bennett",
+      "Morgan Fishman"
      ],
      "a": [
       "Molly Mae Almora",
@@ -4106,8 +4106,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Emily Reckenbeil"
      ],
      "a": [
       "Chelsea Convissar",
@@ -4117,8 +4117,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Sara Synn"
      ],
      "a": [
       "Gabby Gonzalez",
@@ -4128,8 +4128,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Serena Martz"
      ],
      "a": [
       "Julianna Rodrigues",
@@ -4139,8 +4139,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Reckenbeil",
+      "Morgan Fishman"
      ],
      "a": [
       "Lauren Gnapp",
@@ -4150,8 +4150,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Jodie Bennett"
      ],
      "a": [
       "Julianna Rodrigues",
@@ -4161,8 +4161,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Amanda Kahriman"
      ],
      "a": [
       "Gabby Gonzalez",
@@ -4172,8 +4172,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sara Synn",
+      "Serena Martz"
      ],
      "a": [
       "Allyssa Perez",
@@ -4183,8 +4183,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Emily Reckenbeil"
      ],
      "a": [
       "Gabby Gonzalez",
@@ -4194,8 +4194,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Serena Martz"
      ],
      "a": [
       "Molly Mae Almora",
@@ -4205,8 +4205,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Morgan Fishman",
+      "Sara Synn"
      ],
      "a": [
       "Lauren Gnapp",
@@ -4216,8 +4216,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Jodie Bennett"
      ],
      "a": [
       "Allison Sobieski",
@@ -4227,8 +4227,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Sara Synn"
      ],
      "a": [
       "Cj Pineda",
@@ -4238,8 +4238,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Reckenbeil",
+      "Serena Martz"
      ],
      "a": [
       "Lauren Gnapp",
@@ -4249,8 +4249,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Morgan Fishman"
      ],
      "a": [
       "Chelsea Convissar",
@@ -4260,8 +4260,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Jodie Bennett"
      ],
      "a": [
       "Allyssa Perez",
@@ -4271,8 +4271,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Morgan Fishman"
      ],
      "a": [
       "Chelsea Convissar",
@@ -4282,8 +4282,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Angela Luo"
      ],
      "a": [
       "Lauren Gnapp",
@@ -4293,8 +4293,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sara Synn",
+      "Serena Martz"
      ],
      "a": [
       "Julianna Rodrigues",
@@ -4304,8 +4304,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Reckenbeil",
+      "Jodie Bennett"
      ],
      "a": [
       "Kelsey Miller",
@@ -4315,8 +4315,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Jodie Bennett"
      ],
      "a": [
       "Julianna Rodrigues",
@@ -4326,8 +4326,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Amanda Kahriman"
      ],
      "a": [
       "Gabby Gonzalez",
@@ -4337,8 +4337,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Morgan Fishman",
+      "Sara Synn"
      ],
      "a": [
       "Chelsea Convissar",
@@ -4348,8 +4348,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Reckenbeil",
+      "Serena Martz"
      ],
      "a": [
       "Lauren Gnapp",
@@ -4561,7 +4561,7 @@
     {
      "t": "female",
      "h": [
-      "Sarina Manetta",
+      "Mickey Ma",
       "Maeve Mcgowan"
      ],
      "a": [
@@ -4599,7 +4599,7 @@
      "t": "female",
      "h": [
       "Anh Nguyen",
-      "Mickey Ma"
+      "Sarina Manetta"
      ],
      "a": [
       "Nam Barsh",
@@ -5676,7 +5676,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-09T20:41:52.914Z";
+  DATA.meta.asOf = "2026-12-10T02:41:53.323Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a0d5ca8d"] = DATA;

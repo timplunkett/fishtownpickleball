@@ -4889,8 +4889,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Axel Martineau",
+      "Michael Nenna"
      ],
      "a": [
       "Brian Seligson",
@@ -4900,8 +4900,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Benjamin Bruno",
+      "Micah Silberfein"
      ],
      "a": [
       "Manuel Martorell",
@@ -4911,8 +4911,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Morgan Hou",
+      "Pulkit Sharma"
      ],
      "a": [
       "Joseph Korom",
@@ -4922,8 +4922,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Louis Sapirman",
+      "Guodong Wei"
      ],
      "a": [
       "Jose Chariez",
@@ -4933,8 +4933,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Axel Martineau",
+      "Michael Nenna"
      ],
      "a": [
       "Joseph Korom",
@@ -4944,8 +4944,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Benjamin Bruno",
+      "Micah Silberfein"
      ],
      "a": [
       "Maxwell Winters",
@@ -4955,8 +4955,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Nguyen",
+      "Ankur Rathi"
      ],
      "a": [
       "John Dick",
@@ -4966,8 +4966,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Morgan Hou",
+      "Pulkit Sharma"
      ],
      "a": [
       "Bill Gold",
@@ -4977,8 +4977,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Benjamin Bruno",
+      "Guodong Wei"
      ],
      "a": [
       "Bill Gold",
@@ -4988,8 +4988,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Nenna",
+      "Morgan Hou"
      ],
      "a": [
       "Manuel Martorell",
@@ -4999,8 +4999,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Louis Sapirman",
+      "Micah Silberfein"
      ],
      "a": [
       "Alan Weissman",
@@ -5010,8 +5010,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Axel Martineau",
+      "Pulkit Sharma"
      ],
      "a": [
       "E Noach Shapiro",
@@ -5021,8 +5021,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Nguyen",
+      "Ankur Rathi"
      ],
      "a": [
       "Joseph Korom",
@@ -5032,8 +5032,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Nenna",
+      "Morgan Hou"
      ],
      "a": [
       "Manuel Martorell",
@@ -5043,8 +5043,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Benjamin Bruno",
+      "Guodong Wei"
      ],
      "a": [
       "John Dick",
@@ -5054,8 +5054,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Louis Sapirman",
+      "Micah Silberfein"
      ],
      "a": [
       "William Lam",
@@ -5065,8 +5065,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Axel Martineau",
+      "Micah Silberfein"
      ],
      "a": [
       "Brian Seligson",
@@ -5076,8 +5076,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Nguyen",
+      "Pulkit Sharma"
      ],
      "a": [
       "Manuel Martorell",
@@ -5087,8 +5087,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Louis Sapirman",
+      "Michael Nenna"
      ],
      "a": [
       "Joseph Korom",
@@ -5098,8 +5098,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Guodong Wei",
+      "Ankur Rathi"
      ],
      "a": [
       "William Lam",
@@ -5109,8 +5109,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Axel Martineau",
+      "Micah Silberfein"
      ],
      "a": [
       "Joseph Korom",
@@ -5120,8 +5120,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Nguyen",
+      "Pulkit Sharma"
      ],
      "a": [
       "Joe Carson",
@@ -5131,8 +5131,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Guodong Wei",
+      "Ankur Rathi"
      ],
      "a": [
       "Jose Chariez",
@@ -5142,8 +5142,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Louis Sapirman",
+      "Michael Nenna"
      ],
      "a": [
       "Bill Gold",
@@ -5153,8 +5153,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Morgan Hou",
+      "David Nguyen"
      ],
      "a": [
       "Brian Seligson",
@@ -5164,8 +5164,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Micah Silberfein",
+      "Guodong Wei"
      ],
      "a": [
       "Manuel Martorell",
@@ -5175,8 +5175,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ankur Rathi",
+      "Pulkit Sharma"
      ],
      "a": [
       "John Dick",
@@ -5186,8 +5186,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Benjamin Bruno",
+      "Louis Sapirman"
      ],
      "a": [
       "Bill Gold",
@@ -5197,8 +5197,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Nguyen",
+      "Morgan Hou"
      ],
      "a": [
       "Brian Seligson",
@@ -5208,8 +5208,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Axel Martineau",
+      "Guodong Wei"
      ],
      "a": [
       "Joe Carson",
@@ -5219,8 +5219,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Benjamin Bruno",
+      "Louis Sapirman"
      ],
      "a": [
       "Manuel Martorell",
@@ -5230,8 +5230,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ankur Rathi",
+      "Pulkit Sharma"
      ],
      "a": [
       "John Dick",
@@ -5975,8 +5975,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Peletier",
+      "Morgan Valencia King"
      ],
      "a": [
       "Hector Lopez",
@@ -5986,8 +5986,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ross Bienstock",
+      "Carlos Francia"
      ],
      "a": [
       "Jagat Patel",
@@ -5997,8 +5997,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Juan Uribe",
+      "Jason Chuqui"
      ],
      "a": [
       "Apparao Avancha",
@@ -6008,8 +6008,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Edison Contreras",
+      "Bryan Armijos"
      ],
      "a": [
       "Denesh Daswani Bahamonde",
@@ -6019,8 +6019,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Peletier",
+      "Ross Bienstock"
      ],
      "a": [
       "Hector Lopez",
@@ -6030,8 +6030,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Morgan Valencia King",
+      "Juan Uribe"
      ],
      "a": [
       "Paul Matzko",
@@ -6041,8 +6041,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "George Lucas",
+      "Jason Chuqui"
      ],
      "a": [
       "Jagat Patel",
@@ -6052,8 +6052,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "William Dyott",
+      "Edison Contreras"
      ],
      "a": [
       "Denesh Daswani Bahamonde",
@@ -6063,8 +6063,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Peletier",
+      "Carlos Francia"
      ],
      "a": [
       "Hector Lopez",
@@ -6074,8 +6074,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ross Bienstock",
+      "Jason Chuqui"
      ],
      "a": [
       "Paul Matzko",
@@ -6085,8 +6085,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Morgan Valencia King",
+      "George Lucas"
      ],
      "a": [
       "Denesh Daswani Bahamonde",
@@ -6096,8 +6096,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Bryan Armijos",
+      "William Dyott"
      ],
      "a": [
       "Jagat Patel",
@@ -6107,8 +6107,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Peletier",
+      "Juan Uribe"
      ],
      "a": [
       "Hector Lopez",
@@ -6118,8 +6118,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ross Bienstock",
+      "Carlos Francia"
      ],
      "a": [
       "Salvatore Mautone",
@@ -6129,8 +6129,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Chuqui",
+      "Morgan Valencia King"
      ],
      "a": [
       "Paul Matzko",
@@ -6140,8 +6140,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Bryan Armijos",
+      "Edison Contreras"
      ],
      "a": [
       "Denesh Daswani Bahamonde",
@@ -6151,8 +6151,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Peletier",
+      "Carlos Francia"
      ],
      "a": [
       "Hector Lopez",
@@ -6162,8 +6162,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ross Bienstock",
+      "Morgan Valencia King"
      ],
      "a": [
       "Jagat Patel",
@@ -6173,8 +6173,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Chuqui",
+      "George Lucas"
      ],
      "a": [
       "Paul Matzko",
@@ -6184,8 +6184,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Juan Uribe",
+      "William Dyott"
      ],
      "a": [
       "Apparao Avancha",
@@ -6195,8 +6195,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Peletier",
+      "Ross Bienstock"
      ],
      "a": [
       "Hector Lopez",
@@ -6206,8 +6206,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Morgan Valencia King",
+      "Juan Uribe"
      ],
      "a": [
       "Apparao Avancha",
@@ -6217,8 +6217,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "George Lucas",
+      "Bryan Armijos"
      ],
      "a": [
       "Salvatore Mautone",
@@ -6228,8 +6228,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "William Dyott",
+      "Edison Contreras"
      ],
      "a": [
       "Paul Matzko",
@@ -6239,8 +6239,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Peletier",
+      "Morgan Valencia King"
      ],
      "a": [
       "Hector Lopez",
@@ -6250,8 +6250,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ross Bienstock",
+      "Jason Chuqui"
      ],
      "a": [
       "Salvatore Mautone",
@@ -6261,8 +6261,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Juan Uribe",
+      "Carlos Francia"
      ],
      "a": [
       "Apparao Avancha",
@@ -6272,8 +6272,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "George Lucas",
+      "William Dyott"
      ],
      "a": [
       "Paul Matzko",
@@ -6283,8 +6283,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Peletier",
+      "Jason Chuqui"
      ],
      "a": [
       "Hector Lopez",
@@ -6294,8 +6294,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Morgan Valencia King",
+      "Carlos Francia"
      ],
      "a": [
       "Jagat Patel",
@@ -6305,8 +6305,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ross Bienstock",
+      "Edison Contreras"
      ],
      "a": [
       "Apparao Avancha",
@@ -6316,8 +6316,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Bryan Armijos",
+      "George Lucas"
      ],
      "a": [
       "Paul Matzko",
@@ -6751,8 +6751,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ed Knox",
+      "Marc Merriweather"
      ],
      "a": [
       "Juri Solano",
@@ -6762,8 +6762,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Peter Morello",
+      "Tommy Setiawan"
      ],
      "a": [
       "Ian Miguel De Los Reyes",
@@ -6773,8 +6773,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Andrew Lieberman",
+      "Geoffrey Baird"
      ],
      "a": [
       "Matthew Kwok",
@@ -6784,8 +6784,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Stanley Okpor",
+      "Ishan Neela"
      ],
      "a": [
       "Joshua Reyes",
@@ -6795,8 +6795,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Adarsh Nagare",
+      "Marc Merriweather"
      ],
      "a": [
       "Juri Solano",
@@ -6806,8 +6806,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Stanley Okpor",
+      "Mark Garner"
      ],
      "a": [
       "Alexey Kudymov",
@@ -6817,8 +6817,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Geoffrey Baird",
+      "Mark Husseini"
      ],
      "a": [
       "Matthew Kwok",
@@ -6828,8 +6828,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ishan Neela",
+      "Jake Denooyer"
      ],
      "a": [
       "Sudeep Sinha",
@@ -6839,8 +6839,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ed Knox",
+      "Peter Morello"
      ],
      "a": [
       "Juri Solano",
@@ -6850,8 +6850,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Denooyer",
+      "Marc Merriweather"
      ],
      "a": [
       "Ian Miguel De Los Reyes",
@@ -6861,8 +6861,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tommy Setiawan",
+      "Ishan Neela"
      ],
      "a": [
       "Thomas Kwok",
@@ -6872,8 +6872,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Andrew Lieberman",
+      "Mark Garner"
      ],
      "a": [
       "Bharat Yadav",
@@ -6883,8 +6883,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ed Knox",
+      "Tommy Setiawan"
      ],
      "a": [
       "Juri Solano",
@@ -6894,8 +6894,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Geoffrey Baird",
+      "Stanley Okpor"
      ],
      "a": [
       "Matthew Kwok",
@@ -6905,8 +6905,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ishan Neela",
+      "Mark Husseini"
      ],
      "a": [
       "Ian Miguel De Los Reyes",
@@ -6916,8 +6916,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Peter Morello",
+      "Adarsh Nagare"
      ],
      "a": [
       "Bharat Yadav",
@@ -6927,8 +6927,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Marc Merriweather",
+      "Andrew Lieberman"
      ],
      "a": [
       "Juri Solano",
@@ -6938,8 +6938,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Geoffrey Baird",
+      "Adarsh Nagare"
      ],
      "a": [
       "Matthew Kwok",
@@ -6949,8 +6949,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mark Husseini",
+      "Jake Denooyer"
      ],
      "a": [
       "Joshua Reyes",
@@ -6960,8 +6960,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mark Garner",
+      "Ishan Neela"
      ],
      "a": [
       "Alexey Kudymov",
@@ -6971,8 +6971,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Peter Morello",
+      "Marc Merriweather"
      ],
      "a": [
       "Juri Solano",
@@ -6982,8 +6982,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ed Knox",
+      "Andrew Lieberman"
      ],
      "a": [
       "Ian Miguel De Los Reyes",
@@ -6993,8 +6993,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tommy Setiawan",
+      "Mark Garner"
      ],
      "a": [
       "Joshua Reyes",
@@ -7004,8 +7004,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Denooyer",
+      "Stanley Okpor"
      ],
      "a": [
       "Jonathan Weisbrod",
@@ -7015,8 +7015,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Geoffrey Baird",
+      "Jake Denooyer"
      ],
      "a": [
       "Juri Solano",
@@ -7026,8 +7026,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Peter Morello",
+      "Mark Garner"
      ],
      "a": [
       "Ian Miguel De Los Reyes",
@@ -7037,8 +7037,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ed Knox",
+      "Adarsh Nagare"
      ],
      "a": [
       "Matthew Kwok",
@@ -7048,8 +7048,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mark Husseini",
+      "Stanley Okpor"
      ],
      "a": [
       "Jonathan Weisbrod",
@@ -7059,8 +7059,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ed Knox",
+      "Peter Morello"
      ],
      "a": [
       "Juri Solano",
@@ -7070,8 +7070,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Geoffrey Baird",
+      "Marc Merriweather"
      ],
      "a": [
       "Ian Miguel De Los Reyes",
@@ -7081,8 +7081,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Denooyer",
+      "Andrew Lieberman"
      ],
      "a": [
       "Matthew Kwok",
@@ -7092,8 +7092,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Adarsh Nagare",
+      "Tommy Setiawan"
      ],
      "a": [
       "Joshua Reyes",
@@ -7107,14 +7107,6 @@
    "week": 2,
    "home": "LBF Pickleball Buddies",
    "away": "Pickleball Kingdom Watchung",
-   "time": "2026-12-17T19:00:00",
-   "complete": false
-  },
-  {
-   "result": null,
-   "week": 2,
-   "home": "Picklr Exton",
-   "away": "Flemington",
    "time": "2026-12-17T19:00:00",
    "complete": false
   },
@@ -7139,6 +7131,14 @@
    "week": 2,
    "home": "Dill Dinkers Newport",
    "away": "Pickle House",
+   "time": "2026-12-17T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 2,
+   "home": "Picklr Exton",
+   "away": "Flemington",
    "time": "2026-12-17T19:30:00",
    "complete": false
   },
@@ -7265,14 +7265,6 @@
   {
    "result": null,
    "week": 7,
-   "home": "Flemington",
-   "away": "Picklr Exton",
-   "time": "2027-01-21T19:00:00",
-   "complete": false
-  },
-  {
-   "result": null,
-   "week": 7,
    "home": "Pickleball Kingdom Hamilton",
    "away": "Players Courtyard",
    "time": "2027-01-21T19:30:00",
@@ -7291,6 +7283,14 @@
    "week": 7,
    "home": "Pickleball Kingdom Watchung",
    "away": "Jersey Pickleball Club",
+   "time": "2027-01-21T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 7,
+   "home": "Flemington",
+   "away": "Picklr Exton",
    "time": "2027-01-21T19:30:00",
    "complete": false
   },
@@ -7738,7 +7738,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-09T20:42:02.346Z";
+  DATA.meta.asOf = "2026-12-10T02:42:01.503Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["8b1c2590"] = DATA;
