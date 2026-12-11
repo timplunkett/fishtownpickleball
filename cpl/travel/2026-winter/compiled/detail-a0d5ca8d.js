@@ -1,6 +1,6 @@
 (function () {
   const DETAILS = {
- "d0e2c1ea-529d-4364-b521-cb205ecdded3": {
+ "8d896637-2c2a-4541-9155-257bf5a37055": {
   "log": [
    {
     "week": 1,
@@ -8,9 +8,99 @@
     "homeAway": "H",
     "w": 7,
     "l": 0,
-    "gp": 8,
+    "gp": 7,
     "pf": 147,
-    "pa": 94,
+    "pa": 88,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     7,
+     0
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 28,
+    "teamGL": 4,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 1.8,
+    "confidence": 37,
+    "rank": 16,
+    "ratingGames": 7,
+    "strengthOfPartners": 2.1,
+    "strengthOfOpponents": -1.8
+   }
+  ],
+  "partners": []
+ },
+ "d0e2c1ea-529d-4364-b521-cb205ecdded3": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Allstar Pickler",
+    "homeAway": "H",
+    "w": 8,
+    "l": 0,
+    "gp": 8,
+    "pf": 168,
+    "pa": 111,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     8,
+     0
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 28,
+    "teamGL": 4,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 3.5,
+    "confidence": 39,
+    "rank": 1,
+    "ratingGames": 8,
+    "strengthOfPartners": 2.5,
+    "strengthOfOpponents": -0.1
+   }
+  ],
+  "partners": []
+ },
+ "583c5e68-0868-4a21-b1f0-0e68b9559476": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Philly",
+    "homeAway": "A",
+    "w": 7,
+    "l": 0,
+    "gp": 7,
+    "pf": 147,
+    "pa": 95,
     "mx": [
      0,
      0
@@ -24,8 +114,8 @@
      0
     ],
     "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 3,
+    "teamGW": 26,
+    "teamGL": 6,
     "sub": 0,
     "subFor": null
    }
@@ -35,12 +125,282 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 3.6,
-    "confidence": 36,
-    "rank": 1,
+    "rating": 2.7,
+    "confidence": 39,
+    "rank": 6,
     "ratingGames": 7,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": -0.7
+   }
+  ],
+  "partners": []
+ },
+ "5c9816a6-756b-4d45-803c-e38339915b28": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Philly",
+    "homeAway": "A",
+    "w": 7,
+    "l": 0,
+    "gp": 7,
+    "pf": 147,
+    "pa": 106,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     7,
+     0
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 26,
+    "teamGL": 6,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 2.1,
+    "confidence": 38,
+    "rank": 11,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": -1
+   }
+  ],
+  "partners": []
+ },
+ "89bdcff6-2fba-4bde-b831-872bf9ce7843": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Philly",
+    "homeAway": "A",
+    "w": 5,
+    "l": 0,
+    "gp": 5,
+    "pf": 105,
+    "pa": 83,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     0
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 26,
+    "teamGL": 6,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.6,
+    "confidence": 31,
+    "rank": 29,
+    "ratingGames": 5,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": -1.1
+   }
+  ],
+  "partners": []
+ },
+ "22123177-1eb2-4285-bc92-f75799e175dd": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Allstar Pickler",
+    "homeAway": "H",
+    "w": 7,
+    "l": 1,
+    "gp": 8,
+    "pf": 166,
+    "pa": 122,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     7,
+     1
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 28,
+    "teamGL": 4,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 3.3,
+    "confidence": 40,
+    "rank": 3,
+    "ratingGames": 8,
+    "strengthOfPartners": 2.2,
+    "strengthOfOpponents": 0.2
+   }
+  ],
+  "partners": []
+ },
+ "32ac3308-4ddd-496b-8942-ca2422322c06": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "H",
+    "w": 7,
+    "l": 1,
+    "gp": 8,
+    "pf": 166,
+    "pa": 126,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     7,
+     1
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 2.9,
+    "confidence": 43,
+    "rank": 5,
+    "ratingGames": 8,
+    "strengthOfPartners": -1.1,
+    "strengthOfOpponents": -0.5
+   }
+  ],
+  "partners": []
+ },
+ "1d63ce3d-20c2-40ae-94ca-e8e6e458004e": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Allstar Pickler",
+    "homeAway": "H",
+    "w": 7,
+    "l": 1,
+    "gp": 8,
+    "pf": 164,
+    "pa": 135,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     7,
+     1
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 28,
+    "teamGL": 4,
+    "sub": 1,
+    "subFor": "Pickle House"
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 3.5,
+    "confidence": 36,
+    "rank": 2,
+    "ratingGames": 8,
     "strengthOfPartners": 2.3,
-    "strengthOfOpponents": -0.3
+    "strengthOfOpponents": 1.1
+   }
+  ],
+  "partners": []
+ },
+ "40579892-d9bf-4d1d-9417-5830d5d45093": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Allstar Pickler",
+    "homeAway": "H",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 145,
+    "pa": 86,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 28,
+    "teamGL": 4,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 3,
+    "confidence": 39,
+    "rank": 4,
+    "ratingGames": 7,
+    "strengthOfPartners": 1.9,
+    "strengthOfOpponents": -1.6
    }
   ],
   "partners": []
@@ -52,25 +412,25 @@
     "opp": "Allstar Pickler",
     "homeAway": "H",
     "w": 6,
-    "l": 0,
+    "l": 1,
     "gp": 7,
-    "pf": 126,
-    "pa": 73,
+    "pf": 145,
+    "pa": 94,
     "mx": [
      0,
      0
     ],
     "gn": [
      6,
-     0
+     1
     ],
     "cl": [
      1,
-     0
+     1
     ],
     "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 3,
+    "teamGW": 28,
+    "teamGL": 4,
     "sub": 0,
     "subFor": null
    }
@@ -80,12 +440,102 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 2.7,
-    "confidence": 36,
-    "rank": 4,
-    "ratingGames": 6,
-    "strengthOfPartners": 2.2,
-    "strengthOfOpponents": -0.9
+    "rating": 2.3,
+    "confidence": 41,
+    "rank": 7,
+    "ratingGames": 7,
+    "strengthOfPartners": 2.1,
+    "strengthOfOpponents": -0.7
+   }
+  ],
+  "partners": []
+ },
+ "9ec39678-a120-45de-b8a5-897b8cf900cd": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Allstar Pickler",
+    "homeAway": "H",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 143,
+    "pa": 110,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 28,
+    "teamGL": 4,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 1.5,
+    "confidence": 41,
+    "rank": 18,
+    "ratingGames": 7,
+    "strengthOfPartners": 3.1,
+    "strengthOfOpponents": -0.5
+   }
+  ],
+  "partners": []
+ },
+ "fa43af77-3cd1-4e61-a8dc-bd714b65d517": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Philly",
+    "homeAway": "A",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 134,
+    "pa": 113,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 26,
+    "teamGL": 6,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 1.3,
+    "confidence": 39,
+    "rank": 23,
+    "ratingGames": 7,
+    "strengthOfPartners": 1.7,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": []
@@ -127,10 +577,145 @@
     "label": "1",
     "rating": 0.5,
     "confidence": 35,
-    "rank": 25,
+    "rank": 31,
     "ratingGames": 6,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": -0.7
+   }
+  ],
+  "partners": []
+ },
+ "75a01ddc-a43e-4853-bff8-5f88628c2204": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Philly",
+    "homeAway": "A",
+    "w": 5,
+    "l": 1,
+    "gp": 6,
+    "pf": 121,
+    "pa": 102,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     1
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 26,
+    "teamGL": 6,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.2,
+    "confidence": 34,
+    "rank": 43,
+    "ratingGames": 6,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": -1.3
+   }
+  ],
+  "partners": []
+ },
+ "5cd6231d-1bb7-4228-8d90-4a7c90a41d15": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Philly",
+    "homeAway": "A",
+    "w": 5,
+    "l": 1,
+    "gp": 6,
+    "pf": 118,
+    "pa": 107,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     1
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 26,
+    "teamGL": 6,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.3,
+    "confidence": 34,
+    "rank": 34,
+    "ratingGames": 6,
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": -0.7
+   }
+  ],
+  "partners": []
+ },
+ "6774a445-ef5d-478f-a7ca-d77c9217d1aa": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Allstar Pickler",
+    "homeAway": "H",
+    "w": 4,
+    "l": 1,
+    "gp": 5,
+    "pf": 103,
+    "pa": 78,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     1
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 28,
+    "teamGL": 4,
+    "sub": 1,
+    "subFor": "Pickle House"
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.1,
+    "confidence": 32,
+    "rank": 40,
+    "ratingGames": 5,
+    "strengthOfPartners": 2.5,
+    "strengthOfOpponents": -1.4
    }
   ],
   "partners": []
@@ -172,7 +757,7 @@
     "label": "1",
     "rating": -0.5,
     "confidence": 29,
-    "rank": 39,
+    "rank": 49,
     "ratingGames": 5,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": -1.2
@@ -180,32 +765,32 @@
   ],
   "partners": []
  },
- "89bdcff6-2fba-4bde-b831-872bf9ce7843": {
+ "37acfc18-a8d1-4ea0-8c21-0d830c9f4f90": {
   "log": [
    {
     "week": 1,
-    "opp": "Bounce Philly",
-    "homeAway": "A",
-    "w": 4,
-    "l": 0,
-    "gp": 5,
-    "pf": 84,
-    "pa": 66,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "H",
+    "w": 6,
+    "l": 2,
+    "gp": 8,
+    "pf": 156,
+    "pa": 126,
     "mx": [
      0,
      0
     ],
     "gn": [
-     4,
-     0
+     6,
+     2
     ],
     "cl": [
      1,
      0
     ],
     "teamRes": "W",
-    "teamGW": 18,
-    "teamGL": 6,
+    "teamGW": 20,
+    "teamGL": 12,
     "sub": 0,
     "subFor": null
    }
@@ -215,132 +800,42 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.9,
-    "confidence": 27,
-    "rank": 24,
-    "ratingGames": 4,
-    "strengthOfPartners": 0.7,
+    "rating": 0.7,
+    "confidence": 43,
+    "rank": 27,
+    "ratingGames": 8,
+    "strengthOfPartners": 0.5,
     "strengthOfOpponents": -0.8
    }
   ],
   "partners": []
  },
- "22123177-1eb2-4285-bc92-f75799e175dd": {
+ "0cb538a5-0d5d-47a7-b854-38394ac9652f": {
   "log": [
    {
     "week": 1,
-    "opp": "Allstar Pickler",
+    "opp": "Pickleball Kingdom Tinton Falls",
     "homeAway": "H",
     "w": 6,
-    "l": 1,
+    "l": 2,
     "gp": 8,
-    "pf": 145,
-    "pa": 106,
+    "pf": 159,
+    "pa": 133,
     "mx": [
      0,
      0
     ],
     "gn": [
      6,
-     1
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 3.3,
-    "confidence": 37,
-    "rank": 3,
-    "ratingGames": 7,
-    "strengthOfPartners": 2.5,
-    "strengthOfOpponents": 0.4
-   }
-  ],
-  "partners": []
- },
- "1d63ce3d-20c2-40ae-94ca-e8e6e458004e": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Allstar Pickler",
-    "homeAway": "H",
-    "w": 6,
-    "l": 1,
-    "gp": 8,
-    "pf": 143,
-    "pa": 118,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     6,
-     1
+     2
     ],
     "cl": [
      2,
      0
     ],
     "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 3,
-    "sub": 1,
-    "subFor": "Pickle House"
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 3.5,
-    "confidence": 33,
-    "rank": 2,
-    "ratingGames": 7,
-    "strengthOfPartners": 2.2,
-    "strengthOfOpponents": 1.1
-   }
-  ],
-  "partners": []
- },
- "40579892-d9bf-4d1d-9417-5830d5d45093": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Allstar Pickler",
-    "homeAway": "H",
-    "w": 5,
-    "l": 1,
-    "gp": 7,
-    "pf": 124,
-    "pa": 79,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     1
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 3,
+    "teamGW": 20,
+    "teamGL": 12,
     "sub": 0,
     "subFor": null
    }
@@ -350,12 +845,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 2.6,
-    "confidence": 36,
-    "rank": 5,
-    "ratingGames": 6,
-    "strengthOfPartners": 2.1,
-    "strengthOfOpponents": -1.5
+    "rating": 1.5,
+    "confidence": 40,
+    "rank": 19,
+    "ratingGames": 8,
+    "strengthOfPartners": -1.1,
+    "strengthOfOpponents": -1.2
    }
   ],
   "partners": []
@@ -367,25 +862,25 @@
     "opp": "Allstar Pickler",
     "homeAway": "H",
     "w": 5,
-    "l": 1,
+    "l": 2,
     "gp": 7,
-    "pf": 124,
-    "pa": 79,
+    "pf": 143,
+    "pa": 100,
     "mx": [
      0,
      0
     ],
     "gn": [
      5,
-     1
+     2
     ],
     "cl": [
      0,
-     1
+     2
     ],
     "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 3,
+    "teamGW": 28,
+    "teamGL": 4,
     "sub": 0,
     "subFor": null
    }
@@ -395,102 +890,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.8,
-    "confidence": 37,
-    "rank": 12,
-    "ratingGames": 6,
+    "rating": 1.5,
+    "confidence": 40,
+    "rank": 20,
+    "ratingGames": 7,
     "strengthOfPartners": 2.8,
-    "strengthOfOpponents": -0.9
-   }
-  ],
-  "partners": []
- },
- "8d896637-2c2a-4541-9155-257bf5a37055": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Allstar Pickler",
-    "homeAway": "H",
-    "w": 5,
-    "l": 0,
-    "gp": 7,
-    "pf": 105,
-    "pa": 62,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     0
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.6,
-    "confidence": 30,
-    "rank": 17,
-    "ratingGames": 5,
-    "strengthOfPartners": 2.5,
-    "strengthOfOpponents": -1.7
-   }
-  ],
-  "partners": []
- },
- "583c5e68-0868-4a21-b1f0-0e68b9559476": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Bounce Philly",
-    "homeAway": "A",
-    "w": 5,
-    "l": 0,
-    "gp": 7,
-    "pf": 105,
-    "pa": 71,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     0
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 18,
-    "teamGL": 6,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 2.3,
-    "confidence": 32,
-    "rank": 7,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.9,
-    "strengthOfOpponents": -0.4
+    "strengthOfOpponents": -0.6
    }
   ],
   "partners": []
@@ -532,7 +937,7 @@
     "label": "1",
     "rating": 2.3,
     "confidence": 39,
-    "rank": 6,
+    "rank": 8,
     "ratingGames": 7,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.3
@@ -540,76 +945,31 @@
   ],
   "partners": []
  },
- "9ec39678-a120-45de-b8a5-897b8cf900cd": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Allstar Pickler",
-    "homeAway": "H",
-    "w": 5,
-    "l": 1,
-    "gp": 7,
-    "pf": 122,
-    "pa": 94,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     1
-    ],
-    "cl": [
-     2,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 3,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.7,
-    "confidence": 37,
-    "rank": 14,
-    "ratingGames": 6,
-    "strengthOfPartners": 3,
-    "strengthOfOpponents": -0.3
-   }
-  ],
-  "partners": []
- },
- "5c9816a6-756b-4d45-803c-e38339915b28": {
+ "12584e84-045d-4de1-8edc-7ccbcb1ee27a": {
   "log": [
    {
     "week": 1,
     "opp": "Bounce Philly",
     "homeAway": "A",
     "w": 5,
-    "l": 0,
+    "l": 2,
     "gp": 7,
-    "pf": 105,
-    "pa": 87,
+    "pf": 141,
+    "pa": 128,
     "mx": [
      0,
      0
     ],
     "gn": [
      5,
-     0
+     2
     ],
     "cl": [
-     2,
-     0
+     1,
+     1
     ],
     "teamRes": "W",
-    "teamGW": 18,
+    "teamGW": 26,
     "teamGL": 6,
     "sub": 0,
     "subFor": null
@@ -620,41 +980,41 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.4,
-    "confidence": 30,
-    "rank": 20,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.8,
-    "strengthOfOpponents": -0.5
+    "rating": 1.9,
+    "confidence": 37,
+    "rank": 15,
+    "ratingGames": 7,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": []
  },
- "75a01ddc-a43e-4853-bff8-5f88628c2204": {
+ "c929f42d-6fd4-4034-888e-ad456cda3063": {
   "log": [
    {
     "week": 1,
     "opp": "Bounce Philly",
     "homeAway": "A",
     "w": 4,
-    "l": 1,
+    "l": 2,
     "gp": 6,
-    "pf": 100,
-    "pa": 88,
+    "pf": 113,
+    "pa": 95,
     "mx": [
      0,
      0
     ],
     "gn": [
      4,
-     1
+     2
     ],
     "cl": [
      2,
      0
     ],
     "teamRes": "W",
-    "teamGW": 18,
+    "teamGW": 26,
     "teamGL": 6,
     "sub": 0,
     "subFor": null
@@ -665,12 +1025,57 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.1,
-    "confidence": 31,
-    "rank": 34,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.6,
-    "strengthOfOpponents": -1.1
+    "rating": 0.5,
+    "confidence": 36,
+    "rank": 30,
+    "ratingGames": 6,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": -0.9
+   }
+  ],
+  "partners": []
+ },
+ "fbbe5ed6-1d46-48b3-9461-5922944a1016": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Philly",
+    "homeAway": "A",
+    "w": 4,
+    "l": 2,
+    "gp": 6,
+    "pf": 119,
+    "pa": 101,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     2
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 26,
+    "teamGL": 6,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 1.3,
+    "confidence": 34,
+    "rank": 24,
+    "ratingGames": 6,
+    "strengthOfPartners": 1.5,
+    "strengthOfOpponents": 0
    }
   ],
   "partners": []
@@ -712,7 +1117,7 @@
     "label": "1",
     "rating": 0.2,
     "confidence": 36,
-    "rank": 27,
+    "rank": 36,
     "ratingGames": 6,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.2
@@ -757,7 +1162,7 @@
     "label": "1",
     "rating": -0.8,
     "confidence": 35,
-    "rank": 45,
+    "rank": 56,
     "ratingGames": 6,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": -0.3
@@ -802,7 +1207,7 @@
     "label": "1",
     "rating": -1,
     "confidence": 35,
-    "rank": 48,
+    "rank": 59,
     "ratingGames": 6,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": -0.5
@@ -810,34 +1215,34 @@
   ],
   "partners": []
  },
- "6774a445-ef5d-478f-a7ca-d77c9217d1aa": {
+ "47191c01-c627-48e1-aeae-9745695957d9": {
   "log": [
    {
     "week": 1,
-    "opp": "Allstar Pickler",
+    "opp": "Pickleball Kingdom Tinton Falls",
     "homeAway": "H",
-    "w": 3,
-    "l": 1,
-    "gp": 5,
-    "pf": 82,
-    "pa": 59,
+    "w": 5,
+    "l": 3,
+    "gp": 8,
+    "pf": 154,
+    "pa": 132,
     "mx": [
      0,
      0
     ],
     "gn": [
-     3,
-     1
+     5,
+     3
     ],
     "cl": [
      0,
      1
     ],
     "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 3,
-    "sub": 1,
-    "subFor": "Pickle House"
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -845,12 +1250,147 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.1,
-    "confidence": 27,
-    "rank": 30,
-    "ratingGames": 4,
-    "strengthOfPartners": 2.6,
-    "strengthOfOpponents": -1.5
+    "rating": 0.9,
+    "confidence": 41,
+    "rank": 26,
+    "ratingGames": 8,
+    "strengthOfPartners": -1.5,
+    "strengthOfOpponents": -1
+   }
+  ],
+  "partners": []
+ },
+ "2db0eb6d-a738-4daa-9be3-8e7a535330ba": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "H",
+    "w": 5,
+    "l": 3,
+    "gp": 8,
+    "pf": 155,
+    "pa": 143,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     3
+    ],
+    "cl": [
+     3,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -1.4,
+    "confidence": 41,
+    "rank": 65,
+    "ratingGames": 8,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": -0.9
+   }
+  ],
+  "partners": []
+ },
+ "5ccee070-0af8-4363-9ddb-6ce8ebce098f": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "H",
+    "w": 5,
+    "l": 3,
+    "gp": 8,
+    "pf": 145,
+    "pa": 142,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     3
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.2,
+    "confidence": 42,
+    "rank": 41,
+    "ratingGames": 8,
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": -0.9
+   }
+  ],
+  "partners": []
+ },
+ "2935d0db-6050-4349-9c2e-a4adf18e32f0": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "The Club at Marlboro",
+    "homeAway": "A",
+    "w": 4,
+    "l": 3,
+    "gp": 7,
+    "pf": 140,
+    "pa": 117,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     3
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.7,
+    "confidence": 37,
+    "rank": 28,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.9,
+    "strengthOfOpponents": -1.1
    }
   ],
   "partners": []
@@ -862,25 +1402,25 @@
     "opp": "Bounce Malvern",
     "homeAway": "H",
     "w": 4,
-    "l": 1,
+    "l": 3,
     "gp": 7,
-    "pf": 101,
-    "pa": 75,
+    "pf": 139,
+    "pa": 117,
     "mx": [
      0,
      0
     ],
     "gn": [
      4,
-     1
+     3
     ],
     "cl": [
      0,
-     0
+     2
     ],
     "teamRes": "L",
     "teamGW": 6,
-    "teamGL": 18,
+    "teamGL": 26,
     "sub": 1,
     "subFor": "Bounce Philly"
    }
@@ -890,12 +1430,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 2.2,
-    "confidence": 30,
-    "rank": 9,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.8,
-    "strengthOfOpponents": 0.6
+    "rating": 2,
+    "confidence": 35,
+    "rank": 13,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": []
@@ -937,55 +1477,10 @@
     "label": "1",
     "rating": 1.2,
     "confidence": 35,
-    "rank": 21,
+    "rank": 25,
     "ratingGames": 7,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": -0.3
-   }
-  ],
-  "partners": []
- },
- "fa43af77-3cd1-4e61-a8dc-bd714b65d517": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Bounce Philly",
-    "homeAway": "A",
-    "w": 4,
-    "l": 1,
-    "gp": 7,
-    "pf": 92,
-    "pa": 82,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     4,
-     1
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 18,
-    "teamGL": 6,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.2,
-    "confidence": 32,
-    "rank": 22,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.2,
-    "strengthOfOpponents": 0.2
    }
   ],
   "partners": []
@@ -1027,7 +1522,7 @@
     "label": "1",
     "rating": 1.6,
     "confidence": 37,
-    "rank": 16,
+    "rank": 17,
     "ratingGames": 7,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.8
@@ -1072,10 +1567,145 @@
     "label": "1",
     "rating": 0.1,
     "confidence": 37,
-    "rank": 29,
+    "rank": 37,
     "ratingGames": 7,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.4
+   }
+  ],
+  "partners": []
+ },
+ "4d576bb5-e9e5-4ad1-a18f-022508c6a161": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Philly",
+    "homeAway": "A",
+    "w": 4,
+    "l": 3,
+    "gp": 7,
+    "pf": 125,
+    "pa": 134,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     3
+    ],
+    "cl": [
+     3,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 26,
+    "teamGL": 6,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.2,
+    "confidence": 36,
+    "rank": 42,
+    "ratingGames": 7,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 0.5
+   }
+  ],
+  "partners": []
+ },
+ "2138af89-34bc-4ee2-9955-ff16f0997031": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "H",
+    "w": 4,
+    "l": 4,
+    "gp": 8,
+    "pf": 147,
+    "pa": 138,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     4
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.3,
+    "confidence": 40,
+    "rank": 32,
+    "ratingGames": 8,
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": -0.7
+   }
+  ],
+  "partners": []
+ },
+ "8be66311-db78-4041-ae94-42ca6f53d77d": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "The Club at Marlboro",
+    "homeAway": "A",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 115,
+    "pa": 106,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     3
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.3,
+    "confidence": 36,
+    "rank": 33,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.9,
+    "strengthOfOpponents": -0.7
    }
   ],
   "partners": []
@@ -1117,145 +1747,10 @@
     "label": "1",
     "rating": 0.3,
     "confidence": 34,
-    "rank": 26,
+    "rank": 35,
     "ratingGames": 6,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": -0.4
-   }
-  ],
-  "partners": []
- },
- "fbbe5ed6-1d46-48b3-9461-5922944a1016": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Bounce Philly",
-    "homeAway": "A",
-    "w": 3,
-    "l": 2,
-    "gp": 6,
-    "pf": 98,
-    "pa": 92,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     2
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 18,
-    "teamGL": 6,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.1,
-    "confidence": 31,
-    "rank": 23,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.8,
-    "strengthOfOpponents": 0.3
-   }
-  ],
-  "partners": []
- },
- "5cd6231d-1bb7-4228-8d90-4a7c90a41d15": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Bounce Philly",
-    "homeAway": "A",
-    "w": 3,
-    "l": 1,
-    "gp": 6,
-    "pf": 76,
-    "pa": 71,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     1
-    ],
-    "cl": [
-     1,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 18,
-    "teamGL": 6,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.2,
-    "confidence": 27,
-    "rank": 28,
-    "ratingGames": 4,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": -0.6
-   }
-  ],
-  "partners": []
- },
- "c929f42d-6fd4-4034-888e-ad456cda3063": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Bounce Philly",
-    "homeAway": "A",
-    "w": 3,
-    "l": 2,
-    "gp": 6,
-    "pf": 92,
-    "pa": 90,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     2
-    ],
-    "cl": [
-     2,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 18,
-    "teamGL": 6,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.1,
-    "confidence": 32,
-    "rank": 32,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.7,
-    "strengthOfOpponents": -0.5
    }
   ],
   "partners": []
@@ -1297,10 +1792,100 @@
     "label": "1",
     "rating": -0.4,
     "confidence": 33,
-    "rank": 36,
+    "rank": 46,
     "ratingGames": 6,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": -0.3
+   }
+  ],
+  "partners": []
+ },
+ "7a2cb26b-6e52-4dbd-bab4-83536f4500bb": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "The Club at Marlboro",
+    "homeAway": "A",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 110,
+    "pa": 117,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     3
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.8,
+    "confidence": 36,
+    "rank": 55,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.8,
+    "strengthOfOpponents": 0.1
+   }
+  ],
+  "partners": []
+ },
+ "ac5e76e4-8200-438e-b915-ee397f9af45c": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "The Club at Marlboro",
+    "homeAway": "A",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 100,
+    "pa": 111,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     3
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.5,
+    "confidence": 35,
+    "rank": 48,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.7,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": []
@@ -1357,17 +1942,17 @@
     "opp": "Bounce Malvern",
     "homeAway": "H",
     "w": 3,
-    "l": 3,
+    "l": 4,
     "gp": 7,
-    "pf": 114,
-    "pa": 106,
+    "pf": 130,
+    "pa": 127,
     "mx": [
      0,
      0
     ],
     "gn": [
      3,
-     3
+     4
     ],
     "cl": [
      1,
@@ -1375,7 +1960,7 @@
     ],
     "teamRes": "L",
     "teamGW": 6,
-    "teamGL": 18,
+    "teamGL": 26,
     "sub": 0,
     "subFor": null
    }
@@ -1385,57 +1970,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 2.2,
-    "confidence": 34,
-    "rank": 8,
-    "ratingGames": 6,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": 1.2
-   }
-  ],
-  "partners": []
- },
- "12584e84-045d-4de1-8edc-7ccbcb1ee27a": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Bounce Philly",
-    "homeAway": "A",
-    "w": 3,
-    "l": 2,
-    "gp": 7,
-    "pf": 99,
-    "pa": 93,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     2
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 18,
-    "teamGL": 6,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.8,
-    "confidence": 30,
-    "rank": 13,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.3,
-    "strengthOfOpponents": 1
+    "rating": 2.3,
+    "confidence": 37,
+    "rank": 9,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": 1.5
    }
   ],
   "partners": []
@@ -1477,10 +2017,100 @@
     "label": "1",
     "rating": 1.4,
     "confidence": 36,
-    "rank": 19,
+    "rank": 21,
     "ratingGames": 7,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 1.1
+   }
+  ],
+  "partners": []
+ },
+ "218e6e5d-e016-4509-9642-c40f2304d76b": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "The Club at Marlboro",
+    "homeAway": "A",
+    "w": 3,
+    "l": 4,
+    "gp": 7,
+    "pf": 114,
+    "pa": 127,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     4
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -1.1,
+    "confidence": 40,
+    "rank": 62,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.7,
+    "strengthOfOpponents": -0.3
+   }
+  ],
+  "partners": []
+ },
+ "2b001a36-d13c-42fa-ae50-c9cc2f1aeb4e": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickle House",
+    "homeAway": "A",
+    "w": 3,
+    "l": 4,
+    "gp": 7,
+    "pf": 126,
+    "pa": 139,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     4
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 4,
+    "teamGL": 28,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 2,
+    "confidence": 37,
+    "rank": 12,
+    "ratingGames": 7,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 2.5
    }
   ],
   "partners": []
@@ -1522,7 +2152,7 @@
     "label": "1",
     "rating": -1.4,
     "confidence": 31,
-    "rank": 52,
+    "rank": 66,
     "ratingGames": 5,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": -0.6
@@ -1567,55 +2197,10 @@
     "label": "1",
     "rating": -0.6,
     "confidence": 35,
-    "rank": 42,
+    "rank": 52,
     "ratingGames": 6,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": -0.5
-   }
-  ],
-  "partners": []
- },
- "b312fbd5-22d1-4445-bff8-9bf18d762438": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Bounce Malvern",
-    "homeAway": "H",
-    "w": 2,
-    "l": 3,
-    "gp": 6,
-    "pf": 94,
-    "pa": 92,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     2,
-     3
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 6,
-    "teamGL": 18,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.1,
-    "confidence": 31,
-    "rank": 33,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.2
    }
   ],
   "partners": []
@@ -1657,10 +2242,100 @@
     "label": "1",
     "rating": -1.1,
     "confidence": 35,
-    "rank": 51,
+    "rank": 64,
     "ratingGames": 6,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -0.4
+   }
+  ],
+  "partners": []
+ },
+ "b312fbd5-22d1-4445-bff8-9bf18d762438": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Malvern",
+    "homeAway": "H",
+    "w": 2,
+    "l": 4,
+    "gp": 6,
+    "pf": 108,
+    "pa": 113,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     4
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 6,
+    "teamGL": 26,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.1,
+    "confidence": 35,
+    "rank": 39,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.5,
+    "strengthOfOpponents": 0.4
+   }
+  ],
+  "partners": []
+ },
+ "77c32d66-d466-4308-9c45-1639e1925b70": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "The Club at Marlboro",
+    "homeAway": "A",
+    "w": 2,
+    "l": 4,
+    "gp": 6,
+    "pf": 108,
+    "pa": 120,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     4
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -2.5,
+    "confidence": 33,
+    "rank": 72,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.6,
+    "strengthOfOpponents": -1
    }
   ],
   "partners": []
@@ -1702,7 +2377,7 @@
     "label": "1",
     "rating": 0,
     "confidence": 34,
-    "rank": 31,
+    "rank": 38,
     "ratingGames": 6,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 0.7
@@ -1747,7 +2422,7 @@
     "label": "1",
     "rating": -1.7,
     "confidence": 33,
-    "rank": 54,
+    "rank": 68,
     "ratingGames": 6,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": -0.4
@@ -1792,10 +2467,55 @@
     "label": "1",
     "rating": -1,
     "confidence": 30,
-    "rank": 50,
+    "rank": 60,
     "ratingGames": 6,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 1
+   }
+  ],
+  "partners": []
+ },
+ "be531df0-e305-4ae2-b203-becfa490f719": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "The Club at Marlboro",
+    "homeAway": "A",
+    "w": 2,
+    "l": 5,
+    "gp": 7,
+    "pf": 115,
+    "pa": 138,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     5
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -1.1,
+    "confidence": 38,
+    "rank": 63,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.7,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": []
@@ -1807,17 +2527,17 @@
     "opp": "Bounce Malvern",
     "homeAway": "H",
     "w": 2,
-    "l": 3,
+    "l": 5,
     "gp": 7,
-    "pf": 90,
-    "pa": 96,
+    "pf": 114,
+    "pa": 138,
     "mx": [
      0,
      0
     ],
     "gn": [
      2,
-     3
+     5
     ],
     "cl": [
      0,
@@ -1825,7 +2545,7 @@
     ],
     "teamRes": "L",
     "teamGW": 6,
-    "teamGL": 18,
+    "teamGL": 26,
     "sub": 0,
     "subFor": null
    }
@@ -1835,87 +2555,42 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.1,
-    "confidence": 30,
-    "rank": 35,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.1,
-    "strengthOfOpponents": 1
+    "rating": -0.5,
+    "confidence": 39,
+    "rank": 47,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 1.4
    }
   ],
   "partners": []
  },
- "4d576bb5-e9e5-4ad1-a18f-022508c6a161": {
+ "981135da-5a2e-412e-8027-db5a4fdf09c0": {
   "log": [
    {
     "week": 1,
-    "opp": "Bounce Philly",
+    "opp": "The Club at Marlboro",
     "homeAway": "A",
     "w": 2,
-    "l": 3,
+    "l": 5,
     "gp": 7,
-    "pf": 83,
-    "pa": 96,
+    "pf": 110,
+    "pa": 137,
     "mx": [
      0,
      0
     ],
     "gn": [
      2,
-     3
+     5
     ],
     "cl": [
-     1,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 18,
-    "teamGL": 6,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.4,
-    "confidence": 31,
-    "rank": 37,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.1,
-    "strengthOfOpponents": 0.7
-   }
-  ],
-  "partners": []
- },
- "2b001a36-d13c-42fa-ae50-c9cc2f1aeb4e": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickle House",
-    "homeAway": "A",
-    "w": 2,
-    "l": 4,
-    "gp": 7,
-    "pf": 105,
-    "pa": 120,
-    "mx": [
      0,
      0
-    ],
-    "gn": [
-     2,
-     4
-    ],
-    "cl": [
-     1,
-     1
     ],
     "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 24,
+    "teamGW": 12,
+    "teamGL": 20,
     "sub": 0,
     "subFor": null
    }
@@ -1925,12 +2600,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.7,
-    "confidence": 32,
-    "rank": 15,
-    "ratingGames": 6,
-    "strengthOfPartners": 0.3,
-    "strengthOfOpponents": 2.7
+    "rating": -0.9,
+    "confidence": 35,
+    "rank": 57,
+    "ratingGames": 7,
+    "strengthOfPartners": -1.1,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -1942,25 +2617,25 @@
     "opp": "Pickle House",
     "homeAway": "A",
     "w": 2,
-    "l": 5,
+    "l": 6,
     "gp": 8,
-    "pf": 124,
-    "pa": 141,
+    "pf": 141,
+    "pa": 162,
     "mx": [
      0,
      0
     ],
     "gn": [
      2,
-     5
+     6
     ],
     "cl": [
      1,
      2
     ],
     "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 24,
+    "teamGW": 4,
+    "teamGL": 28,
     "sub": 0,
     "subFor": null
    }
@@ -1970,12 +2645,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 2,
-    "confidence": 37,
-    "rank": 11,
-    "ratingGames": 7,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 2.6
+    "rating": 1.9,
+    "confidence": 40,
+    "rank": 14,
+    "ratingGames": 8,
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": 2.7
    }
   ],
   "partners": []
@@ -2017,7 +2692,7 @@
     "label": "1",
     "rating": -0.9,
     "confidence": 28,
-    "rank": 47,
+    "rank": 58,
     "ratingGames": 4,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": 0.1
@@ -2025,32 +2700,32 @@
   ],
   "partners": []
  },
- "3bb1ed96-5e87-4701-9a91-35464c003b6f": {
+ "44a54409-964b-44ae-a670-c69f7edf9600": {
   "log": [
    {
     "week": 1,
-    "opp": "Bounce Malvern",
+    "opp": "Pickleball Kingdom Tinton Falls",
     "homeAway": "H",
-    "w": 1,
-    "l": 3,
-    "gp": 6,
-    "pf": 72,
-    "pa": 82,
+    "w": 2,
+    "l": 6,
+    "gp": 8,
+    "pf": 130,
+    "pa": 162,
     "mx": [
      0,
      0
     ],
     "gn": [
-     1,
-     3
+     2,
+     6
     ],
     "cl": [
-     1,
-     1
+     0,
+     2
     ],
-    "teamRes": "L",
-    "teamGW": 6,
-    "teamGL": 18,
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
     "sub": 0,
     "subFor": null
    }
@@ -2060,12 +2735,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.4,
-    "confidence": 27,
-    "rank": 38,
-    "ratingGames": 4,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0.8
+    "rating": -5.2,
+    "confidence": 38,
+    "rank": 77,
+    "ratingGames": 8,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": -0.7
    }
   ],
   "partners": []
@@ -2107,10 +2782,145 @@
     "label": "1",
     "rating": -3,
     "confidence": 35,
-    "rank": 57,
+    "rank": 75,
     "ratingGames": 6,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": -0.6
+   }
+  ],
+  "partners": []
+ },
+ "3bb1ed96-5e87-4701-9a91-35464c003b6f": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Malvern",
+    "homeAway": "H",
+    "w": 1,
+    "l": 5,
+    "gp": 6,
+    "pf": 106,
+    "pa": 124,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     5
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 6,
+    "teamGL": 26,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.6,
+    "confidence": 37,
+    "rank": 50,
+    "ratingGames": 6,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 1
+   }
+  ],
+  "partners": []
+ },
+ "3a71fcfb-81a0-45b4-b3fa-f52cc9cba49d": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "The Club at Marlboro",
+    "homeAway": "A",
+    "w": 1,
+    "l": 5,
+    "gp": 6,
+    "pf": 96,
+    "pa": 117,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     5
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -1.9,
+    "confidence": 36,
+    "rank": 69,
+    "ratingGames": 6,
+    "strengthOfPartners": -1.2,
+    "strengthOfOpponents": -0.3
+   }
+  ],
+  "partners": []
+ },
+ "957ef2de-1e80-4ec9-b5cd-96d11bef6383": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "The Club at Marlboro",
+    "homeAway": "A",
+    "w": 1,
+    "l": 5,
+    "gp": 6,
+    "pf": 94,
+    "pa": 122,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     5
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 12,
+    "teamGL": 20,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.7,
+    "confidence": 33,
+    "rank": 53,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.7,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": []
@@ -2122,54 +2932,9 @@
     "opp": "Pickle House",
     "homeAway": "A",
     "w": 1,
-    "l": 4,
-    "gp": 6,
-    "pf": 66,
-    "pa": 103,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     1,
-     4
-    ],
-    "cl": [
-     1,
-     0
-    ],
-    "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 24,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -3,
-    "confidence": 30,
-    "rank": 58,
-    "ratingGames": 5,
-    "strengthOfPartners": -1.1,
-    "strengthOfOpponents": 1.8
-   }
-  ],
-  "partners": []
- },
- "762e975c-b3df-450e-a9c9-e502fcb2870e": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickle House",
-    "homeAway": "A",
-    "w": 1,
     "l": 5,
-    "gp": 7,
-    "pf": 80,
+    "gp": 6,
+    "pf": 82,
     "pa": 124,
     "mx": [
      0,
@@ -2184,8 +2949,8 @@
      0
     ],
     "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 24,
+    "teamGW": 4,
+    "teamGL": 28,
     "sub": 0,
     "subFor": null
    }
@@ -2195,12 +2960,102 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.6,
+    "rating": -2.7,
     "confidence": 35,
-    "rank": 41,
+    "rank": 73,
     "ratingGames": 6,
-    "strengthOfPartners": -0.5,
-    "strengthOfOpponents": 2.4
+    "strengthOfPartners": -1,
+    "strengthOfOpponents": 1.9
+   }
+  ],
+  "partners": []
+ },
+ "81aa351b-a41c-4bed-9678-59a55c35b0a4": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickle House",
+    "homeAway": "A",
+    "w": 1,
+    "l": 6,
+    "gp": 7,
+    "pf": 115,
+    "pa": 145,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     6
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 4,
+    "teamGL": 28,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.3,
+    "confidence": 40,
+    "rank": 44,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 2.1
+   }
+  ],
+  "partners": []
+ },
+ "762e975c-b3df-450e-a9c9-e502fcb2870e": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickle House",
+    "homeAway": "A",
+    "w": 1,
+    "l": 6,
+    "gp": 7,
+    "pf": 96,
+    "pa": 145,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     6
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 4,
+    "teamGL": 28,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.4,
+    "confidence": 38,
+    "rank": 45,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.9,
+    "strengthOfOpponents": 2.3
    }
   ],
   "partners": []
@@ -2212,25 +3067,25 @@
     "opp": "Bounce Malvern",
     "homeAway": "H",
     "w": 0,
-    "l": 4,
+    "l": 6,
     "gp": 6,
-    "pf": 67,
-    "pa": 84,
+    "pf": 102,
+    "pa": 126,
     "mx": [
      0,
      0
     ],
     "gn": [
      0,
-     4
+     6
     ],
     "cl": [
      0,
-     1
+     2
     ],
     "teamRes": "L",
     "teamGW": 6,
-    "teamGL": 18,
+    "teamGL": 26,
     "sub": 0,
     "subFor": null
    }
@@ -2240,57 +3095,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.5,
-    "confidence": 27,
-    "rank": 40,
-    "ratingGames": 4,
-    "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 1
-   }
-  ],
-  "partners": []
- },
- "b104bb38-14f6-40b1-8666-faf327d5f415": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Bounce Malvern",
-    "homeAway": "H",
-    "w": 0,
-    "l": 5,
-    "gp": 6,
-    "pf": 82,
-    "pa": 105,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     0,
-     5
-    ],
-    "cl": [
-     0,
-     3
-    ],
-    "teamRes": "L",
-    "teamGW": 6,
-    "teamGL": 18,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -1,
-    "confidence": 31,
-    "rank": 49,
-    "ratingGames": 5,
-    "strengthOfPartners": -1,
-    "strengthOfOpponents": 1
+    "rating": -0.6,
+    "confidence": 35,
+    "rank": 51,
+    "ratingGames": 6,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 1.3
    }
   ],
   "partners": []
@@ -2302,17 +3112,17 @@
     "opp": "Bounce Malvern",
     "homeAway": "H",
     "w": 0,
-    "l": 4,
+    "l": 6,
     "gp": 6,
-    "pf": 61,
-    "pa": 84,
+    "pf": 92,
+    "pa": 126,
     "mx": [
      0,
      0
     ],
     "gn": [
      0,
-     4
+     6
     ],
     "cl": [
      0,
@@ -2320,7 +3130,7 @@
     ],
     "teamRes": "L",
     "teamGW": 6,
-    "teamGL": 18,
+    "teamGL": 26,
     "sub": 0,
     "subFor": null
    }
@@ -2331,11 +3141,56 @@
     "seq": 0,
     "label": "1",
     "rating": -2.7,
-    "confidence": 26,
-    "rank": 55,
-    "ratingGames": 4,
+    "confidence": 34,
+    "rank": 74,
+    "ratingGames": 6,
     "strengthOfPartners": -1.1,
-    "strengthOfOpponents": 0.3
+    "strengthOfOpponents": 0.6
+   }
+  ],
+  "partners": []
+ },
+ "b104bb38-14f6-40b1-8666-faf327d5f415": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Malvern",
+    "homeAway": "H",
+    "w": 0,
+    "l": 6,
+    "gp": 6,
+    "pf": 87,
+    "pa": 126,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     6
+    ],
+    "cl": [
+     0,
+     3
+    ],
+    "teamRes": "L",
+    "teamGW": 6,
+    "teamGL": 26,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -1.6,
+    "confidence": 35,
+    "rank": 67,
+    "ratingGames": 6,
+    "strengthOfPartners": -1.3,
+    "strengthOfOpponents": 1.2
    }
   ],
   "partners": []
@@ -2347,143 +3202,8 @@
     "opp": "Bounce Malvern",
     "homeAway": "H",
     "w": 0,
-    "l": 5,
-    "gp": 7,
-    "pf": 79,
-    "pa": 105,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     0,
-     5
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 6,
-    "teamGL": 18,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.6,
-    "confidence": 29,
-    "rank": 43,
-    "ratingGames": 5,
-    "strengthOfPartners": -1.1,
-    "strengthOfOpponents": 1.3
-   }
-  ],
-  "partners": []
- },
- "55ccbdaa-8f11-4c08-abb5-6e71438471b1": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Bounce Malvern",
-    "homeAway": "H",
-    "w": 0,
-    "l": 5,
-    "gp": 6,
-    "pf": 76,
-    "pa": 105,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     0,
-     5
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 6,
-    "teamGL": 18,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -1.6,
-    "confidence": 30,
-    "rank": 53,
-    "ratingGames": 5,
-    "strengthOfPartners": -1.4,
-    "strengthOfOpponents": 0.7
-   }
-  ],
-  "partners": []
- },
- "81aa351b-a41c-4bed-9678-59a55c35b0a4": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickle House",
-    "homeAway": "A",
-    "w": 0,
-    "l": 5,
-    "gp": 7,
-    "pf": 75,
-    "pa": 105,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     0,
-     5
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 24,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.8,
-    "confidence": 32,
-    "rank": 46,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 2.6
-   }
-  ],
-  "partners": []
- },
- "1c7e9745-06f1-4486-9b14-5f4205128867": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickle House",
-    "homeAway": "A",
-    "w": 0,
     "l": 7,
-    "gp": 8,
+    "gp": 7,
     "pf": 105,
     "pa": 147,
     "mx": [
@@ -2496,11 +3216,101 @@
     ],
     "cl": [
      0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 6,
+    "teamGL": 26,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.8,
+    "confidence": 38,
+    "rank": 54,
+    "ratingGames": 7,
+    "strengthOfPartners": -1.5,
+    "strengthOfOpponents": 1.4
+   }
+  ],
+  "partners": []
+ },
+ "55ccbdaa-8f11-4c08-abb5-6e71438471b1": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Bounce Malvern",
+    "homeAway": "H",
+    "w": 0,
+    "l": 6,
+    "gp": 6,
+    "pf": 81,
+    "pa": 126,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     6
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 6,
+    "teamGL": 26,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -2.1,
+    "confidence": 34,
+    "rank": 70,
+    "ratingGames": 6,
+    "strengthOfPartners": -1.5,
+    "strengthOfOpponents": 1
+   }
+  ],
+  "partners": []
+ },
+ "1c7e9745-06f1-4486-9b14-5f4205128867": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickle House",
+    "homeAway": "A",
+    "w": 0,
+    "l": 8,
+    "gp": 8,
+    "pf": 122,
+    "pa": 168,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     8
+    ],
+    "cl": [
+     0,
      2
     ],
     "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 24,
+    "teamGW": 4,
+    "teamGL": 28,
     "sub": 1,
     "subFor": "Allstar Pickler"
    }
@@ -2510,12 +3320,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.4,
-    "confidence": 38,
-    "rank": 18,
-    "ratingGames": 7,
-    "strengthOfPartners": -1.3,
-    "strengthOfOpponents": 2.8
+    "rating": 1.3,
+    "confidence": 39,
+    "rank": 22,
+    "ratingGames": 8,
+    "strengthOfPartners": -0.9,
+    "strengthOfOpponents": 2.9
    }
   ],
   "partners": []
@@ -2527,25 +3337,25 @@
     "opp": "Pickle House",
     "homeAway": "A",
     "w": 0,
-    "l": 5,
+    "l": 6,
     "gp": 6,
-    "pf": 58,
-    "pa": 105,
+    "pf": 77,
+    "pa": 126,
     "mx": [
      0,
      0
     ],
     "gn": [
      0,
-     5
+     6
     ],
     "cl": [
      0,
-     0
+     1
     ],
     "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 24,
+    "teamGW": 4,
+    "teamGL": 28,
     "sub": 0,
     "subFor": null
    }
@@ -2555,12 +3365,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -2.8,
-    "confidence": 32,
-    "rank": 56,
-    "ratingGames": 5,
-    "strengthOfPartners": -1.8,
-    "strengthOfOpponents": 2
+    "rating": -2.5,
+    "confidence": 35,
+    "rank": 71,
+    "ratingGames": 6,
+    "strengthOfPartners": -1.6,
+    "strengthOfOpponents": 1.8
    }
   ],
   "partners": []
@@ -2572,9 +3382,54 @@
     "opp": "Pickle House",
     "homeAway": "A",
     "w": 0,
-    "l": 7,
+    "l": 8,
     "gp": 8,
-    "pf": 90,
+    "pf": 97,
+    "pa": 168,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     8
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 4,
+    "teamGL": 28,
+    "sub": 1,
+    "subFor": "Allstar Pickler"
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -1.1,
+    "confidence": 43,
+    "rank": 61,
+    "ratingGames": 8,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 2.8
+   }
+  ],
+  "partners": []
+ },
+ "988636eb-4604-44d6-af70-2732b787ec2a": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickle House",
+    "homeAway": "A",
+    "w": 0,
+    "l": 7,
+    "gp": 7,
+    "pf": 68,
     "pa": 147,
     "mx": [
      0,
@@ -2589,53 +3444,8 @@
      0
     ],
     "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 24,
-    "sub": 1,
-    "subFor": "Allstar Pickler"
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.7,
-    "confidence": 40,
-    "rank": 44,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": 2.9
-   }
-  ],
-  "partners": []
- },
- "988636eb-4604-44d6-af70-2732b787ec2a": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickle House",
-    "homeAway": "A",
-    "w": 0,
-    "l": 6,
-    "gp": 7,
-    "pf": 61,
-    "pa": 126,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     0,
-     6
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "L",
-    "teamGW": 3,
-    "teamGL": 24,
+    "teamGW": 4,
+    "teamGL": 28,
     "sub": 0,
     "subFor": null
    }
@@ -2645,11 +3455,11 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -3.5,
-    "confidence": 36,
-    "rank": 59,
-    "ratingGames": 6,
-    "strengthOfPartners": -1.1,
+    "rating": -4,
+    "confidence": 39,
+    "rank": 76,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.9,
     "strengthOfOpponents": 2
    }
   ],
