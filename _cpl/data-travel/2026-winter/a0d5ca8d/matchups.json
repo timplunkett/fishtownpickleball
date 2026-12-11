@@ -29,9 +29,9 @@
       "weekNumber": 1,
       "homeTeamId": "9f922778-8439-4d3d-957b-075d021f44b2",
       "awayTeamId": "ce06a1b8-0a97-474c-ae78-6425313a0a7f",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
+      "homePoints": 543,
+      "awayPoints": 646,
+      "endResult": "away",
       "scheduledTime": "2026-12-10T19:30:00",
       "homeName": "Bounce Philly",
       "awayName": "Bounce Malvern"

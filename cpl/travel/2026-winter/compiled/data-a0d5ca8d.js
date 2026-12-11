@@ -4623,7 +4623,6 @@
    "away": "Bounce Malvern",
    "time": "2026-12-10T19:30:00",
    "complete": true,
-   "provisional": true,
    "homePoints": 543,
    "awayPoints": 646,
    "homeGW": 6,
@@ -5987,7 +5986,7 @@
  ],
  "meta": {
   "matchesPlayed": 4,
-  "provisionalMatches": 1,
+  "provisionalMatches": 0,
   "weeks": "1",
   "totalPlayers": 115,
   "ratingHistoryWeeks": [
@@ -6021,7 +6020,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-11T08:41:39.389Z";
+  DATA.meta.asOf = "2026-12-11T14:41:44.311Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a0d5ca8d"] = DATA;
