@@ -138,7 +138,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 193,
+   "leagueRank": 194,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -312,7 +312,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 205,
+   "leagueRank": 206,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -602,7 +602,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 266,
+   "leagueRank": 267,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -689,7 +689,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 286,
+   "leagueRank": 287,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -776,7 +776,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 199,
+   "leagueRank": 200,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -892,7 +892,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 248,
+   "leagueRank": 249,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -921,7 +921,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 234,
+   "leagueRank": 235,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -979,7 +979,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 215,
+   "leagueRank": 216,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1008,7 +1008,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 230,
+   "leagueRank": 231,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1095,7 +1095,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 203,
+   "leagueRank": 204,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1124,7 +1124,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 222,
+   "leagueRank": 223,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1211,7 +1211,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 210,
+   "leagueRank": 211,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1269,7 +1269,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 198,
+   "leagueRank": 199,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1356,7 +1356,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 247,
+   "leagueRank": 248,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1385,7 +1385,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 280,
+   "leagueRank": 281,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1414,7 +1414,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 214,
+   "leagueRank": 215,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1501,7 +1501,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 278,
+   "leagueRank": 279,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1530,7 +1530,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 245,
+   "leagueRank": 246,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1646,7 +1646,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 289,
+   "leagueRank": 290,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1675,7 +1675,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 211,
+   "leagueRank": 212,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1704,7 +1704,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 253,
+   "leagueRank": 254,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1733,7 +1733,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 275,
+   "leagueRank": 276,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1936,7 +1936,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 218,
+   "leagueRank": 219,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1994,7 +1994,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 239,
+   "leagueRank": 240,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2052,7 +2052,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 270,
+   "leagueRank": 271,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2081,7 +2081,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 200,
+   "leagueRank": 201,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2110,7 +2110,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 207,
+   "leagueRank": 208,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2139,7 +2139,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 242,
+   "leagueRank": 243,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2226,7 +2226,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 220,
+   "leagueRank": 221,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2284,7 +2284,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 226,
+   "leagueRank": 227,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2313,7 +2313,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 252,
+   "leagueRank": 253,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2574,7 +2574,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 262,
+   "leagueRank": 263,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2632,7 +2632,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 287,
+   "leagueRank": 288,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2806,7 +2806,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 254,
+   "leagueRank": 255,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2835,7 +2835,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 279,
+   "leagueRank": 280,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2951,7 +2951,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 276,
+   "leagueRank": 277,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3038,7 +3038,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 219,
+   "leagueRank": 220,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3067,7 +3067,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 249,
+   "leagueRank": 250,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3125,7 +3125,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 246,
+   "leagueRank": 247,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3154,7 +3154,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 237,
+   "leagueRank": 238,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3212,7 +3212,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 272,
+   "leagueRank": 273,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3241,7 +3241,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 204,
+   "leagueRank": 205,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3299,7 +3299,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 224,
+   "leagueRank": 225,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3473,7 +3473,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 257,
+   "leagueRank": 258,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3502,7 +3502,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 258,
+   "leagueRank": 259,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3589,7 +3589,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 216,
+   "leagueRank": 217,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3618,7 +3618,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 241,
+   "leagueRank": 242,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3734,7 +3734,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 238,
+   "leagueRank": 239,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3763,7 +3763,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 223,
+   "leagueRank": 224,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3850,7 +3850,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 213,
+   "leagueRank": 214,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3908,7 +3908,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 290,
+   "leagueRank": 291,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4082,7 +4082,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 229,
+   "leagueRank": 230,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4111,7 +4111,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 235,
+   "leagueRank": 236,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4227,7 +4227,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 195,
+   "leagueRank": 196,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4256,7 +4256,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 197,
+   "leagueRank": 198,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4517,7 +4517,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 194,
+   "leagueRank": 195,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4575,7 +4575,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 201,
+   "leagueRank": 202,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4604,7 +4604,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 243,
+   "leagueRank": 244,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4633,7 +4633,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 236,
+   "leagueRank": 237,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4662,7 +4662,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 269,
+   "leagueRank": 270,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4720,7 +4720,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 208,
+   "leagueRank": 209,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4749,7 +4749,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 273,
+   "leagueRank": 274,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4923,7 +4923,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 217,
+   "leagueRank": 218,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4952,7 +4952,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 268,
+   "leagueRank": 269,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -5184,7 +5184,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 202,
+   "leagueRank": 203,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -5242,7 +5242,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 261,
+   "leagueRank": 262,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -5677,7 +5677,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 271,
+   "leagueRank": 272,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -5793,7 +5793,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 265,
+   "leagueRank": 266,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -5996,7 +5996,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 250,
+   "leagueRank": 251,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6025,7 +6025,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 282,
+   "leagueRank": 283,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6141,7 +6141,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 251,
+   "leagueRank": 252,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6170,7 +6170,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 233,
+   "leagueRank": 234,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6257,7 +6257,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 256,
+   "leagueRank": 257,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6344,7 +6344,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 263,
+   "leagueRank": 264,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6373,7 +6373,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 232,
+   "leagueRank": 233,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6431,7 +6431,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 231,
+   "leagueRank": 232,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6518,7 +6518,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 244,
+   "leagueRank": 245,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6634,7 +6634,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 281,
+   "leagueRank": 282,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6866,7 +6866,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 225,
+   "leagueRank": 226,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6924,7 +6924,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 264,
+   "leagueRank": 265,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7040,13 +7040,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 277,
+   "leagueRank": 278,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "f8f61519-1394-4768-b963-f811c2b407a0"
+  },
+  {
+   "name": "Tina Zhao",
+   "gender": "Female",
+   "team": "ACE Moorestown",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 289,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362"
   },
   {
    "name": "Tracy Brace",
@@ -7185,7 +7214,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 227,
+   "leagueRank": 228,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7243,7 +7272,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 240,
+   "leagueRank": 241,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7301,7 +7330,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 285,
+   "leagueRank": 286,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7359,7 +7388,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 283,
+   "leagueRank": 284,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7417,7 +7446,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 255,
+   "leagueRank": 256,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -8383,8 +8412,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Manuela Caiati",
+      "Marianne Rosato"
      ],
      "a": [
       "Yanwen Yin",
@@ -8394,8 +8423,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Christine Levesque",
+      "Katty Taylor"
      ],
      "a": [
       "Cathy Shein",
@@ -8405,8 +8434,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sharon Oddy",
+      "Mariola Biekisz"
      ],
      "a": [
       "Lynette Pil",
@@ -8416,8 +8445,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Diane Bracco",
+      "Joanne Strutzel"
      ],
      "a": [
       "Lili Pan",
@@ -8427,8 +8456,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Madelynn Clifford",
+      "Grace Brennan"
      ],
      "a": [
       "Donna Greenwood",
@@ -8438,8 +8467,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Beth Urbanski",
+      "Mariola Biekisz"
      ],
      "a": [
       "Yanwen Yin",
@@ -8449,8 +8478,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Suzanne Bauer",
+      "Joanne Strutzel"
      ],
      "a": [
       "Lynette Pil",
@@ -8460,8 +8489,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sharon Oddy",
+      "Diane Bracco"
      ],
      "a": [
       "Lily Chen",
@@ -8471,8 +8500,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marianne Rosato",
+      "Katty Taylor"
      ],
      "a": [
       "Dawn Willemsen",
@@ -8482,8 +8511,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Grace Brennan",
+      "Diane Bracco"
      ],
      "a": [
       "Lili Pan",
@@ -8493,8 +8522,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Mariola Biekisz",
+      "Christine Levesque"
      ],
      "a": [
       "Lily Chen",
@@ -8504,8 +8533,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Manuela Caiati",
+      "Beth Urbanski"
      ],
      "a": [
       "Donna Greenwood",
@@ -8515,8 +8544,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sharon Oddy",
+      "Grace Brennan"
      ],
      "a": [
       "Lili Pan",
@@ -8526,8 +8555,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Manuela Caiati",
+      "Diane Bracco"
      ],
      "a": [
       "Lily Chen",
@@ -8537,8 +8566,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Suzanne Bauer",
+      "Mariola Biekisz"
      ],
      "a": [
       "Lynette Pil",
@@ -8548,8 +8577,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Katty Taylor",
+      "Madelynn Clifford"
      ],
      "a": [
       "Gina Maroney",
@@ -8559,8 +8588,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Grace Brennan",
+      "Marianne Rosato"
      ],
      "a": [
       "Donna Greenwood",
@@ -8570,8 +8599,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Beth Urbanski",
+      "Madelynn Clifford"
      ],
      "a": [
       "Lynette Pil",
@@ -8581,8 +8610,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Christine Levesque",
+      "Sharon Oddy"
      ],
      "a": [
       "Lili Pan",
@@ -8592,8 +8621,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Joanne Strutzel",
+      "Katty Taylor"
      ],
      "a": [
       "Cathy Shein",
@@ -8603,8 +8632,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Suzanne Bauer",
+      "Marianne Rosato"
      ],
      "a": [
       "Lili Pan",
@@ -8614,8 +8643,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Mariola Biekisz",
+      "Manuela Caiati"
      ],
      "a": [
       "Lynette Pil",
@@ -8625,8 +8654,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Grace Brennan",
+      "Joanne Strutzel"
      ],
      "a": [
       "Lily Chen",
@@ -8636,8 +8665,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Beth Urbanski",
+      "Christine Levesque"
      ],
      "a": [
       "Gina Maroney",
@@ -8647,8 +8676,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Madelynn Clifford",
+      "Marianne Rosato"
      ],
      "a": [
       "Lynette Pil",
@@ -8658,8 +8687,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Mariola Biekisz",
+      "Joanne Strutzel"
      ],
      "a": [
       "Lily Chen",
@@ -8669,8 +8698,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Katty Taylor",
+      "Suzanne Bauer"
      ],
      "a": [
       "Kanmo Wang",
@@ -8680,8 +8709,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Manuela Caiati",
+      "Sharon Oddy"
      ],
      "a": [
       "Lili Pan",
@@ -8691,8 +8720,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Beth Urbanski",
+      "Suzanne Bauer"
      ],
      "a": [
       "Lily Chen",
@@ -8702,8 +8731,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sharon Oddy",
+      "Madelynn Clifford"
      ],
      "a": [
       "Gina Maroney",
@@ -8713,8 +8742,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Christine Levesque",
+      "Marianne Rosato"
      ],
      "a": [
       "Donna Greenwood",
@@ -8724,8 +8753,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Mariola Biekisz",
+      "Grace Brennan"
      ],
      "a": [
       "Cathy Shein",
@@ -9127,8 +9156,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jessica Kopec",
+      "Thao Tran"
      ],
      "a": [
       "Katherine Alcebar",
@@ -9138,8 +9167,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Claudine Ciullo",
+      "Jennifer Applebee"
      ],
      "a": [
       "Hoa Le",
@@ -9149,8 +9178,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jessica Weinberg",
+      "Wendy Sklarin"
      ],
      "a": [
       "Yan Guo",
@@ -9160,8 +9189,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Catherine Kyriakatos",
+      "Linda Shor"
      ],
      "a": [
       "Michelle Cobos",
@@ -9171,8 +9200,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Linda Shor",
+      "Wendy Sklarin"
      ],
      "a": [
       "Nina Cavalcanti",
@@ -9182,8 +9211,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Catherine Kyriakatos",
+      "Debra Murphy"
      ],
      "a": [
       "Michelle Cobos",
@@ -9193,8 +9222,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jessica Kopec",
+      "Thao Tran"
      ],
      "a": [
       "Katherine Alcebar",
@@ -9204,8 +9233,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ann Clancy",
+      "Danielle Pell"
      ],
      "a": [
       "Lucia Liberal",
@@ -9215,8 +9244,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Thao Tran",
+      "Jennifer Applebee"
      ],
      "a": [
       "Christine Remler",
@@ -9226,8 +9255,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Danielle Pell",
+      "Jessica Weinberg"
      ],
      "a": [
       "Kathi Savage",
@@ -9237,8 +9266,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Claudine Ciullo",
+      "Debra Murphy"
      ],
      "a": [
       "Hoa Le",
@@ -9248,8 +9277,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Catherine Kyriakatos",
+      "Wendy Sklarin"
      ],
      "a": [
       "Kat Ramas",
@@ -9259,8 +9288,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Danielle Pell",
+      "Jessica Weinberg"
      ],
      "a": [
       "Michelle Cobos",
@@ -9270,8 +9299,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Claudine Ciullo",
+      "Jennifer Applebee"
      ],
      "a": [
       "Izabel Illipronti",
@@ -9281,8 +9310,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ann Clancy",
+      "Debra Murphy"
      ],
      "a": [
       "Kat Ramas",
@@ -9292,8 +9321,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Catherine Kyriakatos",
+      "Linda Shor"
      ],
      "a": [
       "Christine Remler",
@@ -9303,8 +9332,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ann Clancy",
+      "Thao Tran"
      ],
      "a": [
       "Preeti Lobo",
@@ -9314,8 +9343,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jessica Weinberg",
+      "Wendy Sklarin"
      ],
      "a": [
       "Marita Dow",
@@ -9325,8 +9354,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Danielle Pell",
+      "Linda Shor"
      ],
      "a": [
       "Katherine Alcebar",
@@ -9336,8 +9365,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Claudine Ciullo",
+      "Jessica Kopec"
      ],
      "a": [
       "Michelle Cobos",
@@ -9347,8 +9376,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ann Clancy",
+      "Catherine Kyriakatos"
      ],
      "a": [
       "Nina Cavalcanti",
@@ -9358,8 +9387,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Linda Shor",
+      "Wendy Sklarin"
      ],
      "a": [
       "Lucia Liberal",
@@ -9369,8 +9398,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jessica Kopec",
+      "Jennifer Applebee"
      ],
      "a": [
       "Yan Guo",
@@ -9380,8 +9409,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Claudine Ciullo",
+      "Debra Murphy"
      ],
      "a": [
       "Marita Dow",
@@ -9391,8 +9420,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Danielle Pell",
+      "Wendy Sklarin"
      ],
      "a": [
       "Hoa Le",
@@ -9402,8 +9431,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jennifer Applebee",
+      "Jessica Kopec"
      ],
      "a": [
       "Katherine Alcebar",
@@ -9413,8 +9442,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Catherine Kyriakatos",
+      "Debra Murphy"
      ],
      "a": [
       "Christine Remler",
@@ -9424,8 +9453,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Thao Tran",
+      "Jessica Weinberg"
      ],
      "a": [
       "Kathi Savage",
@@ -9435,8 +9464,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ann Clancy",
+      "Debra Murphy"
      ],
      "a": [
       "Katherine Alcebar",
@@ -9446,8 +9475,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Danielle Pell",
+      "Linda Shor"
      ],
      "a": [
       "Kat Ramas",
@@ -9457,8 +9486,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jennifer Applebee",
+      "Thao Tran"
      ],
      "a": [
       "Preeti Lobo",
@@ -9468,8 +9497,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jessica Kopec",
+      "Jessica Weinberg"
      ],
      "a": [
       "Kathi Savage",
@@ -10583,8 +10612,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amy Neckes",
+      "Lisa Pinder"
      ],
      "a": [
       "Ricki Cohen",
@@ -10594,8 +10623,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ying Tang",
+      "Joan Rudderow"
      ],
      "a": [
       "Rebecca Woofter",
@@ -10605,8 +10634,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Brittany Jacobs",
+      "Soomee Snyder"
      ],
      "a": [
       "Mary Fair",
@@ -10616,8 +10645,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Bartelt",
+      "Barbara Novak"
      ],
      "a": [
       "Melissa Mackey",
@@ -10627,8 +10656,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ying Tang",
+      "Illyce Katz"
      ],
      "a": [
       "Ricki Cohen",
@@ -10638,19 +10667,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lisa Pinder",
+      "Tina Zhao"
      ],
      "a": [
       "Sophie O’Driscoll",
       "Xiaojun Yuan"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Joan Rudderow",
+      "Soomee Snyder"
      ],
      "a": [
       "Rebecca Woofter",
@@ -10660,8 +10693,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Bartelt",
+      "Brittany Jacobs"
      ],
      "a": [
       "Suzanne Garcia",
@@ -10671,19 +10704,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Soomee Snyder",
+      "Tina Zhao"
      ],
      "a": [
       "Ricki Cohen",
       "Mary Fair"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ying Tang",
+      "Joan Rudderow"
      ],
      "a": [
       "Rebecca Woofter",
@@ -10693,8 +10730,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amy Neckes",
+      "Brittany Jacobs"
      ],
      "a": [
       "Jackie Bowes",
@@ -10704,8 +10741,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Bartelt",
+      "Illyce Katz"
      ],
      "a": [
       "Suzanne Garcia",
@@ -10715,19 +10752,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Joan Rudderow",
+      "Tina Zhao"
      ],
      "a": [
       "Xiaojun Yuan",
       "Elisabeth Marshall"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ying Tang",
+      "Illyce Katz"
      ],
      "a": [
       "Deirdre Zohlman",
@@ -10737,8 +10778,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Bartelt",
+      "Lisa Pinder"
      ],
      "a": [
       "Jackie Bowes",
@@ -10748,8 +10789,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amy Neckes",
+      "Barbara Novak"
      ],
      "a": [
       "Melissa Mackey",
@@ -10759,8 +10800,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amy Neckes",
+      "Soomee Snyder"
      ],
      "a": [
       "Xiaojun Yuan",
@@ -10770,8 +10811,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Bartelt",
+      "Lisa Pinder"
      ],
      "a": [
       "Jackie Bowes",
@@ -10781,8 +10822,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Brittany Jacobs",
+      "Joan Rudderow"
      ],
      "a": [
       "Melissa Mackey",
@@ -10792,19 +10833,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Barbara Novak",
+      "Tina Zhao"
      ],
      "a": [
       "Suzanne Garcia",
       "Mary Fair"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Joan Rudderow",
+      "Lisa Pinder"
      ],
      "a": [
       "Xiaojun Yuan",
@@ -10814,19 +10859,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Tina Zhao",
+      "Ying Tang"
      ],
      "a": [
       "Deirdre Zohlman",
       "Ricki Cohen"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Barbara Novak",
+      "Angela Bartelt"
      ],
      "a": [
       "Sophie O’Driscoll",
@@ -10836,8 +10885,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Brittany Jacobs",
+      "Soomee Snyder"
      ],
      "a": [
       "Rebecca Woofter",
@@ -10847,8 +10896,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Bartelt",
+      "Ying Tang"
      ],
      "a": [
       "Xiaojun Yuan",
@@ -10858,8 +10907,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lisa Pinder",
+      "Brittany Jacobs"
      ],
      "a": [
       "Deirdre Zohlman",
@@ -10869,8 +10918,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amy Neckes",
+      "Illyce Katz"
      ],
      "a": [
       "Elisabeth Marshall",
@@ -10880,30 +10929,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Soomee Snyder",
+      "Tina Zhao"
      ],
      "a": [
       "Suzanne Garcia",
       "Jackie Bowes"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Illyce Katz",
+      "Tina Zhao"
      ],
      "a": [
       "Rebecca Woofter",
       "Elisabeth Marshall"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Joan Rudderow",
+      "Soomee Snyder"
      ],
      "a": [
       "Ricki Cohen",
@@ -10913,8 +10970,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Barbara Novak",
+      "Ying Tang"
      ],
      "a": [
       "Mary Fair",
@@ -10924,8 +10981,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amy Neckes",
+      "Lisa Pinder"
      ],
      "a": [
       "Jackie Bowes",
@@ -10945,12 +11002,16 @@
     {
      "t": "female",
      "h": [
-      "Mary Hain",
-      "Christina Samtmann"
+      "Stephanie Mackler",
+      "Susan Gersh"
      ],
      "a": [
       "Thuy Heng",
       "Alaina Ellis"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       1,
@@ -10960,8 +11021,8 @@
     {
      "t": "female",
      "h": [
-      "Bobbi-Jo Heckroth",
-      "Adrienne Keenan"
+      "Mary Hain",
+      "Christina Samtmann"
      ],
      "a": [
       "Barbara Hand",
@@ -10975,8 +11036,8 @@
     {
      "t": "female",
      "h": [
-      "Stephanie Mackler",
-      "Regan Marscher"
+      "Makayla Bucci",
+      "Adrienne Keenan"
      ],
      "a": [
       "Joan Chernowski",
@@ -10986,23 +11047,19 @@
     {
      "t": "female",
      "h": [
-      "Susan Gersh",
-      "Kathy Demola"
+      "Kathy Demola",
+      "Regan Marscher"
      ],
      "a": [
       "Shumaila Ahmed",
       "Shweta Sethi"
-     ],
-     "hSub": [
-      1,
-      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "Kathy Demola",
-      "Mary Hain"
+      "Bobbi-Jo Heckroth",
+      "Kathy Demola"
      ],
      "a": [
       "Shweta Sethi",
@@ -11016,7 +11073,7 @@
     {
      "t": "female",
      "h": [
-      "Bobbi-Jo Heckroth",
+      "Regan Marscher",
       "Christina Samtmann"
      ],
      "a": [
@@ -11027,8 +11084,8 @@
     {
      "t": "female",
      "h": [
-      "Stephanie Mackler",
-      "Adrienne Keenan"
+      "Mary Hain",
+      "Makayla Bucci"
      ],
      "a": [
       "Elizabeth Krebs",
@@ -11038,16 +11095,16 @@
     {
      "t": "female",
      "h": [
-      "Regan Marscher",
-      "Susan Gersh"
+      "Susan Gersh",
+      "Adrienne Keenan"
      ],
      "a": [
       "Deborah Chapman",
       "Clare Protheroe"
      ],
      "hSub": [
-      0,
-      1
+      1,
+      0
      ],
      "aSub": [
       0,
@@ -11057,12 +11114,34 @@
     {
      "t": "female",
      "h": [
-      "Susan Gersh",
-      "Kathy Demola"
+      "Bobbi-Jo Heckroth",
+      "Adrienne Keenan"
      ],
      "a": [
       "Shumaila Ahmed",
       "Barbara Hand"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Makayla Bucci",
+      "Stephanie Mackler"
+     ],
+     "a": [
+      "Alaina Ellis",
+      "Poonyanuch Hicks"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Susan Gersh",
+      "Christina Samtmann"
+     ],
+     "a": [
+      "Joan Chernowski",
+      "Shweta Sethi"
      ],
      "hSub": [
       1,
@@ -11073,28 +11152,6 @@
      "t": "female",
      "h": [
       "Mary Hain",
-      "Christina Samtmann"
-     ],
-     "a": [
-      "Alaina Ellis",
-      "Poonyanuch Hicks"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Bobbi-Jo Heckroth",
-      "Adrienne Keenan"
-     ],
-     "a": [
-      "Joan Chernowski",
-      "Shweta Sethi"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Stephanie Mackler",
       "Regan Marscher"
      ],
      "a": [
@@ -11109,23 +11166,19 @@
     {
      "t": "female",
      "h": [
-      "Regan Marscher",
-      "Susan Gersh"
+      "Kathy Demola",
+      "Stephanie Mackler"
      ],
      "a": [
       "Elizabeth Krebs",
       "Deborah Chapman"
-     ],
-     "hSub": [
-      0,
-      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "Mary Hain",
-      "Kathy Demola"
+      "Ellen Rubiato",
+      "Bobbi-Jo Heckroth"
      ],
      "a": [
       "Thuy Heng",
@@ -11139,19 +11192,23 @@
     {
      "t": "female",
      "h": [
-      "Christina Samtmann",
-      "Bobbi-Jo Heckroth"
+      "Mary Hain",
+      "Susan Gersh"
      ],
      "a": [
       "Shumaila Ahmed",
       "Barbara Hand"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "Adrienne Keenan",
-      "Stephanie Mackler"
+      "Regan Marscher",
+      "Christina Samtmann"
      ],
      "a": [
       "Alaina Ellis",
@@ -11161,8 +11218,8 @@
     {
      "t": "female",
      "h": [
-      "Stephanie Mackler",
-      "Bobbi-Jo Heckroth"
+      "Ellen Rubiato",
+      "Mary Hain"
      ],
      "a": [
       "Thuy Heng",
@@ -11176,19 +11233,86 @@
     {
      "t": "female",
      "h": [
-      "Mary Hain",
-      "Regan Marscher"
+      "Adrienne Keenan",
+      "Susan Gersh"
      ],
      "a": [
       "Alaina Ellis",
+      "Elizabeth Krebs"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Bobbi-Jo Heckroth",
+      "Stephanie Mackler"
+     ],
+     "a": [
+      "Shweta Sethi",
+      "Poonyanuch Hicks"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Kathy Demola",
+      "Makayla Bucci"
+     ],
+     "a": [
+      "Deborah Chapman",
+      "Clare Protheroe"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Christina Samtmann",
+      "Kathy Demola"
+     ],
+     "a": [
+      "Shumaila Ahmed",
       "Elizabeth Krebs"
      ]
     },
     {
      "t": "female",
      "h": [
+      "Regan Marscher",
+      "Bobbi-Jo Heckroth"
+     ],
+     "a": [
+      "Barbara Hand",
+      "Deborah Chapman"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
       "Adrienne Keenan",
-      "Kathy Demola"
+      "Stephanie Mackler"
+     ],
+     "a": [
+      "Joan Chernowski",
+      "Clare Protheroe"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ellen Rubiato",
+      "Makayla Bucci"
      ],
      "a": [
       "Shweta Sethi",
@@ -11202,109 +11326,38 @@
       "Christina Samtmann"
      ],
      "a": [
-      "Deborah Chapman",
-      "Clare Protheroe"
+      "Clare Protheroe",
+      "Alaina Ellis"
      ],
      "hSub": [
       1,
       0
      ],
      "aSub": [
-      0,
-      1
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Christina Samtmann",
-      "Stephanie Mackler"
-     ],
-     "a": [
-      "Shumaila Ahmed",
-      "Elizabeth Krebs"
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
       "Bobbi-Jo Heckroth",
-      "Mary Hain"
+      "Ellen Rubiato"
      ],
      "a": [
-      "Barbara Hand",
-      "Deborah Chapman"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Adrienne Keenan",
-      "Susan Gersh"
-     ],
-     "a": [
-      "Joan Chernowski",
-      "Clare Protheroe"
-     ],
-     "hSub": [
-      0,
-      1
+      "Thuy Heng",
+      "Poonyanuch Hicks"
      ],
      "aSub": [
-      0,
-      1
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
       "Kathy Demola",
-      "Regan Marscher"
-     ],
-     "a": [
-      "Shweta Sethi",
-      "Poonyanuch Hicks"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Mary Hain",
-      "Adrienne Keenan"
-     ],
-     "a": [
-      "Clare Protheroe",
-      "Alaina Ellis"
-     ],
-     "aSub": [
-      1,
-      0
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Bobbi-Jo Heckroth",
-      "Susan Gersh"
-     ],
-     "a": [
-      "Thuy Heng",
-      "Poonyanuch Hicks"
-     ],
-     "hSub": [
-      0,
-      1
-     ],
-     "aSub": [
-      1,
-      0
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Stephanie Mackler",
-      "Kathy Demola"
+      "Makayla Bucci"
      ],
      "a": [
       "Elizabeth Krebs",
@@ -11314,8 +11367,8 @@
     {
      "t": "female",
      "h": [
-      "Christina Samtmann",
-      "Regan Marscher"
+      "Mary Hain",
+      "Stephanie Mackler"
      ],
      "a": [
       "Joan Chernowski",
@@ -11325,27 +11378,27 @@
     {
      "t": "female",
      "h": [
-      "Mary Hain",
-      "Susan Gersh"
+      "Regan Marscher",
+      "Makayla Bucci"
      ],
      "a": [
       "Shweta Sethi",
       "Alaina Ellis"
-     ],
-     "hSub": [
-      0,
-      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "Bobbi-Jo Heckroth",
+      "Susan Gersh",
       "Stephanie Mackler"
      ],
      "a": [
       "Thuy Heng",
       "Elizabeth Krebs"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       1,
@@ -11355,8 +11408,8 @@
     {
      "t": "female",
      "h": [
-      "Christina Samtmann",
-      "Kathy Demola"
+      "Bobbi-Jo Heckroth",
+      "Christina Samtmann"
      ],
      "a": [
       "Barbara Hand",
@@ -11371,7 +11424,7 @@
      "t": "female",
      "h": [
       "Adrienne Keenan",
-      "Regan Marscher"
+      "Ellen Rubiato"
      ],
      "a": [
       "Shumaila Ahmed",
@@ -12516,7 +12569,6 @@
   "Isabella Chernin": "48fa1082-3f31-4311-b71e-5da89fdb52d0",
   "Barbara Thall": "4a01c170-a937-4061-8385-cfb0e00e3742",
   "Christina Yu": "54f7a657-274d-4983-9cab-02744433ebd2",
-  "Tina Zhao": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
   "Elyssa Bray": "60b75c9f-5a92-44b6-9718-eccd97b4517c",
   "Jasmine Ho": "681fe702-3295-4dba-98a2-15e8aedc2873",
   "Emilie Chen": "687b560f-a768-4766-ab41-1a1bc3dbfb47",
@@ -12537,7 +12589,8 @@
   "Jenny Lin": "d45c0c05-5f76-4025-a4e6-8442591e88ab",
   "Linda Vilaikeo": "d6387c1c-d4a1-437d-86c1-da6c66811b1d",
   "Jemma Bucks": "f0acebf7-62fd-455a-9fa4-c5ca589fc1b5",
-  "Neelima Prasad": "f1d4abde-55f8-402b-8a22-461264c2229d"
+  "Neelima Prasad": "f1d4abde-55f8-402b-8a22-461264c2229d",
+  "Rosellen Perlowitz": "f1f4f950-e704-48f2-bd4f-b9c6ccf797bf"
  },
  "availableSubs": [
   {
@@ -12861,6 +12914,14 @@
    "outsideSub": true
   },
   {
+   "name": "Rosellen Perlowitz",
+   "playerId": "f1f4f950-e704-48f2-bd4f-b9c6ccf797bf",
+   "gender": "Female",
+   "team": "Open Play",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Lindsay Mcnally",
    "playerId": "f7dcea40-d43e-42df-80c3-e2451e6065f5",
    "gender": "Female",
@@ -12873,7 +12934,7 @@
   "matchesPlayed": 0,
   "provisionalMatches": 0,
   "weeks": "",
-  "totalPlayers": 256,
+  "totalPlayers": 257,
   "ratingHistoryWeeks": [],
   "divisionSlug": "460d2b26",
   "hasPlayoffs": false,
@@ -12892,7 +12953,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-12T08:41:46.465Z";
+  DATA.meta.asOf = "2026-12-12T20:41:48.640Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["460d2b26"] = DATA;
