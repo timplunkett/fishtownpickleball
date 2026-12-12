@@ -10221,8 +10221,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maureen Bruno",
+      "Linda Johns"
      ],
      "a": [
       "Laura Clarke",
@@ -10232,8 +10232,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Olga Turova",
+      "Cynthia Wojtkowski"
      ],
      "a": [
       "Adele Hackney",
@@ -10243,8 +10243,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kayla Gipson",
+      "Kathy Hemphill"
      ],
      "a": [
       "Lauren Ricks",
@@ -10254,8 +10254,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Petra Jones",
+      "Filomena Rega"
      ],
      "a": [
       "Carolyn King",
@@ -10265,8 +10265,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Filomena Rega",
+      "Kayla Gipson"
      ],
      "a": [
       "Laura Clarke",
@@ -10276,8 +10276,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marina Volpe",
+      "Kathy Hemphill"
      ],
      "a": [
       "Adele Hackney",
@@ -10287,8 +10287,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cynthia Wojtkowski",
+      "Linda Johns"
      ],
      "a": [
       "Bonny Mayerberg",
@@ -10298,8 +10298,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maureen Bruno",
+      "Antoinette Mccormick"
      ],
      "a": [
       "Mary Ann D’Angelo",
@@ -10309,8 +10309,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marina Volpe",
+      "Filomena Rega"
      ],
      "a": [
       "Laura Clarke",
@@ -10320,8 +10320,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Antoinette Mccormick",
+      "Petra Jones"
      ],
      "a": [
       "Adele Hackney",
@@ -10331,8 +10331,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Olga Turova",
+      "Kathy Hemphill"
      ],
      "a": [
       "Katie Lyons",
@@ -10342,8 +10342,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maureen Bruno",
+      "Cynthia Wojtkowski"
      ],
      "a": [
       "Mary Ann D’Angelo",
@@ -10353,8 +10353,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Antoinette Mccormick",
+      "Olga Turova"
      ],
      "a": [
       "Laura Clarke",
@@ -10364,8 +10364,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maureen Bruno",
+      "Linda Johns"
      ],
      "a": [
       "Katie Lyons",
@@ -10375,8 +10375,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Filomena Rega",
+      "Kayla Gipson"
      ],
      "a": [
       "Bonny Mayerberg",
@@ -10386,8 +10386,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marina Volpe",
+      "Petra Jones"
      ],
      "a": [
       "Mary Ann D’Angelo",
@@ -10397,8 +10397,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marina Volpe",
+      "Kathy Hemphill"
      ],
      "a": [
       "Laura Clarke",
@@ -10408,8 +10408,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cynthia Wojtkowski",
+      "Linda Johns"
      ],
      "a": [
       "Katie Lyons",
@@ -10419,8 +10419,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Antoinette Mccormick",
+      "Olga Turova"
      ],
      "a": [
       "Carolyn King",
@@ -10430,8 +10430,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Petra Jones",
+      "Filomena Rega"
      ],
      "a": [
       "Mary Ann D’Angelo",
@@ -10441,8 +10441,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Filomena Rega",
+      "Linda Johns"
      ],
      "a": [
       "Laura Clarke",
@@ -10452,8 +10452,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kayla Gipson",
+      "Kathy Hemphill"
      ],
      "a": [
       "Adele Hackney",
@@ -10463,8 +10463,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maureen Bruno",
+      "Antoinette Mccormick"
      ],
      "a": [
       "Katie Lyons",
@@ -10474,8 +10474,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marina Volpe",
+      "Petra Jones"
      ],
      "a": [
       "Bonny Mayerberg",
@@ -10485,8 +10485,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marina Volpe",
+      "Kayla Gipson"
      ],
      "a": [
       "Laura Clarke",
@@ -10496,8 +10496,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maureen Bruno",
+      "Petra Jones"
      ],
      "a": [
       "Adele Hackney",
@@ -10507,8 +10507,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Olga Turova",
+      "Kathy Hemphill"
      ],
      "a": [
       "Mary Ann D’Angelo",
@@ -10518,8 +10518,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Antoinette Mccormick",
+      "Cynthia Wojtkowski"
      ],
      "a": [
       "Sarah Tantum",
@@ -10529,8 +10529,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maureen Bruno",
+      "Kayla Gipson"
      ],
      "a": [
       "Laura Clarke",
@@ -10540,8 +10540,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Filomena Rega",
+      "Linda Johns"
      ],
      "a": [
       "Tami Derrick",
@@ -10551,8 +10551,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Olga Turova",
+      "Cynthia Wojtkowski"
      ],
      "a": [
       "Bonny Mayerberg",
@@ -10562,8 +10562,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Antoinette Mccormick",
+      "Petra Jones"
      ],
      "a": [
       "Carolyn King",
@@ -12892,7 +12892,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-12T02:41:44.141Z";
+  DATA.meta.asOf = "2026-12-12T08:41:46.465Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["460d2b26"] = DATA;
