@@ -51509,56 +51509,70 @@
     "firstName": "Makayla",
     "lastName": "Bucci",
     "dupr": "ZYLW0M",
-    "duprRating": null,
-    "lastSeen": "2026-12"
+    "duprRating": "NR",
+    "lastSeen": "2026-12",
+    "duprNumericId": 6568733711,
+    "duprProvisional": false
   },
   {
     "playerId": "7bc19118-25bc-4e35-a731-5dfd6ade16f4",
     "firstName": "Dyan",
     "lastName": "Celne",
     "dupr": "WK6N2Y",
-    "duprRating": null,
-    "lastSeen": "2026-12"
+    "duprRating": "3.335",
+    "lastSeen": "2026-12",
+    "duprNumericId": 4893457177,
+    "duprProvisional": false
   },
   {
     "playerId": "c1cc85d3-6696-4c68-9c7f-9c00a5c98b0a",
     "firstName": "sydney",
     "lastName": "cook",
     "dupr": "E26J4E",
-    "duprRating": null,
-    "lastSeen": "2026-12"
+    "duprRating": "NR",
+    "lastSeen": "2026-12",
+    "duprNumericId": 8410670052,
+    "duprProvisional": false
   },
   {
     "playerId": "d32b7638-9d7c-47bd-8a4c-cbdb45047822",
     "firstName": "Nicole",
     "lastName": "Grembowitz",
     "dupr": "RKRNMZ",
-    "duprRating": null,
-    "lastSeen": "2026-12"
+    "duprRating": "NR",
+    "lastSeen": "2026-12",
+    "duprNumericId": 5429803841,
+    "duprProvisional": false
   },
   {
     "playerId": "fc1b507b-87c6-471b-8fd6-0ddc798d522c",
     "firstName": "Paola",
     "lastName": "Montes",
     "dupr": "J594NM",
-    "duprRating": null,
-    "lastSeen": "2026-12"
+    "duprRating": "2.850",
+    "lastSeen": "2026-12",
+    "duprNumericId": 8296523336,
+    "duprProvisional": false
   },
   {
     "playerId": "d7d4fc09-6b5b-439c-bcfc-22823840b65c",
     "firstName": "Clare",
     "lastName": "Protheroe",
     "dupr": "6K0MJE",
-    "duprRating": null,
-    "lastSeen": "2026-12"
+    "duprRating": "2.643",
+    "lastSeen": "2026-12",
+    "duprNumericId": 4825171292,
+    "duprProvisional": false
   },
   {
     "playerId": "cecef5ab-4ecb-4d96-a84f-0e441f5fb284",
     "firstName": "Jane",
     "lastName": "Richter",
     "dupr": "9R2R2K",
-    "duprRating": null,
-    "lastSeen": "2026-12"
+    "duprRating": "NR",
+    "lastSeen": "2026-12",
+    "duprNumericId": 5656985921,
+    "duprProvisional": false
   },
   {
     "playerId": "2c278cc8-36be-4775-a2f9-3744bc4fbad1",
@@ -51573,7 +51587,9 @@
     "firstName": "Diana",
     "lastName": "Webster",
     "dupr": "ZD7M0Q",
-    "duprRating": null,
-    "lastSeen": "2026-12"
+    "duprRating": "3.260",
+    "lastSeen": "2026-12",
+    "duprNumericId": 5939580400,
+    "duprProvisional": false
   }
 ]
