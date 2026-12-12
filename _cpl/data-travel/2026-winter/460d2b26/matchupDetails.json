@@ -1,43 +1,3313 @@
 [
   {
     "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
-    "details": {}
+    "details": {
+      "lineups": {
+        "lineups": {
+          "$values": [
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "1d0fc420-2ba0-4f9a-bc73-c2c69a9da131",
+              "awayPlayerId2": "cb6c03a2-82de-4219-bdc4-22dc9ffc08b3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f58a1856-de9a-46ee-8a63-0445bee6fd3f",
+              "awayPlayerId2": "1a3200ad-62cc-442b-b172-3686236ea552",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "fa4eb637-9da5-4418-9135-c41cca7e6ced",
+              "awayPlayerId2": "5602cbbc-bd8b-46d2-aed4-f27b79efb0e8",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "cbbc87db-5b52-4694-b0fc-af6efea56221",
+              "awayPlayerId2": "8f90f526-02c7-43e5-84ee-60cc2e7fd1b4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f58a1856-de9a-46ee-8a63-0445bee6fd3f",
+              "awayPlayerId2": "be1f6512-56a2-4b91-b483-7677af01867a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "49f894dc-a1b9-48cc-abeb-9c184a97057f",
+              "awayPlayerId2": "8f90f526-02c7-43e5-84ee-60cc2e7fd1b4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "fa4eb637-9da5-4418-9135-c41cca7e6ced",
+              "awayPlayerId2": "1a3200ad-62cc-442b-b172-3686236ea552",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "cbbc87db-5b52-4694-b0fc-af6efea56221",
+              "awayPlayerId2": "d043b0ad-d33b-4f58-b605-709246b23c11",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "1d0fc420-2ba0-4f9a-bc73-c2c69a9da131",
+              "awayPlayerId2": "cb6c03a2-82de-4219-bdc4-22dc9ffc08b3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "49f894dc-a1b9-48cc-abeb-9c184a97057f",
+              "awayPlayerId2": "5602cbbc-bd8b-46d2-aed4-f27b79efb0e8",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "fa4eb637-9da5-4418-9135-c41cca7e6ced",
+              "awayPlayerId2": "d043b0ad-d33b-4f58-b605-709246b23c11",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "8f90f526-02c7-43e5-84ee-60cc2e7fd1b4",
+              "awayPlayerId2": "be1f6512-56a2-4b91-b483-7677af01867a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "1d0fc420-2ba0-4f9a-bc73-c2c69a9da131",
+              "awayPlayerId2": "d043b0ad-d33b-4f58-b605-709246b23c11",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f58a1856-de9a-46ee-8a63-0445bee6fd3f",
+              "awayPlayerId2": "1a3200ad-62cc-442b-b172-3686236ea552",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "49f894dc-a1b9-48cc-abeb-9c184a97057f",
+              "awayPlayerId2": "cb6c03a2-82de-4219-bdc4-22dc9ffc08b3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "cbbc87db-5b52-4694-b0fc-af6efea56221",
+              "awayPlayerId2": "5602cbbc-bd8b-46d2-aed4-f27b79efb0e8",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "1d0fc420-2ba0-4f9a-bc73-c2c69a9da131",
+              "awayPlayerId2": "1a3200ad-62cc-442b-b172-3686236ea552",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f58a1856-de9a-46ee-8a63-0445bee6fd3f",
+              "awayPlayerId2": "5602cbbc-bd8b-46d2-aed4-f27b79efb0e8",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "fa4eb637-9da5-4418-9135-c41cca7e6ced",
+              "awayPlayerId2": "be1f6512-56a2-4b91-b483-7677af01867a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "cbbc87db-5b52-4694-b0fc-af6efea56221",
+              "awayPlayerId2": "8f90f526-02c7-43e5-84ee-60cc2e7fd1b4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f58a1856-de9a-46ee-8a63-0445bee6fd3f",
+              "awayPlayerId2": "cb6c03a2-82de-4219-bdc4-22dc9ffc08b3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "1a3200ad-62cc-442b-b172-3686236ea552",
+              "awayPlayerId2": "49f894dc-a1b9-48cc-abeb-9c184a97057f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "fa4eb637-9da5-4418-9135-c41cca7e6ced",
+              "awayPlayerId2": "8f90f526-02c7-43e5-84ee-60cc2e7fd1b4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "cbbc87db-5b52-4694-b0fc-af6efea56221",
+              "awayPlayerId2": "d043b0ad-d33b-4f58-b605-709246b23c11",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "1d0fc420-2ba0-4f9a-bc73-c2c69a9da131",
+              "awayPlayerId2": "5602cbbc-bd8b-46d2-aed4-f27b79efb0e8",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "49f894dc-a1b9-48cc-abeb-9c184a97057f",
+              "awayPlayerId2": "cb6c03a2-82de-4219-bdc4-22dc9ffc08b3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "fa4eb637-9da5-4418-9135-c41cca7e6ced",
+              "awayPlayerId2": "d043b0ad-d33b-4f58-b605-709246b23c11",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "8f90f526-02c7-43e5-84ee-60cc2e7fd1b4",
+              "awayPlayerId2": "be1f6512-56a2-4b91-b483-7677af01867a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "49f894dc-a1b9-48cc-abeb-9c184a97057f",
+              "awayPlayerId2": "f58a1856-de9a-46ee-8a63-0445bee6fd3f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "1d0fc420-2ba0-4f9a-bc73-c2c69a9da131",
+              "awayPlayerId2": "1a3200ad-62cc-442b-b172-3686236ea552",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "cb6c03a2-82de-4219-bdc4-22dc9ffc08b3",
+              "awayPlayerId2": "be1f6512-56a2-4b91-b483-7677af01867a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "5eb1300e-a808-40ad-b5b0-6b13f45e2068",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5602cbbc-bd8b-46d2-aed4-f27b79efb0e8",
+              "awayPlayerId2": "cbbc87db-5b52-4694-b0fc-af6efea56221",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
-    "details": {}
+    "details": {
+      "lineups": {
+        "lineups": {
+          "$values": [
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f6b907d4-c474-4b19-a0d3-ad1b97b6d212",
+              "awayPlayerId2": "39a9ca5e-95aa-4e04-9551-80db8e303c1e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "167146d4-df4e-466e-b81c-ac88a6be2ccb",
+              "awayPlayerId2": "848129df-57ea-4f12-88f0-ce07a00b9f79",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "92b709b8-b68c-436f-95e5-d9db2908cc3c",
+              "awayPlayerId2": "34d7bcec-00db-4531-a2f3-95b962aa748e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "df497d6e-2cfd-450f-8f1e-837bea6077e5",
+              "awayPlayerId2": "b65350ce-17fd-4e50-98d5-527a65d72c5e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b479d2d3-0a60-45ca-8cd7-04c91a7bef15",
+              "awayPlayerId2": "34d7bcec-00db-4531-a2f3-95b962aa748e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f6b907d4-c474-4b19-a0d3-ad1b97b6d212",
+              "awayPlayerId2": "b65350ce-17fd-4e50-98d5-527a65d72c5e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "92b709b8-b68c-436f-95e5-d9db2908cc3c",
+              "awayPlayerId2": "167146d4-df4e-466e-b81c-ac88a6be2ccb",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "39a9ca5e-95aa-4e04-9551-80db8e303c1e",
+              "awayPlayerId2": "df497d6e-2cfd-450f-8f1e-837bea6077e5",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "34d7bcec-00db-4531-a2f3-95b962aa748e",
+              "awayPlayerId2": "b65350ce-17fd-4e50-98d5-527a65d72c5e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "df497d6e-2cfd-450f-8f1e-837bea6077e5",
+              "awayPlayerId2": "f6b907d4-c474-4b19-a0d3-ad1b97b6d212",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "39a9ca5e-95aa-4e04-9551-80db8e303c1e",
+              "awayPlayerId2": "848129df-57ea-4f12-88f0-ce07a00b9f79",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b479d2d3-0a60-45ca-8cd7-04c91a7bef15",
+              "awayPlayerId2": "167146d4-df4e-466e-b81c-ac88a6be2ccb",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "df497d6e-2cfd-450f-8f1e-837bea6077e5",
+              "awayPlayerId2": "b479d2d3-0a60-45ca-8cd7-04c91a7bef15",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "39a9ca5e-95aa-4e04-9551-80db8e303c1e",
+              "awayPlayerId2": "34d7bcec-00db-4531-a2f3-95b962aa748e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "92b709b8-b68c-436f-95e5-d9db2908cc3c",
+              "awayPlayerId2": "f6b907d4-c474-4b19-a0d3-ad1b97b6d212",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "848129df-57ea-4f12-88f0-ce07a00b9f79",
+              "awayPlayerId2": "b65350ce-17fd-4e50-98d5-527a65d72c5e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b479d2d3-0a60-45ca-8cd7-04c91a7bef15",
+              "awayPlayerId2": "848129df-57ea-4f12-88f0-ce07a00b9f79",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "92b709b8-b68c-436f-95e5-d9db2908cc3c",
+              "awayPlayerId2": "f6b907d4-c474-4b19-a0d3-ad1b97b6d212",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "df497d6e-2cfd-450f-8f1e-837bea6077e5",
+              "awayPlayerId2": "b65350ce-17fd-4e50-98d5-527a65d72c5e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "167146d4-df4e-466e-b81c-ac88a6be2ccb",
+              "awayPlayerId2": "34d7bcec-00db-4531-a2f3-95b962aa748e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "df497d6e-2cfd-450f-8f1e-837bea6077e5",
+              "awayPlayerId2": "f6b907d4-c474-4b19-a0d3-ad1b97b6d212",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "92b709b8-b68c-436f-95e5-d9db2908cc3c",
+              "awayPlayerId2": "b479d2d3-0a60-45ca-8cd7-04c91a7bef15",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "39a9ca5e-95aa-4e04-9551-80db8e303c1e",
+              "awayPlayerId2": "34d7bcec-00db-4531-a2f3-95b962aa748e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "848129df-57ea-4f12-88f0-ce07a00b9f79",
+              "awayPlayerId2": "167146d4-df4e-466e-b81c-ac88a6be2ccb",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "92b709b8-b68c-436f-95e5-d9db2908cc3c",
+              "awayPlayerId2": "167146d4-df4e-466e-b81c-ac88a6be2ccb",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "39a9ca5e-95aa-4e04-9551-80db8e303c1e",
+              "awayPlayerId2": "848129df-57ea-4f12-88f0-ce07a00b9f79",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b65350ce-17fd-4e50-98d5-527a65d72c5e",
+              "awayPlayerId2": "34d7bcec-00db-4531-a2f3-95b962aa748e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "df497d6e-2cfd-450f-8f1e-837bea6077e5",
+              "awayPlayerId2": "b479d2d3-0a60-45ca-8cd7-04c91a7bef15",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "39a9ca5e-95aa-4e04-9551-80db8e303c1e",
+              "awayPlayerId2": "92b709b8-b68c-436f-95e5-d9db2908cc3c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "848129df-57ea-4f12-88f0-ce07a00b9f79",
+              "awayPlayerId2": "f6b907d4-c474-4b19-a0d3-ad1b97b6d212",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b479d2d3-0a60-45ca-8cd7-04c91a7bef15",
+              "awayPlayerId2": "b65350ce-17fd-4e50-98d5-527a65d72c5e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "8f4502cd-d54e-4266-b098-2e2611ea3afd",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "167146d4-df4e-466e-b81c-ac88a6be2ccb",
+              "awayPlayerId2": "34d7bcec-00db-4531-a2f3-95b962aa748e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
-    "details": {}
+    "details": {
+      "lineups": {
+        "lineups": {
+          "$values": [
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ca3da64e-b479-46c8-a6ef-e9a5430c12c5",
+              "awayPlayerId2": "f7dcea40-d43e-42df-80c3-e2451e6065f5",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "9fb103f4-ed93-40eb-89c8-d33764251654",
+              "awayPlayerId2": "72954591-9ccc-4961-8505-b9da6cee2320",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "d324c1b4-fb13-47d4-b380-f8427448308a",
+              "awayPlayerId2": "2827e15f-71d2-4ced-9841-c5f224f98339",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "424616ea-6f2f-40f1-8a36-d7258cc0e10b",
+              "awayPlayerId2": "0dbb0642-fc0f-4763-98e1-cdd1815b470d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ca3da64e-b479-46c8-a6ef-e9a5430c12c5",
+              "awayPlayerId2": "d324c1b4-fb13-47d4-b380-f8427448308a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "2827e15f-71d2-4ced-9841-c5f224f98339",
+              "awayPlayerId2": "55b97f25-80ad-4c8f-8b85-f9b4652da585",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ee6add19-54b8-42db-b4ea-81ea6c1ec00a",
+              "awayPlayerId2": "9fb103f4-ed93-40eb-89c8-d33764251654",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "72954591-9ccc-4961-8505-b9da6cee2320",
+              "awayPlayerId2": "0dbb0642-fc0f-4763-98e1-cdd1815b470d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ca3da64e-b479-46c8-a6ef-e9a5430c12c5",
+              "awayPlayerId2": "72954591-9ccc-4961-8505-b9da6cee2320",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "d324c1b4-fb13-47d4-b380-f8427448308a",
+              "awayPlayerId2": "424616ea-6f2f-40f1-8a36-d7258cc0e10b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ee6add19-54b8-42db-b4ea-81ea6c1ec00a",
+              "awayPlayerId2": "0dbb0642-fc0f-4763-98e1-cdd1815b470d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "2827e15f-71d2-4ced-9841-c5f224f98339",
+              "awayPlayerId2": "9fb103f4-ed93-40eb-89c8-d33764251654",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ca3da64e-b479-46c8-a6ef-e9a5430c12c5",
+              "awayPlayerId2": "424616ea-6f2f-40f1-8a36-d7258cc0e10b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "d324c1b4-fb13-47d4-b380-f8427448308a",
+              "awayPlayerId2": "55b97f25-80ad-4c8f-8b85-f9b4652da585",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ee6add19-54b8-42db-b4ea-81ea6c1ec00a",
+              "awayPlayerId2": "72954591-9ccc-4961-8505-b9da6cee2320",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "2827e15f-71d2-4ced-9841-c5f224f98339",
+              "awayPlayerId2": "0dbb0642-fc0f-4763-98e1-cdd1815b470d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ca3da64e-b479-46c8-a6ef-e9a5430c12c5",
+              "awayPlayerId2": "9fb103f4-ed93-40eb-89c8-d33764251654",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f7dcea40-d43e-42df-80c3-e2451e6065f5",
+              "awayPlayerId2": "55b97f25-80ad-4c8f-8b85-f9b4652da585",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ee6add19-54b8-42db-b4ea-81ea6c1ec00a",
+              "awayPlayerId2": "2827e15f-71d2-4ced-9841-c5f224f98339",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "d324c1b4-fb13-47d4-b380-f8427448308a",
+              "awayPlayerId2": "72954591-9ccc-4961-8505-b9da6cee2320",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ca3da64e-b479-46c8-a6ef-e9a5430c12c5",
+              "awayPlayerId2": "ee6add19-54b8-42db-b4ea-81ea6c1ec00a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "55b97f25-80ad-4c8f-8b85-f9b4652da585",
+              "awayPlayerId2": "0dbb0642-fc0f-4763-98e1-cdd1815b470d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f7dcea40-d43e-42df-80c3-e2451e6065f5",
+              "awayPlayerId2": "9fb103f4-ed93-40eb-89c8-d33764251654",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "424616ea-6f2f-40f1-8a36-d7258cc0e10b",
+              "awayPlayerId2": "2827e15f-71d2-4ced-9841-c5f224f98339",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "d324c1b4-fb13-47d4-b380-f8427448308a",
+              "awayPlayerId2": "9fb103f4-ed93-40eb-89c8-d33764251654",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "55b97f25-80ad-4c8f-8b85-f9b4652da585",
+              "awayPlayerId2": "72954591-9ccc-4961-8505-b9da6cee2320",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ee6add19-54b8-42db-b4ea-81ea6c1ec00a",
+              "awayPlayerId2": "424616ea-6f2f-40f1-8a36-d7258cc0e10b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f7dcea40-d43e-42df-80c3-e2451e6065f5",
+              "awayPlayerId2": "0dbb0642-fc0f-4763-98e1-cdd1815b470d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "d324c1b4-fb13-47d4-b380-f8427448308a",
+              "awayPlayerId2": "0dbb0642-fc0f-4763-98e1-cdd1815b470d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "2827e15f-71d2-4ced-9841-c5f224f98339",
+              "awayPlayerId2": "72954591-9ccc-4961-8505-b9da6cee2320",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ee6add19-54b8-42db-b4ea-81ea6c1ec00a",
+              "awayPlayerId2": "f7dcea40-d43e-42df-80c3-e2451e6065f5",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f7f1a777-28d3-4023-ad7f-01f6ba668bc5",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "55b97f25-80ad-4c8f-8b85-f9b4652da585",
+              "awayPlayerId2": "424616ea-6f2f-40f1-8a36-d7258cc0e10b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
-    "details": {}
+    "details": {
+      "lineups": {
+        "lineups": {
+          "$values": [
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6e4df689-048d-4d87-9477-e5bb2e8cce0d",
+              "awayPlayerId2": "267e7e05-addf-4fa7-aa02-5d2a7e0ff990",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "cf2d67cb-628e-4dfc-9def-edbf281abe2f",
+              "awayPlayerId2": "19d86add-8a45-4b93-820f-b68cb396e595",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "62e2ae5b-9e71-4d60-82e1-4f2939cb3a99",
+              "awayPlayerId2": "f9ce79b2-05e6-4e28-bd42-ebfd824fa453",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "94e54237-56df-41b2-8b89-675a69762740",
+              "awayPlayerId2": "304fa353-a564-41f6-ba23-ed9c19ace5b9",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "267e7e05-addf-4fa7-aa02-5d2a7e0ff990",
+              "awayPlayerId2": "cf2d67cb-628e-4dfc-9def-edbf281abe2f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "94e54237-56df-41b2-8b89-675a69762740",
+              "awayPlayerId2": "9de9a96a-2ff8-49eb-b59f-1e898a7c07de",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6e4df689-048d-4d87-9477-e5bb2e8cce0d",
+              "awayPlayerId2": "f9ce79b2-05e6-4e28-bd42-ebfd824fa453",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5418cf84-6224-44db-8543-67797be3af1b",
+              "awayPlayerId2": "62e2ae5b-9e71-4d60-82e1-4f2939cb3a99",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "3e5d695a-851b-443c-8f7f-6b1890bbcb3c",
+              "awayPlayerId2": "267e7e05-addf-4fa7-aa02-5d2a7e0ff990",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "304fa353-a564-41f6-ba23-ed9c19ace5b9",
+              "awayPlayerId2": "e4b1fba4-7df9-45eb-ad2f-d6b352d25cf4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "cf2d67cb-628e-4dfc-9def-edbf281abe2f",
+              "awayPlayerId2": "94e54237-56df-41b2-8b89-675a69762740",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "19d86add-8a45-4b93-820f-b68cb396e595",
+              "awayPlayerId2": "6e4df689-048d-4d87-9477-e5bb2e8cce0d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "94e54237-56df-41b2-8b89-675a69762740",
+              "awayPlayerId2": "267e7e05-addf-4fa7-aa02-5d2a7e0ff990",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e4b1fba4-7df9-45eb-ad2f-d6b352d25cf4",
+              "awayPlayerId2": "f9ce79b2-05e6-4e28-bd42-ebfd824fa453",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "19d86add-8a45-4b93-820f-b68cb396e595",
+              "awayPlayerId2": "9de9a96a-2ff8-49eb-b59f-1e898a7c07de",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "3e5d695a-851b-443c-8f7f-6b1890bbcb3c",
+              "awayPlayerId2": "62e2ae5b-9e71-4d60-82e1-4f2939cb3a99",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f9ce79b2-05e6-4e28-bd42-ebfd824fa453",
+              "awayPlayerId2": "3e5d695a-851b-443c-8f7f-6b1890bbcb3c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "9de9a96a-2ff8-49eb-b59f-1e898a7c07de",
+              "awayPlayerId2": "e4b1fba4-7df9-45eb-ad2f-d6b352d25cf4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6e4df689-048d-4d87-9477-e5bb2e8cce0d",
+              "awayPlayerId2": "304fa353-a564-41f6-ba23-ed9c19ace5b9",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "94e54237-56df-41b2-8b89-675a69762740",
+              "awayPlayerId2": "5418cf84-6224-44db-8543-67797be3af1b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "267e7e05-addf-4fa7-aa02-5d2a7e0ff990",
+              "awayPlayerId2": "e4b1fba4-7df9-45eb-ad2f-d6b352d25cf4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5418cf84-6224-44db-8543-67797be3af1b",
+              "awayPlayerId2": "f9ce79b2-05e6-4e28-bd42-ebfd824fa453",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "62e2ae5b-9e71-4d60-82e1-4f2939cb3a99",
+              "awayPlayerId2": "19d86add-8a45-4b93-820f-b68cb396e595",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "9de9a96a-2ff8-49eb-b59f-1e898a7c07de",
+              "awayPlayerId2": "cf2d67cb-628e-4dfc-9def-edbf281abe2f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "cf2d67cb-628e-4dfc-9def-edbf281abe2f",
+              "awayPlayerId2": "5418cf84-6224-44db-8543-67797be3af1b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6e4df689-048d-4d87-9477-e5bb2e8cce0d",
+              "awayPlayerId2": "62e2ae5b-9e71-4d60-82e1-4f2939cb3a99",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "3e5d695a-851b-443c-8f7f-6b1890bbcb3c",
+              "awayPlayerId2": "19d86add-8a45-4b93-820f-b68cb396e595",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "304fa353-a564-41f6-ba23-ed9c19ace5b9",
+              "awayPlayerId2": "e4b1fba4-7df9-45eb-ad2f-d6b352d25cf4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6e4df689-048d-4d87-9477-e5bb2e8cce0d",
+              "awayPlayerId2": "267e7e05-addf-4fa7-aa02-5d2a7e0ff990",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "19d86add-8a45-4b93-820f-b68cb396e595",
+              "awayPlayerId2": "cf2d67cb-628e-4dfc-9def-edbf281abe2f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f9ce79b2-05e6-4e28-bd42-ebfd824fa453",
+              "awayPlayerId2": "62e2ae5b-9e71-4d60-82e1-4f2939cb3a99",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "26010042-b4f6-43bb-8aa5-b1f0ebdda9ba",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "304fa353-a564-41f6-ba23-ed9c19ace5b9",
+              "awayPlayerId2": "94e54237-56df-41b2-8b89-675a69762740",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
-    "details": {}
+    "details": {
+      "lineups": {
+        "lineups": {
+          "$values": [
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": "368e1b23-b666-493d-a355-c3424c95b0b2",
+              "homePlayerId2": "0a1213eb-97d7-475b-a8d3-bc1828c31027",
+              "awayPlayerId1": "f4725f25-ce53-4104-8f94-d558d8c39e84",
+              "awayPlayerId2": "71b7fe55-42fb-4b59-a77c-c14d62384125",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": "ffd29340-40ba-4a85-a922-f93075d9b0df",
+              "homePlayerId2": "4013952e-b72e-4647-a22c-8ce9cf862a9a",
+              "awayPlayerId1": "ef6c941f-29da-4723-95a8-63a508079685",
+              "awayPlayerId2": "5d4c237c-8bae-42c1-a3c6-8fd04f43d7ad",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": "99913860-615f-4516-8868-f83a2c029221",
+              "homePlayerId2": "b54eb3c6-a8b7-4a05-9f14-83d697a50dcc",
+              "awayPlayerId1": "6d1eb271-9f12-4102-a818-e1c6e64048d2",
+              "awayPlayerId2": "2e3f6b02-9848-4a08-90af-b49006f9848b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": "0d6cc2dc-cb5c-42c2-aea9-d4325622eabe",
+              "homePlayerId2": "9d4be34a-de39-4590-991b-65f92f947482",
+              "awayPlayerId1": "0be9bbff-9c0c-4a61-8404-9aba9348ee62",
+              "awayPlayerId2": "c1a41fde-592a-4aef-8e7c-f8407d4da043",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f4725f25-ce53-4104-8f94-d558d8c39e84",
+              "awayPlayerId2": "f2953892-e184-43f2-a1dd-8fef5cbb622c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "71b7fe55-42fb-4b59-a77c-c14d62384125",
+              "awayPlayerId2": "0be9bbff-9c0c-4a61-8404-9aba9348ee62",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ef6c941f-29da-4723-95a8-63a508079685",
+              "awayPlayerId2": "c1a41fde-592a-4aef-8e7c-f8407d4da043",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6d1eb271-9f12-4102-a818-e1c6e64048d2",
+              "awayPlayerId2": "5d4c237c-8bae-42c1-a3c6-8fd04f43d7ad",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f4725f25-ce53-4104-8f94-d558d8c39e84",
+              "awayPlayerId2": "6d1eb271-9f12-4102-a818-e1c6e64048d2",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "71b7fe55-42fb-4b59-a77c-c14d62384125",
+              "awayPlayerId2": "5d4c237c-8bae-42c1-a3c6-8fd04f43d7ad",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f2953892-e184-43f2-a1dd-8fef5cbb622c",
+              "awayPlayerId2": "ef6c941f-29da-4723-95a8-63a508079685",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "2e3f6b02-9848-4a08-90af-b49006f9848b",
+              "awayPlayerId2": "0be9bbff-9c0c-4a61-8404-9aba9348ee62",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f4725f25-ce53-4104-8f94-d558d8c39e84",
+              "awayPlayerId2": "f2953892-e184-43f2-a1dd-8fef5cbb622c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "71b7fe55-42fb-4b59-a77c-c14d62384125",
+              "awayPlayerId2": "6d1eb271-9f12-4102-a818-e1c6e64048d2",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5d4c237c-8bae-42c1-a3c6-8fd04f43d7ad",
+              "awayPlayerId2": "0be9bbff-9c0c-4a61-8404-9aba9348ee62",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "c1a41fde-592a-4aef-8e7c-f8407d4da043",
+              "awayPlayerId2": "2e3f6b02-9848-4a08-90af-b49006f9848b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "71b7fe55-42fb-4b59-a77c-c14d62384125",
+              "awayPlayerId2": "ef6c941f-29da-4723-95a8-63a508079685",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f4725f25-ce53-4104-8f94-d558d8c39e84",
+              "awayPlayerId2": "5d4c237c-8bae-42c1-a3c6-8fd04f43d7ad",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6d1eb271-9f12-4102-a818-e1c6e64048d2",
+              "awayPlayerId2": "c1a41fde-592a-4aef-8e7c-f8407d4da043",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f2953892-e184-43f2-a1dd-8fef5cbb622c",
+              "awayPlayerId2": "2e3f6b02-9848-4a08-90af-b49006f9848b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f4725f25-ce53-4104-8f94-d558d8c39e84",
+              "awayPlayerId2": "0be9bbff-9c0c-4a61-8404-9aba9348ee62",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "71b7fe55-42fb-4b59-a77c-c14d62384125",
+              "awayPlayerId2": "c1a41fde-592a-4aef-8e7c-f8407d4da043",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ef6c941f-29da-4723-95a8-63a508079685",
+              "awayPlayerId2": "5d4c237c-8bae-42c1-a3c6-8fd04f43d7ad",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f2953892-e184-43f2-a1dd-8fef5cbb622c",
+              "awayPlayerId2": "2e3f6b02-9848-4a08-90af-b49006f9848b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "71b7fe55-42fb-4b59-a77c-c14d62384125",
+              "awayPlayerId2": "0be9bbff-9c0c-4a61-8404-9aba9348ee62",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f4725f25-ce53-4104-8f94-d558d8c39e84",
+              "awayPlayerId2": "ef6c941f-29da-4723-95a8-63a508079685",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5d4c237c-8bae-42c1-a3c6-8fd04f43d7ad",
+              "awayPlayerId2": "c1a41fde-592a-4aef-8e7c-f8407d4da043",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6d1eb271-9f12-4102-a818-e1c6e64048d2",
+              "awayPlayerId2": "f2953892-e184-43f2-a1dd-8fef5cbb622c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f4725f25-ce53-4104-8f94-d558d8c39e84",
+              "awayPlayerId2": "71b7fe55-42fb-4b59-a77c-c14d62384125",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ef6c941f-29da-4723-95a8-63a508079685",
+              "awayPlayerId2": "0be9bbff-9c0c-4a61-8404-9aba9348ee62",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6d1eb271-9f12-4102-a818-e1c6e64048d2",
+              "awayPlayerId2": "c1a41fde-592a-4aef-8e7c-f8407d4da043",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "d59d478e-9bb2-456f-9fdc-b770994d373a",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5d4c237c-8bae-42c1-a3c6-8fd04f43d7ad",
+              "awayPlayerId2": "2e3f6b02-9848-4a08-90af-b49006f9848b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
-    "details": {}
+    "details": {
+      "lineups": {
+        "lineups": {
+          "$values": [
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "39d80b41-0804-4cc7-b92f-b225849bb720",
+              "awayPlayerId2": "429103e6-a3b1-4cb1-853d-bb4b849df001",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5e265a90-558b-4564-acd8-f358bab162a9",
+              "awayPlayerId2": "2e13698d-f902-43c1-b5b1-226d40d7af3d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f173be84-93c7-46b8-b828-d44ddc52d63c",
+              "awayPlayerId2": "362cbda8-a78b-43bb-b653-1daef081ce2f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "0a136cf6-2a64-4d8a-8acc-6d0890d72c42",
+              "awayPlayerId2": "67afa47c-0543-4eb0-a949-fd28b870d20c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "2e13698d-f902-43c1-b5b1-226d40d7af3d",
+              "awayPlayerId2": "39d80b41-0804-4cc7-b92f-b225849bb720",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "362cbda8-a78b-43bb-b653-1daef081ce2f",
+              "awayPlayerId2": "67afa47c-0543-4eb0-a949-fd28b870d20c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "429103e6-a3b1-4cb1-853d-bb4b849df001",
+              "awayPlayerId2": "b9087267-ae35-4c4d-baf5-90a51346fb9b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5fdbcd51-c12c-49f7-84f6-31f8b00ea8b1",
+              "awayPlayerId2": "0a136cf6-2a64-4d8a-8acc-6d0890d72c42",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "429103e6-a3b1-4cb1-853d-bb4b849df001",
+              "awayPlayerId2": "f173be84-93c7-46b8-b828-d44ddc52d63c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5e265a90-558b-4564-acd8-f358bab162a9",
+              "awayPlayerId2": "39d80b41-0804-4cc7-b92f-b225849bb720",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "2e13698d-f902-43c1-b5b1-226d40d7af3d",
+              "awayPlayerId2": "5fdbcd51-c12c-49f7-84f6-31f8b00ea8b1",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b9087267-ae35-4c4d-baf5-90a51346fb9b",
+              "awayPlayerId2": "67afa47c-0543-4eb0-a949-fd28b870d20c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "0a136cf6-2a64-4d8a-8acc-6d0890d72c42",
+              "awayPlayerId2": "2e13698d-f902-43c1-b5b1-226d40d7af3d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "39d80b41-0804-4cc7-b92f-b225849bb720",
+              "awayPlayerId2": "67afa47c-0543-4eb0-a949-fd28b870d20c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5e265a90-558b-4564-acd8-f358bab162a9",
+              "awayPlayerId2": "362cbda8-a78b-43bb-b653-1daef081ce2f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f173be84-93c7-46b8-b828-d44ddc52d63c",
+              "awayPlayerId2": "b9087267-ae35-4c4d-baf5-90a51346fb9b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5e265a90-558b-4564-acd8-f358bab162a9",
+              "awayPlayerId2": "429103e6-a3b1-4cb1-853d-bb4b849df001",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f173be84-93c7-46b8-b828-d44ddc52d63c",
+              "awayPlayerId2": "67afa47c-0543-4eb0-a949-fd28b870d20c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "362cbda8-a78b-43bb-b653-1daef081ce2f",
+              "awayPlayerId2": "5fdbcd51-c12c-49f7-84f6-31f8b00ea8b1",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b9087267-ae35-4c4d-baf5-90a51346fb9b",
+              "awayPlayerId2": "0a136cf6-2a64-4d8a-8acc-6d0890d72c42",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f173be84-93c7-46b8-b828-d44ddc52d63c",
+              "awayPlayerId2": "362cbda8-a78b-43bb-b653-1daef081ce2f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "39d80b41-0804-4cc7-b92f-b225849bb720",
+              "awayPlayerId2": "2e13698d-f902-43c1-b5b1-226d40d7af3d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5fdbcd51-c12c-49f7-84f6-31f8b00ea8b1",
+              "awayPlayerId2": "0a136cf6-2a64-4d8a-8acc-6d0890d72c42",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b9087267-ae35-4c4d-baf5-90a51346fb9b",
+              "awayPlayerId2": "429103e6-a3b1-4cb1-853d-bb4b849df001",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5e265a90-558b-4564-acd8-f358bab162a9",
+              "awayPlayerId2": "362cbda8-a78b-43bb-b653-1daef081ce2f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "67afa47c-0543-4eb0-a949-fd28b870d20c",
+              "awayPlayerId2": "2e13698d-f902-43c1-b5b1-226d40d7af3d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f173be84-93c7-46b8-b828-d44ddc52d63c",
+              "awayPlayerId2": "39d80b41-0804-4cc7-b92f-b225849bb720",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5fdbcd51-c12c-49f7-84f6-31f8b00ea8b1",
+              "awayPlayerId2": "429103e6-a3b1-4cb1-853d-bb4b849df001",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "39d80b41-0804-4cc7-b92f-b225849bb720",
+              "awayPlayerId2": "429103e6-a3b1-4cb1-853d-bb4b849df001",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5e265a90-558b-4564-acd8-f358bab162a9",
+              "awayPlayerId2": "2e13698d-f902-43c1-b5b1-226d40d7af3d",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "67afa47c-0543-4eb0-a949-fd28b870d20c",
+              "awayPlayerId2": "362cbda8-a78b-43bb-b653-1daef081ce2f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "ed644110-786c-4bac-84bd-87c7406fc1a8",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f173be84-93c7-46b8-b828-d44ddc52d63c",
+              "awayPlayerId2": "0a136cf6-2a64-4d8a-8acc-6d0890d72c42",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
-    "details": {}
+    "details": {
+      "lineups": {
+        "lineups": {
+          "$values": [
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e17e166e-a76f-4334-a2d8-87ed2b172028",
+              "awayPlayerId2": "0e543890-4c91-45d2-bd5d-819dc476b245",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "c1e41980-e98d-4208-aa10-dc04e407cf8f",
+              "awayPlayerId2": "ab6c3328-06b7-41f3-8f76-af5891dec435",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "07e276d3-773e-4a62-865e-4248969ec4d3",
+              "awayPlayerId2": "46f2fdc9-6f31-45a0-8d89-0f7098676362",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a22b2393-4aae-4ee0-8e9c-7e3b386f9f0e",
+              "awayPlayerId2": "cf2132fb-7e7d-4ead-82b0-2a444451413c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e17e166e-a76f-4334-a2d8-87ed2b172028",
+              "awayPlayerId2": "ab6c3328-06b7-41f3-8f76-af5891dec435",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "c1e41980-e98d-4208-aa10-dc04e407cf8f",
+              "awayPlayerId2": "07e276d3-773e-4a62-865e-4248969ec4d3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "0e543890-4c91-45d2-bd5d-819dc476b245",
+              "awayPlayerId2": "cf2132fb-7e7d-4ead-82b0-2a444451413c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b4930934-8235-4256-80d0-def4a7f783d6",
+              "awayPlayerId2": "a22b2393-4aae-4ee0-8e9c-7e3b386f9f0e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e17e166e-a76f-4334-a2d8-87ed2b172028",
+              "awayPlayerId2": "07e276d3-773e-4a62-865e-4248969ec4d3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "c1e41980-e98d-4208-aa10-dc04e407cf8f",
+              "awayPlayerId2": "0e543890-4c91-45d2-bd5d-819dc476b245",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ab6c3328-06b7-41f3-8f76-af5891dec435",
+              "awayPlayerId2": "46f2fdc9-6f31-45a0-8d89-0f7098676362",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b4930934-8235-4256-80d0-def4a7f783d6",
+              "awayPlayerId2": "cf2132fb-7e7d-4ead-82b0-2a444451413c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e17e166e-a76f-4334-a2d8-87ed2b172028",
+              "awayPlayerId2": "c1e41980-e98d-4208-aa10-dc04e407cf8f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ab6c3328-06b7-41f3-8f76-af5891dec435",
+              "awayPlayerId2": "a22b2393-4aae-4ee0-8e9c-7e3b386f9f0e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "0e543890-4c91-45d2-bd5d-819dc476b245",
+              "awayPlayerId2": "07e276d3-773e-4a62-865e-4248969ec4d3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b4930934-8235-4256-80d0-def4a7f783d6",
+              "awayPlayerId2": "46f2fdc9-6f31-45a0-8d89-0f7098676362",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e17e166e-a76f-4334-a2d8-87ed2b172028",
+              "awayPlayerId2": "c1e41980-e98d-4208-aa10-dc04e407cf8f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ab6c3328-06b7-41f3-8f76-af5891dec435",
+              "awayPlayerId2": "07e276d3-773e-4a62-865e-4248969ec4d3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a22b2393-4aae-4ee0-8e9c-7e3b386f9f0e",
+              "awayPlayerId2": "46f2fdc9-6f31-45a0-8d89-0f7098676362",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b4930934-8235-4256-80d0-def4a7f783d6",
+              "awayPlayerId2": "cf2132fb-7e7d-4ead-82b0-2a444451413c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e17e166e-a76f-4334-a2d8-87ed2b172028",
+              "awayPlayerId2": "46f2fdc9-6f31-45a0-8d89-0f7098676362",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "c1e41980-e98d-4208-aa10-dc04e407cf8f",
+              "awayPlayerId2": "b4930934-8235-4256-80d0-def4a7f783d6",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "ab6c3328-06b7-41f3-8f76-af5891dec435",
+              "awayPlayerId2": "cf2132fb-7e7d-4ead-82b0-2a444451413c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "0e543890-4c91-45d2-bd5d-819dc476b245",
+              "awayPlayerId2": "a22b2393-4aae-4ee0-8e9c-7e3b386f9f0e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e17e166e-a76f-4334-a2d8-87ed2b172028",
+              "awayPlayerId2": "07e276d3-773e-4a62-865e-4248969ec4d3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "c1e41980-e98d-4208-aa10-dc04e407cf8f",
+              "awayPlayerId2": "0e543890-4c91-45d2-bd5d-819dc476b245",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "b4930934-8235-4256-80d0-def4a7f783d6",
+              "awayPlayerId2": "a22b2393-4aae-4ee0-8e9c-7e3b386f9f0e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "cf2132fb-7e7d-4ead-82b0-2a444451413c",
+              "awayPlayerId2": "46f2fdc9-6f31-45a0-8d89-0f7098676362",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e17e166e-a76f-4334-a2d8-87ed2b172028",
+              "awayPlayerId2": "ab6c3328-06b7-41f3-8f76-af5891dec435",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "46f2fdc9-6f31-45a0-8d89-0f7098676362",
+              "awayPlayerId2": "07e276d3-773e-4a62-865e-4248969ec4d3",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "0e543890-4c91-45d2-bd5d-819dc476b245",
+              "awayPlayerId2": "b4930934-8235-4256-80d0-def4a7f783d6",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "f2a5f16c-127a-44f9-891a-eea8b000fd01",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a22b2393-4aae-4ee0-8e9c-7e3b386f9f0e",
+              "awayPlayerId2": "cf2132fb-7e7d-4ead-82b0-2a444451413c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
-    "details": {}
+    "details": {
+      "lineups": {
+        "lineups": {
+          "$values": [
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a9094665-d5af-440c-b9b1-05403739512c",
+              "awayPlayerId2": "40f98b81-c10a-4e0b-9154-3a8ffa3d784c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "4032408a-b5eb-41c5-a865-fca764d688a5",
+              "awayPlayerId2": "f3172220-bb2d-4714-892c-5bb3d728239e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "66acdf95-131a-4d7d-89d7-2fe93406d61b",
+              "awayPlayerId2": "f9fffb3c-b254-4953-b53c-55bcc43c583b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "eb92331b-662d-4f91-bf8a-aa8b93c0c02b",
+              "awayPlayerId2": "467afa54-38f6-40f9-89cf-a0375c394e77",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a9094665-d5af-440c-b9b1-05403739512c",
+              "awayPlayerId2": "2036b1b8-bfb1-49e9-8a36-3e2d91bc336a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "40f98b81-c10a-4e0b-9154-3a8ffa3d784c",
+              "awayPlayerId2": "467afa54-38f6-40f9-89cf-a0375c394e77",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "4032408a-b5eb-41c5-a865-fca764d688a5",
+              "awayPlayerId2": "a111c97f-aba4-4850-902b-0730e2160f76",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f3172220-bb2d-4714-892c-5bb3d728239e",
+              "awayPlayerId2": "f9fffb3c-b254-4953-b53c-55bcc43c583b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a9094665-d5af-440c-b9b1-05403739512c",
+              "awayPlayerId2": "66acdf95-131a-4d7d-89d7-2fe93406d61b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "4032408a-b5eb-41c5-a865-fca764d688a5",
+              "awayPlayerId2": "40f98b81-c10a-4e0b-9154-3a8ffa3d784c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a111c97f-aba4-4850-902b-0730e2160f76",
+              "awayPlayerId2": "eb92331b-662d-4f91-bf8a-aa8b93c0c02b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f3172220-bb2d-4714-892c-5bb3d728239e",
+              "awayPlayerId2": "2036b1b8-bfb1-49e9-8a36-3e2d91bc336a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "467afa54-38f6-40f9-89cf-a0375c394e77",
+              "awayPlayerId2": "2036b1b8-bfb1-49e9-8a36-3e2d91bc336a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f9fffb3c-b254-4953-b53c-55bcc43c583b",
+              "awayPlayerId2": "40f98b81-c10a-4e0b-9154-3a8ffa3d784c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a111c97f-aba4-4850-902b-0730e2160f76",
+              "awayPlayerId2": "66acdf95-131a-4d7d-89d7-2fe93406d61b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "eb92331b-662d-4f91-bf8a-aa8b93c0c02b",
+              "awayPlayerId2": "a9094665-d5af-440c-b9b1-05403739512c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "467afa54-38f6-40f9-89cf-a0375c394e77",
+              "awayPlayerId2": "f9fffb3c-b254-4953-b53c-55bcc43c583b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a111c97f-aba4-4850-902b-0730e2160f76",
+              "awayPlayerId2": "2036b1b8-bfb1-49e9-8a36-3e2d91bc336a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "eb92331b-662d-4f91-bf8a-aa8b93c0c02b",
+              "awayPlayerId2": "4032408a-b5eb-41c5-a865-fca764d688a5",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f3172220-bb2d-4714-892c-5bb3d728239e",
+              "awayPlayerId2": "66acdf95-131a-4d7d-89d7-2fe93406d61b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "467afa54-38f6-40f9-89cf-a0375c394e77",
+              "awayPlayerId2": "f3172220-bb2d-4714-892c-5bb3d728239e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f9fffb3c-b254-4953-b53c-55bcc43c583b",
+              "awayPlayerId2": "a9094665-d5af-440c-b9b1-05403739512c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "40f98b81-c10a-4e0b-9154-3a8ffa3d784c",
+              "awayPlayerId2": "eb92331b-662d-4f91-bf8a-aa8b93c0c02b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "4032408a-b5eb-41c5-a865-fca764d688a5",
+              "awayPlayerId2": "66acdf95-131a-4d7d-89d7-2fe93406d61b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "467afa54-38f6-40f9-89cf-a0375c394e77",
+              "awayPlayerId2": "a9094665-d5af-440c-b9b1-05403739512c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f9fffb3c-b254-4953-b53c-55bcc43c583b",
+              "awayPlayerId2": "4032408a-b5eb-41c5-a865-fca764d688a5",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "2036b1b8-bfb1-49e9-8a36-3e2d91bc336a",
+              "awayPlayerId2": "40f98b81-c10a-4e0b-9154-3a8ffa3d784c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "f3172220-bb2d-4714-892c-5bb3d728239e",
+              "awayPlayerId2": "a111c97f-aba4-4850-902b-0730e2160f76",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "4032408a-b5eb-41c5-a865-fca764d688a5",
+              "awayPlayerId2": "2036b1b8-bfb1-49e9-8a36-3e2d91bc336a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a9094665-d5af-440c-b9b1-05403739512c",
+              "awayPlayerId2": "40f98b81-c10a-4e0b-9154-3a8ffa3d784c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "66acdf95-131a-4d7d-89d7-2fe93406d61b",
+              "awayPlayerId2": "f3172220-bb2d-4714-892c-5bb3d728239e",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "2b2b01c4-0e0e-42c6-8acb-758eac95af90",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "a111c97f-aba4-4850-902b-0730e2160f76",
+              "awayPlayerId2": "eb92331b-662d-4f91-bf8a-aa8b93c0c02b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
-    "details": {}
+    "details": {
+      "lineups": {
+        "lineups": {
+          "$values": [
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "eda84f5e-5e1e-4e49-b754-eacf36917f94",
+              "homePlayerId2": "1c3b8ddb-6596-4a83-ac12-05bfbf4610ce",
+              "awayPlayerId1": "276b5c47-aaf3-43e4-b59e-009bc65f355b",
+              "awayPlayerId2": "2109b423-9da6-46ff-8daa-827898b54446",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "af31bedc-75c0-478f-8d1a-7f8e610e7d5e",
+              "homePlayerId2": "fd98430d-66ed-4706-9740-569c723ace62",
+              "awayPlayerId1": "a04312ab-d364-478d-8329-503d278a6824",
+              "awayPlayerId2": "d7d4fc09-6b5b-439c-bcfc-22823840b65c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "84f788e0-8287-45f3-a949-efe96138aab1",
+              "homePlayerId2": "897b6875-9444-4522-9450-53053c3cdfd5",
+              "awayPlayerId1": "95a994f0-d4e7-4303-b20d-d432a392247b",
+              "awayPlayerId2": "d9e6d209-acce-4fc1-ad2b-1b944fd3e45c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "05ca577b-92e5-492f-a27e-2299e108562e",
+              "homePlayerId2": "4fb2d558-dd30-4933-b80c-538cc63fedc0",
+              "awayPlayerId1": "bdcb7e34-4d59-4c1e-847f-626a5b5e4bfb",
+              "awayPlayerId2": "579de169-dd5e-4a80-8aa7-8329437cdb7a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "4fb2d558-dd30-4933-b80c-538cc63fedc0",
+              "homePlayerId2": "eda84f5e-5e1e-4e49-b754-eacf36917f94",
+              "awayPlayerId1": "579de169-dd5e-4a80-8aa7-8329437cdb7a",
+              "awayPlayerId2": "276b5c47-aaf3-43e4-b59e-009bc65f355b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "af31bedc-75c0-478f-8d1a-7f8e610e7d5e",
+              "homePlayerId2": "1c3b8ddb-6596-4a83-ac12-05bfbf4610ce",
+              "awayPlayerId1": "a04312ab-d364-478d-8329-503d278a6824",
+              "awayPlayerId2": "2109b423-9da6-46ff-8daa-827898b54446",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "84f788e0-8287-45f3-a949-efe96138aab1",
+              "homePlayerId2": "fd98430d-66ed-4706-9740-569c723ace62",
+              "awayPlayerId1": "d9e6d209-acce-4fc1-ad2b-1b944fd3e45c",
+              "awayPlayerId2": "05968eb9-aa01-4980-8377-a0e4ed13e9d4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "897b6875-9444-4522-9450-53053c3cdfd5",
+              "homePlayerId2": "05ca577b-92e5-492f-a27e-2299e108562e",
+              "awayPlayerId1": "7a15ac35-7f53-4219-9453-ca69cc94bb8b",
+              "awayPlayerId2": "d7d4fc09-6b5b-439c-bcfc-22823840b65c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "05ca577b-92e5-492f-a27e-2299e108562e",
+              "homePlayerId2": "4fb2d558-dd30-4933-b80c-538cc63fedc0",
+              "awayPlayerId1": "bdcb7e34-4d59-4c1e-847f-626a5b5e4bfb",
+              "awayPlayerId2": "a04312ab-d364-478d-8329-503d278a6824",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "eda84f5e-5e1e-4e49-b754-eacf36917f94",
+              "homePlayerId2": "1c3b8ddb-6596-4a83-ac12-05bfbf4610ce",
+              "awayPlayerId1": "2109b423-9da6-46ff-8daa-827898b54446",
+              "awayPlayerId2": "05968eb9-aa01-4980-8377-a0e4ed13e9d4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "af31bedc-75c0-478f-8d1a-7f8e610e7d5e",
+              "homePlayerId2": "fd98430d-66ed-4706-9740-569c723ace62",
+              "awayPlayerId1": "95a994f0-d4e7-4303-b20d-d432a392247b",
+              "awayPlayerId2": "579de169-dd5e-4a80-8aa7-8329437cdb7a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "84f788e0-8287-45f3-a949-efe96138aab1",
+              "homePlayerId2": "897b6875-9444-4522-9450-53053c3cdfd5",
+              "awayPlayerId1": "d9e6d209-acce-4fc1-ad2b-1b944fd3e45c",
+              "awayPlayerId2": "276b5c47-aaf3-43e4-b59e-009bc65f355b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "897b6875-9444-4522-9450-53053c3cdfd5",
+              "homePlayerId2": "05ca577b-92e5-492f-a27e-2299e108562e",
+              "awayPlayerId1": "d9e6d209-acce-4fc1-ad2b-1b944fd3e45c",
+              "awayPlayerId2": "7a15ac35-7f53-4219-9453-ca69cc94bb8b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "eda84f5e-5e1e-4e49-b754-eacf36917f94",
+              "homePlayerId2": "4fb2d558-dd30-4933-b80c-538cc63fedc0",
+              "awayPlayerId1": "276b5c47-aaf3-43e4-b59e-009bc65f355b",
+              "awayPlayerId2": "d7d4fc09-6b5b-439c-bcfc-22823840b65c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "1c3b8ddb-6596-4a83-ac12-05bfbf4610ce",
+              "homePlayerId2": "af31bedc-75c0-478f-8d1a-7f8e610e7d5e",
+              "awayPlayerId1": "bdcb7e34-4d59-4c1e-847f-626a5b5e4bfb",
+              "awayPlayerId2": "a04312ab-d364-478d-8329-503d278a6824",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "fd98430d-66ed-4706-9740-569c723ace62",
+              "homePlayerId2": "84f788e0-8287-45f3-a949-efe96138aab1",
+              "awayPlayerId1": "2109b423-9da6-46ff-8daa-827898b54446",
+              "awayPlayerId2": "95a994f0-d4e7-4303-b20d-d432a392247b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "84f788e0-8287-45f3-a949-efe96138aab1",
+              "homePlayerId2": "af31bedc-75c0-478f-8d1a-7f8e610e7d5e",
+              "awayPlayerId1": "276b5c47-aaf3-43e4-b59e-009bc65f355b",
+              "awayPlayerId2": "a04312ab-d364-478d-8329-503d278a6824",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "eda84f5e-5e1e-4e49-b754-eacf36917f94",
+              "homePlayerId2": "897b6875-9444-4522-9450-53053c3cdfd5",
+              "awayPlayerId1": "2109b423-9da6-46ff-8daa-827898b54446",
+              "awayPlayerId2": "d9e6d209-acce-4fc1-ad2b-1b944fd3e45c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "fd98430d-66ed-4706-9740-569c723ace62",
+              "homePlayerId2": "4fb2d558-dd30-4933-b80c-538cc63fedc0",
+              "awayPlayerId1": "579de169-dd5e-4a80-8aa7-8329437cdb7a",
+              "awayPlayerId2": "05968eb9-aa01-4980-8377-a0e4ed13e9d4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "05ca577b-92e5-492f-a27e-2299e108562e",
+              "homePlayerId2": "1c3b8ddb-6596-4a83-ac12-05bfbf4610ce",
+              "awayPlayerId1": "7a15ac35-7f53-4219-9453-ca69cc94bb8b",
+              "awayPlayerId2": "d7d4fc09-6b5b-439c-bcfc-22823840b65c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "1c3b8ddb-6596-4a83-ac12-05bfbf4610ce",
+              "homePlayerId2": "84f788e0-8287-45f3-a949-efe96138aab1",
+              "awayPlayerId1": "bdcb7e34-4d59-4c1e-847f-626a5b5e4bfb",
+              "awayPlayerId2": "d9e6d209-acce-4fc1-ad2b-1b944fd3e45c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "af31bedc-75c0-478f-8d1a-7f8e610e7d5e",
+              "homePlayerId2": "eda84f5e-5e1e-4e49-b754-eacf36917f94",
+              "awayPlayerId1": "a04312ab-d364-478d-8329-503d278a6824",
+              "awayPlayerId2": "7a15ac35-7f53-4219-9453-ca69cc94bb8b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "fd98430d-66ed-4706-9740-569c723ace62",
+              "homePlayerId2": "05ca577b-92e5-492f-a27e-2299e108562e",
+              "awayPlayerId1": "95a994f0-d4e7-4303-b20d-d432a392247b",
+              "awayPlayerId2": "d7d4fc09-6b5b-439c-bcfc-22823840b65c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "4fb2d558-dd30-4933-b80c-538cc63fedc0",
+              "homePlayerId2": "897b6875-9444-4522-9450-53053c3cdfd5",
+              "awayPlayerId1": "579de169-dd5e-4a80-8aa7-8329437cdb7a",
+              "awayPlayerId2": "05968eb9-aa01-4980-8377-a0e4ed13e9d4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "eda84f5e-5e1e-4e49-b754-eacf36917f94",
+              "homePlayerId2": "fd98430d-66ed-4706-9740-569c723ace62",
+              "awayPlayerId1": "d7d4fc09-6b5b-439c-bcfc-22823840b65c",
+              "awayPlayerId2": "2109b423-9da6-46ff-8daa-827898b54446",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "af31bedc-75c0-478f-8d1a-7f8e610e7d5e",
+              "homePlayerId2": "05ca577b-92e5-492f-a27e-2299e108562e",
+              "awayPlayerId1": "276b5c47-aaf3-43e4-b59e-009bc65f355b",
+              "awayPlayerId2": "05968eb9-aa01-4980-8377-a0e4ed13e9d4",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "84f788e0-8287-45f3-a949-efe96138aab1",
+              "homePlayerId2": "4fb2d558-dd30-4933-b80c-538cc63fedc0",
+              "awayPlayerId1": "d9e6d209-acce-4fc1-ad2b-1b944fd3e45c",
+              "awayPlayerId2": "a04312ab-d364-478d-8329-503d278a6824",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "1c3b8ddb-6596-4a83-ac12-05bfbf4610ce",
+              "homePlayerId2": "897b6875-9444-4522-9450-53053c3cdfd5",
+              "awayPlayerId1": "95a994f0-d4e7-4303-b20d-d432a392247b",
+              "awayPlayerId2": "bdcb7e34-4d59-4c1e-847f-626a5b5e4bfb",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "eda84f5e-5e1e-4e49-b754-eacf36917f94",
+              "homePlayerId2": "05ca577b-92e5-492f-a27e-2299e108562e",
+              "awayPlayerId1": "579de169-dd5e-4a80-8aa7-8329437cdb7a",
+              "awayPlayerId2": "2109b423-9da6-46ff-8daa-827898b54446",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "af31bedc-75c0-478f-8d1a-7f8e610e7d5e",
+              "homePlayerId2": "84f788e0-8287-45f3-a949-efe96138aab1",
+              "awayPlayerId1": "276b5c47-aaf3-43e4-b59e-009bc65f355b",
+              "awayPlayerId2": "d9e6d209-acce-4fc1-ad2b-1b944fd3e45c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "1c3b8ddb-6596-4a83-ac12-05bfbf4610ce",
+              "homePlayerId2": "4fb2d558-dd30-4933-b80c-538cc63fedc0",
+              "awayPlayerId1": "a04312ab-d364-478d-8329-503d278a6824",
+              "awayPlayerId2": "d7d4fc09-6b5b-439c-bcfc-22823840b65c",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "32ea08ff-1d54-4d26-bae1-a5575f574d01",
+              "homePlayerId1": "fd98430d-66ed-4706-9740-569c723ace62",
+              "homePlayerId2": "897b6875-9444-4522-9450-53053c3cdfd5",
+              "awayPlayerId1": "bdcb7e34-4d59-4c1e-847f-626a5b5e4bfb",
+              "awayPlayerId2": "7a15ac35-7f53-4219-9453-ca69cc94bb8b",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
-    "details": {}
+    "details": {
+      "lineups": {
+        "lineups": {
+          "$values": [
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e03ecaf9-5a29-4fca-b544-ae92c3226cec",
+              "awayPlayerId2": "c8d0efa3-d55c-4c90-a7f1-181f045702d0",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "517a02be-9ebd-4aaf-9176-b953b3c95195",
+              "awayPlayerId2": "6bf05f56-b25f-4e40-9bb9-986d4aebda92",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6bb662c7-ff1f-44b2-ad03-07a4c87eb51a",
+              "awayPlayerId2": "749aa09d-25ff-4bd4-b7f1-e1253413a3e6",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "aca67666-3f71-498b-9ef7-c24729d89030",
+              "awayPlayerId2": "e9c2ebf6-88d5-485d-be0f-8c71488231ae",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e03ecaf9-5a29-4fca-b544-ae92c3226cec",
+              "awayPlayerId2": "e9c2ebf6-88d5-485d-be0f-8c71488231ae",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5a35b4ac-7b94-48d4-bd8f-d9c327751821",
+              "awayPlayerId2": "6bb662c7-ff1f-44b2-ad03-07a4c87eb51a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "9d83f1a4-547c-43e9-85b3-cb5fa8391bff",
+              "awayPlayerId2": "33bedbfd-6715-4614-8662-650a8bc4c678",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "aca67666-3f71-498b-9ef7-c24729d89030",
+              "awayPlayerId2": "749aa09d-25ff-4bd4-b7f1-e1253413a3e6",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e03ecaf9-5a29-4fca-b544-ae92c3226cec",
+              "awayPlayerId2": "6bb662c7-ff1f-44b2-ad03-07a4c87eb51a",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5a35b4ac-7b94-48d4-bd8f-d9c327751821",
+              "awayPlayerId2": "517a02be-9ebd-4aaf-9176-b953b3c95195",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "aca67666-3f71-498b-9ef7-c24729d89030",
+              "awayPlayerId2": "9d83f1a4-547c-43e9-85b3-cb5fa8391bff",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "03a2d697-767c-43c3-8d2f-5791c538cf1f",
+              "awayPlayerId2": "c8d0efa3-d55c-4c90-a7f1-181f045702d0",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "c8d0efa3-d55c-4c90-a7f1-181f045702d0",
+              "awayPlayerId2": "e9c2ebf6-88d5-485d-be0f-8c71488231ae",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "9d83f1a4-547c-43e9-85b3-cb5fa8391bff",
+              "awayPlayerId2": "6bf05f56-b25f-4e40-9bb9-986d4aebda92",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "33bedbfd-6715-4614-8662-650a8bc4c678",
+              "awayPlayerId2": "03a2d697-767c-43c3-8d2f-5791c538cf1f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "6bb662c7-ff1f-44b2-ad03-07a4c87eb51a",
+              "awayPlayerId2": "749aa09d-25ff-4bd4-b7f1-e1253413a3e6",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e03ecaf9-5a29-4fca-b544-ae92c3226cec",
+              "awayPlayerId2": "749aa09d-25ff-4bd4-b7f1-e1253413a3e6",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5a35b4ac-7b94-48d4-bd8f-d9c327751821",
+              "awayPlayerId2": "6bf05f56-b25f-4e40-9bb9-986d4aebda92",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "aca67666-3f71-498b-9ef7-c24729d89030",
+              "awayPlayerId2": "e9c2ebf6-88d5-485d-be0f-8c71488231ae",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "517a02be-9ebd-4aaf-9176-b953b3c95195",
+              "awayPlayerId2": "9d83f1a4-547c-43e9-85b3-cb5fa8391bff",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e03ecaf9-5a29-4fca-b544-ae92c3226cec",
+              "awayPlayerId2": "e9c2ebf6-88d5-485d-be0f-8c71488231ae",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "33bedbfd-6715-4614-8662-650a8bc4c678",
+              "awayPlayerId2": "6bf05f56-b25f-4e40-9bb9-986d4aebda92",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "aca67666-3f71-498b-9ef7-c24729d89030",
+              "awayPlayerId2": "749aa09d-25ff-4bd4-b7f1-e1253413a3e6",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "517a02be-9ebd-4aaf-9176-b953b3c95195",
+              "awayPlayerId2": "03a2d697-767c-43c3-8d2f-5791c538cf1f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "e03ecaf9-5a29-4fca-b544-ae92c3226cec",
+              "awayPlayerId2": "c8d0efa3-d55c-4c90-a7f1-181f045702d0",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5a35b4ac-7b94-48d4-bd8f-d9c327751821",
+              "awayPlayerId2": "33bedbfd-6715-4614-8662-650a8bc4c678",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "aca67666-3f71-498b-9ef7-c24729d89030",
+              "awayPlayerId2": "9d83f1a4-547c-43e9-85b3-cb5fa8391bff",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "517a02be-9ebd-4aaf-9176-b953b3c95195",
+              "awayPlayerId2": "03a2d697-767c-43c3-8d2f-5791c538cf1f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "5a35b4ac-7b94-48d4-bd8f-d9c327751821",
+              "awayPlayerId2": "e03ecaf9-5a29-4fca-b544-ae92c3226cec",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "33bedbfd-6715-4614-8662-650a8bc4c678",
+              "awayPlayerId2": "03a2d697-767c-43c3-8d2f-5791c538cf1f",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "749aa09d-25ff-4bd4-b7f1-e1253413a3e6",
+              "awayPlayerId2": "e9c2ebf6-88d5-485d-be0f-8c71488231ae",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            },
+            {
+              "matchupId": "b8330ba4-54e2-4736-9689-106a79e4fd48",
+              "homePlayerId1": null,
+              "homePlayerId2": null,
+              "awayPlayerId1": "9d83f1a4-547c-43e9-85b3-cb5fa8391bff",
+              "awayPlayerId2": "c8d0efa3-d55c-4c90-a7f1-181f045702d0",
+              "homeScore": null,
+              "awayScore": null,
+              "matchType": "female"
+            }
+          ]
+        }
+      }
+    }
   },
   {
     "matchupId": "8043b724-008e-41f9-97dc-f83ee39f6c07",

@@ -723,13 +723,6 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
-   "name": "Beth Urbanski",
-   "playerId": "36c90242-18df-4017-a44f-1ec26b2732b4",
-   "team": "Pickleball Kingdom Hillsborough",
-   "slug": "460d2b26",
-   "gender": "Female"
-  },
-  {
    "name": "Betsy Hansbury",
    "playerId": "708f285b-0855-47a2-a8b4-9c1459f65781",
    "team": "Picklr Newtown",
@@ -874,6 +867,13 @@ window.DUPR_AUDIT = {
    "playerId": "8fd0c63a-29f9-463e-baf6-fd48281231dc",
    "team": "Pickleball Kingdom Tinton Falls",
    "slug": "a0d5ca8d",
+   "gender": "Female"
+  },
+  {
+   "name": "Brittany Jacobs",
+   "playerId": "15dcc305-70cf-4eb1-bde4-a50a30130f3a",
+   "team": "ACE Moorestown",
+   "slug": "460d2b26",
    "gender": "Female"
   },
   {
@@ -1570,6 +1570,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Diana Webster",
+   "playerId": "7139e4f3-4c91-4c5e-9c61-b8a87465e83f",
+   "team": "Dill Dinkers Newport",
+   "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
    "name": "Diane Bracco",
    "playerId": "c7dd526f-b8fe-4172-977d-912044350954",
    "team": "Flemington",
@@ -1703,6 +1710,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Ellen Rubiato",
+   "playerId": "9b6e4166-d6a4-4e8c-812b-65e4d35477f3",
+   "team": "Forward",
+   "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
    "name": "Elliot Stevens",
    "playerId": "3c27afe7-2382-44c1-a50d-cf7326aa325a",
    "team": "Home Court",
@@ -1742,6 +1756,13 @@ window.DUPR_AUDIT = {
    "playerId": "47191c01-c627-48e1-aeae-9745695957d9",
    "team": "The Club at Marlboro",
    "slug": "a0d5ca8d",
+   "gender": "Female"
+  },
+  {
+   "name": "Emily Simpson",
+   "playerId": "49f894dc-a1b9-48cc-abeb-9c184a97057f",
+   "team": "Dill Dinkers Newport",
+   "slug": "460d2b26",
    "gender": "Female"
   },
   {
@@ -3089,13 +3110,6 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
-   "name": "Katty Taylor",
-   "playerId": "473f352b-9646-45d8-b949-2a17561a7ba2",
-   "team": "Pickleball Kingdom Hillsborough",
-   "slug": "460d2b26",
-   "gender": "Female"
-  },
-  {
    "name": "Katy Taylor",
    "playerId": "2827e15f-71d2-4ced-9841-c5f224f98339",
    "team": "One Love",
@@ -3761,6 +3775,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Makayla Bucci",
+   "playerId": "1ed4c267-52de-4ba6-8875-289f9725579d",
+   "team": "Forward",
+   "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
    "name": "Manuel Duarte",
    "playerId": "d41ad35d-4e13-4f91-97e7-3702dd8d05f2",
    "team": "Dill Dinkers Newport",
@@ -3855,6 +3876,13 @@ window.DUPR_AUDIT = {
    "name": "Marina Volpe",
    "playerId": "cb063892-906f-4769-8815-2a87da5bf426",
    "team": "PKLD",
+   "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
+   "name": "Mariola Biekisz",
+   "playerId": "188e1231-451b-48a6-84b8-9a9b11524618",
+   "team": "Flemington",
    "slug": "460d2b26",
    "gender": "Female"
   },
@@ -4622,6 +4650,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Paola Montes",
+   "playerId": "fc1b507b-87c6-471b-8fd6-0ddc798d522c",
+   "team": "Picklr Exton",
+   "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
    "name": "Parvesh Kopparapu",
    "playerId": "6270ce6c-5c21-44ea-a042-d7cd453f9e8a",
    "team": "Pickleball Kingdom Watchung",
@@ -4942,6 +4977,13 @@ window.DUPR_AUDIT = {
    "team": "Pickle House",
    "slug": "8b1c2590",
    "gender": "Male"
+  },
+  {
+   "name": "Ruth Suguna",
+   "playerId": "b54eb3c6-a8b7-4a05-9f14-83d697a50dcc",
+   "team": "Pickle House",
+   "slug": "460d2b26",
+   "gender": "Female"
   },
   {
    "name": "Ryan Benetz",

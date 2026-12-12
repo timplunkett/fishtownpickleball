@@ -7372,12 +7372,12 @@
   {
     "playerId": "b54eb3c6-a8b7-4a05-9f14-83d697a50dcc",
     "firstName": "Ruth",
-    "lastName": "Rao",
+    "lastName": "Suguna",
     "dupr": "VL25ME",
     "duprRating": "NR",
     "duprNumericId": 7617115726,
     "duprProvisional": false,
-    "lastSeen": "2026-08-31"
+    "lastSeen": "2026-12"
   },
   {
     "playerId": "80a5f205-ca4b-4335-86d4-41c897a2fda5",
@@ -49946,8 +49946,8 @@
   },
   {
     "playerId": "f9ce79b2-05e6-4e28-bd42-ebfd824fa453",
-    "firstName": "PREETI",
-    "lastName": "LOBO",
+    "firstName": "Preeti",
+    "lastName": "Lobo",
     "dupr": "EWL4LJ",
     "duprRating": "3.265",
     "lastSeen": "2026-12",
@@ -51503,5 +51503,77 @@
     "lastSeen": "2026-12",
     "duprNumericId": 6468660141,
     "duprProvisional": false
+  },
+  {
+    "playerId": "1ed4c267-52de-4ba6-8875-289f9725579d",
+    "firstName": "Makayla",
+    "lastName": "Bucci",
+    "dupr": "ZYLW0M",
+    "duprRating": null,
+    "lastSeen": "2026-12"
+  },
+  {
+    "playerId": "7bc19118-25bc-4e35-a731-5dfd6ade16f4",
+    "firstName": "Dyan",
+    "lastName": "Celne",
+    "dupr": "WK6N2Y",
+    "duprRating": null,
+    "lastSeen": "2026-12"
+  },
+  {
+    "playerId": "c1cc85d3-6696-4c68-9c7f-9c00a5c98b0a",
+    "firstName": "sydney",
+    "lastName": "cook",
+    "dupr": "E26J4E",
+    "duprRating": null,
+    "lastSeen": "2026-12"
+  },
+  {
+    "playerId": "d32b7638-9d7c-47bd-8a4c-cbdb45047822",
+    "firstName": "Nicole",
+    "lastName": "Grembowitz",
+    "dupr": "RKRNMZ",
+    "duprRating": null,
+    "lastSeen": "2026-12"
+  },
+  {
+    "playerId": "fc1b507b-87c6-471b-8fd6-0ddc798d522c",
+    "firstName": "Paola",
+    "lastName": "Montes",
+    "dupr": "J594NM",
+    "duprRating": null,
+    "lastSeen": "2026-12"
+  },
+  {
+    "playerId": "d7d4fc09-6b5b-439c-bcfc-22823840b65c",
+    "firstName": "Clare",
+    "lastName": "Protheroe",
+    "dupr": "6K0MJE",
+    "duprRating": null,
+    "lastSeen": "2026-12"
+  },
+  {
+    "playerId": "cecef5ab-4ecb-4d96-a84f-0e441f5fb284",
+    "firstName": "Jane",
+    "lastName": "Richter",
+    "dupr": "9R2R2K",
+    "duprRating": null,
+    "lastSeen": "2026-12"
+  },
+  {
+    "playerId": "2c278cc8-36be-4775-a2f9-3744bc4fbad1",
+    "firstName": "Meenakshi",
+    "lastName": "S",
+    "dupr": "NKX2GZ",
+    "duprRating": null,
+    "lastSeen": "2026-12"
+  },
+  {
+    "playerId": "7139e4f3-4c91-4c5e-9c61-b8a87465e83f",
+    "firstName": "Diana",
+    "lastName": "Webster",
+    "dupr": "ZD7M0Q",
+    "duprRating": null,
+    "lastSeen": "2026-12"
   }
 ]
