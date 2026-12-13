@@ -13,10 +13,10 @@ window.CPL_CATALOG = {
      "landingSlug": "a0d5ca8d",
      "divisions": [
       {"slug":"8b1c2590","divisionName":"3.0 Mens","asOf":"2026-12-11T08:41:47.301Z"},
-      {"slug":"460d2b26","divisionName":"3.0 Womens","asOf":"2026-12-13T14:41:56.803Z"},
+      {"slug":"460d2b26","divisionName":"3.0 Womens","asOf":"2026-12-13T20:42:00.174Z"},
       {"slug":"27ab7236","divisionName":"3.5 Mens","asOf":"2026-12-09T20:41:47.649Z"},
       {"slug":"09475e06","divisionName":"3.5 Womens","asOf":"2026-12-10T23:11:24.505Z"},
-      {"slug":"022234f5","divisionName":"4.0 Mens","asOf":"2026-12-13T02:41:40.088Z"},
+      {"slug":"022234f5","divisionName":"4.0 Mens","asOf":"2026-12-13T20:41:45.698Z"},
       {"slug":"a0d5ca8d","divisionName":"4.0 Womens","asOf":"2026-12-11T14:41:44.311Z"}
      ]
     },

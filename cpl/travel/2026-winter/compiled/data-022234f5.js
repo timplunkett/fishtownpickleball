@@ -53,7 +53,7 @@
    "diff": 44,
    "ppg": 21,
    "leagueRank": 9,
-   "rating": 1.8,
+   "rating": 1.9,
    "ratingGames": 8,
    "confidence": 42,
    "strengthOfPartners": 1.4,
@@ -1079,7 +1079,7 @@
    "strengthOfPartners": -0.5,
    "strengthOfOpponents": -0.7,
    "playerId": "4d20f87d-068f-4cce-806d-6941153e72be",
-   "ratingStart": -1.5
+   "ratingStart": -1.4
   },
   {
    "name": "Nathan Malhotra",
@@ -1199,7 +1199,7 @@
    "strengthOfPartners": 0.4,
    "strengthOfOpponents": 1.3,
    "playerId": "bb0bdc33-be20-4a45-9de9-0a52a88d7af9",
-   "ratingStart": 2.9
+   "ratingStart": 3
   },
   {
    "name": "Scott Bohrer",
@@ -1436,7 +1436,7 @@
    "rating": -1.3,
    "ratingGames": 7,
    "confidence": 36,
-   "strengthOfPartners": 0.3,
+   "strengthOfPartners": 0.4,
    "strengthOfOpponents": -0.7,
    "playerId": "75496a80-8064-40ae-ba4b-36c156d70885",
    "ratingStart": -1.5
@@ -1643,7 +1643,7 @@
    "diff": 2,
    "ppg": 18,
    "leagueRank": 60,
-   "rating": -1,
+   "rating": -0.9,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": 0.4,
@@ -1916,7 +1916,7 @@
    "rating": 1.3,
    "ratingGames": 7,
    "confidence": 36,
-   "strengthOfPartners": 0.5,
+   "strengthOfPartners": 0.6,
    "strengthOfOpponents": 1.1,
    "playerId": "17ae7f68-32f9-4610-8c29-4ffcad3ff0d8",
    "ratingStart": 1
@@ -2243,7 +2243,7 @@
    "diff": -10,
    "ppg": 17.9,
    "leagueRank": 74,
-   "rating": -0.6,
+   "rating": -0.5,
    "ratingGames": 8,
    "confidence": 41,
    "strengthOfPartners": 0.1,
@@ -2513,7 +2513,7 @@
    "diff": -17,
    "ppg": 17,
    "leagueRank": 88,
-   "rating": -2,
+   "rating": -1.9,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": -0.7,
@@ -2726,7 +2726,7 @@
    "rating": -2.5,
    "ratingGames": 8,
    "confidence": 43,
-   "strengthOfPartners": -0.5,
+   "strengthOfPartners": -0.4,
    "strengthOfOpponents": -0.3,
    "playerId": "ff43e224-f380-42ae-ab2d-d135dc7f9905",
    "ratingStart": -1.4
@@ -2849,7 +2849,7 @@
    "strengthOfPartners": 1.2,
    "strengthOfOpponents": 1,
    "playerId": "26bb625f-1de2-4b78-95d6-de6e7b81fe6a",
-   "ratingStart": 0.2
+   "ratingStart": 0.3
   },
   {
    "name": "Craig Frame",
@@ -2877,7 +2877,7 @@
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": 0.1,
-   "strengthOfOpponents": 0.7,
+   "strengthOfOpponents": 0.8,
    "playerId": "6043b3e3-217d-4ad3-bd5d-db9667b99bbc",
    "ratingStart": 0.9
   },
@@ -2967,7 +2967,7 @@
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": -1.3,
-   "strengthOfOpponents": 0.7,
+   "strengthOfOpponents": 0.8,
    "playerId": "d0e16b4b-7708-425d-ae9d-e3992c4e7fe2",
    "ratingStart": 0.9
   },
@@ -3059,7 +3059,7 @@
    "strengthOfPartners": -1.1,
    "strengthOfOpponents": 0,
    "playerId": "ebc8788f-79c2-4204-a14a-47b6bc480d5d",
-   "ratingStart": -1.4
+   "ratingStart": -1.3
   },
   {
    "name": "Ethan Le",
@@ -3083,7 +3083,7 @@
    "diff": -18,
    "ppg": 18,
    "leagueRank": 95,
-   "rating": -0.3,
+   "rating": -0.2,
    "ratingGames": 7,
    "confidence": 38,
    "strengthOfPartners": 1.3,
@@ -3116,7 +3116,7 @@
    "rating": -1,
    "ratingGames": 7,
    "confidence": 40,
-   "strengthOfPartners": -0.2,
+   "strengthOfPartners": -0.1,
    "strengthOfOpponents": 0.2,
    "playerId": "9f205d60-6056-482a-bcca-3dfdbacf1e8d",
    "ratingStart": 0.9
@@ -3203,7 +3203,7 @@
    "diff": -33,
    "ppg": 16,
    "leagueRank": 106,
-   "rating": -1,
+   "rating": -0.9,
    "ratingGames": 7,
    "confidence": 33,
    "strengthOfPartners": 0,
@@ -4228,6 +4228,64 @@
    "playerId": "f1012c67-b6ba-4270-8d7a-53a9aa34b7df"
   },
   {
+   "name": "Jonathan Goldner",
+   "gender": "Male",
+   "team": "Pickle Place",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 135,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "5142be9e-adb4-4f40-8632-1f6daa6d824b"
+  },
+  {
+   "name": "Hany Ibrahim",
+   "gender": "Male",
+   "team": "Home Court",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 139,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "5b439439-36f5-421f-afaa-5d8b1a547954"
+  },
+  {
    "name": "Paul Perumaly",
    "gender": "Male",
    "team": "Bounce Philly",
@@ -4312,7 +4370,7 @@
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": -1.9,
-   "strengthOfOpponents": 1.3,
+   "strengthOfOpponents": 1.4,
    "playerId": "ddd8803a-e678-4f57-b6e8-68f011cd7108",
    "ratingStart": 0
   },
@@ -4344,7 +4402,7 @@
    "strengthOfPartners": -1.1,
    "strengthOfOpponents": -0.1,
    "playerId": "e8e0daa2-a3f5-4fb0-a621-b2a5d146c2d4",
-   "ratingStart": -1.7
+   "ratingStart": -1.6
   },
   {
    "name": "Matthew Carrington",
@@ -4372,7 +4430,7 @@
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": -1.2,
-   "strengthOfOpponents": 0.8,
+   "strengthOfOpponents": 0.9,
    "playerId": "6a2f3777-38b2-4f02-b550-ce38395914d2",
    "ratingStart": -1.5
   },
@@ -8808,8 +8866,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacob Yoo",
+      "Nick Morrissey"
      ],
      "a": [
       "Corey Chen",
@@ -8819,19 +8877,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Elliot Stevens",
+      "Noah Goding"
      ],
      "a": [
       "Al Davies",
       "Mark Bernstein"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kyle Wilson",
+      "Ryan Johnson"
      ],
      "a": [
       "Eric Berlinger",
@@ -8841,19 +8903,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Hany Ibrahim",
+      "Pat Wilson"
      ],
      "a": [
       "Paul Ricciardi",
       "Josh Fink"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dennis Yap",
+      "Ryan Johnson"
      ],
      "a": [
       "Josh Fink",
@@ -8863,8 +8929,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Morrissey",
+      "Pat Wilson"
      ],
      "a": [
       "Al Davies",
@@ -8874,41 +8940,53 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Williams",
+      "Noah Goding"
      ],
      "a": [
       "Eric Berlinger",
       "Jun Zhi Tan"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Elliot Stevens",
+      "Hany Ibrahim"
      ],
      "a": [
       "Paul Ricciardi",
       "Ritesh Patel"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Hany Ibrahim",
+      "Noah Goding"
      ],
      "a": [
       "Al Davies",
       "Nick Lavalette"
+     ],
+     "hSub": [
+      1,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kyle Wilson",
+      "Ryan Johnson"
      ],
      "a": [
       "Corey Chen",
@@ -8918,8 +8996,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dennis Yap",
+      "Jacob Yoo"
      ],
      "a": [
       "Eric Berlinger",
@@ -8929,8 +9007,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Williams",
+      "Elliot Stevens"
      ],
      "a": [
       "Jun Zhi Tan",
@@ -8940,19 +9018,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Elliot Stevens",
+      "Hany Ibrahim"
      ],
      "a": [
       "Jun Zhi Tan",
       "Josh Fink"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Morrissey",
+      "Ryan Johnson"
      ],
      "a": [
       "Al Davies",
@@ -8962,8 +9044,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacob Yoo",
+      "Kyle Wilson"
      ],
      "a": [
       "Eric Berlinger",
@@ -8973,8 +9055,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Williams",
+      "Pat Wilson"
      ],
      "a": [
       "Mark Bernstein",
@@ -8984,8 +9066,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dennis Yap",
+      "Kyle Wilson"
      ],
      "a": [
       "Al Davies",
@@ -8995,19 +9077,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Williams",
+      "Hany Ibrahim"
      ],
      "a": [
       "Corey Chen",
       "Jun Zhi Tan"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacob Yoo",
+      "Nick Morrissey"
      ],
      "a": [
       "Mark Bernstein",
@@ -9017,30 +9103,38 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Noah Goding",
+      "Pat Wilson"
      ],
      "a": [
       "Ritesh Patel",
       "Josh Fink"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Williams",
+      "Noah Goding"
      ],
      "a": [
       "Jun Zhi Tan",
       "Nick Lavalette"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Elliot Stevens",
+      "Pat Wilson"
      ],
      "a": [
       "Al Davies",
@@ -9050,8 +9144,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Morrissey",
+      "Ryan Johnson"
      ],
      "a": [
       "Corey Chen",
@@ -9061,8 +9155,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dennis Yap",
+      "Jacob Yoo"
      ],
      "a": [
       "Eric Berlinger",
@@ -9072,8 +9166,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dennis Yap",
+      "Kyle Wilson"
      ],
      "a": [
       "Josh Fink",
@@ -9083,8 +9177,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Morrissey",
+      "Pat Wilson"
      ],
      "a": [
       "Corey Chen",
@@ -9094,19 +9188,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Hany Ibrahim",
+      "Noah Goding"
      ],
      "a": [
       "Eric Berlinger",
       "Mark Bernstein"
+     ],
+     "hSub": [
+      1,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Williams",
+      "Elliot Stevens"
      ],
      "a": [
       "Jun Zhi Tan",
@@ -9116,8 +9214,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dennis Yap",
+      "Ryan Johnson"
      ],
      "a": [
       "Al Davies",
@@ -9127,8 +9225,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jacob Yoo",
+      "Kyle Wilson"
      ],
      "a": [
       "Corey Chen",
@@ -9138,23 +9236,31 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Austin Williams",
+      "Hany Ibrahim"
      ],
      "a": [
       "Jun Zhi Tan",
       "Ritesh Patel"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Elliot Stevens",
+      "Noah Goding"
      ],
      "a": [
       "Mark Bernstein",
       "Nick Lavalette"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     }
    ]
@@ -9170,8 +9276,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Robert Block",
+      "Vic Nguyen"
      ],
      "a": [
       "Anuj Mehta",
@@ -9181,8 +9287,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jb Harrington",
+      "Kevin Bane"
      ],
      "a": [
       "Josh Knupp",
@@ -9192,19 +9298,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jay Rohatgi",
+      "Jonathan Goldner"
      ],
      "a": [
       "Daniel Borgia",
       "Elliott Bauer"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Berman",
+      "Sal Bwint"
      ],
      "a": [
       "David Brandolph",
@@ -9218,8 +9328,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Berman",
+      "Robert Block"
      ],
      "a": [
       "Eshan Kanetkar",
@@ -9229,8 +9339,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jb Harrington",
+      "Vic Nguyen"
      ],
      "a": [
       "Josh Knupp",
@@ -9240,8 +9350,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jay Rohatgi",
+      "Sal Bwint"
      ],
      "a": [
       "David Brandolph",
@@ -9255,19 +9365,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charles Evans",
+      "Jonathan Goldner"
      ],
      "a": [
       "Anuj Mehta",
       "Michael Taylor"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jay Rohatgi",
+      "Robert Block"
      ],
      "a": [
       "Anuj Mehta",
@@ -9277,8 +9391,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Bane",
+      "Matthew Berman"
      ],
      "a": [
       "Elliott Bauer",
@@ -9288,8 +9402,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sal Bwint",
+      "Vic Nguyen"
      ],
      "a": [
       "Josh Knupp",
@@ -9299,8 +9413,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jb Harrington",
+      "Jeremy Workman"
      ],
      "a": [
       "Michael Taylor",
@@ -9310,8 +9424,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charles Evans",
+      "Robert Block"
      ],
      "a": [
       "Anuj Mehta",
@@ -9321,8 +9435,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jay Rohatgi",
+      "Jeremy Workman"
      ],
      "a": [
       "Ethan Le",
@@ -9336,8 +9450,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Bane",
+      "Sal Bwint"
      ],
      "a": [
       "Elliott Bauer",
@@ -9347,19 +9461,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jb Harrington",
+      "Jonathan Goldner"
      ],
      "a": [
       "Michael Taylor",
       "Nicolas Ha"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jay Rohatgi",
+      "Vic Nguyen"
      ],
      "a": [
       "Anuj Mehta",
@@ -9369,8 +9487,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Berman",
+      "Robert Block"
      ],
      "a": [
       "Michael Taylor",
@@ -9380,19 +9498,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jonathan Goldner",
+      "Kevin Bane"
      ],
      "a": [
       "Josh Knupp",
       "Ethan Le"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charles Evans",
+      "Jeremy Workman"
      ],
      "a": [
       "Daniel Borgia",
@@ -9406,8 +9528,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charles Evans",
+      "Kevin Bane"
      ],
      "a": [
       "Anuj Mehta",
@@ -9417,8 +9539,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeremy Workman",
+      "Robert Block"
      ],
      "a": [
       "Elliott Bauer",
@@ -9428,8 +9550,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jb Harrington",
+      "Sal Bwint"
      ],
      "a": [
       "Daniel Borgia",
@@ -9443,19 +9565,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jonathan Goldner",
+      "Matthew Berman"
      ],
      "a": [
       "Eshan Kanetkar",
       "Ethan Le"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jay Rohatgi",
+      "Matthew Berman"
      ],
      "a": [
       "Daniel Borgia",
@@ -9465,8 +9591,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Bane",
+      "Robert Block"
      ],
      "a": [
       "Josh Knupp",
@@ -9476,8 +9602,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charles Evans",
+      "Jb Harrington"
      ],
      "a": [
       "Ethan Le",
@@ -9491,8 +9617,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeremy Workman",
+      "Vic Nguyen"
      ],
      "a": [
       "Michael Taylor",
@@ -9502,8 +9628,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jay Rohatgi",
+      "Jeremy Workman"
      ],
      "a": [
       "Anuj Mehta",
@@ -9513,19 +9639,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jonathan Goldner",
+      "Vic Nguyen"
      ],
      "a": [
       "Eshan Kanetkar",
       "Nicolas Ha"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Bane",
+      "Matthew Berman"
      ],
      "a": [
       "David Brandolph",
@@ -9535,8 +9665,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charles Evans",
+      "Sal Bwint"
      ],
      "a": [
       "Josh Knupp",
@@ -9556,19 +9686,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Davis Kahl",
+      "Dev Patel"
      ],
      "a": [
       "Graham Heavenrich",
       "Jordan Demcher"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ernest Kinkel",
+      "Jon Wheel"
      ],
      "a": [
       "Harvey Mitchell",
@@ -9578,8 +9712,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mike Martellacci",
+      "Luc Legaspi"
      ],
      "a": [
       "Jim Darcangelo",
@@ -9589,8 +9723,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Anderson",
+      "Matthew Brigle"
      ],
      "a": [
       "Ryan Rosen",
@@ -9600,19 +9734,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Davis Kahl",
+      "Luc Legaspi"
      ],
      "a": [
       "Graham Heavenrich",
       "Harrison Bohrer"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Anderson",
+      "Ernest Kinkel"
      ],
      "a": [
       "Harvey Mitchell",
@@ -9622,8 +9760,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sagar Punjabi",
+      "Jon Wheel"
      ],
      "a": [
       "Ryan Hathaway",
@@ -9633,8 +9771,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mike Martellacci",
+      "Cole Neimetz"
      ],
      "a": [
       "Ryan Rosen",
@@ -9644,8 +9782,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Anderson",
+      "Dev Patel"
      ],
      "a": [
       "Graham Heavenrich",
@@ -9655,8 +9793,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ernest Kinkel",
+      "Matthew Brigle"
      ],
      "a": [
       "Harvey Mitchell",
@@ -9666,8 +9804,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cole Neimetz",
+      "Sagar Punjabi"
      ],
      "a": [
       "Jim Darcangelo",
@@ -9677,19 +9815,163 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Davis Kahl",
+      "Mike Martellacci"
      ],
      "a": [
       "Ryan Hathaway",
+      "Josh Solan"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Davis Kahl",
+      "Dev Patel"
+     ],
+     "a": [
+      "Harvey Mitchell",
+      "Graham Heavenrich"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Sagar Punjabi",
+      "Luc Legaspi"
+     ],
+     "a": [
+      "Jim Darcangelo",
+      "Matt Enz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jon Wheel",
+      "Cole Neimetz"
+     ],
+     "a": [
+      "Ryan Hathaway",
+      "Jordan Demcher"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Brigle",
+      "Mike Martellacci"
+     ],
+     "a": [
+      "Ryan Rosen",
       "Josh Solan"
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luc Legaspi",
+      "Jon Wheel"
+     ],
+     "a": [
+      "Jim Darcangelo",
+      "Michael Finkelstein"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Cole Neimetz",
+      "Sagar Punjabi"
+     ],
+     "a": [
+      "Matt Enz",
+      "Josh Solan"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Anderson",
+      "Dev Patel"
+     ],
+     "a": [
+      "Ryan Hathaway",
+      "Harrison Bohrer"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Matthew Brigle",
+      "Ernest Kinkel"
+     ],
+     "a": [
+      "Ryan Rosen",
+      "Jordan Demcher"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Davis Kahl",
+      "Mike Martellacci"
+     ],
+     "a": [
+      "Graham Heavenrich",
+      "Michael Finkelstein"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Ernest Kinkel",
+      "Dev Patel"
+     ],
+     "a": [
+      "Harvey Mitchell",
+      "Josh Solan"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Sagar Punjabi",
+      "Luc Legaspi"
+     ],
+     "a": [
+      "Matt Enz",
+      "Jordan Demcher"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Anderson",
+      "Jon Wheel"
+     ],
+     "a": [
+      "Ryan Rosen",
+      "Harrison Bohrer"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Jake Anderson",
+      "Ernest Kinkel"
      ],
      "a": [
       "Harvey Mitchell",
@@ -9699,63 +9981,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Jim Darcangelo",
-      "Matt Enz"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Ryan Hathaway",
-      "Jordan Demcher"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Ryan Rosen",
-      "Josh Solan"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Jim Darcangelo",
-      "Michael Finkelstein"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
+      "Cole Neimetz",
+      "Davis Kahl"
      ],
      "a": [
       "Matt Enz",
-      "Josh Solan"
+      "Michael Finkelstein"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sagar Punjabi",
+      "Jon Wheel"
      ],
      "a": [
       "Ryan Hathaway",
@@ -9765,96 +10007,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Ryan Rosen",
-      "Jordan Demcher"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Graham Heavenrich",
-      "Michael Finkelstein"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Harvey Mitchell",
-      "Josh Solan"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Matt Enz",
-      "Jordan Demcher"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Ryan Rosen",
-      "Harrison Bohrer"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Harvey Mitchell",
-      "Graham Heavenrich"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Matt Enz",
-      "Michael Finkelstein"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Ryan Hathaway",
-      "Harrison Bohrer"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
+      "Matthew Brigle",
+      "Mike Martellacci"
      ],
      "a": [
       "Ryan Rosen",
@@ -9864,19 +10018,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Davis Kahl",
+      "Luc Legaspi"
      ],
      "a": [
       "Graham Heavenrich",
       "Josh Solan"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dev Patel",
+      "Ernest Kinkel"
      ],
      "a": [
       "Jim Darcangelo",
@@ -9886,8 +10044,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mike Martellacci",
+      "Cole Neimetz"
      ],
      "a": [
       "Ryan Hathaway",
@@ -9897,8 +10055,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jake Anderson",
+      "Matthew Brigle"
      ],
      "a": [
       "Ryan Rosen",
@@ -10255,8 +10413,6 @@
   "Joseph Fortunato": "39de9a31-d9b0-4377-8be8-e4391ef91bbb",
   "Neal Pfeiffenberger": "4248e2e1-3057-4235-9c1a-a722f13176b1",
   "Vyas Maddukuri": "4c208ee3-c374-413b-8941-b1ad278acfb5",
-  "Jonathan Goldner": "5142be9e-adb4-4f40-8632-1f6daa6d824b",
-  "Hany Ibrahim": "5b439439-36f5-421f-afaa-5d8b1a547954",
   "Ricard Benjamin Fuentes": "6162bdd8-43b3-411d-985f-8cdd4f0a4453",
   "Alex Ortiz": "6c8439ce-73d5-4395-aa1f-29224af29b89",
   "Nicholas Lagrua": "6f1df3a0-bfc7-4d3b-a5f5-0ee9f40da488",
@@ -10515,7 +10671,7 @@
   "matchesPlayed": 6,
   "provisionalMatches": 0,
   "weeks": "1",
-  "totalPlayers": 150,
+  "totalPlayers": 152,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -10555,7 +10711,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-13T02:41:40.088Z";
+  DATA.meta.asOf = "2026-12-13T20:41:45.698Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["022234f5"] = DATA;
