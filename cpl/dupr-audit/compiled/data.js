@@ -3026,6 +3026,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Karen Rosenberg",
+   "playerId": "17fc1097-95ae-4095-a83d-ca9124bef274",
+   "team": "Jersey Pickleball Club",
+   "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
    "name": "Kat Ramas",
    "playerId": "19d86add-8a45-4b93-820f-b68cb396e595",
    "team": "Pickleball Kingdom Watchung",
