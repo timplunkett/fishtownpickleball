@@ -2340,6 +2340,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Jane Pascua",
+   "playerId": "5c79bec7-67d9-4d8b-beef-a6f423475522",
+   "team": "Picklr Exton",
+   "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
    "name": "Janet Bellaran",
    "playerId": "78d7b1d3-6b6c-4dde-a94f-5d4056b33ee7",
    "team": "Jersey Pickleball Club",
