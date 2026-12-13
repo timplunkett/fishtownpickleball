@@ -602,7 +602,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 267,
+   "leagueRank": 268,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -689,7 +689,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 287,
+   "leagueRank": 288,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1385,7 +1385,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 281,
+   "leagueRank": 282,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1501,7 +1501,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 279,
+   "leagueRank": 280,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1646,7 +1646,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 290,
+   "leagueRank": 291,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -1733,7 +1733,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 276,
+   "leagueRank": 277,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2052,7 +2052,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 271,
+   "leagueRank": 272,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2632,7 +2632,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 288,
+   "leagueRank": 289,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2815,6 +2815,35 @@
    "playerId": "6d1eb271-9f12-4102-a818-e1c6e64048d2"
   },
   {
+   "name": "Jenny Lin",
+   "gender": "Female",
+   "team": "Pickleball Kingdom Hillsborough",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 145,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "d45c0c05-5f76-4025-a4e6-8442591e88ab"
+  },
+  {
    "name": "Jenny Winters",
    "gender": "Female",
    "team": "Pickleball Palace",
@@ -2835,7 +2864,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 280,
+   "leagueRank": 281,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2951,7 +2980,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 277,
+   "leagueRank": 278,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3212,7 +3241,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 273,
+   "leagueRank": 274,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3908,7 +3937,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 291,
+   "leagueRank": 292,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4662,7 +4691,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 270,
+   "leagueRank": 271,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4749,7 +4778,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 274,
+   "leagueRank": 275,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4952,7 +4981,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 269,
+   "leagueRank": 270,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -5367,6 +5396,35 @@
    "playerId": "1ac11c06-c699-4e79-9f7a-21434b8ab2f8"
   },
   {
+   "name": "Megan Reilly",
+   "gender": "Female",
+   "team": "Pickleball Palace",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 210,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "9441733c-9352-4585-a0c9-c4510f4577b2"
+  },
+  {
    "name": "Meghan Klein",
    "gender": "Female",
    "team": "Flemington",
@@ -5628,6 +5686,35 @@
    "playerId": "bdd4cb24-d7c7-47e2-a088-738cb6ea84ed"
   },
   {
+   "name": "Neelima Prasad",
+   "gender": "Female",
+   "team": "Jersey Pickleball Club",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 197,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "f1d4abde-55f8-402b-8a22-461264c2229d"
+  },
+  {
    "name": "Nicole Melchionna",
    "gender": "Female",
    "team": "Jersey Pickleball Club",
@@ -5677,7 +5764,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 272,
+   "leagueRank": 273,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -5793,7 +5880,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 266,
+   "leagueRank": 267,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6025,7 +6112,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 283,
+   "leagueRank": 284,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6634,7 +6721,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 282,
+   "leagueRank": 283,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6991,6 +7078,35 @@
    "playerId": "5a35b4ac-7b94-48d4-bd8f-d9c327751821"
   },
   {
+   "name": "Thu Lynda Tran",
+   "gender": "Female",
+   "team": "ACE Moorestown",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 266,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "93638999-4702-4780-8ea1-0f05b5f022b9"
+  },
+  {
    "name": "Thuy Heng",
    "gender": "Female",
    "team": "Ballers Philly",
@@ -7040,7 +7156,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 278,
+   "leagueRank": 279,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7069,7 +7185,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 289,
+   "leagueRank": 290,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7330,7 +7446,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 286,
+   "leagueRank": 287,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7388,7 +7504,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 284,
+   "leagueRank": 285,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -8774,8 +8890,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sadia Sheikh",
+      "Nausheen Ansari"
      ],
      "a": [
       "Tracy Kaban",
@@ -8789,8 +8905,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lisa Procaccio",
+      "Chantya Roberson"
      ],
      "a": [
       "Gina Russo",
@@ -8800,8 +8916,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nicole Melchionna",
+      "Jade Chin"
      ],
      "a": [
       "Jerzie-Ann Coppola",
@@ -8811,19 +8927,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shruti Sharma",
+      "Neelima Prasad"
      ],
      "a": [
       "Suhail Lavecchia",
       "Kali Lerner"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shruti Sharma",
+      "Chantya Roberson"
      ],
      "a": [
       "Tracy Kaban",
@@ -8833,8 +8953,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jade Chin",
+      "Nausheen Ansari"
      ],
      "a": [
       "Katy Taylor",
@@ -8844,8 +8964,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marwa Albana",
+      "Janet Bodner"
      ],
      "a": [
       "Jaerene Medeiros",
@@ -8855,8 +8975,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nicole Melchionna",
+      "Lisa Procaccio"
      ],
      "a": [
       "Taylor Leuck",
@@ -8866,8 +8986,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marwa Albana",
+      "Nicole Melchionna"
      ],
      "a": [
       "Tracy Kaban",
@@ -8877,8 +8997,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Janet Bodner",
+      "Sadia Sheikh"
      ],
      "a": [
       "Jerzie-Ann Coppola",
@@ -8888,19 +9008,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Neelima Prasad",
+      "Nausheen Ansari"
      ],
      "a": [
       "Jaerene Medeiros",
       "Kali Lerner"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jade Chin",
+      "Shruti Sharma"
      ],
      "a": [
       "Katy Taylor",
@@ -8910,8 +9034,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shruti Sharma",
+      "Lisa Procaccio"
      ],
      "a": [
       "Tracy Kaban",
@@ -8921,19 +9045,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Neelima Prasad",
+      "Janet Bodner"
      ],
      "a": [
       "Jerzie-Ann Coppola",
       "Megan Benson"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jade Chin",
+      "Nicole Melchionna"
      ],
      "a": [
       "Jaerene Medeiros",
@@ -8943,8 +9071,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Chantya Roberson",
+      "Sadia Sheikh"
      ],
      "a": [
       "Katy Taylor",
@@ -8954,8 +9082,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shruti Sharma",
+      "Marwa Albana"
      ],
      "a": [
       "Tracy Kaban",
@@ -8965,8 +9093,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nausheen Ansari",
+      "Sadia Sheikh"
      ],
      "a": [
       "Lindsay Mcnally",
@@ -8980,8 +9108,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nicole Melchionna",
+      "Chantya Roberson"
      ],
      "a": [
       "Jaerene Medeiros",
@@ -8991,19 +9119,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Neelima Prasad",
+      "Lisa Procaccio"
      ],
      "a": [
       "Jerzie-Ann Coppola",
       "Taylor Leuck"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Chantya Roberson",
+      "Nausheen Ansari"
      ],
      "a": [
       "Tracy Kaban",
@@ -9013,8 +9145,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Janet Bodner",
+      "Jade Chin"
      ],
      "a": [
       "Megan Benson",
@@ -9024,8 +9156,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marwa Albana",
+      "Nicole Melchionna"
      ],
      "a": [
       "Lindsay Mcnally",
@@ -9039,19 +9171,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Neelima Prasad",
+      "Lisa Procaccio"
      ],
      "a": [
       "Suhail Lavecchia",
       "Katy Taylor"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Janet Bodner",
+      "Sadia Sheikh"
      ],
      "a": [
       "Jerzie-Ann Coppola",
@@ -9061,8 +9197,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Chantya Roberson",
+      "Lisa Procaccio"
      ],
      "a": [
       "Megan Benson",
@@ -9072,8 +9208,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jade Chin",
+      "Marwa Albana"
      ],
      "a": [
       "Jaerene Medeiros",
@@ -9083,12 +9219,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shruti Sharma",
+      "Neelima Prasad"
      ],
      "a": [
       "Lindsay Mcnally",
       "Kali Lerner"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       1,
@@ -9098,8 +9238,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Chantya Roberson",
+      "Marwa Albana"
      ],
      "a": [
       "Jerzie-Ann Coppola",
@@ -9109,8 +9249,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nausheen Ansari",
+      "Nicole Melchionna"
      ],
      "a": [
       "Katy Taylor",
@@ -9120,8 +9260,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jade Chin",
+      "Janet Bodner"
      ],
      "a": [
       "Jaerene Medeiros",
@@ -9135,8 +9275,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shruti Sharma",
+      "Sadia Sheikh"
      ],
      "a": [
       "Megan Benson",
@@ -9299,8 +9439,8 @@
     {
      "t": "female",
      "h": [
-      "Claudine Ciullo",
-      "Jennifer Applebee"
+      "Catherine Kyriakatos",
+      "Linda Shor"
      ],
      "a": [
       "Izabel Illipronti",
@@ -9321,8 +9461,8 @@
     {
      "t": "female",
      "h": [
-      "Catherine Kyriakatos",
-      "Linda Shor"
+      "Jessica Kopec",
+      "Claudine Ciullo"
      ],
      "a": [
       "Christine Remler",
@@ -9354,8 +9494,8 @@
     {
      "t": "female",
      "h": [
-      "Danielle Pell",
-      "Linda Shor"
+      "Claudine Ciullo",
+      "Jennifer Applebee"
      ],
      "a": [
       "Katherine Alcebar",
@@ -9365,8 +9505,8 @@
     {
      "t": "female",
      "h": [
-      "Claudine Ciullo",
-      "Jessica Kopec"
+      "Danielle Pell",
+      "Linda Shor"
      ],
      "a": [
       "Michelle Cobos",
@@ -9518,8 +9658,8 @@
     {
      "t": "female",
      "h": [
-      "Shelley Matthys",
-      "Susan Bluni"
+      "Susan Bluni",
+      "Ruth Suguna"
      ],
      "a": [
       "Yayuan Lien",
@@ -9529,12 +9669,131 @@
     {
      "t": "female",
      "h": [
-      "Natalia Maciejewicz",
-      "Anabel Mesa"
+      "Brianna Zenna",
+      "Shelley Matthys"
      ],
      "a": [
       "Luz Bonner",
       "Catherine Stover"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Natalia Maciejewicz",
+      "Lori Napierkowski"
+     ],
+     "a": [
+      "Jennifer Taddeo",
+      "Marypat Lelinski"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Anabel Mesa",
+      "Katie O'Mara"
+     ],
+     "a": [
+      "Charmi Agrawal",
+      "Wendy Lockhart"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Susan Bluni",
+      "Ruth Suguna"
+     ],
+     "a": [
+      "Yayuan Lien",
+      "Lisa Burgermeister"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Brianna Zenna",
+      "Shelley Matthys"
+     ],
+     "a": [
+      "Mary Foster",
+      "Charmi Agrawal"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Natalia Maciejewicz",
+      "Lori Napierkowski"
+     ],
+     "a": [
+      "Luz Bonner",
+      "Wendy Lockhart"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Anabel Mesa",
+      "Katie O'Mara"
+     ],
+     "a": [
+      "Jennifer Taddeo",
+      "Catherine Stover"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Ruth Suguna",
+      "Brianna Zenna"
+     ],
+     "a": [
+      "Yayuan Lien",
+      "Jennifer Taddeo"
+     ],
+     "hSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Natalia Maciejewicz",
+      "Shelley Matthys"
+     ],
+     "a": [
+      "Mary Foster",
+      "Catherine Stover"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Susan Bluni",
+      "Anabel Mesa"
+     ],
+     "a": [
+      "Lisa Burgermeister",
+      "Luz Bonner"
      ],
      "hSub": [
       0,
@@ -9545,110 +9804,7 @@
      "t": "female",
      "h": [
       "Katie O'Mara",
-      "Ruth Suguna"
-     ],
-     "a": [
-      "Jennifer Taddeo",
-      "Marypat Lelinski"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "Lori Napierkowski",
-      "Brianna Zenna"
-     ],
-     "a": [
-      "Charmi Agrawal",
-      "Wendy Lockhart"
-     ],
-     "hSub": [
-      0,
-      1
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Yayuan Lien",
-      "Lisa Burgermeister"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Mary Foster",
-      "Charmi Agrawal"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Luz Bonner",
-      "Wendy Lockhart"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Jennifer Taddeo",
-      "Catherine Stover"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Yayuan Lien",
-      "Jennifer Taddeo"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Mary Foster",
-      "Catherine Stover"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Lisa Burgermeister",
-      "Luz Bonner"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
+      "Lori Napierkowski"
      ],
      "a": [
       "Marypat Lelinski",
@@ -9658,19 +9814,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ruth Suguna",
+      "Brianna Zenna"
      ],
      "a": [
       "Yayuan Lien",
       "Lisa Burgermeister"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Natalia Maciejewicz",
+      "Shelley Matthys"
      ],
      "a": [
       "Mary Foster",
@@ -9680,19 +9840,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susan Bluni",
+      "Anabel Mesa"
      ],
      "a": [
       "Catherine Stover",
       "Charmi Agrawal"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Katie O'Mara",
+      "Lori Napierkowski"
      ],
      "a": [
       "Wendy Lockhart",
@@ -9702,19 +9866,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Brianna Zenna",
+      "Susan Bluni"
      ],
      "a": [
       "Mary Foster",
       "Luz Bonner"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lori Napierkowski",
+      "Shelley Matthys"
      ],
      "a": [
       "Yayuan Lien",
@@ -9724,8 +9892,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Natalia Maciejewicz",
+      "Katie O'Mara"
      ],
      "a": [
       "Jennifer Taddeo",
@@ -9735,30 +9903,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anabel Mesa",
+      "Ruth Suguna"
      ],
      "a": [
       "Lisa Burgermeister",
       "Marypat Lelinski"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Brianna Zenna",
+      "Susan Bluni"
      ],
      "a": [
       "Yayuan Lien",
       "Charmi Agrawal"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lori Napierkowski",
+      "Shelley Matthys"
      ],
      "a": [
       "Mary Foster",
@@ -9768,8 +9944,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Natalia Maciejewicz",
+      "Katie O'Mara"
      ],
      "a": [
       "Luz Bonner",
@@ -9779,30 +9955,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anabel Mesa",
+      "Ruth Suguna"
      ],
      "a": [
       "Lisa Burgermeister",
       "Marypat Lelinski"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lori Napierkowski",
+      "Brianna Zenna"
      ],
      "a": [
       "Mary Foster",
       "Charmi Agrawal"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susan Bluni",
+      "Natalia Maciejewicz"
      ],
      "a": [
       "Yayuan Lien",
@@ -9812,8 +9996,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ruth Suguna",
+      "Katie O'Mara"
      ],
      "a": [
       "Catherine Stover",
@@ -9823,30 +10007,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anabel Mesa",
+      "Shelley Matthys"
      ],
      "a": [
       "Jennifer Taddeo",
       "Lisa Burgermeister"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lori Napierkowski",
+      "Brianna Zenna"
      ],
      "a": [
       "Yayuan Lien",
       "Mary Foster"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susan Bluni",
+      "Natalia Maciejewicz"
      ],
      "a": [
       "Luz Bonner",
@@ -9856,8 +10048,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ruth Suguna",
+      "Katie O'Mara"
      ],
      "a": [
       "Jennifer Taddeo",
@@ -9867,12 +10059,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anabel Mesa",
+      "Shelley Matthys"
      ],
      "a": [
       "Catherine Stover",
       "Marypat Lelinski"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     }
    ]
@@ -9888,8 +10084,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nikki Nigro",
+      "Barbara Mccarron"
      ],
      "a": [
       "Virna Schuck",
@@ -9899,8 +10095,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sultane Cosaj",
+      "Suki Wong"
      ],
      "a": [
       "Rachel Baluyot",
@@ -9910,19 +10106,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jenny Lin",
+      "Jenn Zhang"
      ],
      "a": [
       "Emiliya Mizrahi",
       "Danica Bramschreiber"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Laura Peng",
+      "Sherry Tomaino"
      ],
      "a": [
       "Leila Zsebenyi",
@@ -9932,8 +10132,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sultane Cosaj",
+      "Nikki Nigro"
      ],
      "a": [
       "Denise Rempson",
@@ -9943,8 +10143,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Barbara Mccarron",
+      "Suki Wong"
      ],
      "a": [
       "Danica Bramschreiber",
@@ -9954,19 +10154,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jenny Lin",
+      "Laura Peng"
      ],
      "a": [
       "Olga Khalev",
       "Katie Li"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sherry Tomaino",
+      "Jenn Zhang"
      ],
      "a": [
       "Charishma Serrano",
@@ -9976,8 +10180,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sherry Tomaino",
+      "Suki Wong"
      ],
      "a": [
       "Olga Khalev",
@@ -9987,19 +10191,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Barbara Mccarron",
+      "Jenny Lin"
      ],
      "a": [
       "Rachel Baluyot",
       "Virna Schuck"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sultane Cosaj",
+      "Nikki Nigro"
      ],
      "a": [
       "Denise Rempson",
@@ -10009,8 +10217,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Laura Peng",
+      "Jenn Zhang"
      ],
      "a": [
       "Katie Li",
@@ -10020,8 +10228,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nikki Nigro",
+      "Suki Wong"
      ],
      "a": [
       "Leila Zsebenyi",
@@ -10031,8 +10239,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Barbara Mccarron",
+      "Jenn Zhang"
      ],
      "a": [
       "Virna Schuck",
@@ -10042,8 +10250,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sultane Cosaj",
+      "Laura Peng"
      ],
      "a": [
       "Rachel Baluyot",
@@ -10053,30 +10261,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jenny Lin",
+      "Sherry Tomaino"
      ],
      "a": [
       "Emiliya Mizrahi",
       "Katie Li"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sultane Cosaj",
+      "Jenny Lin"
      ],
      "a": [
       "Rachel Baluyot",
       "Olga Khalev"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nikki Nigro",
+      "Sherry Tomaino"
      ],
      "a": [
       "Emiliya Mizrahi",
@@ -10086,8 +10302,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Barbara Mccarron",
+      "Laura Peng"
      ],
      "a": [
       "Danica Bramschreiber",
@@ -10097,8 +10313,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Suki Wong",
+      "Jenn Zhang"
      ],
      "a": [
       "Katie Li",
@@ -10108,19 +10324,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Suki Wong",
+      "Jenny Lin"
      ],
      "a": [
       "Emiliya Mizrahi",
       "Danica Bramschreiber"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Barbara Mccarron",
+      "Sultane Cosaj"
      ],
      "a": [
       "Virna Schuck",
@@ -10130,8 +10350,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sherry Tomaino",
+      "Jenn Zhang"
      ],
      "a": [
       "Charishma Serrano",
@@ -10141,8 +10361,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nikki Nigro",
+      "Laura Peng"
      ],
      "a": [
       "Katie Li",
@@ -10152,8 +10372,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Suki Wong",
+      "Laura Peng"
      ],
      "a": [
       "Rachel Baluyot",
@@ -10163,8 +10383,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Barbara Mccarron",
+      "Sultane Cosaj"
      ],
      "a": [
       "Christine Algozo",
@@ -10174,8 +10394,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nikki Nigro",
+      "Jenn Zhang"
      ],
      "a": [
       "Emiliya Mizrahi",
@@ -10185,19 +10405,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jenny Lin",
+      "Sherry Tomaino"
      ],
      "a": [
       "Charishma Serrano",
       "Olga Khalev"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nikki Nigro",
+      "Jenn Zhang"
      ],
      "a": [
       "Virna Schuck",
@@ -10207,8 +10431,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sultane Cosaj",
+      "Suki Wong"
      ],
      "a": [
       "Rachel Baluyot",
@@ -10218,19 +10442,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Barbara Mccarron",
+      "Jenny Lin"
      ],
      "a": [
       "Christine Algozo",
       "Danica Bramschreiber"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Laura Peng",
+      "Sherry Tomaino"
      ],
      "a": [
       "Emiliya Mizrahi",
@@ -11058,8 +11286,8 @@
     {
      "t": "female",
      "h": [
-      "Bobbi-Jo Heckroth",
-      "Kathy Demola"
+      "Mary Hain",
+      "Makayla Bucci"
      ],
      "a": [
       "Shweta Sethi",
@@ -11084,8 +11312,8 @@
     {
      "t": "female",
      "h": [
-      "Mary Hain",
-      "Makayla Bucci"
+      "Stephanie Mackler",
+      "Kathy Demola"
      ],
      "a": [
       "Elizabeth Krebs",
@@ -11193,15 +11421,11 @@
      "t": "female",
      "h": [
       "Mary Hain",
-      "Susan Gersh"
+      "Adrienne Keenan"
      ],
      "a": [
       "Shumaila Ahmed",
       "Barbara Hand"
-     ],
-     "hSub": [
-      0,
-      1
      ]
     },
     {
@@ -11368,7 +11592,7 @@
      "t": "female",
      "h": [
       "Mary Hain",
-      "Stephanie Mackler"
+      "Regan Marscher"
      ],
      "a": [
       "Joan Chernowski",
@@ -11390,7 +11614,7 @@
      "t": "female",
      "h": [
       "Susan Gersh",
-      "Stephanie Mackler"
+      "Kathy Demola"
      ],
      "a": [
       "Thuy Heng",
@@ -11444,12 +11668,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maggie Wang",
+      "Megan Reilly"
      ],
      "a": [
       "Jordan Flavell-Boney",
       "Corie Stone"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       1,
@@ -11459,8 +11687,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Frances Smith",
+      "Lynn Quinn"
      ],
      "a": [
       "Lorraine Bugarin",
@@ -11470,8 +11698,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Kendall Rodgers"
      ],
      "a": [
       "Maria Borges",
@@ -11485,8 +11713,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lily Hahn",
+      "Alexis Kerven"
      ],
      "a": [
       "Cheryl Brodsky",
@@ -11496,8 +11724,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maggie Wang",
+      "Lily Hahn"
      ],
      "a": [
       "Jordan Flavell-Boney",
@@ -11511,8 +11739,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Frances Smith",
+      "Alexis Kerven"
      ],
      "a": [
       "Theresa Corderi",
@@ -11526,8 +11754,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Annica Jin-Hendel",
+      "Reema Mulchandani"
      ],
      "a": [
       "Debi Mcdonald",
@@ -11537,23 +11765,31 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Megan Reilly"
      ],
      "a": [
       "Cheryl Brodsky",
       "Ly Kim"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Megan Reilly",
+      "Alexis Kerven"
      ],
      "a": [
       "Jordan Flavell-Boney",
       "Maria Borges"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       1,
@@ -11563,8 +11799,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lynn Quinn",
+      "Lily Hahn"
      ],
      "a": [
       "Theresa Corderi",
@@ -11574,8 +11810,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Reema Mulchandani"
      ],
      "a": [
       "Cheryl Brodsky",
@@ -11585,8 +11821,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Annica Jin-Hendel",
+      "Kendall Rodgers"
      ],
      "a": [
       "Carmen Ford",
@@ -11596,8 +11832,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maggie Wang",
+      "Alexis Kerven"
      ],
      "a": [
       "Corie Stone",
@@ -11607,8 +11843,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lynn Quinn",
+      "Lily Hahn"
      ],
      "a": [
       "Debi Mcdonald",
@@ -11618,19 +11854,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Megan Reilly"
      ],
      "a": [
       "Kristin Duva",
       "Carmen Ford"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Frances Smith",
+      "Kendall Rodgers"
      ],
      "a": [
       "Maria Borges",
@@ -11644,8 +11884,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Frances Smith",
+      "Alexis Kerven"
      ],
      "a": [
       "Jordan Flavell-Boney",
@@ -11659,8 +11899,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maggie Wang",
+      "Lily Hahn"
      ],
      "a": [
       "Theresa Corderi",
@@ -11670,19 +11910,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Megan Reilly",
+      "Lynn Quinn"
      ],
      "a": [
       "Cheryl Brodsky",
       "Janine Thompson"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Annica Jin-Hendel",
+      "Reema Mulchandani"
      ],
      "a": [
       "Lorraine Bugarin",
@@ -11692,8 +11936,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maggie Wang",
+      "Alexis Kerven"
      ],
      "a": [
       "Jordan Flavell-Boney",
@@ -11707,8 +11951,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kendall Rodgers",
+      "Lynn Quinn"
      ],
      "a": [
       "Kristin Duva",
@@ -11718,8 +11962,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Frances Smith",
+      "Lily Hahn"
      ],
      "a": [
       "Cheryl Brodsky",
@@ -11729,8 +11973,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Reema Mulchandani"
      ],
      "a": [
       "Lorraine Bugarin",
@@ -11740,8 +11984,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Alexis Kerven"
      ],
      "a": [
       "Jordan Flavell-Boney",
@@ -11755,8 +11999,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maggie Wang",
+      "Reema Mulchandani"
      ],
      "a": [
       "Theresa Corderi",
@@ -11766,8 +12010,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Annica Jin-Hendel",
+      "Kendall Rodgers"
      ],
      "a": [
       "Cheryl Brodsky",
@@ -11777,19 +12021,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Megan Reilly",
+      "Lily Hahn"
      ],
      "a": [
       "Lorraine Bugarin",
       "Carmen Ford"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lily Hahn",
+      "Alexis Kerven"
      ],
      "a": [
       "Theresa Corderi",
@@ -11803,19 +12051,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maggie Wang",
+      "Megan Reilly"
      ],
      "a": [
       "Kristin Duva",
       "Carmen Ford"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Annica Jin-Hendel",
+      "Frances Smith"
      ],
      "a": [
       "Ly Kim",
@@ -11825,8 +12077,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Anne Buckley",
+      "Kendall Rodgers"
      ],
      "a": [
       "Debi Mcdonald",
@@ -12579,17 +12831,14 @@
   "Lay Wassana": "875dfc40-0613-428f-8bb7-0e9f29e7ee78",
   "Dionne Leblanc": "8c851d38-36a8-4077-bbe2-b39e56fb1b89",
   "Terri Briggs": "8dc50a96-2971-422c-aba4-b519ae2f2748",
-  "Megan Reilly": "9441733c-9352-4585-a0c9-c4510f4577b2",
   "Ting Chen": "9642a1bd-ed0a-4d65-9c6e-8f0c04721c75",
   "Heather Pascale": "9d482306-b810-484f-832c-9c75a9b8b0e3",
   "Denise Teter": "b1ad67fc-ade5-4907-b41e-30fa6af56d57",
   "Sydney Cook": "c1cc85d3-6696-4c68-9c7f-9c00a5c98b0a",
   "Jane Richter": "cecef5ab-4ecb-4d96-a84f-0e441f5fb284",
   "Nicole Grembowitz": "d32b7638-9d7c-47bd-8a4c-cbdb45047822",
-  "Jenny Lin": "d45c0c05-5f76-4025-a4e6-8442591e88ab",
   "Linda Vilaikeo": "d6387c1c-d4a1-437d-86c1-da6c66811b1d",
   "Jemma Bucks": "f0acebf7-62fd-455a-9fa4-c5ca589fc1b5",
-  "Neelima Prasad": "f1d4abde-55f8-402b-8a22-461264c2229d",
   "Rosellen Perlowitz": "f1f4f950-e704-48f2-bd4f-b9c6ccf797bf"
  },
  "availableSubs": [
@@ -12934,7 +13183,7 @@
   "matchesPlayed": 0,
   "provisionalMatches": 0,
   "weeks": "",
-  "totalPlayers": 257,
+  "totalPlayers": 261,
   "ratingHistoryWeeks": [],
   "divisionSlug": "460d2b26",
   "hasPlayoffs": false,
@@ -12953,7 +13202,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-12T20:41:48.640Z";
+  DATA.meta.asOf = "2026-12-13T02:41:57.561Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["460d2b26"] = DATA;

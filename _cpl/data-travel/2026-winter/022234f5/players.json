@@ -44,7 +44,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 168
+      "ranking": 173
     },
     {
       "playerId": "0466f02a-bbcd-450c-9e5c-0424ab18cb28",
@@ -90,7 +90,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 126
+      "ranking": 129
     },
     {
       "playerId": "05dac392-82dc-4f06-bfea-39887b921722",
@@ -159,7 +159,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 151
+      "ranking": 155
     },
     {
       "playerId": "08530d21-2dc5-4f71-9d49-9191ec192860",
@@ -182,7 +182,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 157
+      "ranking": 162
     },
     {
       "playerId": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8",
@@ -366,7 +366,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 163
+      "ranking": 168
     },
     {
       "playerId": "19d10737-b8cb-4106-9b6d-1c9aced87b19",
@@ -458,7 +458,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 153
+      "ranking": 157
     },
     {
       "playerId": "1ddcd805-f965-4357-9567-35920e191f8c",
@@ -530,29 +530,6 @@
       "ranking": 100
     },
     {
-      "playerId": "22e2201d-16d7-4474-847b-5f4f0cef44e6",
-      "firstName": "Alex",
-      "lastName": "Lee",
-      "gender": "Male",
-      "dupr": "3OWG7P",
-      "isCaptain": false,
-      "isSub": false,
-      "teamId": "0c4b68aa-84f1-481b-bfed-6f28404417e1",
-      "teamName": "Allstar Pickler",
-      "wins": 0,
-      "losses": 0,
-      "gamesPlayed": 0,
-      "pointsWon": 0,
-      "totalPointsAgainst": 0,
-      "clutchWins": 0,
-      "clutchLosses": 0,
-      "mixedWins": 0,
-      "mixedLosses": 0,
-      "genderWins": 0,
-      "genderLosses": 0,
-      "ranking": 139
-    },
-    {
       "playerId": "23871699-a12b-4eb6-89cb-62fec790e3fb",
       "firstName": "michael",
       "lastName": "taylor",
@@ -619,7 +596,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 136
+      "ranking": 141
     },
     {
       "playerId": "259fc7aa-7e69-4830-87d8-b9a758ec7fda",
@@ -688,7 +665,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 133
+      "ranking": 138
     },
     {
       "playerId": "286a6155-78be-44df-ab99-7c2145620efd",
@@ -711,7 +688,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 161
+      "ranking": 166
     },
     {
       "playerId": "28b4b9e6-0b25-473c-8386-2876bf60efab",
@@ -734,7 +711,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 162
+      "ranking": 167
     },
     {
       "playerId": "292c729f-c522-4f41-8208-e1caf7f94498",
@@ -780,7 +757,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 165
+      "ranking": 170
     },
     {
       "playerId": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
@@ -789,7 +766,7 @@
       "gender": "Male",
       "dupr": "WXEDZQ",
       "isCaptain": false,
-      "isSub": false,
+      "isSub": true,
       "teamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
       "teamName": "Premiere",
       "wins": 0,
@@ -803,7 +780,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 144
+      "ranking": 148
     },
     {
       "playerId": "2e77eb09-81b2-4cc7-8ed1-4cbf034705f6",
@@ -827,6 +804,29 @@
       "genderWins": 3,
       "genderLosses": 3,
       "ranking": 59
+    },
+    {
+      "playerId": "2fcbca94-6b3e-4ed5-868e-7c1a5090ffa6",
+      "firstName": "Ryan",
+      "lastName": "Ciaccio",
+      "gender": "Male",
+      "dupr": "8DPPMX",
+      "isCaptain": false,
+      "isSub": false,
+      "teamId": "287c7f02-485c-45c4-ada9-9eb72f344d77",
+      "teamName": "Pickle House",
+      "wins": 0,
+      "losses": 0,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
+      "clutchWins": 0,
+      "clutchLosses": 0,
+      "mixedWins": 0,
+      "mixedLosses": 0,
+      "genderWins": 0,
+      "genderLosses": 0,
+      "ranking": 125
     },
     {
       "playerId": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
@@ -872,7 +872,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 152
+      "ranking": 156
     },
     {
       "playerId": "313be714-0a3e-4163-9a5d-eb56c17f638d",
@@ -918,7 +918,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 125
+      "ranking": 128
     },
     {
       "playerId": "37a0fa2c-df0b-4d92-900b-a9f20f441ad8",
@@ -942,6 +942,29 @@
       "genderWins": 3,
       "genderLosses": 3,
       "ranking": 66
+    },
+    {
+      "playerId": "39de9a31-d9b0-4377-8be8-e4391ef91bbb",
+      "firstName": "Joseph",
+      "lastName": "Fortunato",
+      "gender": "Male",
+      "dupr": "3O9KJL",
+      "isCaptain": false,
+      "isSub": true,
+      "teamId": "0c4b68aa-84f1-481b-bfed-6f28404417e1",
+      "teamName": "Allstar Pickler",
+      "wins": 0,
+      "losses": 0,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
+      "clutchWins": 0,
+      "clutchLosses": 0,
+      "mixedWins": 0,
+      "mixedLosses": 0,
+      "genderWins": 0,
+      "genderLosses": 0,
+      "ranking": 132
     },
     {
       "playerId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
@@ -1056,7 +1079,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 156
+      "ranking": 161
     },
     {
       "playerId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
@@ -1194,7 +1217,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 167
+      "ranking": 172
     },
     {
       "playerId": "479815f2-1e14-4b96-9423-d99c15b2fe2b",
@@ -1217,7 +1240,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 158
+      "ranking": 163
     },
     {
       "playerId": "4c208ee3-c374-413b-8941-b1ad278acfb5",
@@ -1240,7 +1263,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 142
+      "ranking": 146
     },
     {
       "playerId": "4c6d8c96-cd3a-44b2-98a5-2dcf594c57b8",
@@ -1263,7 +1286,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 146
+      "ranking": 150
     },
     {
       "playerId": "4d20f87d-068f-4cce-806d-6941153e72be",
@@ -1332,7 +1355,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 147
+      "ranking": 151
     },
     {
       "playerId": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
@@ -1401,7 +1424,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 130
+      "ranking": 135
     },
     {
       "playerId": "51dd0df2-d833-4037-a26d-5da2eb3d570e",
@@ -1516,7 +1539,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 166
+      "ranking": 171
     },
     {
       "playerId": "5a16df6a-43c6-40a7-bfe7-52e5e2ad1948",
@@ -1562,7 +1585,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 134
+      "ranking": 139
     },
     {
       "playerId": "5c88bc5a-3350-4271-8305-114385b45a3d",
@@ -1654,7 +1677,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 129
+      "ranking": 134
     },
     {
       "playerId": "62677973-769a-4bbb-a645-06442c103c58",
@@ -1723,7 +1746,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 141
+      "ranking": 145
     },
     {
       "playerId": "683d1fdd-2fa0-4775-a8dd-0f733aa9f1a3",
@@ -1746,7 +1769,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 128
+      "ranking": 131
     },
     {
       "playerId": "68c18c2b-7123-40f4-bf13-e795d12a7583",
@@ -1884,7 +1907,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 148
+      "ranking": 152
     },
     {
       "playerId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
@@ -1930,7 +1953,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 145
+      "ranking": 149
     },
     {
       "playerId": "6f1df3a0-bfc7-4d3b-a5f5-0ee9f40da488",
@@ -1953,7 +1976,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 138
+      "ranking": 143
     },
     {
       "playerId": "73ed4fb9-ec9c-4203-952a-1a52b70ffc3e",
@@ -2163,6 +2186,29 @@
       "ranking": 2
     },
     {
+      "playerId": "7aa9641d-af0f-4a83-b662-4d43a7f6cfe2",
+      "firstName": "Benjamin",
+      "lastName": "Chen",
+      "gender": "Male",
+      "dupr": "59ME9R",
+      "isCaptain": false,
+      "isSub": true,
+      "teamId": "0c4b68aa-84f1-481b-bfed-6f28404417e1",
+      "teamName": "Allstar Pickler",
+      "wins": 0,
+      "losses": 0,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
+      "clutchWins": 0,
+      "clutchLosses": 0,
+      "mixedWins": 0,
+      "mixedLosses": 0,
+      "genderWins": 0,
+      "genderLosses": 0,
+      "ranking": 124
+    },
+    {
       "playerId": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9",
       "firstName": "Ping",
       "lastName": "Peng",
@@ -2183,7 +2229,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 154
+      "ranking": 158
     },
     {
       "playerId": "7b88592c-0736-4fd3-b0e8-57ed1b521506",
@@ -2206,7 +2252,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 155
+      "ranking": 159
     },
     {
       "playerId": "7c8310a8-1a97-4c04-bbc0-519fe4132685",
@@ -2413,7 +2459,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 132
+      "ranking": 137
     },
     {
       "playerId": "8bfd04ae-7aa7-4373-9302-bd7940a71ebe",
@@ -2505,7 +2551,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 127
+      "ranking": 130
     },
     {
       "playerId": "972856ec-207d-4f89-9d97-6fda7c0e083b",
@@ -2574,7 +2620,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 159
+      "ranking": 164
     },
     {
       "playerId": "980c2469-2017-4943-bc0d-5c49f0526f85",
@@ -2648,7 +2694,7 @@
     {
       "playerId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
       "firstName": "Gary",
-      "lastName": "white",
+      "lastName": "White",
       "gender": "Male",
       "dupr": "1NME0N",
       "isCaptain": false,
@@ -2690,6 +2736,29 @@
       "genderWins": 2,
       "genderLosses": 4,
       "ranking": 85
+    },
+    {
+      "playerId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
+      "firstName": "Paul",
+      "lastName": "Perumaly",
+      "gender": "Male",
+      "dupr": "59VPZL",
+      "isCaptain": false,
+      "isSub": true,
+      "teamId": "9f922778-8439-4d3d-957b-075d021f44b2",
+      "teamName": "Bounce Philly",
+      "wins": 0,
+      "losses": 0,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
+      "clutchWins": 0,
+      "clutchLosses": 0,
+      "mixedWins": 0,
+      "mixedLosses": 0,
+      "genderWins": 0,
+      "genderLosses": 0,
+      "ranking": 160
     },
     {
       "playerId": "9f205d60-6056-482a-bcca-3dfdbacf1e8d",
@@ -2736,6 +2805,29 @@
       "genderWins": 2,
       "genderLosses": 4,
       "ranking": 83
+    },
+    {
+      "playerId": "a286a593-65d0-4119-a211-3cd57bba652a",
+      "firstName": "Nicholas",
+      "lastName": "Como",
+      "gender": "Male",
+      "dupr": "L5WLZK",
+      "isCaptain": false,
+      "isSub": false,
+      "teamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "teamName": "Premiere",
+      "wins": 0,
+      "losses": 0,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
+      "clutchWins": 0,
+      "clutchLosses": 0,
+      "mixedWins": 0,
+      "mixedLosses": 0,
+      "genderWins": 0,
+      "genderLosses": 0,
+      "ranking": 127
     },
     {
       "playerId": "a4176c65-8252-4eee-b2cb-28b8b7f1f036",
@@ -2873,7 +2965,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 137
+      "ranking": 142
     },
     {
       "playerId": "b2f8ea85-7734-47a2-8ce7-bd968b3a51bc",
@@ -2988,7 +3080,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 160
+      "ranking": 165
     },
     {
       "playerId": "bb0bdc33-be20-4a45-9de9-0a52a88d7af9",
@@ -3080,7 +3172,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 164
+      "ranking": 169
     },
     {
       "playerId": "c33f3ff1-2c81-4630-8980-64fa03a7b102",
@@ -3172,7 +3264,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 149
+      "ranking": 153
     },
     {
       "playerId": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
@@ -3333,7 +3425,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 124
+      "ranking": 126
     },
     {
       "playerId": "dae921b5-d9da-47cb-9f22-0b6863940dd5",
@@ -3425,7 +3517,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 135
+      "ranking": 140
     },
     {
       "playerId": "ddd8803a-e678-4f57-b6e8-68f011cd7108",
@@ -3540,7 +3632,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 140
+      "ranking": 144
     },
     {
       "playerId": "e8b51e9c-3814-42e1-8413-2c1734514ea1",
@@ -3563,7 +3655,30 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 143
+      "ranking": 147
+    },
+    {
+      "playerId": "e8bb81fd-869a-459d-8108-b9ac6bc1b84d",
+      "firstName": "Chris",
+      "lastName": "Frangipane",
+      "gender": "Male",
+      "dupr": "DNL0L6",
+      "isCaptain": false,
+      "isSub": false,
+      "teamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "teamName": "Premiere",
+      "wins": 0,
+      "losses": 0,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
+      "clutchWins": 0,
+      "clutchLosses": 0,
+      "mixedWins": 0,
+      "mixedLosses": 0,
+      "genderWins": 0,
+      "genderLosses": 0,
+      "ranking": 133
     },
     {
       "playerId": "e8e0daa2-a3f5-4fb0-a621-b2a5d146c2d4",
@@ -3701,7 +3816,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 150
+      "ranking": 154
     },
     {
       "playerId": "f12c8d85-5f93-483c-9763-f33cd6bee8b7",
@@ -3724,7 +3839,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 131
+      "ranking": 136
     },
     {
       "playerId": "f5831f41-366b-4666-b780-448fc7971ad7",

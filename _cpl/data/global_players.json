@@ -17119,7 +17119,7 @@
   {
     "playerId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
     "firstName": "Gary",
-    "lastName": "white",
+    "lastName": "White",
     "dupr": "1NME0N",
     "duprRating": "3.944",
     "duprNumericId": 6476852686,
@@ -28192,7 +28192,7 @@
     "duprRating": "4.034",
     "duprNumericId": 4624599038,
     "duprProvisional": false,
-    "lastSeen": "2026-11"
+    "lastSeen": "2026-12"
   },
   {
     "playerId": "292136d0-3209-4434-bc4e-161b1e2d7c8c",
@@ -33354,11 +33354,11 @@
   },
   {
     "playerId": "2fcbca94-6b3e-4ed5-868e-7c1a5090ffa6",
-    "firstName": "Ryan ",
+    "firstName": "Ryan",
     "lastName": "Ciaccio",
     "dupr": "8DPPMX",
     "duprRating": "4.404",
-    "lastSeen": "2026-08-31",
+    "lastSeen": "2026-12",
     "duprNumericId": 5125396103,
     "duprProvisional": false
   },
@@ -51590,6 +51590,26 @@
     "duprRating": "3.260",
     "lastSeen": "2026-12",
     "duprNumericId": 5939580400,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "39de9a31-d9b0-4377-8be8-e4391ef91bbb",
+    "firstName": "Joseph",
+    "lastName": "Fortunato",
+    "dupr": "3O9KJL",
+    "duprRating": "4.701",
+    "lastSeen": "2026-12",
+    "duprNumericId": 6386361281,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "93638999-4702-4780-8ea1-0f05b5f022b9",
+    "firstName": "Thu Lynda",
+    "lastName": "Tran",
+    "dupr": "VYOYV5",
+    "duprRating": "NR",
+    "lastSeen": "2026-12",
+    "duprNumericId": 4330708121,
     "duprProvisional": false
   }
 ]

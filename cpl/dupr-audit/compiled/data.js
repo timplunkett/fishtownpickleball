@@ -212,13 +212,6 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
-   "name": "Alex Lee",
-   "playerId": "22e2201d-16d7-4474-847b-5f4f0cef44e6",
-   "team": "Allstar Pickler",
-   "slug": "022234f5",
-   "gender": "Male"
-  },
-  {
    "name": "Alexa Laniado",
    "playerId": "5da3615e-9cd4-44f9-9e7d-637e270153ce",
    "team": "Montville",
@@ -1097,6 +1090,13 @@ window.DUPR_AUDIT = {
    "name": "Chris Damato",
    "playerId": "445e89c8-a23c-440c-bd3c-7eab366bdd85",
    "team": "Pickle House",
+   "slug": "022234f5",
+   "gender": "Male"
+  },
+  {
+   "name": "Chris Frangipane",
+   "playerId": "e8bb81fd-869a-459d-8108-b9ac6bc1b84d",
+   "team": "Premiere",
    "slug": "022234f5",
    "gender": "Male"
   },
@@ -4230,13 +4230,6 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
-   "name": "Michael Mazzola",
-   "playerId": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
-   "team": "Premiere",
-   "slug": "022234f5",
-   "gender": "Male"
-  },
-  {
    "name": "Michael Meraglia",
    "playerId": "d9369178-ba48-4e5c-83c9-16fa27b56f5d",
    "team": "Picklr Exton",
@@ -4501,6 +4494,13 @@ window.DUPR_AUDIT = {
    "team": "Premiere",
    "slug": "09475e06",
    "gender": "Female"
+  },
+  {
+   "name": "Nicholas Como",
+   "playerId": "a286a593-65d0-4119-a211-3cd57bba652a",
+   "team": "Premiere",
+   "slug": "022234f5",
+   "gender": "Male"
   },
   {
    "name": "Nick Adams",
@@ -4990,6 +4990,13 @@ window.DUPR_AUDIT = {
    "playerId": "841719cb-612f-4fea-bb1b-ef09935bb8ba",
    "team": "Players Courtyard",
    "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
+   "name": "Ryan Ciaccio",
+   "playerId": "2fcbca94-6b3e-4ed5-868e-7c1a5090ffa6",
+   "team": "Pickle House",
+   "slug": "022234f5",
    "gender": "Male"
   },
   {
@@ -5649,6 +5656,13 @@ window.DUPR_AUDIT = {
    "team": "Ballers Philly",
    "slug": "27ab7236",
    "gender": "Male"
+  },
+  {
+   "name": "Thu Lynda Tran",
+   "playerId": "93638999-4702-4780-8ea1-0f05b5f022b9",
+   "team": "ACE Moorestown",
+   "slug": "460d2b26",
+   "gender": "Female"
   },
   {
    "name": "Thuy Le",
