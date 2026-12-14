@@ -175,7 +175,7 @@
     "rank": 7,
     "ratingGames": 7,
     "strengthOfPartners": -0.4,
-    "strengthOfOpponents": -0.9
+    "strengthOfOpponents": -0.8
    }
   ],
   "partners": []
@@ -532,7 +532,7 @@
     "label": "1",
     "rating": 1.8,
     "confidence": 39,
-    "rank": 9,
+    "rank": 10,
     "ratingGames": 7,
     "strengthOfPartners": 1,
     "strengthOfOpponents": 0.1
@@ -579,7 +579,7 @@
     "confidence": 36,
     "rank": 27,
     "ratingGames": 7,
-    "strengthOfPartners": 0.6,
+    "strengthOfPartners": 0.7,
     "strengthOfOpponents": -0.3
    }
   ],
@@ -665,9 +665,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.8,
+    "rating": 1.9,
     "confidence": 33,
-    "rank": 10,
+    "rank": 9,
     "ratingGames": 6,
     "strengthOfPartners": -1.4,
     "strengthOfOpponents": -0.7
@@ -1120,7 +1120,7 @@
     "rank": 4,
     "ratingGames": 8,
     "strengthOfPartners": 0.5,
-    "strengthOfOpponents": 0
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": []
@@ -1345,7 +1345,7 @@
     "rank": 18,
     "ratingGames": 7,
     "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0.4
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -1525,7 +1525,7 @@
     "rank": 15,
     "ratingGames": 7,
     "strengthOfPartners": -0.2,
-    "strengthOfOpponents": 1
+    "strengthOfOpponents": 1.1
    }
   ],
   "partners": []
@@ -1794,7 +1794,7 @@
     "confidence": 41,
     "rank": 56,
     "ratingGames": 8,
-    "strengthOfPartners": 0.4,
+    "strengthOfPartners": 0.5,
     "strengthOfOpponents": -0.2
    }
   ],
@@ -1839,7 +1839,7 @@
     "confidence": 35,
     "rank": 44,
     "ratingGames": 6,
-    "strengthOfPartners": -0.1,
+    "strengthOfPartners": 0,
     "strengthOfOpponents": -0.5
    }
   ],
@@ -2785,7 +2785,7 @@
     "rank": 43,
     "ratingGames": 8,
     "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0.6
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": []
@@ -3459,7 +3459,7 @@
     "confidence": 35,
     "rank": 58,
     "ratingGames": 6,
-    "strengthOfPartners": -1,
+    "strengthOfPartners": -0.9,
     "strengthOfOpponents": 1.8
    }
   ],

@@ -117,7 +117,7 @@
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": -0.4,
-   "strengthOfOpponents": -0.9,
+   "strengthOfOpponents": -0.8,
    "playerId": "5c5c0d00-e20c-456e-b53e-890845310916",
    "ratingStart": 0.5
   },
@@ -386,7 +386,7 @@
    "rating": 0.8,
    "ratingGames": 7,
    "confidence": 36,
-   "strengthOfPartners": 0.6,
+   "strengthOfPartners": 0.7,
    "strengthOfOpponents": -0.3,
    "playerId": "cfd1cb28-21ad-43c7-bbac-fa013f72aba4",
    "ratingStart": 0.5
@@ -443,7 +443,7 @@
    "diff": 19,
    "ppg": 20.7,
    "leagueRank": 7,
-   "rating": 1.8,
+   "rating": 1.9,
    "ratingGames": 6,
    "confidence": 33,
    "strengthOfPartners": -1.4,
@@ -629,7 +629,7 @@
    "strengthOfPartners": 0.3,
    "strengthOfOpponents": -0.1,
    "playerId": "cfde52cc-d4a3-4d57-bf17-121d9c5eb4ea",
-   "ratingStart": 1.2
+   "ratingStart": 1.3
   },
   {
    "name": "Leland Weinert",
@@ -747,7 +747,7 @@
    "ratingGames": 8,
    "confidence": 41,
    "strengthOfPartners": 0.5,
-   "strengthOfOpponents": 0,
+   "strengthOfOpponents": 0.1,
    "playerId": "b549a93c-acec-4419-9e30-5d8375518d2d",
    "ratingStart": 1.6
   },
@@ -839,7 +839,7 @@
    "strengthOfPartners": 0.7,
    "strengthOfOpponents": 0.6,
    "playerId": "91a1f6e0-eb47-44ff-957d-2b2120ecaa28",
-   "ratingStart": 1.3
+   "ratingStart": 1.4
   },
   {
    "name": "Matthew Rafaniello",
@@ -897,7 +897,7 @@
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": -0.1,
-   "strengthOfOpponents": 0.4,
+   "strengthOfOpponents": 0.5,
    "playerId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
    "ratingStart": 0
   },
@@ -1017,7 +1017,7 @@
    "ratingGames": 7,
    "confidence": 38,
    "strengthOfPartners": -0.2,
-   "strengthOfOpponents": 1,
+   "strengthOfOpponents": 1.1,
    "playerId": "0950b24a-62d0-4b35-9b74-8dcb3b61f818",
    "ratingStart": 0.8
   },
@@ -1109,7 +1109,7 @@
    "strengthOfPartners": 0.9,
    "strengthOfOpponents": -0.6,
    "playerId": "fed512a2-1ec3-42c8-b81d-fe88d4bcae63",
-   "ratingStart": -1.6
+   "ratingStart": -1.5
   },
   {
    "name": "Aaron Sanchez",
@@ -1196,7 +1196,7 @@
    "rating": -0.8,
    "ratingGames": 8,
    "confidence": 41,
-   "strengthOfPartners": 0.4,
+   "strengthOfPartners": 0.5,
    "strengthOfOpponents": -0.2,
    "playerId": "b205e6a7-d62d-42bf-b2d5-e7e5d0c109ec",
    "ratingStart": -0.5
@@ -1226,7 +1226,7 @@
    "rating": -0.2,
    "ratingGames": 6,
    "confidence": 35,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": 0,
    "strengthOfOpponents": -0.5,
    "playerId": "e6deea54-c0bb-40c7-83d0-b65c6eb1fcb2",
    "ratingStart": 0.8
@@ -1289,7 +1289,7 @@
    "strengthOfPartners": 0.5,
    "strengthOfOpponents": -0.4,
    "playerId": "95fdba0f-fc53-412d-b050-19808558761f",
-   "ratingStart": 0.2
+   "ratingStart": 0.3
   },
   {
    "name": "Ben Junker",
@@ -1379,7 +1379,7 @@
    "strengthOfPartners": -0.4,
    "strengthOfOpponents": 0.9,
    "playerId": "d6e30691-3b20-465b-8fa8-560017c20c15",
-   "ratingStart": 0.9
+   "ratingStart": 1
   },
   {
    "name": "Nickolas Noone",
@@ -1857,7 +1857,7 @@
    "ratingGames": 8,
    "confidence": 41,
    "strengthOfPartners": -0.1,
-   "strengthOfOpponents": 0.6,
+   "strengthOfOpponents": 0.7,
    "playerId": "46bf7843-5d6d-4db2-a255-774126c2017a",
    "ratingStart": 1.5
   },
@@ -2857,6 +2857,35 @@
    "playerId": "e652b254-402f-46be-90e9-ed5fcd575154"
   },
   {
+   "name": "Jon Palabay",
+   "gender": "Male",
+   "team": "Pickle Juice Blackwood",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 105,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "34f3ac90-3b92-469c-8ae9-b88fea16ffa1"
+  },
+  {
    "name": "Jonathan Wong",
    "gender": "Male",
    "team": "Pickleball HQ",
@@ -3089,7 +3118,7 @@
    "rating": -0.8,
    "ratingGames": 6,
    "confidence": 35,
-   "strengthOfPartners": -1,
+   "strengthOfPartners": -0.9,
    "strengthOfOpponents": 1.8,
    "playerId": "a614a6ea-fcba-464e-afbd-d57c043d4582",
    "ratingStart": -0.7
@@ -6037,12 +6066,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anthony Oliver",
+      "Jon Palabay"
      ],
      "a": [
       "Jared Rapoport",
       "Zach Strickland"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       1,
@@ -6052,8 +6085,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Adams",
+      "Simon Darlington"
      ],
      "a": [
       "Brenton Pham",
@@ -6063,8 +6096,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jesse Pettit",
+      "Nickolas Noone"
      ],
      "a": [
       "Thomas Nguyen",
@@ -6074,8 +6107,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Zhang",
+      "Zach Victor"
      ],
      "a": [
       "Hamad Rashid",
@@ -6085,8 +6118,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jesse Pettit",
+      "Justin Pollock"
      ],
      "a": [
       "Ben Van Handel",
@@ -6096,8 +6129,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Adams",
+      "David Aliquo"
      ],
      "a": [
       "Dung Pham",
@@ -6107,8 +6140,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Zach Victor",
+      "Kevin Zhang"
      ],
      "a": [
       "Zach Strickland",
@@ -6118,8 +6151,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aleks Mirkovic",
+      "Simon Darlington"
      ],
      "a": [
       "Hamad Rashid",
@@ -6129,8 +6162,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anthony Oliver",
+      "Aleks Mirkovic"
      ],
      "a": [
       "Carlos Lichty",
@@ -6140,19 +6173,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jon Palabay",
+      "Kevin Zhang"
      ],
      "a": [
       "Josh Mermelstein",
       "Dung Pham"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Simon Darlington",
+      "Jesse Pettit"
      ],
      "a": [
       "Hamad Rashid",
@@ -6162,8 +6199,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nickolas Noone",
+      "David Aliquo"
      ],
      "a": [
       "Tang Vu",
@@ -6177,8 +6214,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anthony Oliver",
+      "Nick Adams"
      ],
      "a": [
       "Brenton Pham",
@@ -6188,19 +6225,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jon Palabay",
+      "Zach Victor"
      ],
      "a": [
       "Ben Van Handel",
       "Zach Strickland"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Simon Darlington",
+      "Jesse Pettit"
      ],
      "a": [
       "Dung Pham",
@@ -6210,8 +6251,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Zhang",
+      "Justin Pollock"
      ],
      "a": [
       "Jared Rapoport",
@@ -6225,8 +6266,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Adams",
+      "Kevin Zhang"
      ],
      "a": [
       "Brenton Pham",
@@ -6236,8 +6277,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nickolas Noone",
+      "David Aliquo"
      ],
      "a": [
       "Dung Pham",
@@ -6247,8 +6288,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aleks Mirkovic",
+      "Justin Pollock"
      ],
      "a": [
       "Thomas Nguyen",
@@ -6258,8 +6299,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Simon Darlington",
+      "Zach Victor"
      ],
      "a": [
       "Jared Rapoport",
@@ -6273,8 +6314,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anthony Oliver",
+      "Jesse Pettit"
      ],
      "a": [
       "Carlos Lichty",
@@ -6284,19 +6325,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jon Palabay",
+      "Aleks Mirkovic"
      ],
      "a": [
       "Ben Van Handel",
       "Tang Vu"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Adams",
+      "Nickolas Noone"
      ],
      "a": [
       "Brenton Pham",
@@ -6306,8 +6351,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Aliquo",
+      "Justin Pollock"
      ],
      "a": [
       "Vi Quach",
@@ -6317,8 +6362,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anthony Oliver",
+      "Zach Victor"
      ],
      "a": [
       "Thomas Nguyen",
@@ -6328,19 +6373,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jon Palabay",
+      "Nickolas Noone"
      ],
      "a": [
       "Carlos Lichty",
       "Ben Van Handel"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jesse Pettit",
+      "David Aliquo"
      ],
      "a": [
       "Jared Rapoport",
@@ -6354,8 +6403,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Zhang",
+      "Simon Darlington"
      ],
      "a": [
       "Hamad Rashid",
@@ -6365,19 +6414,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jon Palabay",
+      "Justin Pollock"
      ],
      "a": [
       "Carlos Lichty",
       "Brenton Pham"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Adams",
+      "Aleks Mirkovic"
      ],
      "a": [
       "Tang Vu",
@@ -6391,8 +6444,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nickolas Noone",
+      "Anthony Oliver"
      ],
      "a": [
       "Dung Pham",
@@ -6402,8 +6455,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Aliquo",
+      "Zach Victor"
      ],
      "a": [
       "Zach Strickland",
@@ -7019,7 +7072,6 @@
  "extraPlayerIds": {
   "Kalpen Modi": "05e56a30-43ef-4324-a6f4-d306e5ef7103",
   "Frank Kong": "33baac8e-fe7f-4c97-8443-0687777b2ed2",
-  "Jon Palabay": "34f3ac90-3b92-469c-8ae9-b88fea16ffa1",
   "Rob Stever": "519426b7-932a-4dd5-9865-ebaadb3d226d",
   "Christopher Balan": "5fa834df-5bb9-4aac-9980-66962cb6f0a1",
   "Robert Maticchio": "730f2b12-9d9b-4016-accb-05a7a74f5244",
@@ -7147,7 +7199,7 @@
   "matchesPlayed": 4,
   "provisionalMatches": 0,
   "weeks": "1",
-  "totalPlayers": 106,
+  "totalPlayers": 107,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -7185,7 +7237,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-14T01:04:13.459Z";
+  DATA.meta.asOf = "2026-12-14T08:41:47.317Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;
