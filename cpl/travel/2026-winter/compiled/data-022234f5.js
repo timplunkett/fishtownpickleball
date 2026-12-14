@@ -447,7 +447,7 @@
    "ratingGames": 6,
    "confidence": 36,
    "strengthOfPartners": 0.5,
-   "strengthOfOpponents": -1,
+   "strengthOfOpponents": -1.1,
    "playerId": "14c024ce-7dc7-4c38-8c17-3467871220b6",
    "ratingStart": 0.8
   },
@@ -479,7 +479,7 @@
    "strengthOfPartners": -0.2,
    "strengthOfOpponents": 0.2,
    "playerId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
-   "ratingStart": -0.4
+   "ratingStart": -0.5
   },
   {
    "name": "Gage Cvijic",
@@ -596,7 +596,7 @@
    "rating": 2.4,
    "ratingGames": 6,
    "confidence": 36,
-   "strengthOfPartners": 0.4,
+   "strengthOfPartners": 0.3,
    "strengthOfOpponents": 0.7,
    "playerId": "0e577096-0b13-441d-b087-cc49cb55cfe2",
    "ratingStart": 2.3
@@ -1313,7 +1313,7 @@
    "diff": 9,
    "ppg": 19.4,
    "leagueRank": 39,
-   "rating": 1.2,
+   "rating": 1.1,
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": -0.7,
@@ -1467,7 +1467,7 @@
    "ratingGames": 7,
    "confidence": 38,
    "strengthOfPartners": -0.1,
-   "strengthOfOpponents": 0.7,
+   "strengthOfOpponents": 0.6,
    "playerId": "c33f3ff1-2c81-4630-8980-64fa03a7b102",
    "ratingStart": 2
   },
@@ -1829,7 +1829,7 @@
    "strengthOfPartners": 0.4,
    "strengthOfOpponents": 0.9,
    "playerId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386",
-   "ratingStart": 1.1
+   "ratingStart": 1
   },
   {
    "name": "Keith Goldberg",
@@ -2069,7 +2069,7 @@
    "strengthOfPartners": -0.2,
    "strengthOfOpponents": -0.7,
    "playerId": "68c18c2b-7123-40f4-bf13-e795d12a7583",
-   "ratingStart": -0.6
+   "ratingStart": -0.7
   },
   {
    "name": "Daniel Antonelli",
@@ -2363,7 +2363,7 @@
    "diff": -8,
    "ppg": 18.2,
    "leagueRank": 80,
-   "rating": -1,
+   "rating": -1.1,
    "ratingGames": 6,
    "confidence": 33,
    "strengthOfPartners": 0.6,
@@ -2663,7 +2663,7 @@
    "diff": -20,
    "ppg": 17.6,
    "leagueRank": 86,
-   "rating": -0.3,
+   "rating": -0.4,
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": -0.7,
@@ -2759,7 +2759,7 @@
    "strengthOfPartners": -1.2,
    "strengthOfOpponents": 0.4,
    "playerId": "7f44421c-476c-4857-99ed-3376b32289ca",
-   "ratingStart": -1.5
+   "ratingStart": -1.6
   },
   {
    "name": "Daniel Borgia",
@@ -2813,7 +2813,7 @@
    "diff": -11,
    "ppg": 17.3,
    "leagueRank": 94,
-   "rating": -0.2,
+   "rating": -0.3,
    "ratingGames": 6,
    "confidence": 33,
    "strengthOfPartners": 0.1,
@@ -2906,7 +2906,7 @@
    "rating": -2.2,
    "ratingGames": 6,
    "confidence": 34,
-   "strengthOfPartners": -0.3,
+   "strengthOfPartners": -0.4,
    "strengthOfOpponents": -0.1,
    "playerId": "1e02d437-092e-4a23-92d9-c9a07fc25f2d",
    "ratingStart": -1.1
@@ -3291,7 +3291,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 155,
+   "leagueRank": 156,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3320,7 +3320,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 162,
+   "leagueRank": 163,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3349,7 +3349,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 168,
+   "leagueRank": 169,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3378,7 +3378,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 157,
+   "leagueRank": 158,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3436,7 +3436,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 138,
+   "leagueRank": 139,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3465,7 +3465,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 166,
+   "leagueRank": 167,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3494,7 +3494,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 170,
+   "leagueRank": 171,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3581,7 +3581,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 172,
+   "leagueRank": 173,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3610,7 +3610,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 163,
+   "leagueRank": 164,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3639,7 +3639,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 150,
+   "leagueRank": 151,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3668,7 +3668,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 151,
+   "leagueRank": 152,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3697,7 +3697,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 171,
+   "leagueRank": 172,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3726,7 +3726,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 145,
+   "leagueRank": 146,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3784,7 +3784,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 149,
+   "leagueRank": 150,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3813,7 +3813,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 159,
+   "leagueRank": 160,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3871,7 +3871,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 137,
+   "leagueRank": 138,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3958,7 +3958,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 164,
+   "leagueRank": 165,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4045,7 +4045,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 142,
+   "leagueRank": 143,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4074,7 +4074,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 153,
+   "leagueRank": 154,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4161,7 +4161,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 144,
+   "leagueRank": 145,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4190,7 +4190,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 133,
+   "leagueRank": 134,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4219,13 +4219,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 154,
+   "leagueRank": 155,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "f1012c67-b6ba-4270-8d7a-53a9aa34b7df"
+  },
+  {
+   "name": "Anthony Fallet",
+   "gender": "Male",
+   "team": "Pickle House",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 132,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "1949e493-55f0-4373-8c61-6a266543ddbf"
   },
   {
    "name": "Joseph Fortunato",
@@ -4248,7 +4277,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 132,
+   "leagueRank": 133,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4277,7 +4306,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 135,
+   "leagueRank": 136,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4306,7 +4335,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 139,
+   "leagueRank": 140,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4364,7 +4393,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 160,
+   "leagueRank": 161,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4577,7 +4606,7 @@
    "rating": -4,
    "ratingGames": 6,
    "confidence": 37,
-   "strengthOfPartners": -1.3,
+   "strengthOfPartners": -1.4,
    "strengthOfOpponents": 0.9,
    "playerId": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
    "ratingStart": -2.5
@@ -4804,7 +4833,7 @@
    "gl": 17,
    "diff": -15,
    "gameDiff": -2,
-   "power": 0,
+   "power": -0.1,
    "powerRank": 3,
    "pod": 1,
    "reportedPod": "North",
@@ -4894,7 +4923,7 @@
    "gl": 22,
    "diff": -50,
    "gameDiff": -12,
-   "power": -0.8,
+   "power": -0.9,
    "powerRank": 4,
    "pod": 2,
    "reportedPod": "South",
@@ -7928,8 +7957,8 @@
     {
      "t": "male",
      "h": [
-      "Matthew Schwartz",
-      "Chris Frangipane"
+      "Chris Frangipane",
+      "Joseph Lynskey"
      ],
      "a": [
       "Sree Harsha Konduru",
@@ -7939,7 +7968,7 @@
     {
      "t": "male",
      "h": [
-      "Joseph Lynskey",
+      "Matthew Schwartz",
       "Daniel Antonelli"
      ],
      "a": [
@@ -7999,7 +8028,7 @@
      "t": "male",
      "h": [
       "Gary White",
-      "Matthew Schwartz"
+      "Daniel Antonelli"
      ],
      "a": [
       "Charlie Wood",
@@ -8031,7 +8060,7 @@
     {
      "t": "male",
      "h": [
-      "Daniel Antonelli",
+      "Matthew Schwartz",
       "Jason Feldman"
      ],
      "a": [
@@ -8230,7 +8259,11 @@
      ],
      "a": [
       "Jim Pagano",
-      "Marc Pellicane"
+      "Anthony Fallet"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -8252,7 +8285,11 @@
      ],
      "a": [
       "Tusharkant Lenka",
-      "Marc Pellicane"
+      "Anthony Fallet"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -8306,8 +8343,12 @@
       "Jimmy Ramja"
      ],
      "a": [
-      "Marc Pellicane",
+      "Anthony Fallet",
       "Jason Van Lieu"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -8395,7 +8436,11 @@
      ],
      "a": [
       "Vaughn Mcclelland",
-      "Marc Pellicane"
+      "Anthony Fallet"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -8439,7 +8484,11 @@
      ],
      "a": [
       "Al Mancini",
-      "Marc Pellicane"
+      "Anthony Fallet"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -8471,8 +8520,12 @@
       "Jimmy Ramja"
      ],
      "a": [
-      "Marc Pellicane",
+      "Anthony Fallet",
       "Ryan Ciaccio"
+     ],
+     "aSub": [
+      1,
+      0
      ]
     },
     {
@@ -10555,6 +10608,14 @@
    "outsideSub": true
   },
   {
+   "name": "Anthony Fallet",
+   "playerId": "1949e493-55f0-4373-8c61-6a266543ddbf",
+   "gender": "Male",
+   "team": "Pickle House",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Zachary Adler",
    "playerId": "1a45849d-879b-40a2-a0df-ec262414d1c3",
    "gender": "Male",
@@ -10791,7 +10852,7 @@
   "matchesPlayed": 6,
   "provisionalMatches": 0,
   "weeks": "1",
-  "totalPlayers": 154,
+  "totalPlayers": 155,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -10831,7 +10892,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-14T01:04:06.081Z";
+  DATA.meta.asOf = "2026-12-14T20:41:41.318Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["022234f5"] = DATA;

@@ -110,6 +110,7 @@ window.DUPR_RATINGS = {
  "efd507a8-9626-47ba-b98d-3406a951f838": {"rating":2.953,"numericId":4306631029,"provisional":false},
  "f006963a-4e8e-433d-8c9a-e278ac32ea9c": {"rating":3.817,"numericId":7717585225,"provisional":false},
  "f162d414-3460-4952-bfa7-2448415fdb32": {"rating":3.885,"numericId":4825900996,"provisional":false},
+ "f53cbe34-439d-4183-8c32-7264fbca23fa": {"rating":3.643,"numericId":7397634668,"provisional":false},
  "f64241ba-e625-4065-b72f-777f5a8fb2bd": {"rating":3.269,"numericId":4627668526,"provisional":false},
  "f7020873-ee62-47ff-b080-f28aa19bf56b": {"rating":3.319,"numericId":7308968931,"provisional":false},
  "faab88e7-d3ba-4516-bdd0-e37c622ce5de": {"rating":3.359,"numericId":5107722551,"provisional":false},

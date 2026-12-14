@@ -839,7 +839,7 @@
    "strengthOfPartners": 0.7,
    "strengthOfOpponents": 0.6,
    "playerId": "91a1f6e0-eb47-44ff-957d-2b2120ecaa28",
-   "ratingStart": 1.4
+   "ratingStart": 1.3
   },
   {
    "name": "Matthew Rafaniello",
@@ -2152,7 +2152,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 91,
+   "leagueRank": 92,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2181,7 +2181,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 110,
+   "leagueRank": 111,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2210,7 +2210,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 98,
+   "leagueRank": 99,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2239,7 +2239,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 92,
+   "leagueRank": 93,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2268,7 +2268,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 114,
+   "leagueRank": 115,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2384,7 +2384,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 102,
+   "leagueRank": 103,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2413,7 +2413,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 95,
+   "leagueRank": 96,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2442,7 +2442,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 113,
+   "leagueRank": 114,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2500,7 +2500,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 99,
+   "leagueRank": 100,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2558,7 +2558,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 112,
+   "leagueRank": 113,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2587,7 +2587,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 104,
+   "leagueRank": 105,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2616,7 +2616,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 89,
+   "leagueRank": 90,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2645,7 +2645,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 110,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2703,7 +2703,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 106,
+   "leagueRank": 107,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2732,7 +2732,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 93,
+   "leagueRank": 94,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2790,7 +2790,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 108,
+   "leagueRank": 109,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2819,7 +2819,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 100,
+   "leagueRank": 101,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2848,7 +2848,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 96,
+   "leagueRank": 97,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2877,7 +2877,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 105,
+   "leagueRank": 106,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2906,7 +2906,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 117,
+   "leagueRank": 118,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2935,13 +2935,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 107,
+   "leagueRank": 108,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "b19f3a31-ce60-4c40-b903-1fd60c95f649"
+  },
+  {
+   "name": "Brian “Bubba” Falco",
+   "gender": "Male",
+   "team": "Premiere",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 89,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "f53cbe34-439d-4183-8c32-7264fbca23fa"
   },
   {
    "name": "Sam Junker",
@@ -5322,8 +5351,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Toby Athron",
+      "Michael Capone"
      ],
      "a": [
       "Jose Campos",
@@ -5333,8 +5362,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tom Matko",
+      "Lakshmikanth Chaluvadi"
      ],
      "a": [
       "Matthew Rafaniello",
@@ -5344,8 +5373,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Lawrason",
+      "Ken Carlson"
      ],
      "a": [
       "Kevin Lew",
@@ -5359,8 +5388,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Gabe Lantos",
+      "Tom Hadler"
      ],
      "a": [
       "Aseem Sharma",
@@ -5370,8 +5399,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Lawrason",
+      "Tom Matko"
      ],
      "a": [
       "Shymon Pankajakshan",
@@ -5381,8 +5410,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rubilotta",
+      "Ken Carlson"
      ],
      "a": [
       "Kevin Lew",
@@ -5396,8 +5425,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Toby Athron",
+      "Michael Capone"
      ],
      "a": [
       "Shawn Mayer",
@@ -5407,8 +5436,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Stephen Villani",
+      "Lakshmikanth Chaluvadi"
      ],
      "a": [
       "Niman Ahmeti",
@@ -5418,8 +5447,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Lawrason",
+      "Tom Hadler"
      ],
      "a": [
       "Jose Campos",
@@ -5429,8 +5458,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tom Matko",
+      "Lakshmikanth Chaluvadi"
      ],
      "a": [
       "Matthew Rafaniello",
@@ -5440,8 +5469,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Stephen Villani",
+      "Michael Capone"
      ],
      "a": [
       "Nesip Cengiz",
@@ -5451,8 +5480,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Gabe Lantos",
+      "Toby Athron"
      ],
      "a": [
       "Aseem Sharma",
@@ -5462,8 +5491,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Stephen Villani",
+      "Lakshmikanth Chaluvadi"
      ],
      "a": [
       "Aseem Sharma",
@@ -5473,8 +5502,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rubilotta",
+      "Ken Carlson"
      ],
      "a": [
       "Matthew Rafaniello",
@@ -5484,8 +5513,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Gabe Lantos",
+      "Toby Athron"
      ],
      "a": [
       "Nesip Cengiz",
@@ -5495,8 +5524,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tom Matko",
+      "Tom Hadler"
      ],
      "a": [
       "Jose Campos",
@@ -5506,8 +5535,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Toby Athron",
+      "Alex Lawrason"
      ],
      "a": [
       "Laurence Whittam",
@@ -5517,8 +5546,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rubilotta",
+      "Lakshmikanth Chaluvadi"
      ],
      "a": [
       "Matthew Rafaniello",
@@ -5528,8 +5557,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Stephen Villani",
+      "Michael Capone"
      ],
      "a": [
       "Nesip Cengiz",
@@ -5539,8 +5568,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tom Matko",
+      "Tom Hadler"
      ],
      "a": [
       "Shymon Pankajakshan",
@@ -5550,8 +5579,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Stephen Villani",
+      "Tom Matko"
      ],
      "a": [
       "Laurence Whittam",
@@ -5561,8 +5590,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Gabe Lantos",
+      "Tom Hadler"
      ],
      "a": [
       "Matthew Rafaniello",
@@ -5572,8 +5601,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rubilotta",
+      "Michael Capone"
      ],
      "a": [
       "Aseem Sharma",
@@ -5583,8 +5612,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Lawrason",
+      "Ken Carlson"
      ],
      "a": [
       "Shymon Pankajakshan",
@@ -5598,8 +5627,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Gabe Lantos",
+      "Stephen Villani"
      ],
      "a": [
       "Matthew Rafaniello",
@@ -5609,8 +5638,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Toby Athron",
+      "Alex Lawrason"
      ],
      "a": [
       "Shawn Mayer",
@@ -5620,8 +5649,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ken Carlson",
+      "Tom Hadler"
      ],
      "a": [
       "Nesip Cengiz",
@@ -5635,8 +5664,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rubilotta",
+      "Lakshmikanth Chaluvadi"
      ],
      "a": [
       "Omar Torres",
@@ -5646,8 +5675,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Lawrason",
+      "Tom Matko"
      ],
      "a": [
       "Kevin Lew",
@@ -5657,8 +5686,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Gabe Lantos",
+      "Stephen Villani"
      ],
      "a": [
       "Omar Torres",
@@ -5668,8 +5697,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ken Carlson",
+      "Tom Hadler"
      ],
      "a": [
       "Nesip Cengiz",
@@ -5683,8 +5712,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rubilotta",
+      "Michael Capone"
      ],
      "a": [
       "Shawn Mayer",
@@ -6480,7 +6509,7 @@
       ""
      ],
      "a": [
-      "Michael Mazzola",
+      "Paul Iacullo",
       "Daniel Xie"
      ]
     },
@@ -6492,7 +6521,11 @@
      ],
      "a": [
       "Garrett Gross",
-      "Sam Forin"
+      "Brian “Bubba” Falco"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -6524,8 +6557,12 @@
       ""
      ],
      "a": [
-      "Michael Mazzola",
-      "Sam Forin"
+      "Erik Lombardo",
+      "Brian “Bubba” Falco"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -6569,7 +6606,7 @@
      ],
      "a": [
       "Leonard Krenek",
-      "Sam Forin"
+      "Steven Santiago"
      ]
     },
     {
@@ -6591,7 +6628,7 @@
      ],
      "a": [
       "Erik Lombardo",
-      "Michael Mazzola"
+      "Jason Ilkowitz"
      ]
     },
     {
@@ -6613,7 +6650,7 @@
      ],
      "a": [
       "Daniel Xie",
-      "Sam Forin"
+      "Erik Lombardo"
      ]
     },
     {
@@ -6624,7 +6661,7 @@
      ],
      "a": [
       "Alfonse Calato",
-      "Michael Mazzola"
+      "Steven Santiago"
      ]
     },
     {
@@ -6668,7 +6705,11 @@
      ],
      "a": [
       "Paul Iacullo",
-      "Michael Mazzola"
+      "Brian “Bubba” Falco"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -6700,8 +6741,8 @@
       ""
      ],
      "a": [
-      "Sam Forin",
-      "Michael Mazzola"
+      "Alfonse Calato",
+      "Leonard Krenek"
      ]
     },
     {
@@ -6756,7 +6797,11 @@
      ],
      "a": [
       "Alfonse Calato",
-      "Sam Forin"
+      "Brian “Bubba” Falco"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -6767,7 +6812,7 @@
      ],
      "a": [
       "Erik Lombardo",
-      "Michael Mazzola"
+      "Leonard Krenek"
      ]
     },
     {
@@ -6788,7 +6833,7 @@
       ""
      ],
      "a": [
-      "Michael Mazzola",
+      "Steven Santiago",
       "Daniel Xie"
      ]
     },
@@ -6800,7 +6845,11 @@
      ],
      "a": [
       "Erik Lombardo",
-      "Sam Forin"
+      "Brian “Bubba” Falco"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -7187,6 +7236,14 @@
    "outsideSub": true
   },
   {
+   "name": "Brian “Bubba” Falco",
+   "playerId": "f53cbe34-439d-4183-8c32-7264fbca23fa",
+   "gender": "Male",
+   "team": "Premiere",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Richard Damacela",
    "playerId": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e",
    "gender": "Male",
@@ -7199,7 +7256,7 @@
   "matchesPlayed": 4,
   "provisionalMatches": 0,
   "weeks": "1",
-  "totalPlayers": 107,
+  "totalPlayers": 108,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -7237,7 +7294,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-14T14:34:24.733Z";
+  DATA.meta.asOf = "2026-12-14T20:41:47.457Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;
