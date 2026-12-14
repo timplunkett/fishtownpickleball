@@ -1710,6 +1710,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Elizabeth Marvin",
+   "playerId": "88adc962-baf6-49aa-a8f2-47cbd933d1a9",
+   "team": "Jersey Pickleball Club",
+   "slug": "a0d5ca8d",
+   "gender": "Female"
+  },
+  {
    "name": "Ellen Rubiato",
    "playerId": "9b6e4166-d6a4-4e8c-812b-65e4d35477f3",
    "team": "Forward",
@@ -5459,6 +5466,13 @@ window.DUPR_AUDIT = {
    "playerId": "7b88592c-0736-4fd3-b0e8-57ed1b521506",
    "team": "Pickleball Kingdom Tinton Falls",
    "slug": "022234f5",
+   "gender": "Male"
+  },
+  {
+   "name": "Steven Santiago",
+   "playerId": "add792d2-e174-42b1-8bf8-bc9e2c2aa354",
+   "team": "Premiere",
+   "slug": "27ab7236",
    "gender": "Male"
   },
   {

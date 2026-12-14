@@ -49,18 +49,6 @@
       "awayName": "Premiere"
     },
     {
-      "matchupId": "a53ea399-3a6a-43a8-b750-9cf7ead21067",
-      "weekNumber": 2,
-      "homeTeamId": "725be103-38c7-40a9-973e-4df5bd927bea",
-      "awayTeamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2026-12-16T19:00:00",
-      "homeName": "Picklr Newtown",
-      "awayName": "Ballers Philly"
-    },
-    {
       "matchupId": "752c0584-8104-4481-9d03-5e1b5754bf49",
       "weekNumber": 2,
       "homeTeamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
@@ -71,6 +59,18 @@
       "scheduledTime": "2026-12-16T19:30:00",
       "homeName": "Pickleball Kingdom Tinton Falls",
       "awayName": "Montville"
+    },
+    {
+      "matchupId": "a53ea399-3a6a-43a8-b750-9cf7ead21067",
+      "weekNumber": 2,
+      "homeTeamId": "725be103-38c7-40a9-973e-4df5bd927bea",
+      "awayTeamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2026-12-16T19:30:00",
+      "homeName": "Picklr Newtown",
+      "awayName": "Ballers Philly"
     },
     {
       "matchupId": "970c595a-f4d5-4c9f-87d7-b5099b7bb5df",

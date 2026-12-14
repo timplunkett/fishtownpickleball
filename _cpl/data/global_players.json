@@ -41430,11 +41430,11 @@
   },
   {
     "playerId": "7477b471-93f8-438f-9266-69bad2054cd9",
-    "firstName": "Christa ",
-    "lastName": "Phillips ",
+    "firstName": "Christa",
+    "lastName": "Phillips",
     "dupr": "8KD64Q",
     "duprRating": "4.323",
-    "lastSeen": "2026-09-01",
+    "lastSeen": "2026-12",
     "duprNumericId": 6213047366,
     "duprProvisional": false
   },
@@ -51579,8 +51579,10 @@
     "firstName": "Meenakshi",
     "lastName": "S",
     "dupr": "NKX2GZ",
-    "duprRating": null,
-    "lastSeen": "2026-12"
+    "duprRating": "3.377",
+    "lastSeen": "2026-12",
+    "duprNumericId": 8254671598,
+    "duprProvisional": false
   },
   {
     "playerId": "7139e4f3-4c91-4c5e-9c61-b8a87465e83f",
@@ -51630,6 +51632,16 @@
     "duprRating": "3.498",
     "lastSeen": "2026-12",
     "duprNumericId": 5650567442,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "88adc962-baf6-49aa-a8f2-47cbd933d1a9",
+    "firstName": "Elizabeth",
+    "lastName": "Marvin",
+    "dupr": "8DZPR4",
+    "duprRating": "3.574",
+    "lastSeen": "2026-12",
+    "duprNumericId": 5543492047,
     "duprProvisional": false
   }
 ]
