@@ -2858,6 +2858,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Jordan Flavell-Boney",
+   "playerId": "e03ecaf9-5a29-4fca-b544-ae92c3226cec",
+   "team": "Montville",
+   "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
    "name": "Jose Campos",
    "playerId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f",
    "team": "Pickleball HQ",

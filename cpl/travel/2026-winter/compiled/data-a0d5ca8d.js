@@ -86,7 +86,7 @@
    "rating": 2.7,
    "ratingGames": 7,
    "confidence": 39,
-   "strengthOfPartners": 1.1,
+   "strengthOfPartners": 1.2,
    "strengthOfOpponents": -0.7,
    "playerId": "583c5e68-0868-4a21-b1f0-0e68b9559476",
    "ratingStart": 0.6
@@ -146,7 +146,7 @@
    "rating": 0.6,
    "ratingGames": 5,
    "confidence": 31,
-   "strengthOfPartners": 0.7,
+   "strengthOfPartners": 0.8,
    "strengthOfOpponents": -1.1,
    "playerId": "89bdcff6-2fba-4bde-b831-872bf9ce7843",
    "ratingStart": 0.2
@@ -237,7 +237,7 @@
    "ratingGames": 8,
    "confidence": 36,
    "strengthOfPartners": 2.3,
-   "strengthOfOpponents": 1.1,
+   "strengthOfOpponents": 1.2,
    "playerId": "1d63ce3d-20c2-40ae-94ca-e8e6e458004e",
    "ratingStart": 3.4
   },
@@ -387,7 +387,7 @@
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": -0.4,
-   "strengthOfOpponents": -0.7,
+   "strengthOfOpponents": -0.6,
    "playerId": "842397fe-88e6-4e5b-b0c1-4a84c7d8006c",
    "ratingStart": -1.2
   },
@@ -656,7 +656,7 @@
    "rating": 1.9,
    "ratingGames": 7,
    "confidence": 37,
-   "strengthOfPartners": 1.2,
+   "strengthOfPartners": 1.3,
    "strengthOfOpponents": 0.8,
    "playerId": "12584e84-045d-4de1-8edc-7ccbcb1ee27a",
    "ratingStart": 1.7
@@ -687,9 +687,9 @@
    "ratingGames": 6,
    "confidence": 36,
    "strengthOfPartners": 1.1,
-   "strengthOfOpponents": -0.9,
+   "strengthOfOpponents": -0.8,
    "playerId": "c929f42d-6fd4-4034-888e-ad456cda3063",
-   "ratingStart": 0.6
+   "ratingStart": 0.7
   },
   {
    "name": "Paige Metzler",
@@ -749,7 +749,7 @@
    "strengthOfPartners": 0.5,
    "strengthOfOpponents": 0.2,
    "playerId": "97afd4ef-139b-43d3-bc43-1e8f4a50ef89",
-   "ratingStart": -0.1
+   "ratingStart": 0
   },
   {
    "name": "Danielle Burgess",
@@ -927,7 +927,7 @@
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": -0.9,
-   "strengthOfOpponents": -1.1,
+   "strengthOfOpponents": -1,
    "playerId": "2935d0db-6050-4349-9c2e-a4adf18e32f0",
    "ratingStart": -0.5
   },
@@ -1163,7 +1163,7 @@
    "diff": 8,
    "ppg": 19.8,
    "leagueRank": 31,
-   "rating": 0.3,
+   "rating": 0.4,
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": -0.1,
@@ -1197,7 +1197,7 @@
    "ratingGames": 6,
    "confidence": 33,
    "strengthOfPartners": -0.1,
-   "strengthOfOpponents": -0.3,
+   "strengthOfOpponents": -0.2,
    "playerId": "afe42b67-1af8-4977-8bfa-893c9543536d",
    "ratingStart": -0.6
   },
@@ -1289,7 +1289,7 @@
    "strengthOfPartners": -0.1,
    "strengthOfOpponents": 0.1,
    "playerId": "ebcb4134-e369-436b-bc38-2cdaadb381c6",
-   "ratingStart": 2.4
+   "ratingStart": 2.5
   },
   {
    "name": "Maeve Mcgowan",
@@ -1406,7 +1406,7 @@
    "rating": 2,
    "ratingGames": 7,
    "confidence": 37,
-   "strengthOfPartners": 0,
+   "strengthOfPartners": 0.1,
    "strengthOfOpponents": 2.5,
    "playerId": "2b001a36-d13c-42fa-ae50-c9cc2f1aeb4e",
    "ratingStart": 1.1
@@ -1499,7 +1499,7 @@
    "strengthOfPartners": 0,
    "strengthOfOpponents": -0.4,
    "playerId": "3d7e1245-6f10-41b4-97e2-e3488ff364e3",
-   "ratingStart": -1.1
+   "ratingStart": -1
   },
   {
    "name": "Jingru Du",
@@ -1526,8 +1526,8 @@
    "rating": -0.1,
    "ratingGames": 6,
    "confidence": 35,
-   "strengthOfPartners": -0.5,
-   "strengthOfOpponents": 0.4,
+   "strengthOfPartners": -0.4,
+   "strengthOfOpponents": 0.5,
    "playerId": "b312fbd5-22d1-4445-bff8-9bf18d762438",
    "ratingStart": -0.6
   },
@@ -1589,7 +1589,7 @@
    "strengthOfPartners": -0.3,
    "strengthOfOpponents": 0.7,
    "playerId": "77e3724e-9979-440b-ba68-dcc41c6db7e7",
-   "ratingStart": 0.3
+   "ratingStart": 0.4
   },
   {
    "name": "Alyssa Krenek",
@@ -1677,9 +1677,9 @@
    "ratingGames": 7,
    "confidence": 38,
    "strengthOfPartners": -0.7,
-   "strengthOfOpponents": 0.4,
+   "strengthOfOpponents": 0.5,
    "playerId": "be531df0-e305-4ae2-b203-becfa490f719",
-   "ratingStart": -0.6
+   "ratingStart": -0.5
   },
   {
    "name": "Kristin Hui",
@@ -1707,7 +1707,7 @@
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": 0.6,
-   "strengthOfOpponents": 1.4,
+   "strengthOfOpponents": 1.5,
    "playerId": "38b77cba-a727-446f-a587-bf2e41412fe6",
    "ratingStart": 0
   },
@@ -1826,7 +1826,7 @@
    "rating": -5.2,
    "ratingGames": 8,
    "confidence": 38,
-   "strengthOfPartners": 1.3,
+   "strengthOfPartners": 1.4,
    "strengthOfOpponents": -0.7,
    "playerId": "44a54409-964b-44ae-a670-c69f7edf9600",
    "ratingStart": -3.6
@@ -1856,7 +1856,7 @@
    "rating": -3,
    "ratingGames": 6,
    "confidence": 35,
-   "strengthOfPartners": 0.8,
+   "strengthOfPartners": 0.9,
    "strengthOfOpponents": -0.6,
    "playerId": "1fc2dd51-135b-46d6-91ef-9291b573e78a",
    "ratingStart": -1.5
@@ -1947,7 +1947,7 @@
    "ratingGames": 6,
    "confidence": 33,
    "strengthOfPartners": -0.7,
-   "strengthOfOpponents": 1,
+   "strengthOfOpponents": 1.1,
    "playerId": "957ef2de-1e80-4ec9-b5cd-96d11bef6383",
    "ratingStart": 0.1
   },
@@ -2007,7 +2007,7 @@
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": -0.1,
-   "strengthOfOpponents": 2.1,
+   "strengthOfOpponents": 2.2,
    "playerId": "81aa351b-a41c-4bed-9678-59a55c35b0a4",
    "ratingStart": -0.6
   },
@@ -3254,13 +3254,13 @@
    "diff": -39,
    "ppg": 14.5,
    "leagueRank": 73,
-   "rating": -1.6,
+   "rating": -1.5,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": -1.3,
-   "strengthOfOpponents": 1.2,
+   "strengthOfOpponents": 1.3,
    "playerId": "b104bb38-14f6-40b1-8666-faf327d5f415",
-   "ratingStart": -0.7
+   "ratingStart": -0.6
   },
   {
    "name": "Anh Nguyen",
@@ -3290,7 +3290,7 @@
    "strengthOfPartners": -1.5,
    "strengthOfOpponents": 1.4,
    "playerId": "3478a097-ab58-413c-b90e-aef96e00fbfa",
-   "ratingStart": -0.1
+   "ratingStart": 0
   },
   {
    "name": "Sarina Manetta",
@@ -3350,7 +3350,7 @@
    "strengthOfPartners": -0.9,
    "strengthOfOpponents": 2.9,
    "playerId": "1c7e9745-06f1-4486-9b14-5f4205128867",
-   "ratingStart": 1.6
+   "ratingStart": 1.7
   },
   {
    "name": "Dana Sun",
