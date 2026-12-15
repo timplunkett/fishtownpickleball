@@ -2614,7 +2614,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 159,
+   "leagueRank": 160,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2701,7 +2701,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 154,
+   "leagueRank": 155,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2817,7 +2817,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 160,
+   "leagueRank": 161,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2933,7 +2933,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 172,
+   "leagueRank": 173,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3020,7 +3020,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 163,
+   "leagueRank": 164,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3136,7 +3136,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 158,
+   "leagueRank": 159,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3165,7 +3165,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 162,
+   "leagueRank": 163,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3310,7 +3310,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 156,
+   "leagueRank": 157,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3397,7 +3397,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 169,
+   "leagueRank": 170,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3513,7 +3513,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 171,
+   "leagueRank": 172,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3687,7 +3687,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 157,
+   "leagueRank": 158,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3919,7 +3919,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 165,
+   "leagueRank": 166,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3977,7 +3977,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 164,
+   "leagueRank": 165,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4238,7 +4238,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 170,
+   "leagueRank": 171,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7855,7 +7855,7 @@
       ""
      ],
      "a": [
-      "Jimmy Ruban",
+      "Todd Baron",
       "Andre Illipronti"
      ]
     },
@@ -8970,6 +8970,7 @@
  ],
  "playoffs": [],
  "extraPlayerIds": {
+  "Jerry O’Loughlin": "0b2d484f-d8ca-4241-85ec-0ebb91b80e9e",
   "Stephen Barron": "19220cb4-93f6-485e-ab96-4705d080d0cb",
   "Akshit P": "1ac81ef1-9dd3-44f4-8e3c-9091014a2ad0",
   "Matthew Marovitz": "2919ea15-76b6-4503-977e-5bc46ce20eba",
@@ -8986,6 +8987,14 @@
   "Erik Abramson": "ea77bb43-8f4b-49df-8931-43c6cc9729a2"
  },
  "availableSubs": [
+  {
+   "name": "Jerry O’Loughlin",
+   "playerId": "0b2d484f-d8ca-4241-85ec-0ebb91b80e9e",
+   "gender": "Male",
+   "team": "Pickleball Palace",
+   "isCaptain": false,
+   "outsideSub": true
+  },
   {
    "name": "Sean Greener",
    "playerId": "12f33b3a-b4ea-4b31-affa-dc7917dce94b",
@@ -9226,7 +9235,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-15T02:42:00.423Z";
+  DATA.meta.asOf = "2026-12-15T08:42:08.626Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["8b1c2590"] = DATA;

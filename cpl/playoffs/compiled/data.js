@@ -9,7 +9,7 @@ window.CPL_PLAYOFFS = {
    "slug": "8b1c2590",
    "division": "3.0 Mens",
    "teams": 13,
-   "asOf": "2026-12-15T02:42:00.423Z",
+   "asOf": "2026-12-15T08:42:08.626Z",
    "stage": "regular",
    "regular": {"played":5,"total":60,"times":["2026-12-10T19:00:00","2026-12-17T19:00:00","2026-12-17T19:30:00","2026-12-17T19:45:00","2027-01-07T19:00:00","2027-01-07T19:30:00","2027-01-14T19:00:00","2027-01-14T19:30:00","2027-01-14T19:45:00","2027-01-21T19:00:00","2027-01-21T19:30:00","2027-01-23T00:00:00","2027-01-28T19:00:00","2027-01-28T19:30:00","2027-01-28T19:45:00","2027-02-04T19:00:00","2027-02-04T19:30:00","2027-02-11T19:00:00","2027-02-11T19:30:00","2027-02-18T19:00:00","2027-02-18T19:30:00","2027-02-18T19:45:00"]},
    "leaders": [{"label":"Northeast","teams":[{"name":"LBF Pickleball Amigos","w":1,"l":0,"pw":0,"pl":0},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":1,"pw":0,"pl":0},{"name":"Jersey Pickleball Club","w":0,"l":0,"pw":0,"pl":0}]},{"label":"Northwest","teams":[{"name":"Montville","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickleball Kingdom Watchung","w":1,"l":0,"pw":0,"pl":0},{"name":"Pickleball Palace","w":0,"l":1,"pw":0,"pl":0},{"name":"LBF Pickleball Buddies","w":0,"l":1,"pw":0,"pl":1}]},{"label":"South","teams":[{"name":"Flemington","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickleball Kingdom Hamilton","w":1,"l":0,"pw":1,"pl":0},{"name":"Dill Dinkers Newport","w":0,"l":1,"pw":0,"pl":1},{"name":"Pickle House","w":0,"l":1,"pw":0,"pl":1}]}]
@@ -65,10 +65,10 @@ window.CPL_PLAYOFFS = {
    "slug": "022234f5",
    "division": "4.0 Mens",
    "teams": 12,
-   "asOf": "2026-12-15T02:41:46.671Z",
+   "asOf": "2026-12-15T08:41:54.495Z",
    "stage": "regular",
-   "regular": {"played":8,"total":54,"times":["2026-12-14T19:30:00","2026-12-21T19:00:00","2026-12-21T19:30:00","2027-01-04T19:00:00","2027-01-04T19:30:00","2027-01-11T19:00:00","2027-01-11T19:30:00","2027-01-18T19:00:00","2027-01-18T19:30:00","2027-01-25T19:00:00","2027-01-25T19:30:00","2027-02-01T19:00:00","2027-02-01T19:30:00","2027-02-08T19:30:00"]},
-   "leaders": [{"label":"Central","teams":[{"name":"Premiere","w":2,"l":0,"pw":2,"pl":0},{"name":"Pickle House","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickleball Kingdom Tinton Falls","w":0,"l":2,"pw":0,"pl":2},{"name":"Pickleball HQ","w":0,"l":1,"pw":0,"pl":1}]},{"label":"North","teams":[{"name":"Montville","w":1,"l":0,"pw":1,"pl":0},{"name":"Allstar Pickler","w":1,"l":0,"pw":1,"pl":0},{"name":"Home Court","w":0,"l":1,"pw":0,"pl":1},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":1,"pw":0,"pl":1}]},{"label":"South","teams":[{"name":"Forward","w":1,"l":0,"pw":1,"pl":0},{"name":"Bounce Malvern","w":1,"l":0,"pw":1,"pl":0},{"name":"Bounce Philly","w":1,"l":1,"pw":1,"pl":1},{"name":"Pickle Place","w":0,"l":2,"pw":0,"pl":2}]}]
+   "regular": {"played":12,"total":54,"times":["2026-12-21T19:00:00","2026-12-21T19:30:00","2027-01-04T19:00:00","2027-01-04T19:30:00","2027-01-11T19:00:00","2027-01-11T19:30:00","2027-01-18T19:00:00","2027-01-18T19:30:00","2027-01-25T19:00:00","2027-01-25T19:30:00","2027-02-01T19:00:00","2027-02-01T19:30:00","2027-02-08T19:30:00"]},
+   "leaders": [{"label":"Central","teams":[{"name":"Premiere","w":2,"l":0,"pw":2,"pl":0},{"name":"Pickle House","w":1,"l":1,"pw":1,"pl":1},{"name":"Pickleball HQ","w":1,"l":1,"pw":1,"pl":1},{"name":"Pickleball Kingdom Tinton Falls","w":0,"l":2,"pw":0,"pl":2}]},{"label":"North","teams":[{"name":"Montville","w":2,"l":0,"pw":2,"pl":0},{"name":"Home Court","w":1,"l":1,"pw":1,"pl":1},{"name":"Allstar Pickler","w":1,"l":1,"pw":1,"pl":1},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":2,"pw":0,"pl":2}]},{"label":"South","teams":[{"name":"Bounce Malvern","w":2,"l":0,"pw":2,"pl":0},{"name":"Bounce Philly","w":1,"l":1,"pw":1,"pl":1},{"name":"Forward","w":1,"l":1,"pw":1,"pl":1},{"name":"Pickle Place","w":0,"l":2,"pw":0,"pl":2}]}]
   },
   {
    "season": "2026-winter",
