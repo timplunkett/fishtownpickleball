@@ -5733,8 +5733,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Tjio",
+      "Prithvi Arora"
      ],
      "a": [
       "Jeffrey Cooper",
@@ -5744,8 +5744,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Willie Simmons"
      ],
      "a": [
       "Aaron Sanchez",
@@ -5755,8 +5755,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Felipe Tellez",
+      "Savan Patel"
      ],
      "a": [
       "Michael Dyba",
@@ -5766,8 +5766,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Leland Weinert",
+      "Keith Brittingham"
      ],
      "a": [
       "Jack Schmidt",
@@ -5777,8 +5777,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Prithvi Arora",
+      "Yinxing Lin"
      ],
      "a": [
       "Aaron Sanchez",
@@ -5788,8 +5788,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Willie Simmons"
      ],
      "a": [
       "Matt Demarco",
@@ -5799,8 +5799,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Tjio",
+      "Jayadeep Reddy Kamireddy"
      ],
      "a": [
       "Sam Junker",
@@ -5810,8 +5810,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Felipe Tellez",
+      "Savan Patel"
      ],
      "a": [
       "Seth Kaufmann",
@@ -5821,8 +5821,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Tjio",
+      "Felipe Tellez"
      ],
      "a": [
       "Carlos Hernandez",
@@ -5832,8 +5832,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Savan Patel",
+      "Jayadeep Reddy Kamireddy"
      ],
      "a": [
       "Sam Junker",
@@ -5843,8 +5843,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Leland Weinert",
+      "Keith Brittingham"
      ],
      "a": [
       "Michael Dyba",
@@ -5854,8 +5854,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Prithvi Arora"
      ],
      "a": [
       "Seth Kaufmann",
@@ -5865,8 +5865,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Prithvi Arora",
+      "Felipe Tellez"
      ],
      "a": [
       "Joseph Walton",
@@ -5876,8 +5876,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Savan Patel",
+      "Dylan Tjio"
      ],
      "a": [
       "Ben Junker",
@@ -5887,8 +5887,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Yinxing Lin",
+      "Leland Weinert"
      ],
      "a": [
       "Sam Junker",
@@ -5898,8 +5898,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Keith Brittingham"
      ],
      "a": [
       "Aaron Sanchez",
@@ -5909,8 +5909,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Prithvi Arora"
      ],
      "a": [
       "Jeffrey Cooper",
@@ -5920,8 +5920,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Tjio",
+      "Yinxing Lin"
      ],
      "a": [
       "Aaron Sanchez",
@@ -5931,8 +5931,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Willie Simmons",
+      "Leland Weinert"
      ],
      "a": [
       "Jack Schmidt",
@@ -5942,8 +5942,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jayadeep Reddy Kamireddy",
+      "Felipe Tellez"
      ],
      "a": [
       "Carlos Hernandez",
@@ -5953,8 +5953,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Prithvi Arora",
+      "Keith Brittingham"
      ],
      "a": [
       "Ben Junker",
@@ -5964,8 +5964,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jayadeep Reddy Kamireddy",
+      "Felipe Tellez"
      ],
      "a": [
       "Giacomo Ward",
@@ -5975,8 +5975,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Yinxing Lin",
+      "Leland Weinert"
      ],
      "a": [
       "Jack Schmidt",
@@ -5986,8 +5986,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Bey",
+      "Savan Patel"
      ],
      "a": [
       "Seth Kaufmann",
@@ -5997,8 +5997,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jayadeep Reddy Kamireddy",
+      "Keith Brittingham"
      ],
      "a": [
       "Joseph Walton",
@@ -6008,8 +6008,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Prithvi Arora",
+      "Dylan Tjio"
      ],
      "a": [
       "Matt Demarco",
@@ -6019,8 +6019,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Felipe Tellez",
+      "Leland Weinert"
      ],
      "a": [
       "Sam Junker",
@@ -6030,8 +6030,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Savan Patel",
+      "Yinxing Lin"
      ],
      "a": [
       "Seth Kaufmann",
@@ -6041,8 +6041,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Yinxing Lin",
+      "Prithvi Arora"
      ],
      "a": [
       "Matt Demarco",
@@ -6052,8 +6052,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Dylan Tjio",
+      "Savan Patel"
      ],
      "a": [
       "Aaron Sanchez",
@@ -6063,8 +6063,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Willie Simmons",
+      "Leland Weinert"
      ],
      "a": [
       "Ben Junker",
@@ -6074,8 +6074,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jayadeep Reddy Kamireddy",
+      "Keith Brittingham"
      ],
      "a": [
       "Giacomo Ward",
@@ -6742,7 +6742,7 @@
      ],
      "a": [
       "Alfonse Calato",
-      "Leonard Krenek"
+      "Jason Ilkowitz"
      ]
     },
     {
@@ -6764,7 +6764,7 @@
      ],
      "a": [
       "Erik Lombardo",
-      "Jason Ilkowitz"
+      "Leonard Krenek"
      ]
     },
     {
@@ -7294,7 +7294,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-14T20:41:47.457Z";
+  DATA.meta.asOf = "2026-12-15T02:41:52.146Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;

@@ -73,18 +73,6 @@
       "awayName": "Ballers Philly"
     },
     {
-      "matchupId": "970c595a-f4d5-4c9f-87d7-b5099b7bb5df",
-      "weekNumber": 4,
-      "homeTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
-      "awayTeamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2026-12-30T19:00:00",
-      "homeName": "Premiere",
-      "awayName": "Ballers Philly"
-    },
-    {
       "matchupId": "1ca97d95-3876-4c87-b4b5-200e05425add",
       "weekNumber": 4,
       "homeTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
@@ -95,6 +83,18 @@
       "scheduledTime": "2026-12-30T19:30:00",
       "homeName": "Montville",
       "awayName": "Dill Dinkers Hatboro"
+    },
+    {
+      "matchupId": "970c595a-f4d5-4c9f-87d7-b5099b7bb5df",
+      "weekNumber": 4,
+      "homeTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "awayTeamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2026-12-30T19:30:00",
+      "homeName": "Premiere",
+      "awayName": "Ballers Philly"
     },
     {
       "matchupId": "ae532b40-a119-43b4-904d-fae6c433d3cc",

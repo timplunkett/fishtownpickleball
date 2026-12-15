@@ -77,9 +77,9 @@
       "weekNumber": 2,
       "homeTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
       "awayTeamId": "2fb82d21-0d22-45e2-956b-f98512371aec",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
+      "homePoints": 669,
+      "awayPoints": 615,
+      "endResult": "home",
       "scheduledTime": "2026-12-14T19:00:00",
       "homeName": "Premiere",
       "awayName": "Pickleball Kingdom Tinton Falls"
