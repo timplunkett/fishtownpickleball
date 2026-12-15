@@ -217,18 +217,6 @@
       "awayName": "Montville"
     },
     {
-      "matchupId": "b88e79dd-c9e5-4673-a17f-24e4a1bce6db",
-      "weekNumber": 8,
-      "homeTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
-      "awayTeamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-01-27T19:00:00",
-      "homeName": "Flemington",
-      "awayName": "Ballers Philly"
-    },
-    {
       "matchupId": "6adc5da8-8e9a-4e7d-b761-2cd925dc799a",
       "weekNumber": 8,
       "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
@@ -251,6 +239,18 @@
       "scheduledTime": "2027-01-27T19:30:00",
       "homeName": "Montville",
       "awayName": "Picklr Newtown"
+    },
+    {
+      "matchupId": "b88e79dd-c9e5-4673-a17f-24e4a1bce6db",
+      "weekNumber": 8,
+      "homeTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
+      "awayTeamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-27T19:30:00",
+      "homeName": "Flemington",
+      "awayName": "Ballers Philly"
     },
     {
       "matchupId": "7b105644-a2d0-4552-92c7-06abc4ddc453",

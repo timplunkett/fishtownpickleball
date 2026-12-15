@@ -5661,14 +5661,6 @@
   {
    "result": null,
    "week": 8,
-   "home": "Flemington",
-   "away": "Ballers Philly",
-   "time": "2027-01-27T19:00:00",
-   "complete": false
-  },
-  {
-   "result": null,
-   "week": 8,
    "home": "Dill Dinkers Hatboro",
    "away": "Premiere",
    "time": "2027-01-27T19:30:00",
@@ -5679,6 +5671,14 @@
    "week": 8,
    "home": "Montville",
    "away": "Picklr Newtown",
+   "time": "2027-01-27T19:30:00",
+   "complete": false
+  },
+  {
+   "result": null,
+   "week": 8,
+   "home": "Flemington",
+   "away": "Ballers Philly",
    "time": "2027-01-27T19:30:00",
    "complete": false
   },
@@ -5917,7 +5917,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-15T02:41:37.892Z";
+  DATA.meta.asOf = "2026-12-15T20:41:46.592Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["09475e06"] = DATA;

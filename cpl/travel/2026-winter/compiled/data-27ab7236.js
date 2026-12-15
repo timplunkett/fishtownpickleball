@@ -113,10 +113,10 @@
    "diff": 36,
    "ppg": 21,
    "leagueRank": 1,
-   "rating": 2,
+   "rating": 2.1,
    "ratingGames": 7,
    "confidence": 37,
-   "strengthOfPartners": -0.4,
+   "strengthOfPartners": -0.3,
    "strengthOfOpponents": -0.8,
    "playerId": "5c5c0d00-e20c-456e-b53e-890845310916",
    "ratingStart": 0.5
@@ -326,10 +326,10 @@
    "rating": 0.9,
    "ratingGames": 7,
    "confidence": 39,
-   "strengthOfPartners": 1,
+   "strengthOfPartners": 1.1,
    "strengthOfOpponents": -0.6,
    "playerId": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17",
-   "ratingStart": 0.4
+   "ratingStart": 0.5
   },
   {
    "name": "Brad Landis",
@@ -659,7 +659,7 @@
    "strengthOfPartners": 1.3,
    "strengthOfOpponents": -0.5,
    "playerId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
-   "ratingStart": 0.1
+   "ratingStart": 0.2
   },
   {
    "name": "Brenton Pham",
@@ -839,7 +839,7 @@
    "strengthOfPartners": 0.7,
    "strengthOfOpponents": 0.6,
    "playerId": "91a1f6e0-eb47-44ff-957d-2b2120ecaa28",
-   "ratingStart": 1.3
+   "ratingStart": 1.4
   },
   {
    "name": "Matthew Rafaniello",
@@ -929,7 +929,7 @@
    "strengthOfPartners": -0.2,
    "strengthOfOpponents": -0.3,
    "playerId": "af3ce205-4f9a-4382-8128-4a20fe26737b",
-   "ratingStart": 0.7
+   "ratingStart": 0.8
   },
   {
    "name": "Ritesh Patel",
@@ -987,7 +987,7 @@
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": 0.7,
-   "strengthOfOpponents": 0,
+   "strengthOfOpponents": 0.1,
    "playerId": "efd507a8-9626-47ba-b98d-3406a951f838",
    "ratingStart": -1.6
   },
@@ -1193,11 +1193,11 @@
    "diff": -2,
    "ppg": 18.4,
    "leagueRank": 42,
-   "rating": -0.8,
+   "rating": -0.7,
    "ratingGames": 8,
    "confidence": 41,
    "strengthOfPartners": 0.5,
-   "strengthOfOpponents": -0.2,
+   "strengthOfOpponents": -0.1,
    "playerId": "b205e6a7-d62d-42bf-b2d5-e7e5d0c109ec",
    "ratingStart": -0.5
   },
@@ -1223,7 +1223,7 @@
    "diff": -3,
    "ppg": 18.3,
    "leagueRank": 47,
-   "rating": -0.2,
+   "rating": -0.1,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": 0,
@@ -1313,7 +1313,7 @@
    "diff": 10,
    "ppg": 19.6,
    "leagueRank": 35,
-   "rating": 0.3,
+   "rating": 0.4,
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": -1,
@@ -1887,7 +1887,7 @@
    "ratingGames": 5,
    "confidence": 31,
    "strengthOfPartners": -1.9,
-   "strengthOfOpponents": -1,
+   "strengthOfOpponents": -0.9,
    "playerId": "b63ea04d-154d-4da3-bd90-d3125f4f41c9",
    "ratingStart": -2.4
   },
@@ -1976,10 +1976,10 @@
    "rating": -1.1,
    "ratingGames": 6,
    "confidence": 37,
-   "strengthOfPartners": -0.8,
+   "strengthOfPartners": -0.7,
    "strengthOfOpponents": 1.4,
    "playerId": "65e91297-9d8e-4aad-a836-8458adc59a75",
-   "ratingStart": -0.5
+   "ratingStart": -0.4
   },
   {
    "name": "Paul Matzko",
@@ -2033,7 +2033,7 @@
    "diff": -39,
    "ppg": 14.2,
    "leagueRank": 71,
-   "rating": -1.7,
+   "rating": -1.6,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": -1.1,
@@ -2063,11 +2063,11 @@
    "diff": -17,
    "ppg": 17.7,
    "leagueRank": 64,
-   "rating": -1,
+   "rating": -0.9,
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": 0.5,
-   "strengthOfOpponents": 1.1,
+   "strengthOfOpponents": 1.2,
    "playerId": "9ae1e374-e878-450b-9552-e80472590d9e",
    "ratingStart": -1.2
   },
@@ -2915,6 +2915,35 @@
    "playerId": "6bc511e7-c686-4a9b-866a-d109aed9104d"
   },
   {
+   "name": "Edwin Garcia",
+   "gender": "Male",
+   "team": "Pickle House",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 91,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "a4310f70-ee30-4e55-b189-2efd837b7189"
+  },
+  {
    "name": "Jared Rapoport",
    "gender": "Male",
    "team": "Ballers Philly",
@@ -3254,7 +3283,7 @@
    "gl": 10,
    "diff": 64,
    "gameDiff": 12,
-   "power": -0.4,
+   "power": -0.3,
    "powerRank": 3,
    "pod": 2,
    "reportedPod": "South",
@@ -6505,19 +6534,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Vollmer",
+      "Edwin Garcia"
      ],
      "a": [
       "Paul Iacullo",
       "Daniel Xie"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Calmo",
+      "Chris Machuzak"
      ],
      "a": [
       "Garrett Gross",
@@ -6531,8 +6564,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Goldman",
+      "Aidan Fredericks"
      ],
      "a": [
       "Erik Lombardo",
@@ -6542,8 +6575,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Danny Ruiz",
+      "Luis Guzman"
      ],
      "a": [
       "Leonard Krenek",
@@ -6553,8 +6586,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ben CortéS",
+      "Danny Ruiz"
      ],
      "a": [
       "Erik Lombardo",
@@ -6568,8 +6601,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Calmo",
+      "Eric Goldman"
      ],
      "a": [
       "Steven Santiago",
@@ -6579,8 +6612,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Machuzak",
+      "Michael Vollmer"
      ],
      "a": [
       "Garrett Gross",
@@ -6590,8 +6623,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Buffolino",
+      "Aidan Fredericks"
      ],
      "a": [
       "Alfonse Calato",
@@ -6601,8 +6634,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luis Guzman",
+      "Danny Ruiz"
      ],
      "a": [
       "Leonard Krenek",
@@ -6612,8 +6645,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Buffolino",
+      "Eric Goldman"
      ],
      "a": [
       "Alfonse Calato",
@@ -6623,8 +6656,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Calmo",
+      "Chris Machuzak"
      ],
      "a": [
       "Erik Lombardo",
@@ -6634,19 +6667,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ben CortéS",
+      "Edwin Garcia"
      ],
      "a": [
       "Garrett Gross",
       "Paul Iacullo"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Buffolino",
+      "Eric Goldman"
      ],
      "a": [
       "Daniel Xie",
@@ -6656,8 +6693,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Danny Ruiz",
+      "Brandon Calmo"
      ],
      "a": [
       "Alfonse Calato",
@@ -6667,8 +6704,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aidan Fredericks",
+      "Michael Vollmer"
      ],
      "a": [
       "Garrett Gross",
@@ -6678,8 +6715,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Luis Guzman",
+      "Ben CortéS"
      ],
      "a": [
       "Paul Iacullo",
@@ -6689,8 +6726,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aidan Fredericks",
+      "Luis Guzman"
      ],
      "a": [
       "Leonard Krenek",
@@ -6700,8 +6737,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Goldman",
+      "Chris Machuzak"
      ],
      "a": [
       "Paul Iacullo",
@@ -6715,8 +6752,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ben CortéS",
+      "Brandon Calmo"
      ],
      "a": [
       "Garrett Gross",
@@ -6726,8 +6763,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Danny Ruiz",
+      "Matthew Buffolino"
      ],
      "a": [
       "Erik Lombardo",
@@ -6737,19 +6774,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Vollmer",
+      "Edwin Garcia"
      ],
      "a": [
       "Alfonse Calato",
       "Jason Ilkowitz"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Calmo",
+      "Ben CortéS"
      ],
      "a": [
       "Paul Iacullo",
@@ -6759,8 +6800,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aidan Fredericks",
+      "Luis Guzman"
      ],
      "a": [
       "Erik Lombardo",
@@ -6770,8 +6811,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Danny Ruiz",
+      "Matthew Buffolino"
      ],
      "a": [
       "Garrett Gross",
@@ -6781,8 +6822,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ben CortéS",
+      "Chris Machuzak"
      ],
      "a": [
       "Jason Ilkowitz",
@@ -6792,12 +6833,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Edwin Garcia",
+      "Eric Goldman"
      ],
      "a": [
       "Alfonse Calato",
       "Brian “Bubba” Falco"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       0,
@@ -6807,8 +6852,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Danny Ruiz",
+      "Brandon Calmo"
      ],
      "a": [
       "Erik Lombardo",
@@ -6818,8 +6863,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Buffolino",
+      "Luis Guzman"
      ],
      "a": [
       "Paul Iacullo",
@@ -6829,19 +6874,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aidan Fredericks",
+      "Edwin Garcia"
      ],
      "a": [
       "Steven Santiago",
       "Daniel Xie"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Danny Ruiz",
+      "Eric Goldman"
      ],
      "a": [
       "Erik Lombardo",
@@ -6855,8 +6904,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Calmo",
+      "Matthew Buffolino"
      ],
      "a": [
       "Paul Iacullo",
@@ -6866,8 +6915,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Machuzak",
+      "Michael Vollmer"
      ],
      "a": [
       "Alfonse Calato",
@@ -7127,7 +7176,6 @@
   "Eden Ksendzovsky": "75496a80-8064-40ae-ba4b-36c156d70885",
   "William Waggenspack": "8aaeb517-ab68-4f67-9b9b-e347909f52e7",
   "Gary White": "9a26eab9-96be-45e1-b380-2845a0e8e668",
-  "Edwin Garcia": "a4310f70-ee30-4e55-b189-2efd837b7189",
   "Richard Damacela": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e"
  },
  "availableSubs": [
@@ -7256,7 +7304,7 @@
   "matchesPlayed": 4,
   "provisionalMatches": 0,
   "weeks": "1",
-  "totalPlayers": 108,
+  "totalPlayers": 109,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -7294,7 +7342,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-15T02:41:52.146Z";
+  DATA.meta.asOf = "2026-12-15T20:41:52.719Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;
