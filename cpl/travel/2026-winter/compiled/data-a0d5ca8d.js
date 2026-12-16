@@ -53,7 +53,7 @@
    "diff": 57,
    "ppg": 21,
    "leagueRank": 3,
-   "rating": 3.6,
+   "rating": 3.5,
    "ratingGames": 8,
    "confidence": 39,
    "strengthOfPartners": 2.5,
@@ -89,7 +89,7 @@
    "strengthOfPartners": 1.2,
    "strengthOfOpponents": -0.6,
    "playerId": "583c5e68-0868-4a21-b1f0-0e68b9559476",
-   "ratingStart": 0.7
+   "ratingStart": 0.6
   },
   {
    "name": "Daisy Zhang",
@@ -143,7 +143,7 @@
    "diff": 22,
    "ppg": 21,
    "leagueRank": 5,
-   "rating": 0.7,
+   "rating": 0.6,
    "ratingGames": 5,
    "confidence": 31,
    "strengthOfPartners": 0.8,
@@ -296,10 +296,10 @@
    "rating": 2.3,
    "ratingGames": 7,
    "confidence": 41,
-   "strengthOfPartners": 2.2,
+   "strengthOfPartners": 2.1,
    "strengthOfOpponents": -0.7,
    "playerId": "6c8e2373-9549-4f25-9cbf-4264745eda64",
-   "ratingStart": 1.1
+   "ratingStart": 1
   },
   {
    "name": "Lissa Eagles",
@@ -327,7 +327,7 @@
    "ratingGames": 7,
    "confidence": 41,
    "strengthOfPartners": 3.1,
-   "strengthOfOpponents": -0.4,
+   "strengthOfOpponents": -0.5,
    "playerId": "9ec39678-a120-45de-b8a5-897b8cf900cd",
    "ratingStart": 2.2
   },
@@ -413,7 +413,7 @@
    "diff": 19,
    "ppg": 20.2,
    "leagueRank": 16,
-   "rating": -0.1,
+   "rating": -0.2,
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": 1,
@@ -509,7 +509,7 @@
    "strengthOfPartners": -0.4,
    "strengthOfOpponents": -1.2,
    "playerId": "d6b1f30d-fc49-4927-9868-73955559d98a",
-   "ratingStart": -1.9
+   "ratingStart": -2
   },
   {
    "name": "Sara Synn",
@@ -563,7 +563,7 @@
    "diff": 26,
    "ppg": 19.9,
    "leagueRank": 19,
-   "rating": 1.6,
+   "rating": 1.5,
    "ratingGames": 8,
    "confidence": 40,
    "strengthOfPartners": -1.1,
@@ -596,7 +596,7 @@
    "rating": 1.5,
    "ratingGames": 7,
    "confidence": 40,
-   "strengthOfPartners": 2.9,
+   "strengthOfPartners": 2.8,
    "strengthOfOpponents": -0.6,
    "playerId": "9b7488c5-bc66-41e4-8fa5-873e70c190e3",
    "ratingStart": 1
@@ -653,7 +653,7 @@
    "diff": 13,
    "ppg": 20.1,
    "leagueRank": 22,
-   "rating": 2,
+   "rating": 1.9,
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": 1.3,
@@ -713,13 +713,13 @@
    "diff": 18,
    "ppg": 19.8,
    "leagueRank": 25,
-   "rating": 1.4,
+   "rating": 1.3,
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": 1.5,
    "strengthOfOpponents": 0.1,
    "playerId": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
-   "ratingStart": 1.2
+   "ratingStart": 1.1
   },
   {
    "name": "Kaylee Ritchie",
@@ -743,7 +743,7 @@
    "diff": 4,
    "ppg": 17.3,
    "leagueRank": 30,
-   "rating": 0.3,
+   "rating": 0.2,
    "ratingGames": 6,
    "confidence": 36,
    "strengthOfPartners": 0.5,
@@ -773,7 +773,7 @@
    "diff": -6,
    "ppg": 18,
    "leagueRank": 34,
-   "rating": -0.7,
+   "rating": -0.8,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": -0.1,
@@ -807,7 +807,7 @@
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": 0.1,
-   "strengthOfOpponents": -0.4,
+   "strengthOfOpponents": -0.5,
    "playerId": "b0666637-423b-42ed-b2a4-02a6d12164c2",
    "ratingStart": 0
   },
@@ -867,9 +867,9 @@
    "ratingGames": 8,
    "confidence": 41,
    "strengthOfPartners": 1.2,
-   "strengthOfOpponents": -0.8,
+   "strengthOfOpponents": -0.9,
    "playerId": "2db0eb6d-a738-4daa-9be3-8e7a535330ba",
-   "ratingStart": -1.3
+   "ratingStart": -1.4
   },
   {
    "name": "Morgan Fishman",
@@ -897,7 +897,7 @@
    "ratingGames": 8,
    "confidence": 42,
    "strengthOfPartners": 0.3,
-   "strengthOfOpponents": -0.8,
+   "strengthOfOpponents": -0.9,
    "playerId": "5ccee070-0af8-4363-9ddb-6ce8ebce098f",
    "ratingStart": 1.2
   },
@@ -926,7 +926,7 @@
    "rating": 0.7,
    "ratingGames": 7,
    "confidence": 37,
-   "strengthOfPartners": -0.8,
+   "strengthOfPartners": -0.9,
    "strengthOfOpponents": -1,
    "playerId": "2935d0db-6050-4349-9c2e-a4adf18e32f0",
    "ratingStart": -0.5
@@ -986,10 +986,10 @@
    "rating": 1.2,
    "ratingGames": 7,
    "confidence": 35,
-   "strengthOfPartners": 0.5,
+   "strengthOfPartners": 0.4,
    "strengthOfOpponents": -0.2,
    "playerId": "44f258b0-52df-4c16-8d1e-a9f2d65b439e",
-   "ratingStart": 0.7
+   "ratingStart": 0.6
   },
   {
    "name": "Alexa Laniado",
@@ -1017,7 +1017,7 @@
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": 0.2,
-   "strengthOfOpponents": 0.9,
+   "strengthOfOpponents": 0.8,
    "playerId": "5da3615e-9cd4-44f9-9e7d-637e270153ce",
    "ratingStart": 1.4
   },
@@ -1076,7 +1076,7 @@
    "rating": -0.2,
    "ratingGames": 7,
    "confidence": 36,
-   "strengthOfPartners": 1.3,
+   "strengthOfPartners": 1.2,
    "strengthOfOpponents": 0.5,
    "playerId": "4d576bb5-e9e5-4ad1-a18f-022508c6a161",
    "ratingStart": 0.9
@@ -1167,7 +1167,7 @@
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": -0.1,
-   "strengthOfOpponents": -0.3,
+   "strengthOfOpponents": -0.4,
    "playerId": "50c55e9f-2b0a-49f0-bbf8-6b8e3eab9c82",
    "ratingStart": 0.1
   },
@@ -1253,7 +1253,7 @@
    "diff": -11,
    "ppg": 16.7,
    "leagueRank": 45,
-   "rating": -0.4,
+   "rating": -0.5,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": -0.7,
@@ -1313,7 +1313,7 @@
    "diff": 3,
    "ppg": 18.6,
    "leagueRank": 40,
-   "rating": 2.4,
+   "rating": 2.3,
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": 0.2,
@@ -1346,7 +1346,7 @@
    "rating": 1.4,
    "ratingGames": 7,
    "confidence": 36,
-   "strengthOfPartners": 0,
+   "strengthOfPartners": -0.1,
    "strengthOfOpponents": 1.1,
    "playerId": "4c7145a7-915b-43f7-8c65-c2752a9077eb",
    "ratingStart": 1.1
@@ -1407,7 +1407,7 @@
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": 0.1,
-   "strengthOfOpponents": 2.6,
+   "strengthOfOpponents": 2.5,
    "playerId": "2b001a36-d13c-42fa-ae50-c9cc2f1aeb4e",
    "ratingStart": 1.1
   },
@@ -1433,7 +1433,7 @@
    "diff": -8,
    "ppg": 18.6,
    "leagueRank": 50,
-   "rating": -1.3,
+   "rating": -1.4,
    "ratingGames": 5,
    "confidence": 31,
    "strengthOfPartners": -0.1,
@@ -1469,7 +1469,7 @@
    "strengthOfPartners": -0.5,
    "strengthOfOpponents": -0.5,
    "playerId": "77d20dd0-823c-474e-b470-12f69db5a588",
-   "ratingStart": -0.9
+   "ratingStart": -1
   },
   {
    "name": "Michelle Sciarillo",
@@ -1553,10 +1553,10 @@
    "diff": -12,
    "ppg": 18,
    "leagueRank": 53,
-   "rating": -2.4,
+   "rating": -2.5,
    "ratingGames": 6,
    "confidence": 33,
-   "strengthOfPartners": -0.5,
+   "strengthOfPartners": -0.6,
    "strengthOfOpponents": -1,
    "playerId": "77c32d66-d466-4308-9c45-1639e1925b70",
    "ratingStart": -1.7
@@ -1586,7 +1586,7 @@
    "rating": 0,
    "ratingGames": 6,
    "confidence": 34,
-   "strengthOfPartners": -0.2,
+   "strengthOfPartners": -0.3,
    "strengthOfOpponents": 0.7,
    "playerId": "77e3724e-9979-440b-ba68-dcc41c6db7e7",
    "ratingStart": 0.4
@@ -1646,10 +1646,10 @@
    "rating": -1,
    "ratingGames": 6,
    "confidence": 30,
-   "strengthOfPartners": 0.2,
+   "strengthOfPartners": 0.1,
    "strengthOfOpponents": 1,
    "playerId": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
-   "ratingStart": -0.1
+   "ratingStart": -0.2
   },
   {
    "name": "Lauren Gnapp",
@@ -1673,7 +1673,7 @@
    "diff": -23,
    "ppg": 16.4,
    "leagueRank": 57,
-   "rating": -1,
+   "rating": -1.1,
    "ratingGames": 7,
    "confidence": 38,
    "strengthOfPartners": -0.7,
@@ -1737,7 +1737,7 @@
    "ratingGames": 7,
    "confidence": 35,
    "strengthOfPartners": -1.1,
-   "strengthOfOpponents": 0.6,
+   "strengthOfOpponents": 0.5,
    "playerId": "981135da-5a2e-412e-8027-db5a4fdf09c0",
    "ratingStart": -0.2
   },
@@ -1823,7 +1823,7 @@
    "diff": -32,
    "ppg": 16.3,
    "leagueRank": 63,
-   "rating": -5.1,
+   "rating": -5.2,
    "ratingGames": 8,
    "confidence": 38,
    "strengthOfPartners": 1.4,
@@ -1853,7 +1853,7 @@
    "diff": -17,
    "ppg": 17.8,
    "leagueRank": 61,
-   "rating": -2.9,
+   "rating": -3,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": 0.9,
@@ -1883,7 +1883,7 @@
    "diff": -18,
    "ppg": 17.7,
    "leagueRank": 58,
-   "rating": -0.5,
+   "rating": -0.6,
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": 0,
@@ -1919,7 +1919,7 @@
    "strengthOfPartners": -1.2,
    "strengthOfOpponents": -0.2,
    "playerId": "3a71fcfb-81a0-45b4-b3fa-f52cc9cba49d",
-   "ratingStart": -1.2
+   "ratingStart": -1.3
   },
   {
    "name": "Gabby Gonzalez",
@@ -1949,7 +1949,7 @@
    "strengthOfPartners": -0.7,
    "strengthOfOpponents": 1.1,
    "playerId": "957ef2de-1e80-4ec9-b5cd-96d11bef6383",
-   "ratingStart": 0.2
+   "ratingStart": 0.1
   },
   {
    "name": "Nicole Niver",
@@ -1979,7 +1979,7 @@
    "strengthOfPartners": -1,
    "strengthOfOpponents": 1.9,
    "playerId": "1be61a78-e9d0-4b67-9c1b-0c9fe2a0e0f6",
-   "ratingStart": -3
+   "ratingStart": -3.1
   },
   {
    "name": "Kristin Rinaldi",
@@ -2006,7 +2006,7 @@
    "rating": -0.3,
    "ratingGames": 7,
    "confidence": 40,
-   "strengthOfPartners": 0,
+   "strengthOfPartners": -0.1,
    "strengthOfOpponents": 2.2,
    "playerId": "81aa351b-a41c-4bed-9678-59a55c35b0a4",
    "ratingStart": -0.6
@@ -3231,6 +3231,35 @@
    "playerId": "30cb78cb-f962-40f9-bd02-78d336920431"
   },
   {
+   "name": "Taylor Hartman",
+   "gender": "Female",
+   "team": "Pickle House",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 100,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "3bf2f55b-b253-4d2a-b1b9-d5953ef1b8ec"
+  },
+  {
    "name": "Julia Manetta",
    "gender": "Female",
    "team": "Bounce Philly",
@@ -3372,7 +3401,7 @@
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": 0.7,
-   "strengthOfOpponents": 1.4,
+   "strengthOfOpponents": 1.3,
    "playerId": "f23a564b-06a9-455a-ad50-357e1b195991",
    "ratingStart": 0.4
   },
@@ -3398,7 +3427,7 @@
    "diff": -34,
    "ppg": 15.3,
    "leagueRank": 71,
-   "rating": -2.6,
+   "rating": -2.7,
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": -1.1,
@@ -3462,7 +3491,7 @@
    "ratingGames": 7,
    "confidence": 38,
    "strengthOfPartners": -1.5,
-   "strengthOfOpponents": 1.5,
+   "strengthOfOpponents": 1.4,
    "playerId": "3478a097-ab58-413c-b90e-aef96e00fbfa",
    "ratingStart": 0
   },
@@ -3492,7 +3521,7 @@
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": -1.5,
-   "strengthOfOpponents": 1.1,
+   "strengthOfOpponents": 1,
    "playerId": "55ccbdaa-8f11-4c08-abb5-6e71438471b1",
    "ratingStart": -0.7
   },
@@ -3551,7 +3580,7 @@
    "rating": -2.5,
    "ratingGames": 6,
    "confidence": 35,
-   "strengthOfPartners": -1.5,
+   "strengthOfPartners": -1.6,
    "strengthOfOpponents": 1.8,
    "playerId": "f0ced78a-591c-415f-9839-a538a6cb0d2c",
    "ratingStart": -2.2
@@ -3608,11 +3637,11 @@
    "diff": -79,
    "ppg": 9.7,
    "leagueRank": 77,
-   "rating": -3.9,
+   "rating": -4,
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": -0.9,
-   "strengthOfOpponents": 2.1,
+   "strengthOfOpponents": 2,
    "playerId": "988636eb-4604-44d6-af70-2732b787ec2a",
    "ratingStart": -1.9
   }
@@ -3688,7 +3717,7 @@
    "gl": 12,
    "diff": 55,
    "gameDiff": 8,
-   "power": 0,
+   "power": -0.1,
    "powerRank": 4,
    "pod": 1,
    "reportedPod": null,
@@ -6973,8 +7002,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Babinsky",
+      "Alyssa Boyle"
      ],
      "a": [
       "Maeve Mcgowan",
@@ -6984,19 +7013,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lissa Eagles",
+      "Taylor Hartman"
      ],
      "a": [
       "Mickey Ma",
       "Sarina Manetta"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lindsey Allumbaugh",
+      "Rachel Berger"
      ],
      "a": [
       "Cait Kearney",
@@ -7006,8 +7039,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lauren Mammano",
+      "Lizz Dunn"
      ],
      "a": [
       "Paula Cuerquis",
@@ -7017,8 +7050,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lissa Eagles",
+      "Amanda Mcalister"
      ],
      "a": [
       "Sarina Manetta",
@@ -7032,12 +7065,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Babinsky",
+      "Taylor Hartman"
      ],
      "a": [
       "Maeve Mcgowan",
       "Hada Solorzano"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       0,
@@ -7047,8 +7084,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Melissa Dardani",
+      "Lauren Mammano"
      ],
      "a": [
       "Mickey Ma",
@@ -7058,8 +7095,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Rachel Berger"
      ],
      "a": [
       "Kristin Hui",
@@ -7069,19 +7106,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Taylor Hartman",
+      "Lizz Dunn"
      ],
      "a": [
       "Sarina Manetta",
       "Paula Cuerquis"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lindsey Allumbaugh",
+      "Rachel Berger"
      ],
      "a": [
       "Hada Solorzano",
@@ -7095,8 +7136,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lauren Mammano",
+      "Amanda Mcalister"
      ],
      "a": [
       "Gianna Medeiros",
@@ -7110,8 +7151,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Lissa Eagles"
      ],
      "a": [
       "Mickey Ma",
@@ -7121,8 +7162,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Babinsky",
+      "Lizz Dunn"
      ],
      "a": [
       "Mickey Ma",
@@ -7132,12 +7173,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Taylor Hartman",
+      "Amanda Mcalister"
      ],
      "a": [
       "Julia Manetta",
       "Paula Cuerquis"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       1,
@@ -7147,8 +7192,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Lindsey Allumbaugh"
      ],
      "a": [
       "Kristin Hui",
@@ -7162,8 +7207,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lauren Mammano",
+      "Melissa Dardani"
      ],
      "a": [
       "Cait Kearney",
@@ -7173,8 +7218,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lizz Dunn",
+      "Melissa Dardani"
      ],
      "a": [
       "Paula Cuerquis",
@@ -7184,8 +7229,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Emily Babinsky"
      ],
      "a": [
       "Kristin Hui",
@@ -7199,8 +7244,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lissa Eagles",
+      "Lindsey Allumbaugh"
      ],
      "a": [
       "Sarina Manetta",
@@ -7210,19 +7255,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Taylor Hartman",
+      "Rachel Berger"
      ],
      "a": [
       "Cait Kearney",
       "Maeve Mcgowan"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Rachel Berger"
      ],
      "a": [
       "Hada Solorzano",
@@ -7236,8 +7285,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Mcalister",
+      "Melissa Dardani"
      ],
      "a": [
       "Sarina Manetta",
@@ -7251,8 +7300,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lissa Eagles",
+      "Emily Babinsky"
      ],
      "a": [
       "Maeve Mcgowan",
@@ -7262,12 +7311,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lizz Dunn",
+      "Taylor Hartman"
      ],
      "a": [
       "Cait Kearney",
       "Kristin Hui"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
@@ -7601,7 +7654,6 @@
  "extraPlayerIds": {
   "Adrienne Butrymowicz": "279df046-e022-4adf-a5ea-4072a29d9622",
   "Julia Evernham": "3b266168-bee9-42c0-96d0-93ade18a2448",
-  "Taylor Hartman": "3bf2f55b-b253-4d2a-b1b9-d5953ef1b8ec",
   "Aurora Lewis": "3fe06711-5561-47b8-ad95-382cd0bcff9a",
   "Hien Do": "5fe741a3-6764-46ca-a3c4-6130303ab075",
   "Christa Phillips": "7477b471-93f8-438f-9266-69bad2054cd9",
@@ -7836,7 +7888,7 @@
   "matchesPlayed": 4,
   "provisionalMatches": 0,
   "weeks": "1",
-  "totalPlayers": 122,
+  "totalPlayers": 123,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -7868,7 +7920,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-16T02:41:47.819Z";
+  DATA.meta.asOf = "2026-12-16T14:41:52.694Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a0d5ca8d"] = DATA;
