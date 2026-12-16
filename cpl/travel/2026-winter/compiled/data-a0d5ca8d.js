@@ -717,7 +717,7 @@
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": 1.5,
-   "strengthOfOpponents": 0.1,
+   "strengthOfOpponents": 0,
    "playerId": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
    "ratingStart": 1.1
   },
@@ -779,7 +779,7 @@
    "strengthOfPartners": -0.1,
    "strengthOfOpponents": -0.3,
    "playerId": "09b3935e-a52d-4472-b540-b80f3ba54518",
-   "ratingStart": -0.2
+   "ratingStart": -0.3
   },
   {
    "name": "Sarah Law",
@@ -987,7 +987,7 @@
    "ratingGames": 7,
    "confidence": 35,
    "strengthOfPartners": 0.4,
-   "strengthOfOpponents": -0.2,
+   "strengthOfOpponents": -0.3,
    "playerId": "44f258b0-52df-4c16-8d1e-a9f2d65b439e",
    "ratingStart": 0.6
   },
@@ -1289,7 +1289,7 @@
    "strengthOfPartners": -0.1,
    "strengthOfOpponents": 0.1,
    "playerId": "ebcb4134-e369-436b-bc38-2cdaadb381c6",
-   "ratingStart": 2.5
+   "ratingStart": 2.4
   },
   {
    "name": "Maeve Mcgowan",
@@ -1829,7 +1829,7 @@
    "strengthOfPartners": 1.4,
    "strengthOfOpponents": -0.7,
    "playerId": "44a54409-964b-44ae-a670-c69f7edf9600",
-   "ratingStart": -3.5
+   "ratingStart": -3.6
   },
   {
    "name": "Hayley Yandoli",
@@ -1856,7 +1856,7 @@
    "rating": -3,
    "ratingGames": 6,
    "confidence": 35,
-   "strengthOfPartners": 0.9,
+   "strengthOfPartners": 0.8,
    "strengthOfOpponents": -0.6,
    "playerId": "1fc2dd51-135b-46d6-91ef-9291b573e78a",
    "ratingStart": -1.5
@@ -1917,7 +1917,7 @@
    "ratingGames": 6,
    "confidence": 36,
    "strengthOfPartners": -1.2,
-   "strengthOfOpponents": -0.2,
+   "strengthOfOpponents": -0.3,
    "playerId": "3a71fcfb-81a0-45b4-b3fa-f52cc9cba49d",
    "ratingStart": -1.3
   },
@@ -3318,6 +3318,35 @@
    "playerId": "53019cc2-8e6a-4807-88d1-10d1fb0a480d"
   },
   {
+   "name": "Christa Phillips",
+   "gender": "Female",
+   "team": "The Club at Marlboro",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 124,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "7477b471-93f8-438f-9266-69bad2054cd9"
+  },
+  {
    "name": "Lily Liu",
    "gender": "Female",
    "team": "Allstar Pickler",
@@ -3460,7 +3489,7 @@
    "rating": -1.5,
    "ratingGames": 6,
    "confidence": 35,
-   "strengthOfPartners": -1.2,
+   "strengthOfPartners": -1.3,
    "strengthOfOpponents": 1.3,
    "playerId": "b104bb38-14f6-40b1-8666-faf327d5f415",
    "ratingStart": -0.6
@@ -6238,8 +6267,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Emily Reckenbeil"
      ],
      "a": [
       "Alexa Laniado",
@@ -6249,8 +6278,64 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Christa Phillips",
+      "Morgan Fishman"
+     ],
+     "a": [
+      "Mackenzi Furlong",
+      "Joanne Na"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Angela Luo",
+      "Sara Synn"
+     ],
+     "a": [
+      "Chanda Mccoy",
+      "Kelly Sacchetti"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Amalia Ditrapani",
+      "Jodie Bennett"
+     ],
+     "a": [
+      "Danielle Burgess",
+      "Sarah Law"
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Christa Phillips",
+      "Erica Rosenberg"
+     ],
+     "a": [
+      "Alexa Laniado",
+      "Jill Delpozzo"
+     ],
+     "hSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "female",
+     "h": [
+      "Amalia Ditrapani",
+      "Morgan Fishman"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -6260,8 +6345,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Jodie Bennett"
      ],
      "a": [
       "Chanda Mccoy",
@@ -6276,7 +6361,7 @@
      "t": "female",
      "h": [
       "",
-      ""
+      "Angela Luo"
      ],
      "a": [
       "Danielle Burgess",
@@ -6286,56 +6371,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Alexa Laniado",
-      "Jill Delpozzo"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Mackenzi Furlong",
-      "Joanne Na"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Chanda Mccoy",
-      "Kelly Sacchetti"
-     ],
-     "aSub": [
-      1,
-      0
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Danielle Burgess",
-      "Sarah Law"
-     ]
-    },
-    {
-     "t": "female",
-     "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Morgan Fishman"
      ],
      "a": [
       "Alexa Laniado",
@@ -6346,7 +6383,7 @@
      "t": "female",
      "h": [
       "",
-      ""
+      "Erica Rosenberg"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -6356,8 +6393,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Reckenbeil",
+      "Sara Synn"
      ],
      "a": [
       "Danielle Burgess",
@@ -6367,8 +6404,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Jodie Bennett"
      ],
      "a": [
       "Chanda Mccoy",
@@ -6382,19 +6419,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Christa Phillips"
      ],
      "a": [
       "Alexa Laniado",
       "Sarah Law"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Erica Rosenberg"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -6405,7 +6446,7 @@
      "t": "female",
      "h": [
       "",
-      ""
+      "Emily Reckenbeil"
      ],
      "a": [
       "Danielle Burgess",
@@ -6415,8 +6456,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Sara Synn"
      ],
      "a": [
       "Chanda Mccoy",
@@ -6430,12 +6471,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Christa Phillips"
      ],
      "a": [
       "Alexa Laniado",
       "Chanda Mccoy"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       0,
@@ -6445,8 +6490,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Morgan Fishman"
      ],
      "a": [
       "Mackenzi Furlong",
@@ -6457,7 +6502,7 @@
      "t": "female",
      "h": [
       "",
-      ""
+      "Jodie Bennett"
      ],
      "a": [
       "Kaleigh Tierney",
@@ -6467,8 +6512,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Reckenbeil",
+      "Sara Synn"
      ],
      "a": [
       "Sarah Law",
@@ -6478,8 +6523,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Erica Rosenberg"
      ],
      "a": [
       "Alexa Laniado",
@@ -6490,18 +6535,22 @@
      "t": "female",
      "h": [
       "",
-      ""
+      "Christa Phillips"
      ],
      "a": [
       "Mackenzi Furlong",
       "Danielle Burgess"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Reckenbeil",
+      "Jodie Bennett"
      ],
      "a": [
       "Chanda Mccoy",
@@ -6515,8 +6564,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Morgan Fishman"
      ],
      "a": [
       "Joanne Na",
@@ -6526,8 +6575,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Erica Rosenberg"
      ],
      "a": [
       "Alexa Laniado",
@@ -6537,8 +6586,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Jodie Bennett"
      ],
      "a": [
       "Joanne Na",
@@ -6552,8 +6601,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Morgan Fishman",
+      "Sara Synn"
      ],
      "a": [
       "Danielle Burgess",
@@ -6563,8 +6612,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amanda Kahriman",
+      "Emily Reckenbeil"
      ],
      "a": [
       "Chanda Mccoy",
@@ -6578,8 +6627,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Amalia Ditrapani",
+      "Amanda Kahriman"
      ],
      "a": [
       "Alexa Laniado",
@@ -6590,11 +6639,15 @@
      "t": "female",
      "h": [
       "",
-      ""
+      "Christa Phillips"
      ],
      "a": [
       "Joanne Na",
       "Joreen Sun"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       0,
@@ -6604,8 +6657,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Angela Luo",
+      "Sara Synn"
      ],
      "a": [
       "Sarah Law",
@@ -6615,8 +6668,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Erica Rosenberg",
+      "Morgan Fishman"
      ],
      "a": [
       "Chanda Mccoy",
@@ -7051,7 +7104,7 @@
      "t": "female",
      "h": [
       "Lissa Eagles",
-      "Amanda Mcalister"
+      "Lizz Dunn"
      ],
      "a": [
       "Sarina Manetta",
@@ -7218,8 +7271,8 @@
     {
      "t": "female",
      "h": [
-      "Lizz Dunn",
-      "Melissa Dardani"
+      "Lissa Eagles",
+      "Lindsey Allumbaugh"
      ],
      "a": [
       "Paula Cuerquis",
@@ -7244,8 +7297,8 @@
     {
      "t": "female",
      "h": [
-      "Lissa Eagles",
-      "Lindsey Allumbaugh"
+      "Lizz Dunn",
+      "Melissa Dardani"
      ],
      "a": [
       "Sarina Manetta",
@@ -7326,8 +7379,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Babinsky",
+      "Amanda Mcalister"
      ],
      "a": [
       "Paula Cuerquis",
@@ -7341,12 +7394,16 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lissa Eagles",
+      "Taylor Hartman"
      ],
      "a": [
       "Maeve Mcgowan",
       "Hada Solorzano"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       0,
@@ -7356,8 +7413,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lindsey Allumbaugh",
+      "Lizz Dunn"
      ],
      "a": [
       "Cait Kearney",
@@ -7367,8 +7424,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Rachel Berger",
+      "Melissa Dardani"
      ],
      "a": [
       "Kristin Hui",
@@ -7378,8 +7435,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alyssa Boyle",
+      "Lissa Eagles"
      ],
      "a": [
       "Sarina Manetta",
@@ -7389,19 +7446,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Emily Babinsky",
+      "Taylor Hartman"
      ],
      "a": [
       "Maeve Mcgowan",
       "Kristin Hui"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lauren Mammano",
+      "Lindsey Allumbaugh"
      ],
      "a": [
       "Julia Manetta",
@@ -7415,8 +7476,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Rachel Berger",
+      "Melissa Dardani"
      ],
      "a": [
       "Cait Kearney",
@@ -7656,7 +7717,6 @@
   "Julia Evernham": "3b266168-bee9-42c0-96d0-93ade18a2448",
   "Aurora Lewis": "3fe06711-5561-47b8-ad95-382cd0bcff9a",
   "Hien Do": "5fe741a3-6764-46ca-a3c4-6130303ab075",
-  "Christa Phillips": "7477b471-93f8-438f-9266-69bad2054cd9",
   "Alexandra Sierer": "7d8c7d39-daa6-486b-9439-c19d71815565",
   "Raneeta Sawhney-Rigby": "8ee2191e-34c1-4f6b-b366-5a1bbc5bcb36",
   "Meryl Nadler": "90987b97-d181-4c15-9c7c-e0bebff4e9b0",
@@ -7888,7 +7948,7 @@
   "matchesPlayed": 4,
   "provisionalMatches": 0,
   "weeks": "1",
-  "totalPlayers": 123,
+  "totalPlayers": 124,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -7920,7 +7980,7 @@
   "reportedPods": null
  }
 };
-  DATA.meta.asOf = "2026-12-16T14:41:52.694Z";
+  DATA.meta.asOf = "2026-12-16T20:41:43.005Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a0d5ca8d"] = DATA;

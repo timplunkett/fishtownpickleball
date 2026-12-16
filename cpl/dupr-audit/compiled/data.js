@@ -534,6 +534,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Anthony Mcmahon",
+   "playerId": "61ab7d66-dd78-43f5-a432-378e4ee6afae",
+   "team": "Jersey Pickleball Club",
+   "slug": "8b1c2590",
+   "gender": "Male"
+  },
+  {
    "name": "Anthony Oliver",
    "playerId": "e99589b9-dcaa-405f-ad41-0cda95a5f236",
    "team": "Pickle Juice Blackwood",

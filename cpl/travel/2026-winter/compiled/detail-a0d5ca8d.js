@@ -1075,7 +1075,7 @@
     "rank": 24,
     "ratingGames": 6,
     "strengthOfPartners": 1.5,
-    "strengthOfOpponents": 0.1
+    "strengthOfOpponents": 0
    }
   ],
   "partners": []
@@ -1480,7 +1480,7 @@
     "rank": 25,
     "ratingGames": 7,
     "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -0.2
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": []
@@ -2784,7 +2784,7 @@
     "confidence": 35,
     "rank": 75,
     "ratingGames": 6,
-    "strengthOfPartners": 0.9,
+    "strengthOfPartners": 0.8,
     "strengthOfOpponents": -0.6
    }
   ],
@@ -2875,7 +2875,7 @@
     "rank": 69,
     "ratingGames": 6,
     "strengthOfPartners": -1.2,
-    "strengthOfOpponents": -0.2
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": []
@@ -3189,7 +3189,7 @@
     "confidence": 35,
     "rank": 67,
     "ratingGames": 6,
-    "strengthOfPartners": -1.2,
+    "strengthOfPartners": -1.3,
     "strengthOfOpponents": 1.3
    }
   ],

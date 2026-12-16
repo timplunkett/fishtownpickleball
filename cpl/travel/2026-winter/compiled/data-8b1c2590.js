@@ -2319,13 +2319,13 @@
    "diff": -24,
    "ppg": 15.8,
    "leagueRank": 81,
-   "rating": -2.2,
+   "rating": -2.1,
    "ratingGames": 5,
    "confidence": 33,
    "strengthOfPartners": -1.5,
    "strengthOfOpponents": -0.4,
    "playerId": "599036a5-f608-4f79-8751-029ff3c65972",
-   "ratingStart": -1
+   "ratingStart": -0.9
   },
   {
    "name": "Simon Burns",
@@ -2614,7 +2614,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 162,
+   "leagueRank": 164,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2643,7 +2643,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 113,
+   "leagueRank": 114,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2672,7 +2672,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 110,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2701,7 +2701,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 157,
+   "leagueRank": 159,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2730,7 +2730,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 135,
+   "leagueRank": 136,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2759,7 +2759,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 118,
+   "leagueRank": 119,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2788,7 +2788,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 151,
+   "leagueRank": 153,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2817,7 +2817,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 163,
+   "leagueRank": 165,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2846,7 +2846,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 138,
+   "leagueRank": 139,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2904,7 +2904,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 120,
+   "leagueRank": 121,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2933,7 +2933,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 176,
+   "leagueRank": 178,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2962,7 +2962,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 127,
+   "leagueRank": 128,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2991,7 +2991,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 115,
+   "leagueRank": 116,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3020,7 +3020,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 166,
+   "leagueRank": 168,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3049,7 +3049,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 144,
+   "leagueRank": 145,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3078,7 +3078,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 129,
+   "leagueRank": 130,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3107,7 +3107,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 140,
+   "leagueRank": 141,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3136,7 +3136,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 161,
+   "leagueRank": 163,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3165,13 +3165,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 165,
+   "leagueRank": 167,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "618972bd-6bdd-4987-8711-35eb77ec2b03"
+  },
+  {
+   "name": "Anthony Mcmahon",
+   "gender": "Male",
+   "team": "Jersey Pickleball Club",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 151,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "61ab7d66-dd78-43f5-a432-378e4ee6afae"
   },
   {
    "name": "Alex Glushek",
@@ -3194,7 +3223,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 132,
+   "leagueRank": 133,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3223,7 +3252,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 111,
+   "leagueRank": 112,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3252,7 +3281,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 145,
+   "leagueRank": 146,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3310,7 +3339,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 159,
+   "leagueRank": 161,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3339,7 +3368,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 149,
+   "leagueRank": 150,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3368,7 +3397,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 107,
+   "leagueRank": 108,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3397,7 +3426,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 173,
+   "leagueRank": 175,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3426,7 +3455,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 112,
+   "leagueRank": 113,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3484,7 +3513,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 119,
+   "leagueRank": 120,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3513,7 +3542,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 175,
+   "leagueRank": 177,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3542,7 +3571,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 128,
+   "leagueRank": 129,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3571,7 +3600,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 130,
+   "leagueRank": 131,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3600,7 +3629,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 141,
+   "leagueRank": 142,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3629,7 +3658,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 146,
+   "leagueRank": 147,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3658,7 +3687,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 110,
+   "leagueRank": 111,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3687,7 +3716,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 160,
+   "leagueRank": 162,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3716,7 +3745,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 137,
+   "leagueRank": 138,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3745,7 +3774,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 134,
+   "leagueRank": 135,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3774,7 +3803,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 150,
+   "leagueRank": 152,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3803,7 +3832,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 124,
+   "leagueRank": 125,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3832,7 +3861,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 122,
+   "leagueRank": 123,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3861,7 +3890,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 143,
+   "leagueRank": 144,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3890,7 +3919,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 152,
+   "leagueRank": 154,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3919,7 +3948,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 168,
+   "leagueRank": 170,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3977,7 +4006,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 167,
+   "leagueRank": 169,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4006,7 +4035,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 126,
+   "leagueRank": 127,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4035,7 +4064,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 117,
+   "leagueRank": 118,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4064,7 +4093,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 123,
+   "leagueRank": 124,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4093,7 +4122,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 114,
+   "leagueRank": 115,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4122,7 +4151,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 139,
+   "leagueRank": 140,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4151,7 +4180,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 108,
+   "leagueRank": 109,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4180,7 +4209,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 125,
+   "leagueRank": 126,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4209,7 +4238,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 153,
+   "leagueRank": 155,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4238,7 +4267,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 174,
+   "leagueRank": 176,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4267,7 +4296,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 147,
+   "leagueRank": 148,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4296,13 +4325,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 133,
+   "leagueRank": 134,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "12f33b3a-b4ea-4b31-affa-dc7917dce94b"
+  },
+  {
+   "name": "Manny Cervantes",
+   "gender": "Male",
+   "team": "Jersey Pickleball Club",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 117,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "3f2e58d3-dfd7-4854-a867-d65ef0b03f43"
   },
   {
    "name": "David Bailey",
@@ -4354,7 +4412,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 154,
+   "leagueRank": 156,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -9677,8 +9735,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Burke",
+      "Cade Chrebet"
      ],
      "a": [
       "Reuben Zilber",
@@ -9688,11 +9746,52 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Manny Cervantes",
+      "Paul Petrucci"
      ],
      "a": [
       "Matthew Marciani",
+      "Tomasz Malcharek"
+     ],
+     "hSub": [
+      1,
+      0
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Brandon Helicher",
+      "Daniel Coneeny"
+     ],
+     "a": [
+      "Pablo Sanchez",
+      "Jerry Ridder"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Lukas Chrebet",
+      "Richi Medel"
+     ],
+     "a": [
+      "James Carter",
+      "Brian Taylor"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Alex Glushek",
+      "Richi Medel"
+     ],
+     "a": [
+      "Reuben Zilber",
       "Tomasz Malcharek"
      ],
      "aSub": [
@@ -9703,45 +9802,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Pablo Sanchez",
-      "Jerry Ridder"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "James Carter",
-      "Brian Taylor"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Reuben Zilber",
-      "Tomasz Malcharek"
-     ],
-     "aSub": [
-      0,
-      1
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
+      "David Burke",
+      "Cade Chrebet"
      ],
      "a": [
       "Matthew Marciani",
@@ -9751,19 +9813,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Manny Cervantes",
+      "Paul Petrucci"
      ],
      "a": [
       "Pablo Sanchez",
       "Brian Taylor"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Helicher",
+      "Daniel Coneeny"
      ],
      "a": [
       "James Carter",
@@ -9773,8 +9839,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Burke",
+      "Richi Medel"
      ],
      "a": [
       "Reuben Zilber",
@@ -9784,8 +9850,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Glushek",
+      "Cade Chrebet"
      ],
      "a": [
       "James Carter",
@@ -9795,12 +9861,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lukas Chrebet",
+      "Manny Cervantes"
      ],
      "a": [
       "Pablo Sanchez",
       "Tomasz Malcharek"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       0,
@@ -9810,8 +9880,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kibwe Calzado",
+      "Brandon Helicher"
      ],
      "a": [
       "Brian Taylor",
@@ -9821,19 +9891,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Manny Cervantes",
+      "Daniel Coneeny"
      ],
      "a": [
       "Reuben Zilber",
       "Pablo Sanchez"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Brandon Helicher",
+      "Paul Petrucci"
      ],
      "a": [
       "Matthew Marciani",
@@ -9843,8 +9917,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Glushek",
+      "Cade Chrebet"
      ],
      "a": [
       "Yogesh Sampathkumar",
@@ -9854,8 +9928,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lukas Chrebet",
+      "Kibwe Calzado"
      ],
      "a": [
       "Jerry Ridder",
@@ -9869,8 +9943,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Alex Glushek",
+      "Brandon Helicher"
      ],
      "a": [
       "Reuben Zilber",
@@ -9880,8 +9954,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Paul Petrucci",
+      "Kibwe Calzado"
      ],
      "a": [
       "Matthew Marciani",
@@ -9891,19 +9965,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Manny Cervantes",
+      "David Burke"
      ],
      "a": [
       "Pablo Sanchez",
       "Yogesh Sampathkumar"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lukas Chrebet",
+      "Richi Medel"
      ],
      "a": [
       "Tomasz Malcharek",
@@ -9917,8 +9995,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Paul Petrucci",
+      "Kibwe Calzado"
      ],
      "a": [
       "Reuben Zilber",
@@ -9928,8 +10006,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cade Chrebet",
+      "Richi Medel"
      ],
      "a": [
       "Matthew Marciani",
@@ -9939,8 +10017,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Burke",
+      "Daniel Coneeny"
      ],
      "a": [
       "Pablo Sanchez",
@@ -9950,8 +10028,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Lukas Chrebet",
+      "Alex Glushek"
      ],
      "a": [
       "Tomasz Malcharek",
@@ -9965,8 +10043,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Daniel Coneeny",
+      "Paul Petrucci"
      ],
      "a": [
       "Reuben Zilber",
@@ -9976,8 +10054,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cade Chrebet",
+      "Richi Medel"
      ],
      "a": [
       "Matthew Marciani",
@@ -9987,8 +10065,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Burke",
+      "Alex Glushek"
      ],
      "a": [
       "Yogesh Sampathkumar",
@@ -9998,8 +10076,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kibwe Calzado",
+      "Lukas Chrebet"
      ],
      "a": [
       "James Carter",
@@ -10013,8 +10091,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Burke",
+      "Alex Glushek"
      ],
      "a": [
       "Reuben Zilber",
@@ -10024,8 +10102,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kibwe Calzado",
+      "Brandon Helicher"
      ],
      "a": [
       "Matthew Marciani",
@@ -10039,8 +10117,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Cade Chrebet",
+      "Daniel Coneeny"
      ],
      "a": [
       "Pablo Sanchez",
@@ -10050,12 +10128,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Manny Cervantes",
+      "Richi Medel"
      ],
      "a": [
       "Jerry Ridder",
       "Brian Taylor"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     }
    ]
@@ -10452,8 +10534,8 @@
   "Akshit P": "1ac81ef1-9dd3-44f4-8e3c-9091014a2ad0",
   "Matthew Marovitz": "2919ea15-76b6-4503-977e-5bc46ce20eba",
   "Bankim Shah": "37591557-27fe-4eeb-a682-206a9d8fe204",
-  "Manny Cervantes": "3f2e58d3-dfd7-4854-a867-d65ef0b03f43",
   "Marc Pine": "437737d1-38f9-4884-94da-ab89d859d4d6",
+  "Jeff Beckerman": "483310b6-9a34-443c-b102-ade5bd4f9a53",
   "Justin Wolf": "51ce91b8-4c6f-41cb-9e03-0621d024950b",
   "Mark Schiller": "6a404cdf-8b9f-420d-9de4-cdc3bb482a2f",
   "Kowsik Krishnan": "7e59282e-814a-485a-8a33-7c99fbb29296",
@@ -10539,6 +10621,14 @@
   {
    "name": "Marc Pine",
    "playerId": "437737d1-38f9-4884-94da-ab89d859d4d6",
+   "gender": "Male",
+   "team": "Pickleball Palace",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Jeff Beckerman",
+   "playerId": "483310b6-9a34-443c-b102-ade5bd4f9a53",
    "gender": "Male",
    "team": "Pickleball Palace",
    "isCaptain": false,
@@ -10653,7 +10743,7 @@
   "matchesPlayed": 5,
   "provisionalMatches": 0,
   "weeks": "1",
-  "totalPlayers": 160,
+  "totalPlayers": 162,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -10736,7 +10826,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-16T02:41:56.477Z";
+  DATA.meta.asOf = "2026-12-16T20:41:52.285Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["8b1c2590"] = DATA;

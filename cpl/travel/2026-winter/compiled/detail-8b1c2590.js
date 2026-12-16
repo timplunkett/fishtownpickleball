@@ -3007,7 +3007,7 @@
     "label": "1",
     "rating": -2.2,
     "confidence": 41,
-    "rank": 81,
+    "rank": 82,
     "ratingGames": 8,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": -0.3
@@ -3500,9 +3500,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -2.2,
+    "rating": -2.1,
     "confidence": 33,
-    "rank": 82,
+    "rank": 81,
     "ratingGames": 5,
     "strengthOfPartners": -1.5,
     "strengthOfOpponents": -0.4
