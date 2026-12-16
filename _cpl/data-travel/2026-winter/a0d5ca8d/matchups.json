@@ -145,18 +145,6 @@
       "awayName": "Pickle House"
     },
     {
-      "matchupId": "1bb7b49f-41b9-4510-9643-01b718b4edbe",
-      "weekNumber": 6,
-      "homeTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
-      "awayTeamId": "9f922778-8439-4d3d-957b-075d021f44b2",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-01-14T19:00:00",
-      "homeName": "Premiere",
-      "awayName": "Bounce Philly"
-    },
-    {
       "matchupId": "ab6ae3dd-3dc1-479e-94d2-e1f4efb89172",
       "weekNumber": 6,
       "homeTeamId": "ce06a1b8-0a97-474c-ae78-6425313a0a7f",
@@ -167,6 +155,30 @@
       "scheduledTime": "2027-01-14T19:00:00",
       "homeName": "Bounce Malvern",
       "awayName": "Pickle House"
+    },
+    {
+      "matchupId": "1bb7b49f-41b9-4510-9643-01b718b4edbe",
+      "weekNumber": 6,
+      "homeTeamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "awayTeamId": "9f922778-8439-4d3d-957b-075d021f44b2",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-14T19:30:00",
+      "homeName": "Premiere",
+      "awayName": "Bounce Philly"
+    },
+    {
+      "matchupId": "4ed2866d-81c4-40b1-b133-fd2c9eb17042",
+      "weekNumber": 6,
+      "homeTeamId": "f7e5c8e5-2a0e-40fd-8388-5167a3ed28b4",
+      "awayTeamId": "7f965bc3-ca27-4325-9cf0-1bcf2512f525",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-14T19:30:00",
+      "homeName": "The Club at Marlboro",
+      "awayName": "Jersey Pickleball Club"
     },
     {
       "matchupId": "8ec11740-5ffd-4885-a4f7-4c463327e73a",
@@ -181,18 +193,6 @@
       "awayName": "Montville"
     },
     {
-      "matchupId": "57113479-e0db-4f6b-8341-6c251aca243f",
-      "weekNumber": 6,
-      "homeTeamId": "7f965bc3-ca27-4325-9cf0-1bcf2512f525",
-      "awayTeamId": "f7e5c8e5-2a0e-40fd-8388-5167a3ed28b4",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-01-14T19:45:00",
-      "homeName": "Jersey Pickleball Club",
-      "awayName": "The Club at Marlboro"
-    },
-    {
       "matchupId": "10a79b90-e914-4b04-9f4d-533229fab3c5",
       "weekNumber": 7,
       "homeTeamId": "0c4b68aa-84f1-481b-bfed-6f28404417e1",
@@ -203,18 +203,6 @@
       "scheduledTime": "2027-01-21T19:30:00",
       "homeName": "Allstar Pickler",
       "awayName": "Premiere"
-    },
-    {
-      "matchupId": "4ed2866d-81c4-40b1-b133-fd2c9eb17042",
-      "weekNumber": 7,
-      "homeTeamId": "f7e5c8e5-2a0e-40fd-8388-5167a3ed28b4",
-      "awayTeamId": "7f965bc3-ca27-4325-9cf0-1bcf2512f525",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-01-21T19:30:00",
-      "homeName": "The Club at Marlboro",
-      "awayName": "Jersey Pickleball Club"
     },
     {
       "matchupId": "b878149d-fa72-47ab-9c79-de950277d119",
@@ -239,6 +227,18 @@
       "scheduledTime": "2027-01-21T19:30:00",
       "homeName": "Pickleball Kingdom Tinton Falls",
       "awayName": "Bounce Malvern"
+    },
+    {
+      "matchupId": "57113479-e0db-4f6b-8341-6c251aca243f",
+      "weekNumber": 7,
+      "homeTeamId": "7f965bc3-ca27-4325-9cf0-1bcf2512f525",
+      "awayTeamId": "f7e5c8e5-2a0e-40fd-8388-5167a3ed28b4",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-21T19:45:00",
+      "homeName": "Jersey Pickleball Club",
+      "awayName": "The Club at Marlboro"
     },
     {
       "matchupId": "be3b7e0a-12ee-44d6-ae7f-09b622615910",
