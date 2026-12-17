@@ -6626,10 +6626,6 @@
     "details": {}
   },
   {
-    "matchupId": "23f73fe0-69b5-42a1-a27d-fbbab04bad97",
-    "details": {}
-  },
-  {
     "matchupId": "56241510-3297-46bc-a46d-494a83ead3c0",
     "details": {}
   },
@@ -6639,14 +6635,6 @@
   },
   {
     "matchupId": "164d44aa-4ce6-4896-9a9a-754bc0741563",
-    "details": {}
-  },
-  {
-    "matchupId": "459ed822-3bf0-4055-9c51-eae1d4959675",
-    "details": {}
-  },
-  {
-    "matchupId": "89d83e73-f42d-49f3-8274-08992411229d",
     "details": {}
   },
   {
@@ -6819,6 +6807,18 @@
   },
   {
     "matchupId": "c00d3ff6-3a51-4fac-bd05-d86adc7977a2",
+    "details": {}
+  },
+  {
+    "matchupId": "89d83e73-f42d-49f3-8274-08992411229d",
+    "details": {}
+  },
+  {
+    "matchupId": "459ed822-3bf0-4055-9c51-eae1d4959675",
+    "details": {}
+  },
+  {
+    "matchupId": "23f73fe0-69b5-42a1-a27d-fbbab04bad97",
     "details": {}
   },
   {

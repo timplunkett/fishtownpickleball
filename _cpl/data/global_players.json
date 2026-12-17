@@ -51,9 +51,9 @@
   },
   {
     "playerId": "f9ea65b5-8f59-4c04-89b0-69ca9429c325",
-    "firstName": "Ginger",
-    "lastName": "Evans",
-    "dupr": "DY566L",
+    "firstName": "ginger",
+    "lastName": "evans",
+    "dupr": "0X406G",
     "duprRating": "3.296",
     "duprNumericId": 8266478518,
     "duprProvisional": false,
@@ -48112,7 +48112,7 @@
     "playerId": "ddc1b334-60e8-4b44-b684-4c6fc4b98098",
     "firstName": "Lynn",
     "lastName": "Man",
-    "dupr": "J50RGM",
+    "dupr": "J5ORGM",
     "duprRating": "2.812",
     "lastSeen": "2026-12",
     "duprNumericId": 7293933008,
@@ -51662,6 +51662,56 @@
     "duprRating": "NR",
     "lastSeen": "2026-12",
     "duprNumericId": 7288620369,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "e75bf284-b019-4a44-90ab-c4ca8c536a93",
+    "firstName": "Jessica",
+    "lastName": "Larson",
+    "dupr": "5EWYNV",
+    "duprRating": "NR",
+    "lastSeen": "2026-12",
+    "duprNumericId": 4306766888,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "13151ad3-ea12-4715-ba6d-f93655d2682c",
+    "firstName": "Jennifer",
+    "lastName": "Lavender",
+    "dupr": "PPDPPQ",
+    "duprRating": "3.030",
+    "lastSeen": "2026-12",
+    "duprNumericId": 5095208378,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "3d62e294-0fb9-4e23-bfab-db77846d741d",
+    "firstName": "YunAn",
+    "lastName": "Olivia Wang",
+    "dupr": "E2NW0W",
+    "duprRating": "NR",
+    "lastSeen": "2026-12",
+    "duprNumericId": 8535028774,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "59cffe24-533b-420f-8201-6255172e4d17",
+    "firstName": "Chloe",
+    "lastName": "Wong",
+    "dupr": "X0PXWR",
+    "duprRating": "2.986",
+    "lastSeen": "2026-12",
+    "duprNumericId": 7675098264,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "c3269fb3-7596-4050-bf8d-d48cdcb9f1b5",
+    "firstName": "Yixin",
+    "lastName": "Zhang",
+    "dupr": "VYOWZ6",
+    "duprRating": "NR",
+    "lastSeen": "2026-12",
+    "duprNumericId": 5767559061,
     "duprProvisional": false
   }
 ]

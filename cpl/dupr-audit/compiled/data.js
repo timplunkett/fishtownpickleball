@@ -1990,6 +1990,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Gail Hannagan",
+   "playerId": "3d17e05b-9fe9-4d04-a0c7-4e03c1e6530e",
+   "team": "Flemington",
+   "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
    "name": "Garrett Gross",
    "playerId": "5715e0bd-d15e-40e7-9719-de638108b00b",
    "team": "Premiere",
@@ -2539,6 +2546,13 @@ window.DUPR_AUDIT = {
    "name": "Jennifer Laroque",
    "playerId": "e870b473-4955-4ccf-82ce-88f72bf2d917",
    "team": "Forward",
+   "slug": "460d2b26",
+   "gender": "Female"
+  },
+  {
+   "name": "Jennifer Lavender",
+   "playerId": "13151ad3-ea12-4715-ba6d-f93655d2682c",
+   "team": "Pickleball Kingdom Hillsborough",
    "slug": "460d2b26",
    "gender": "Female"
   },
