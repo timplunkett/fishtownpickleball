@@ -220,7 +220,7 @@
     "rank": 6,
     "ratingGames": 8,
     "strengthOfPartners": -0.4,
-    "strengthOfOpponents": -0.8
+    "strengthOfOpponents": -0.7
    }
   ],
   "partners": []
@@ -670,7 +670,7 @@
     "rank": 49,
     "ratingGames": 5,
     "strengthOfPartners": 0,
-    "strengthOfOpponents": -0.7
+    "strengthOfOpponents": -0.6
    }
   ],
   "partners": []
@@ -760,7 +760,7 @@
     "rank": 8,
     "ratingGames": 8,
     "strengthOfPartners": -0.6,
-    "strengthOfOpponents": -0.5
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": []
@@ -1749,7 +1749,7 @@
     "confidence": 32,
     "rank": 25,
     "ratingGames": 5,
-    "strengthOfPartners": 0,
+    "strengthOfPartners": 0.1,
     "strengthOfOpponents": -0.5
    }
   ],
@@ -2199,7 +2199,7 @@
     "confidence": 25,
     "rank": 85,
     "ratingGames": 4,
-    "strengthOfPartners": 0.4,
+    "strengthOfPartners": 0.5,
     "strengthOfOpponents": -1.2
    }
   ],
@@ -2467,7 +2467,7 @@
     "label": "1",
     "rating": -0.2,
     "confidence": 35,
-    "rank": 56,
+    "rank": 57,
     "ratingGames": 6,
     "strengthOfPartners": -1.6,
     "strengthOfOpponents": -0.2
@@ -2825,9 +2825,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.3,
+    "rating": -0.2,
     "confidence": 41,
-    "rank": 57,
+    "rank": 56,
     "ratingGames": 8,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": -0.4
@@ -2917,7 +2917,7 @@
     "label": "1",
     "rating": -0.9,
     "confidence": 58,
-    "rank": 70,
+    "rank": 71,
     "ratingGames": 8,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": -0.1
@@ -3460,7 +3460,7 @@
     "rank": 90,
     "ratingGames": 8,
     "strengthOfPartners": 1,
-    "strengthOfOpponents": 0.1
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": []
@@ -3954,7 +3954,7 @@
     "confidence": 17,
     "rank": 83,
     "ratingGames": 2,
-    "strengthOfPartners": -0.3,
+    "strengthOfPartners": -0.2,
     "strengthOfOpponents": 1.3
    }
   ],
@@ -4130,9 +4130,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.9,
+    "rating": -0.8,
     "confidence": 36,
-    "rank": 71,
+    "rank": 70,
     "ratingGames": 6,
     "strengthOfPartners": -1.7,
     "strengthOfOpponents": 1.2

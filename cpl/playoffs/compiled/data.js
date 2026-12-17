@@ -9,7 +9,7 @@ window.CPL_PLAYOFFS = {
    "slug": "8b1c2590",
    "division": "3.0 Mens",
    "teams": 13,
-   "asOf": "2026-12-16T20:41:52.285Z",
+   "asOf": "2026-12-17T02:41:54.976Z",
    "stage": "regular",
    "regular": {"played":5,"total":60,"times":["2026-12-10T19:00:00","2026-12-17T19:00:00","2026-12-17T19:30:00","2026-12-17T19:45:00","2027-01-07T19:00:00","2027-01-07T19:30:00","2027-01-14T19:00:00","2027-01-14T19:30:00","2027-01-14T19:45:00","2027-01-21T19:00:00","2027-01-21T19:30:00","2027-01-23T00:00:00","2027-01-28T19:00:00","2027-01-28T19:30:00","2027-01-28T19:45:00","2027-02-04T19:00:00","2027-02-04T19:30:00","2027-02-11T19:00:00","2027-02-11T19:30:00","2027-02-18T19:00:00","2027-02-18T19:30:00","2027-02-18T19:45:00"]},
    "leaders": [{"label":"Northeast","teams":[{"name":"LBF Pickleball Amigos","w":1,"l":0,"pw":0,"pl":0},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":1,"pw":0,"pl":0},{"name":"Jersey Pickleball Club","w":0,"l":0,"pw":0,"pl":0}]},{"label":"Northwest","teams":[{"name":"Montville","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickleball Kingdom Watchung","w":1,"l":0,"pw":0,"pl":0},{"name":"Pickleball Palace","w":0,"l":1,"pw":0,"pl":0},{"name":"LBF Pickleball Buddies","w":0,"l":1,"pw":0,"pl":1}]},{"label":"South","teams":[{"name":"Flemington","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickleball Kingdom Hamilton","w":1,"l":0,"pw":1,"pl":0},{"name":"Dill Dinkers Newport","w":0,"l":1,"pw":0,"pl":1},{"name":"Pickle House","w":0,"l":1,"pw":0,"pl":1}]}]
@@ -51,7 +51,7 @@ window.CPL_PLAYOFFS = {
    "slug": "09475e06",
    "division": "3.5 Womens",
    "teams": 7,
-   "asOf": "2026-12-16T20:41:36.811Z",
+   "asOf": "2026-12-17T02:41:37.461Z",
    "stage": "regular",
    "regular": {"played":3,"total":30,"times":["2026-12-16T19:00:00","2026-12-16T19:30:00","2026-12-30T19:30:00","2027-01-06T19:00:00","2027-01-06T19:30:00","2027-01-13T19:00:00","2027-01-13T19:30:00","2027-01-20T19:00:00","2027-01-20T19:30:00","2027-01-27T19:30:00","2027-02-03T19:00:00","2027-02-03T19:30:00","2027-02-10T19:30:00","2027-02-17T19:00:00","2027-02-17T19:30:00"]},
    "leaders": [{"label":null,"teams":[{"name":"Montville","w":1,"l":0,"pw":1,"pl":0},{"name":"Dill Dinkers Hatboro","w":1,"l":0,"pw":1,"pl":0},{"name":"Picklr Newtown","w":1,"l":0,"pw":1,"pl":0},{"name":"Flemington","w":0,"l":1,"pw":0,"pl":1}]}]
@@ -79,7 +79,7 @@ window.CPL_PLAYOFFS = {
    "slug": "a0d5ca8d",
    "division": "4.0 Womens",
    "teams": 9,
-   "asOf": "2026-12-16T20:41:43.005Z",
+   "asOf": "2026-12-17T02:41:44.060Z",
    "stage": "regular",
    "regular": {"played":4,"total":36,"times":["2026-12-17T19:00:00","2026-12-17T19:30:00","2027-01-07T19:30:00","2027-01-07T19:45:00","2027-01-14T19:00:00","2027-01-14T19:30:00","2027-01-21T19:30:00","2027-01-21T19:45:00","2027-01-28T19:00:00","2027-01-28T19:30:00","2027-02-04T19:30:00","2027-02-04T19:45:00","2027-02-11T19:00:00","2027-02-11T19:30:00","2027-02-11T19:45:00","2027-02-18T19:00:00","2027-02-18T19:30:00"]},
    "leaders": [{"label":null,"teams":[{"name":"Pickle House","w":1,"l":0,"pw":1,"pl":0},{"name":"Bounce Malvern","w":1,"l":0,"pw":1,"pl":0},{"name":"The Club at Marlboro","w":1,"l":0,"pw":1,"pl":0},{"name":"Montville","w":1,"l":0,"pw":1,"pl":0}]}]
