@@ -299,7 +299,7 @@
    "strengthOfPartners": 2.2,
    "strengthOfOpponents": -0.7,
    "playerId": "6c8e2373-9549-4f25-9cbf-4264745eda64",
-   "ratingStart": 1
+   "ratingStart": 1.1
   },
   {
    "name": "Lissa Eagles",
@@ -327,7 +327,7 @@
    "ratingGames": 7,
    "confidence": 41,
    "strengthOfPartners": 3.1,
-   "strengthOfOpponents": -0.5,
+   "strengthOfOpponents": -0.4,
    "playerId": "9ec39678-a120-45de-b8a5-897b8cf900cd",
    "ratingStart": 2.2
   },
@@ -509,7 +509,7 @@
    "strengthOfPartners": -0.4,
    "strengthOfOpponents": -1.2,
    "playerId": "d6b1f30d-fc49-4927-9868-73955559d98a",
-   "ratingStart": -2
+   "ratingStart": -1.9
   },
   {
    "name": "Sara Synn",
@@ -719,7 +719,7 @@
    "strengthOfPartners": 1.5,
    "strengthOfOpponents": 0.1,
    "playerId": "fbbe5ed6-1d46-48b3-9461-5922944a1016",
-   "ratingStart": 1.1
+   "ratingStart": 1.2
   },
   {
    "name": "Kaylee Ritchie",
@@ -926,7 +926,7 @@
    "rating": 0.7,
    "ratingGames": 7,
    "confidence": 37,
-   "strengthOfPartners": -0.9,
+   "strengthOfPartners": -0.8,
    "strengthOfOpponents": -1,
    "playerId": "2935d0db-6050-4349-9c2e-a4adf18e32f0",
    "ratingStart": -0.5
@@ -986,10 +986,10 @@
    "rating": 1.2,
    "ratingGames": 7,
    "confidence": 35,
-   "strengthOfPartners": 0.4,
+   "strengthOfPartners": 0.5,
    "strengthOfOpponents": -0.2,
    "playerId": "44f258b0-52df-4c16-8d1e-a9f2d65b439e",
-   "ratingStart": 0.6
+   "ratingStart": 0.7
   },
   {
    "name": "Alexa Laniado",
@@ -1017,7 +1017,7 @@
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": 0.2,
-   "strengthOfOpponents": 0.8,
+   "strengthOfOpponents": 0.9,
    "playerId": "5da3615e-9cd4-44f9-9e7d-637e270153ce",
    "ratingStart": 1.4
   },
@@ -1346,7 +1346,7 @@
    "rating": 1.4,
    "ratingGames": 7,
    "confidence": 36,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": 0,
    "strengthOfOpponents": 1.1,
    "playerId": "4c7145a7-915b-43f7-8c65-c2752a9077eb",
    "ratingStart": 1.1
@@ -1407,7 +1407,7 @@
    "ratingGames": 7,
    "confidence": 37,
    "strengthOfPartners": 0.1,
-   "strengthOfOpponents": 2.5,
+   "strengthOfOpponents": 2.6,
    "playerId": "2b001a36-d13c-42fa-ae50-c9cc2f1aeb4e",
    "ratingStart": 1.1
   },
@@ -1469,7 +1469,7 @@
    "strengthOfPartners": -0.5,
    "strengthOfOpponents": -0.5,
    "playerId": "77d20dd0-823c-474e-b470-12f69db5a588",
-   "ratingStart": -1
+   "ratingStart": -0.9
   },
   {
    "name": "Michelle Sciarillo",
@@ -1586,7 +1586,7 @@
    "rating": 0,
    "ratingGames": 6,
    "confidence": 34,
-   "strengthOfPartners": -0.3,
+   "strengthOfPartners": -0.2,
    "strengthOfOpponents": 0.7,
    "playerId": "77e3724e-9979-440b-ba68-dcc41c6db7e7",
    "ratingStart": 0.4
@@ -1646,7 +1646,7 @@
    "rating": -1,
    "ratingGames": 6,
    "confidence": 30,
-   "strengthOfPartners": 0.1,
+   "strengthOfPartners": 0.2,
    "strengthOfOpponents": 1,
    "playerId": "c8ac8e7a-70ea-4c88-bf49-e3769c4e73ed",
    "ratingStart": -0.2
@@ -1737,7 +1737,7 @@
    "ratingGames": 7,
    "confidence": 35,
    "strengthOfPartners": -1.1,
-   "strengthOfOpponents": 0.5,
+   "strengthOfOpponents": 0.6,
    "playerId": "981135da-5a2e-412e-8027-db5a4fdf09c0",
    "ratingStart": -0.2
   },
@@ -1853,7 +1853,7 @@
    "diff": -17,
    "ppg": 17.8,
    "leagueRank": 61,
-   "rating": -3,
+   "rating": -2.9,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": 0.9,
@@ -1919,7 +1919,7 @@
    "strengthOfPartners": -1.2,
    "strengthOfOpponents": -0.2,
    "playerId": "3a71fcfb-81a0-45b4-b3fa-f52cc9cba49d",
-   "ratingStart": -1.3
+   "ratingStart": -1.2
   },
   {
    "name": "Gabby Gonzalez",
@@ -1949,7 +1949,7 @@
    "strengthOfPartners": -0.7,
    "strengthOfOpponents": 1.1,
    "playerId": "957ef2de-1e80-4ec9-b5cd-96d11bef6383",
-   "ratingStart": 0.1
+   "ratingStart": 0.2
   },
   {
    "name": "Nicole Niver",
@@ -1979,7 +1979,7 @@
    "strengthOfPartners": -1,
    "strengthOfOpponents": 1.9,
    "playerId": "1be61a78-e9d0-4b67-9c1b-0c9fe2a0e0f6",
-   "ratingStart": -3.1
+   "ratingStart": -3
   },
   {
    "name": "Kristin Rinaldi",
@@ -2006,7 +2006,7 @@
    "rating": -0.3,
    "ratingGames": 7,
    "confidence": 40,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": 0,
    "strengthOfOpponents": 2.2,
    "playerId": "81aa351b-a41c-4bed-9678-59a55c35b0a4",
    "ratingStart": -0.6
@@ -2062,7 +2062,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 134,
+   "leagueRank": 135,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2120,7 +2120,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 105,
+   "leagueRank": 106,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2149,7 +2149,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 116,
+   "leagueRank": 117,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2178,7 +2178,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 135,
+   "leagueRank": 136,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2207,7 +2207,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 127,
+   "leagueRank": 128,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2236,7 +2236,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 94,
+   "leagueRank": 95,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2294,7 +2294,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 91,
+   "leagueRank": 92,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2323,7 +2323,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 106,
+   "leagueRank": 107,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2352,7 +2352,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 86,
+   "leagueRank": 87,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2381,7 +2381,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 119,
+   "leagueRank": 120,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2439,7 +2439,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 131,
+   "leagueRank": 132,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2468,7 +2468,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 87,
+   "leagueRank": 88,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2497,7 +2497,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 103,
+   "leagueRank": 104,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2584,7 +2584,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 89,
+   "leagueRank": 90,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2613,7 +2613,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 117,
+   "leagueRank": 118,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2642,7 +2642,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 113,
+   "leagueRank": 114,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2700,7 +2700,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 114,
+   "leagueRank": 115,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2729,7 +2729,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 110,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2758,7 +2758,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 98,
+   "leagueRank": 99,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2787,7 +2787,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 102,
+   "leagueRank": 103,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2816,7 +2816,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 88,
+   "leagueRank": 89,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2845,7 +2845,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 104,
+   "leagueRank": 105,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2874,7 +2874,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 112,
+   "leagueRank": 113,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2903,7 +2903,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 101,
+   "leagueRank": 102,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2932,7 +2932,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 99,
+   "leagueRank": 100,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2961,7 +2961,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 122,
+   "leagueRank": 123,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2990,7 +2990,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 126,
+   "leagueRank": 127,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3019,7 +3019,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 123,
+   "leagueRank": 124,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3048,7 +3048,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 121,
+   "leagueRank": 122,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3077,7 +3077,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 95,
+   "leagueRank": 96,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3106,7 +3106,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 128,
+   "leagueRank": 129,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3135,7 +3135,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 90,
+   "leagueRank": 91,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3164,7 +3164,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 125,
+   "leagueRank": 126,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3193,7 +3193,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 133,
+   "leagueRank": 134,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3222,7 +3222,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 115,
+   "leagueRank": 116,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3251,7 +3251,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 100,
+   "leagueRank": 101,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3280,7 +3280,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 111,
+   "leagueRank": 112,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3318,6 +3318,35 @@
    "playerId": "53019cc2-8e6a-4807-88d1-10d1fb0a480d"
   },
   {
+   "name": "Amy Chrebet",
+   "gender": "Female",
+   "team": "The Club at Marlboro",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 86,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "6f511e98-567a-4b33-8831-ed123f01f952"
+  },
+  {
    "name": "Christa Phillips",
    "gender": "Female",
    "team": "The Club at Marlboro",
@@ -3338,7 +3367,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 124,
+   "leagueRank": 125,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3367,7 +3396,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 108,
+   "leagueRank": 109,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3396,7 +3425,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 136,
+   "leagueRank": 137,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3425,7 +3454,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 92,
+   "leagueRank": 93,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3459,7 +3488,7 @@
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": 0.7,
-   "strengthOfOpponents": 1.3,
+   "strengthOfOpponents": 1.4,
    "playerId": "f23a564b-06a9-455a-ad50-357e1b195991",
    "ratingStart": 0.4
   },
@@ -3549,7 +3578,7 @@
    "ratingGames": 7,
    "confidence": 38,
    "strengthOfPartners": -1.5,
-   "strengthOfOpponents": 1.4,
+   "strengthOfOpponents": 1.5,
    "playerId": "3478a097-ab58-413c-b90e-aef96e00fbfa",
    "ratingStart": 0
   },
@@ -3579,7 +3608,7 @@
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": -1.5,
-   "strengthOfOpponents": 1,
+   "strengthOfOpponents": 1.1,
    "playerId": "55ccbdaa-8f11-4c08-abb5-6e71438471b1",
    "ratingStart": -0.7
   },
@@ -3638,7 +3667,7 @@
    "rating": -2.5,
    "ratingGames": 6,
    "confidence": 35,
-   "strengthOfPartners": -1.6,
+   "strengthOfPartners": -1.5,
    "strengthOfOpponents": 1.8,
    "playerId": "f0ced78a-591c-415f-9839-a538a6cb0d2c",
    "ratingStart": -2.2
@@ -3695,11 +3724,11 @@
    "diff": -79,
    "ppg": 9.7,
    "leagueRank": 77,
-   "rating": -4,
+   "rating": -3.9,
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": -0.9,
-   "strengthOfOpponents": 2,
+   "strengthOfOpponents": 2.1,
    "playerId": "988636eb-4604-44d6-af70-2732b787ec2a",
    "ratingStart": -1.9
   }
@@ -3718,8 +3747,8 @@
    "power": 2.4,
    "powerRank": 1,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "South",
+   "podName": "Central / North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3748,8 +3777,8 @@
    "power": 1.1,
    "powerRank": 2,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "South",
+   "podName": "Central / North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3776,10 +3805,10 @@
    "diff": 55,
    "gameDiff": 8,
    "power": 0,
-   "powerRank": 4,
+   "powerRank": 1,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "Central",
+   "podName": "Central / North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3806,10 +3835,10 @@
    "diff": -21,
    "gameDiff": 2,
    "power": -0.1,
-   "powerRank": 5,
+   "powerRank": 2,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "North",
+   "podName": "Central / North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3836,10 +3865,10 @@
    "diff": 21,
    "gameDiff": -2,
    "power": 0.1,
-   "powerRank": 3,
+   "powerRank": 1,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "North",
+   "podName": "Central / North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3866,10 +3895,10 @@
    "diff": -55,
    "gameDiff": -8,
    "power": -0.8,
-   "powerRank": 8,
+   "powerRank": 2,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "Central",
+   "podName": "Central / North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3896,10 +3925,10 @@
    "diff": -103,
    "gameDiff": -20,
    "power": -0.4,
-   "powerRank": 6,
+   "powerRank": 3,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "South",
+   "podName": "Central / North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3926,10 +3955,10 @@
    "diff": -200,
    "gameDiff": -24,
    "power": -0.5,
-   "powerRank": 7,
+   "powerRank": 3,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "North",
+   "podName": "Central / North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3957,8 +3986,8 @@
    "gameDiff": 0,
    "power": null,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "Central",
+   "podName": "Central / North / South",
    "fmt": {
     "mixed": [
      0,
@@ -6389,12 +6418,16 @@
     {
      "t": "female",
      "h": [
-      "Serena Martz",
+      "Amy Chrebet",
       "Angela Luo"
      ],
      "a": [
       "Danielle Burgess",
       "Sarah Law"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
@@ -6411,12 +6444,16 @@
     {
      "t": "female",
      "h": [
-      "Serena Martz",
+      "Amy Chrebet",
       "Erica Rosenberg"
      ],
      "a": [
       "Mackenzi Furlong",
       "Jill Delpozzo"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
@@ -6474,12 +6511,16 @@
     {
      "t": "female",
      "h": [
-      "Serena Martz",
+      "Amy Chrebet",
       "Emily Reckenbeil"
      ],
      "a": [
       "Danielle Burgess",
       "Jill Delpozzo"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
@@ -6530,12 +6571,16 @@
     {
      "t": "female",
      "h": [
-      "Serena Martz",
+      "Amy Chrebet",
       "Jodie Bennett"
      ],
      "a": [
       "Kaleigh Tierney",
       "Joanne Na"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
@@ -6563,7 +6608,7 @@
     {
      "t": "female",
      "h": [
-      "Serena Martz",
+      "Amy Chrebet",
       "Christa Phillips"
      ],
      "a": [
@@ -6571,7 +6616,7 @@
       "Danielle Burgess"
      ],
      "hSub": [
-      0,
+      1,
       1
      ]
     },
@@ -6667,7 +6712,7 @@
     {
      "t": "female",
      "h": [
-      "Serena Martz",
+      "Amy Chrebet",
       "Christa Phillips"
      ],
      "a": [
@@ -6675,7 +6720,7 @@
       "Joreen Sun"
      ],
      "hSub": [
-      0,
+      1,
       1
      ],
      "aSub": [
@@ -7892,6 +7937,14 @@
    "outsideSub": true
   },
   {
+   "name": "Amy Chrebet",
+   "playerId": "6f511e98-567a-4b33-8831-ed123f01f952",
+   "gender": "Female",
+   "team": "The Club at Marlboro",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Christa Phillips",
    "playerId": "7477b471-93f8-438f-9266-69bad2054cd9",
    "gender": "Female",
@@ -8000,7 +8053,7 @@
   "matchesPlayed": 4,
   "provisionalMatches": 0,
   "weeks": "1",
-  "totalPlayers": 125,
+  "totalPlayers": 126,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -8027,12 +8080,52 @@
   "seasonStatus": "current",
   "singleGender": "Female",
   "podCount": 1,
-  "podNames": null,
-  "podSource": "schedule",
-  "reportedPods": null
+  "podNames": [
+   "Central / North / South"
+  ],
+  "podSource": "api",
+  "reportedPods": [
+   "Central",
+   "North",
+   "South"
+  ],
+  "podMismatch": {
+   "crossPodMatchups": 9,
+   "totalMatchups": 36,
+   "reported": {
+    "South": [
+     "Bounce Malvern",
+     "Bounce Philly",
+     "Pickle House"
+    ],
+    "Central": [
+     "Jersey Pickleball Club",
+     "Pickleball Kingdom Tinton Falls",
+     "The Club at Marlboro"
+    ],
+    "North": [
+     "Allstar Pickler",
+     "Montville",
+     "Premiere"
+    ]
+   },
+   "schedule": {
+    "Pod 1": [
+     "Allstar Pickler",
+     "Bounce Malvern",
+     "Bounce Philly",
+     "Jersey Pickleball Club",
+     "Montville",
+     "Pickle House",
+     "Pickleball Kingdom Tinton Falls",
+     "Premiere",
+     "The Club at Marlboro"
+    ]
+   }
+  }
  }
 };
-  DATA.meta.asOf = "2026-12-17T02:41:44.060Z";
+  DATA.meta.asOf = "2026-12-17T20:41:39.484Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a0d5ca8d"] = DATA;

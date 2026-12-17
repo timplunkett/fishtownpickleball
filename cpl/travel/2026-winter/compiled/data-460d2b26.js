@@ -447,7 +447,7 @@
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": 1.5,
-   "strengthOfOpponents": -2.6,
+   "strengthOfOpponents": -2.7,
    "playerId": "d324c1b4-fb13-47d4-b380-f8427448308a",
    "ratingStart": 0.8
   },
@@ -506,7 +506,7 @@
    "rating": 2,
    "ratingGames": 7,
    "confidence": 35,
-   "strengthOfPartners": 1.8,
+   "strengthOfPartners": 1.7,
    "strengthOfOpponents": -1.1,
    "playerId": "39d80b41-0804-4cc7-b92f-b225849bb720",
    "ratingStart": 0.9
@@ -899,7 +899,7 @@
    "strengthOfPartners": -1,
    "strengthOfOpponents": -0.2,
    "playerId": "267e7e05-addf-4fa7-aa02-5d2a7e0ff990",
-   "ratingStart": 1.7
+   "ratingStart": 1.6
   },
   {
    "name": "Hoa Le",
@@ -2955,7 +2955,7 @@
    "diff": -4,
    "ppg": 18,
    "leagueRank": 106,
-   "rating": -0.6,
+   "rating": -0.7,
    "ratingGames": 4,
    "confidence": 29,
    "strengthOfPartners": 1.4,
@@ -4063,13 +4063,13 @@
    "diff": -6,
    "ppg": 17.2,
    "leagueRank": 135,
-   "rating": 0.3,
+   "rating": 0.2,
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": -0.4,
    "strengthOfOpponents": -0.1,
    "playerId": "f9ce79b2-05e6-4e28-bd42-ebfd824fa453",
-   "ratingStart": 1.1
+   "ratingStart": 1
   },
   {
    "name": "Susan Gersh",

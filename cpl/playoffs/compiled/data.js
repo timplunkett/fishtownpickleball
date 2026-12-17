@@ -79,10 +79,10 @@ window.CPL_PLAYOFFS = {
    "slug": "a0d5ca8d",
    "division": "4.0 Womens",
    "teams": 9,
-   "asOf": "2026-12-17T02:41:44.060Z",
+   "asOf": "2026-12-17T20:41:39.484Z",
    "stage": "regular",
    "regular": {"played":4,"total":36,"times":["2026-12-17T19:00:00","2026-12-17T19:30:00","2027-01-07T19:30:00","2027-01-07T19:45:00","2027-01-14T19:00:00","2027-01-14T19:30:00","2027-01-21T19:30:00","2027-01-21T19:45:00","2027-01-28T19:00:00","2027-01-28T19:30:00","2027-02-04T19:30:00","2027-02-04T19:45:00","2027-02-11T19:00:00","2027-02-11T19:30:00","2027-02-11T19:45:00","2027-02-18T19:00:00","2027-02-18T19:30:00"]},
-   "leaders": [{"label":null,"teams":[{"name":"Pickle House","w":1,"l":0,"pw":1,"pl":0},{"name":"Bounce Malvern","w":1,"l":0,"pw":1,"pl":0},{"name":"The Club at Marlboro","w":1,"l":0,"pw":1,"pl":0},{"name":"Montville","w":1,"l":0,"pw":1,"pl":0}]}]
+   "leaders": [{"label":"Central","teams":[{"name":"The Club at Marlboro","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickleball Kingdom Tinton Falls","w":0,"l":1,"pw":0,"pl":1},{"name":"Jersey Pickleball Club","w":0,"l":0,"pw":0,"pl":0}]},{"label":"North","teams":[{"name":"Montville","w":1,"l":0,"pw":1,"pl":0},{"name":"Premiere","w":0,"l":1,"pw":0,"pl":1},{"name":"Allstar Pickler","w":0,"l":1,"pw":0,"pl":0}]},{"label":"South","teams":[{"name":"Bounce Malvern","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickle House","w":1,"l":0,"pw":0,"pl":0},{"name":"Bounce Philly","w":0,"l":1,"pw":0,"pl":1}]}]
   },
   {
    "season": "2026-fall",
