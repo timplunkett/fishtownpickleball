@@ -195,6 +195,22 @@
   // (cpl.favorites.v1); this box only reads it back and lets the reader
   // remove a row without having to go find the star again.
   var FAVORITE_TYPE_LABELS = { division: 'Division', team: 'Team', player: 'Player' };
+
+  // The weekday a starred division or team plays on, looked up in the catalog
+  // rather than captured at star time like the label: it is the division's
+  // schedule, not what anything was called, so there is no starred-then version
+  // to preserve — and a lookup lights it up for favorites starred before the
+  // catalog carried it. Both ids name their division as
+  // <type>:<league>:<season>:<slug>[:<team>] (teamFavoriteId and
+  // renderDivisionFavoriteButton in app.js). A player has no one division —
+  // the id is the person, starred from whichever roster — so gets no day.
+  function favoriteDay(favorite) {
+    if (favorite.type !== 'division' && favorite.type !== 'team') return '';
+    var parts = String(favorite.id || '').split(':');
+    if (parts.length < 4 || !shared.catalogDivision) return '';
+    var division = shared.catalogDivision(parts[1], parts[2], parts[3]);
+    return (division && division.typicalDay) || '';
+  }
   var FAVORITES_SHOWN = 5;
 
   function renderFavoritesBox() {
@@ -222,8 +238,15 @@
       // than one division — so the context app.js captured at favorite-time
       // is what disambiguates it here, where there's no dataset loaded to look
       // it up fresh.
-      var metaHtml = favorite.context
-        ? '<span class="favorites-list-meta">' + escapeHtml(favorite.context) + '</span>'
+      //
+      // The day gets its own span so a long context truncates without taking
+      // the day with it.
+      var day = favoriteDay(favorite);
+      var metaHtml = favorite.context || day
+        ? '<span class="favorites-list-meta">' +
+          (favorite.context ? '<span class="favorites-list-context">' + escapeHtml(favorite.context) + '</span>' : '') +
+          (day ? '<span class="favorites-list-day">' + escapeHtml(day) + '</span>' : '') +
+          '</span>'
         : '';
       return '<li>' +
         '<a class="favorites-list-link" href="' + escapeHtml(favorite.href || '#') + '">' +

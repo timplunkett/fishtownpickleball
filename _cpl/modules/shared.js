@@ -745,6 +745,11 @@
     return catalogSeasons(leagueKey).find((season) => season.slug === seasonSlug) || null;
   }
 
+  function catalogDivision(leagueKey, seasonSlug, divisionSlug) {
+    const season = catalogSeason(leagueKey, seasonSlug);
+    return season ? season.divisions.find((division) => division && division.slug === divisionSlug) || null : null;
+  }
+
   // The season a league is playing now, falling back to its newest season when
   // every season is archived — a league that has wound down still has to be
   // reachable, and the archive is all there is to reach.
@@ -994,6 +999,7 @@
   return {
     escapeHtml,
     catalogCurrentSeason,
+    catalogDivision,
     catalogLeague,
     catalogLeagues,
     catalogSeason,

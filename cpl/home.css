@@ -234,16 +234,31 @@ option { font-weight: 400; color: var(--txt); background: #1c2430; }
   white-space: nowrap;
 }
 
-/* Only present for a team or player — the division a team plays in or a
-   player's team + division, so "Bounce Philly" twice in the list still reads
-   as two different teams. A division's own label already names its league,
-   so it never gets one (see favorite.context in home.js). */
+/* The context is only present for a team or player — the division a team
+   plays in or a player's team + division, so "Bounce Philly" twice in the list
+   still reads as two different teams. A division's own label already names
+   its league, so it never gets one (see favorite.context in home.js). The day
+   is a division or team's match day, from the catalog; it never shrinks, so a
+   long context ellipsizes before the day is cut. */
 .favorites-list-meta {
+  display: flex;
+  min-width: 0;
   font-size: .72rem;
   color: var(--mut);
+  white-space: nowrap;
+}
+
+.favorites-list-context {
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
-  white-space: nowrap;
+}
+
+.favorites-list-day { flex: none; }
+
+.favorites-list-context + .favorites-list-day::before {
+  content: '·';
+  margin: 0 .4em;
 }
 
 /* Not .app-link: a favorites row's own link already carries the site's

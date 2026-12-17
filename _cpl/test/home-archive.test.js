@@ -109,7 +109,7 @@ function makeDocument(ids) {
   };
 }
 
-function runPage(file, { catalog, ids, playoffs, hash = '', search = '', hidden = [] } = {}) {
+function runPage(file, { catalog, ids, playoffs, hash = '', search = '', hidden = [], storage = {} } = {}) {
   const document = makeDocument(ids);
   // Elements the markup ships hidden, so a test can tell "the page showed it"
   // from "nothing touched it".
@@ -132,6 +132,11 @@ function runPage(file, { catalog, ids, playoffs, hash = '', search = '', hidden 
     requestAnimationFrame: (fn) => frames.push(fn),
     history: { replaceState(_state, _title, url) { replaced.push(url); } },
     scrollTo: (options) => scrolled.push(options),
+    // Seeded per test: the Favorites box reads cpl.favorites.v1 back from here.
+    localStorage: {
+      getItem: (key) => (Object.prototype.hasOwnProperty.call(storage, key) ? storage[key] : null),
+      setItem: (key, value) => { storage[key] = String(value); },
+    },
   };
   context.window = context;
   context.globalThis = context;
@@ -238,6 +243,101 @@ const HOME_IDS = [
 function runHome(catalog) {
   return runPage(path.join(CPL, 'home.js'), { catalog, ids: HOME_IDS, hidden: ['now-empty', 'now-playoffs'] });
 }
+
+// --- The landing page's Favorites box --------------------------------------
+
+// The catalog carries each division's match day; BOTH_LIVE's divisions get one
+// apiece here so the Favorites box has something to look up.
+const WITH_DAYS = JSON.parse(JSON.stringify(BOTH_LIVE));
+WITH_DAYS.leagues[0].seasons[0].divisions[0].typicalDay = 'Thursdays';
+WITH_DAYS.leagues[0].seasons[0].divisions[1].typicalDay = 'Mondays';
+WITH_DAYS.leagues[1].seasons[0].divisions[0].typicalDay = 'Wednesdays';
+
+function runHomeWithFavorites(catalog, favorites) {
+  const storage = { 'cpl.favorites.v1': JSON.stringify(favorites) };
+  return runPage(path.join(CPL, 'home.js'), {
+    catalog,
+    ids: [...HOME_IDS, 'favorites-panel', 'favorites-summary', 'favorites-list'],
+    hidden: ['now-empty', 'now-playoffs', 'favorites-panel'],
+    storage,
+  });
+}
+
+// One <li> per favorite, keyed by label, holding its meta span's two parts.
+function favoriteRows(app) {
+  return [...app.el('favorites-list').innerHTML.matchAll(/<li>([\s\S]*?)<\/li>/g)].map(([, row]) => ({
+    label: /favorites-list-label">([^<]*)</.exec(row)[1],
+    context: (/favorites-list-context">([^<]*)</.exec(row) || [])[1],
+    day: (/favorites-list-day">([^<]*)</.exec(row) || [])[1],
+    hasMeta: row.includes('favorites-list-meta'),
+  }));
+}
+
+test('a starred team shows its division and, separately, the day it plays', () => {
+  const app = runHomeWithFavorites(WITH_DAYS, {
+    team: [{ id: 'team:travel:2026-fall:bbbb2222:bounce-philly', label: 'Bounce Philly', context: 'Cross Club League 4.5 Mens', addedAt: 1 }],
+  });
+  assert.deepEqual(favoriteRows(app), [
+    { label: 'Bounce Philly', context: 'Cross Club League 4.5 Mens', day: 'Mondays', hasMeta: true },
+  ]);
+});
+
+test('a starred division gets a meta line holding only its day', () => {
+  const app = runHomeWithFavorites(WITH_DAYS, {
+    division: [{ id: 'division:local:2026-summer:cccc3333', label: 'Bounce - Philly 3.5 - 4.0', addedAt: 1 }],
+  });
+  assert.deepEqual(favoriteRows(app), [
+    { label: 'Bounce - Philly 3.5 - 4.0', context: undefined, day: 'Wednesdays', hasMeta: true },
+  ]);
+});
+
+// The id is the person, not a roster spot, so there is no one division to ask.
+test('a starred player gets no day', () => {
+  const app = runHomeWithFavorites(WITH_DAYS, {
+    player: [{ id: 'player:12345', label: 'Pat Smith', context: 'Bounce Philly — Cross Club League 3.5', addedAt: 1 }],
+  });
+  assert.deepEqual(favoriteRows(app), [
+    { label: 'Pat Smith', context: 'Bounce Philly — Cross Club League 3.5', day: undefined, hasMeta: true },
+  ]);
+});
+
+test('a division the catalog has no day for, or no longer lists, shows none', () => {
+  const app = runHomeWithFavorites(BOTH_LIVE, {
+    division: [
+      { id: 'division:travel:2026-fall:aaaa1111', label: 'Cross Club League 3.5', addedAt: 2 },
+      { id: 'division:travel:2024-fall:gone0000', label: 'Cross Club League 3.0', addedAt: 1 },
+    ],
+  });
+  assert.deepEqual(favoriteRows(app), [
+    { label: 'Cross Club League 3.5', context: undefined, day: undefined, hasMeta: false },
+    { label: 'Cross Club League 3.0', context: undefined, day: undefined, hasMeta: false },
+  ]);
+});
+
+// The catalog reads the day back out of each data file with a regex rather than
+// executing a multi-megabyte script, so pin it against what the compiler writes —
+// including a same-named key further down that must not be mistaken for meta's.
+test('the catalog reads a division\'s match day back out of its data file', () => {
+  const os = require('node:os');
+  const { writeDataScript } = require('../modules/compiler');
+  const { readCompiledTypicalDay } = require('../modules/catalog');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cpl-typical-day-'));
+  try {
+    writeDataScript(path.join(dir, 'data-aaaa1111.js'), {
+      teams: [{ name: 'Decoy', extra: { typicalDay: 'Fridays' } }],
+      meta: { asOf: '2026-01-01T00:00:00Z', divisionSlug: 'aaaa1111', typicalDay: 'Thursdays' },
+    });
+    writeDataScript(path.join(dir, 'data-bbbb2222.js'), {
+      teams: [{ name: 'Decoy', extra: { typicalDay: 'Fridays' } }],
+      meta: { divisionSlug: 'bbbb2222', typicalDay: null },
+    });
+    assert.equal(readCompiledTypicalDay(dir, 'aaaa1111'), 'Thursdays');
+    assert.equal(readCompiledTypicalDay(dir, 'bbbb2222'), '');
+    assert.equal(readCompiledTypicalDay(dir, 'missing0'), '');
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
 
 // --- The landing page's Now playing box ------------------------------------
 

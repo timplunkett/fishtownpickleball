@@ -114,6 +114,18 @@ function readCompiledHasBracket(outDir, slug) {
   return !!match && !match[1];
 }
 
+// The weekday a division mostly plays on ("Thursdays"), read off its data file
+// the same way: writeDataScript indents one space per level, so DATA.meta's
+// keys each start a line at two spaces, computeTypicalDay's among them. The landing page's Favorites box shows it beside a starred team
+// or division, and the catalog is the one file that page loads. A division with
+// nothing scheduled writes null, which this leaves out.
+function readCompiledTypicalDay(outDir, slug) {
+  const dataPath = path.join(outDir, `data-${slug}.js`);
+  if (!fs.existsSync(dataPath)) return '';
+  const match = /^ {2}"typicalDay": ("(?:[^"\\]|\\.)*")/m.exec(fs.readFileSync(dataPath, 'utf8'));
+  return match ? JSON.parse(match[1]) : '';
+}
+
 // The playerId → rating lookup for a division this run did not recompile,
 // recovered the same way readCompiledAsOf recovers its timestamp: from the
 // data file already on disk rather than by re-deriving it from matchups.json.
@@ -166,6 +178,10 @@ function buildCatalog(rootDir, { asOfBySlug = new Map() } = {}) {
           divisionName: div.divisionName,
           ...(div.clubName ? { clubName: div.clubName } : {}),
           ...(() => {
+            const typicalDay = readCompiledTypicalDay(compiledDir, div.slug);
+            return typicalDay ? { typicalDay } : {};
+          })(),
+          ...(() => {
             const asOf = asOfBySlug.get(`${league}/${season.slug}/${div.slug}`)
               || readCompiledAsOf(compiledDir, div.slug);
             return asOf ? { asOf } : {};
@@ -213,6 +229,7 @@ module.exports = {
   eachLeagueSeason,
   readCompiledAsOf,
   readCompiledHasBracket,
+  readCompiledTypicalDay,
   readCompiledRatings,
   readLeagueSeasons,
   readSeasonDivisions,
