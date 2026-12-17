@@ -15,7 +15,7 @@ window.CPL_CATALOG = {
       {"slug":"8b1c2590","divisionName":"3.0 Mens","typicalDay":"Thursdays","asOf":"2026-12-17T02:41:54.976Z"},
       {"slug":"460d2b26","divisionName":"3.0 Womens","typicalDay":"Sundays","asOf":"2026-12-14T20:42:02.611Z"},
       {"slug":"27ab7236","divisionName":"3.5 Mens","typicalDay":"Tuesdays","asOf":"2026-12-16T14:41:46.669Z"},
-      {"slug":"09475e06","divisionName":"3.5 Womens","typicalDay":"Wednesdays","asOf":"2026-12-17T02:41:37.461Z"},
+      {"slug":"09475e06","divisionName":"3.5 Womens","typicalDay":"Wednesdays","asOf":"2026-12-17T06:12:20.314Z"},
       {"slug":"022234f5","divisionName":"4.0 Mens","typicalDay":"Mondays","asOf":"2026-12-15T08:41:54.495Z"},
       {"slug":"a0d5ca8d","divisionName":"4.0 Womens","typicalDay":"Thursdays","asOf":"2026-12-17T02:41:44.060Z"}
      ]
