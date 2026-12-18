@@ -125,9 +125,9 @@
       "weekNumber": 2,
       "homeTeamId": "66b2868d-5c48-432a-8cc2-9a55e07be5b2",
       "awayTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
+      "homePoints": 632,
+      "awayPoints": 595,
+      "endResult": "home",
       "scheduledTime": "2026-12-17T19:30:00",
       "homeName": "Picklr Exton",
       "awayName": "Flemington"

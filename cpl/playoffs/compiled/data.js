@@ -9,10 +9,10 @@ window.CPL_PLAYOFFS = {
    "slug": "8b1c2590",
    "division": "3.0 Mens",
    "teams": 13,
-   "asOf": "2026-12-18T13:03:34.895Z",
+   "asOf": "2026-12-18T14:41:45.978Z",
    "stage": "regular",
-   "regular": {"played":10,"total":60,"times":["2026-12-10T19:00:00","2026-12-17T19:30:00","2027-01-07T19:00:00","2027-01-07T19:30:00","2027-01-14T19:00:00","2027-01-14T19:30:00","2027-01-14T19:45:00","2027-01-21T19:00:00","2027-01-21T19:30:00","2027-01-23T00:00:00","2027-01-28T19:00:00","2027-01-28T19:30:00","2027-01-28T19:45:00","2027-02-04T19:00:00","2027-02-04T19:30:00","2027-02-11T19:00:00","2027-02-11T19:30:00","2027-02-18T19:00:00","2027-02-18T19:30:00","2027-02-18T19:45:00"]},
-   "leaders": [{"label":"Northeast","teams":[{"name":"Jersey Pickleball Club","w":1,"l":0,"pw":1,"pl":0},{"name":"LBF Pickleball Amigos","w":1,"l":0,"pw":0,"pl":0},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":2,"pw":0,"pl":1}]},{"label":"Northwest","teams":[{"name":"Pickleball Kingdom Watchung","w":2,"l":0,"pw":1,"pl":0},{"name":"Montville","w":2,"l":0,"pw":2,"pl":0},{"name":"Pickleball Palace","w":0,"l":2,"pw":0,"pl":1},{"name":"LBF Pickleball Buddies","w":0,"l":2,"pw":0,"pl":2}]},{"label":"South","teams":[{"name":"Flemington","w":1,"l":0,"pw":1,"pl":0},{"name":"Players Courtyard","w":1,"l":0,"pw":1,"pl":0},{"name":"Dill Dinkers Newport","w":1,"l":1,"pw":1,"pl":1},{"name":"Pickleball Kingdom Hamilton","w":1,"l":1,"pw":1,"pl":1}]}]
+   "regular": {"played":11,"total":60,"times":["2026-12-10T19:00:00","2027-01-07T19:00:00","2027-01-07T19:30:00","2027-01-14T19:00:00","2027-01-14T19:30:00","2027-01-14T19:45:00","2027-01-21T19:00:00","2027-01-21T19:30:00","2027-01-23T00:00:00","2027-01-28T19:00:00","2027-01-28T19:30:00","2027-01-28T19:45:00","2027-02-04T19:00:00","2027-02-04T19:30:00","2027-02-11T19:00:00","2027-02-11T19:30:00","2027-02-18T19:00:00","2027-02-18T19:30:00","2027-02-18T19:45:00"]},
+   "leaders": [{"label":"Northeast","teams":[{"name":"Jersey Pickleball Club","w":1,"l":0,"pw":1,"pl":0},{"name":"LBF Pickleball Amigos","w":1,"l":0,"pw":0,"pl":0},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":2,"pw":0,"pl":1}]},{"label":"Northwest","teams":[{"name":"Pickleball Kingdom Watchung","w":2,"l":0,"pw":1,"pl":0},{"name":"Montville","w":2,"l":0,"pw":2,"pl":0},{"name":"Pickleball Palace","w":0,"l":2,"pw":0,"pl":1},{"name":"LBF Pickleball Buddies","w":0,"l":2,"pw":0,"pl":2}]},{"label":"South","teams":[{"name":"Picklr Exton","w":1,"l":0,"pw":1,"pl":0},{"name":"Players Courtyard","w":1,"l":0,"pw":1,"pl":0},{"name":"Dill Dinkers Newport","w":1,"l":1,"pw":1,"pl":1},{"name":"Flemington","w":1,"l":1,"pw":1,"pl":1}]}]
   },
   {
    "season": "2026-winter",
