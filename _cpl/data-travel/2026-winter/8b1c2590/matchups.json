@@ -113,9 +113,9 @@
       "weekNumber": 2,
       "homeTeamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "awayTeamId": "287c7f02-485c-45c4-ada9-9eb72f344d77",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
+      "homePoints": 663,
+      "awayPoints": 521,
+      "endResult": "home",
       "scheduledTime": "2026-12-17T19:30:00",
       "homeName": "Dill Dinkers Newport",
       "awayName": "Pickle House"
