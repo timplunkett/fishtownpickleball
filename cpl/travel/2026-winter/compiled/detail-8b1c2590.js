@@ -48,10 +48,55 @@
     "label": "2",
     "rating": 3.3,
     "confidence": 52,
-    "rank": 2,
+    "rank": 3,
     "ratingGames": 8,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": -2.2
+   }
+  ],
+  "partners": []
+ },
+ "0802bd55-cb97-4bf4-a326-9437b49202a7": {
+  "log": [
+   {
+    "week": 2,
+    "opp": "LBF Pickleball Buddies",
+    "homeAway": "A",
+    "w": 8,
+    "l": 0,
+    "gp": 8,
+    "pf": 168,
+    "pa": 96,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     8,
+     0
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 3.5,
+    "confidence": 42,
+    "rank": 2,
+    "ratingGames": 8,
+    "strengthOfPartners": 1.6,
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": []
@@ -92,11 +137,56 @@
     "seq": 1,
     "label": "2",
     "rating": 1.6,
-    "confidence": 33,
-    "rank": 22,
+    "confidence": 34,
+    "rank": 26,
     "ratingGames": 6,
     "strengthOfPartners": -1.3,
-    "strengthOfOpponents": -2.1
+    "strengthOfOpponents": -2
+   }
+  ],
+  "partners": []
+ },
+ "ee105674-dae7-4275-b99a-df2775178111": {
+  "log": [
+   {
+    "week": 2,
+    "opp": "LBF Pickleball Buddies",
+    "homeAway": "A",
+    "w": 6,
+    "l": 0,
+    "gp": 6,
+    "pf": 126,
+    "pa": 93,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     0
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 0.9,
+    "confidence": 37,
+    "rank": 41,
+    "ratingGames": 6,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": -1
    }
   ],
   "partners": []
@@ -129,6 +219,33 @@
     "teamGL": 12,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "LBF Pickleball Buddies",
+    "homeAway": "A",
+    "w": 7,
+    "l": 1,
+    "gp": 8,
+    "pf": 166,
+    "pa": 99,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     7,
+     1
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -147,15 +264,34 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 2.1,
-    "confidence": 41,
-    "rank": 11,
-    "ratingGames": 8,
-    "strengthOfPartners": 0.6,
-    "strengthOfOpponents": -1.2
+    "rating": 2.8,
+    "confidence": 58,
+    "rank": 6,
+    "ratingGames": 16,
+    "strengthOfPartners": 0.8,
+    "strengthOfOpponents": -1.4
    }
   ],
-  "partners": []
+  "partners": [
+   {
+    "pid": "6911ac70-9d4e-4e38-a483-30b4dbb1b292",
+    "name": "Mike Walters",
+    "n": 3,
+    "synergy": 1.5
+   },
+   {
+    "pid": "3383dc77-6aed-499b-ac62-cefafa3b8e90",
+    "name": "Todd Baron",
+    "n": 4,
+    "synergy": 0.8
+   },
+   {
+    "pid": "6270ce6c-5c21-44ea-a042-d7cd453f9e8a",
+    "name": "Parvesh Kopparapu",
+    "n": 4,
+    "synergy": 0
+   }
+  ]
  },
  "d84632f4-bec0-4399-8b04-64c6ea340362": {
   "log": [
@@ -205,122 +341,10 @@
     "label": "2",
     "rating": 1.7,
     "confidence": 37,
-    "rank": 17,
+    "rank": 20,
     "ratingGames": 8,
     "strengthOfPartners": 1,
     "strengthOfOpponents": -1.6
-   }
-  ],
-  "partners": []
- },
- "2b5ef7ee-a894-44c4-bc05-180b5d913ee0": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Montville",
-    "homeAway": "A",
-    "w": 7,
-    "l": 1,
-    "gp": 8,
-    "pf": 166,
-    "pa": 128,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     7,
-     1
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 15,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 3.1,
-    "confidence": 38,
-    "rank": 3,
-    "ratingGames": 8,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.4
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 3,
-    "confidence": 41,
-    "rank": 3,
-    "ratingGames": 8,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.2
-   }
-  ],
-  "partners": []
- },
- "3383dc77-6aed-499b-ac62-cefafa3b8e90": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Kingdom Hillsborough",
-    "homeAway": "A",
-    "w": 6,
-    "l": 1,
-    "gp": 7,
-    "pf": 142,
-    "pa": 92,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     6,
-     1
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.5,
-    "confidence": 36,
-    "rank": 17,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.9,
-    "strengthOfOpponents": -1.5
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 1.1,
-    "confidence": 38,
-    "rank": 35,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.7,
-    "strengthOfOpponents": -2
    }
   ],
   "partners": []
@@ -399,8 +423,8 @@
     "seq": 1,
     "label": "2",
     "rating": 1.8,
-    "confidence": 52,
-    "rank": 15,
+    "confidence": 53,
+    "rank": 18,
     "ratingGames": 14,
     "strengthOfPartners": 0.9,
     "strengthOfOpponents": 0.3
@@ -417,7 +441,7 @@
     "pid": "4dc234ca-c486-4a9f-adb5-0ab8e257379d",
     "name": "Jose Chariez",
     "n": 3,
-    "synergy": 0.6
+    "synergy": 0.5
    }
   ]
  },
@@ -467,11 +491,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.2,
+    "rating": 1.3,
     "confidence": 39,
-    "rank": 33,
+    "rank": 32,
     "ratingGames": 7,
-    "strengthOfPartners": 0.6,
+    "strengthOfPartners": 0.5,
     "strengthOfOpponents": -1.9
    }
   ],
@@ -523,12 +547,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 2.8,
+    "rating": 2.9,
     "confidence": 57,
     "rank": 4,
     "ratingGames": 7,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": -0.2
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": []
@@ -579,12 +603,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.7,
-    "confidence": 40,
-    "rank": 16,
+    "rating": 1.8,
+    "confidence": 42,
+    "rank": 19,
     "ratingGames": 7,
     "strengthOfPartners": 0.7,
-    "strengthOfOpponents": 0.3
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -635,12 +659,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 4.1,
+    "rating": 4.2,
     "confidence": 34,
     "rank": 1,
     "ratingGames": 6,
     "strengthOfPartners": 0.7,
-    "strengthOfOpponents": 0.3
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": []
@@ -682,7 +706,7 @@
     "label": "2",
     "rating": 2.7,
     "confidence": 34,
-    "rank": 6,
+    "rank": 8,
     "ratingGames": 6,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": 0.4
@@ -727,7 +751,7 @@
     "label": "2",
     "rating": 2.6,
     "confidence": 37,
-    "rank": 7,
+    "rank": 9,
     "ratingGames": 6,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": 0.9
@@ -783,7 +807,7 @@
     "label": "2",
     "rating": 2.2,
     "confidence": 35,
-    "rank": 10,
+    "rank": 12,
     "ratingGames": 6,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": -0.1
@@ -828,10 +852,10 @@
     "label": "2",
     "rating": -1,
     "confidence": 37,
-    "rank": 95,
+    "rank": 93,
     "ratingGames": 6,
     "strengthOfPartners": -0.1,
-    "strengthOfOpponents": -2.1
+    "strengthOfOpponents": -2
    }
   ],
   "partners": []
@@ -882,12 +906,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.6,
+    "rating": 1.9,
     "confidence": 31,
-    "rank": 23,
+    "rank": 17,
     "ratingGames": 6,
-    "strengthOfPartners": 1.3,
-    "strengthOfOpponents": 0.6
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": []
@@ -938,15 +962,111 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.4,
-    "confidence": 34,
-    "rank": 54,
+    "rating": 0.2,
+    "confidence": 37,
+    "rank": 57,
     "ratingGames": 6,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": -0.9
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": -1.2
    }
   ],
   "partners": []
+ },
+ "3383dc77-6aed-499b-ac62-cefafa3b8e90": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "A",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 142,
+    "pa": 92,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "LBF Pickleball Buddies",
+    "homeAway": "A",
+    "w": 5,
+    "l": 2,
+    "gp": 7,
+    "pf": 141,
+    "pa": 109,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     2
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 1.5,
+    "confidence": 36,
+    "rank": 17,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.9,
+    "strengthOfOpponents": -1.5
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 0.8,
+    "confidence": 55,
+    "rank": 42,
+    "ratingGames": 14,
+    "strengthOfPartners": 1.5,
+    "strengthOfOpponents": -1.5
+   }
+  ],
+  "partners": [
+   {
+    "pid": "451b42bb-a359-47ed-a5e6-45a2212aa949",
+    "name": "Robert De Notaristefani",
+    "n": 4,
+    "synergy": 0.8
+   },
+   {
+    "pid": "6a920cba-2ad9-47c0-b07a-450fc6e0b311",
+    "name": "Jimmy Ruban",
+    "n": 3,
+    "synergy": -0.5
+   }
+  ]
  },
  "7ca5a039-420c-4a5b-8721-c87b378b9a5f": {
   "log": [
@@ -996,66 +1116,10 @@
     "label": "2",
     "rating": 1.1,
     "confidence": 32,
-    "rank": 36,
+    "rank": 37,
     "ratingGames": 8,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": -0.8
-   }
-  ],
-  "partners": []
- },
- "6270ce6c-5c21-44ea-a042-d7cd453f9e8a": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Kingdom Hillsborough",
-    "homeAway": "A",
-    "w": 6,
-    "l": 2,
-    "gp": 8,
-    "pf": 159,
-    "pa": 137,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     6,
-     2
-    ],
-    "cl": [
-     2,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.2,
-    "confidence": 40,
-    "rank": 44,
-    "ratingGames": 8,
-    "strengthOfPartners": 1.1,
-    "strengthOfOpponents": -0.4
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 0.4,
-    "confidence": 42,
-    "rank": 50,
-    "ratingGames": 8,
-    "strengthOfPartners": 1,
-    "strengthOfOpponents": -0.2
    }
   ],
   "partners": []
@@ -1108,7 +1172,7 @@
     "label": "2",
     "rating": -0.5,
     "confidence": 42,
-    "rank": 80,
+    "rank": 79,
     "ratingGames": 8,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": 0.2
@@ -1162,67 +1226,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 2.7,
-    "confidence": 38,
-    "rank": 5,
+    "rating": 2.8,
+    "confidence": 40,
+    "rank": 7,
     "ratingGames": 7,
     "strengthOfPartners": 0,
-    "strengthOfOpponents": 0.1
-   }
-  ],
-  "partners": []
- },
- "21277f01-5086-42c3-a156-c7b1a503e75b": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Kingdom Hillsborough",
-    "homeAway": "A",
-    "w": 5,
-    "l": 2,
-    "gp": 7,
-    "pf": 139,
-    "pa": 110,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     2
-    ],
-    "cl": [
-     1,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.9,
-    "confidence": 37,
-    "rank": 11,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.6,
-    "strengthOfOpponents": 0
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 2.1,
-    "confidence": 39,
-    "rank": 12,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.2
    }
   ],
@@ -1265,7 +1273,7 @@
     "label": "2",
     "rating": 1.2,
     "confidence": 38,
-    "rank": 34,
+    "rank": 36,
     "ratingGames": 7,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": -0.8
@@ -1363,62 +1371,6 @@
   ],
   "partners": []
  },
- "2a05bac5-f8e0-4e68-928e-bb0ac69f1921": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Palace",
-    "homeAway": "H",
-    "w": 5,
-    "l": 2,
-    "gp": 7,
-    "pf": 129,
-    "pa": 106,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     2
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.7,
-    "confidence": 36,
-    "rank": 33,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.3,
-    "strengthOfOpponents": -1
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 0.8,
-    "confidence": 37,
-    "rank": 42,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.3,
-    "strengthOfOpponents": -0.9
-   }
-  ],
-  "partners": []
- },
  "0d603ab7-cbc1-4ef5-85d3-70bbed8a97a2": {
   "log": [
    {
@@ -1456,66 +1408,10 @@
     "label": "2",
     "rating": 2.3,
     "confidence": 39,
-    "rank": 8,
+    "rank": 10,
     "ratingGames": 7,
     "strengthOfPartners": 0.9,
     "strengthOfOpponents": 1.1
-   }
-  ],
-  "partners": []
- },
- "76ad1c55-bbb8-4ea7-9ff4-7fa3f1c96f3f": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Montville",
-    "homeAway": "A",
-    "w": 5,
-    "l": 2,
-    "gp": 7,
-    "pf": 137,
-    "pa": 121,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     2
-    ],
-    "cl": [
-     2,
-     0
-    ],
-    "teamRes": "L",
-    "teamGW": 15,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.1,
-    "confidence": 40,
-    "rank": 26,
-    "ratingGames": 7,
-    "strengthOfPartners": 0,
-    "strengthOfOpponents": 0.2
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 1,
-    "confidence": 41,
-    "rank": 38,
-    "ratingGames": 7,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0
    }
   ],
   "partners": []
@@ -1566,11 +1462,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.4,
-    "confidence": 39,
-    "rank": 28,
+    "rating": 1.6,
+    "confidence": 40,
+    "rank": 25,
     "ratingGames": 7,
-    "strengthOfPartners": 0.9,
+    "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.8
    }
   ],
@@ -1649,12 +1545,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.5,
-    "confidence": 49,
-    "rank": 26,
+    "rating": 1.2,
+    "confidence": 50,
+    "rank": 34,
     "ratingGames": 10,
-    "strengthOfPartners": 0.3,
-    "strengthOfOpponents": -0.7
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": -1
    }
   ],
   "partners": []
@@ -1732,12 +1628,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.2,
-    "confidence": 48,
-    "rank": 61,
+    "rating": -0.1,
+    "confidence": 49,
+    "rank": 68,
     "ratingGames": 10,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -0.8
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": -1.1
    }
   ],
   "partners": [
@@ -1824,7 +1720,7 @@
     "label": "2",
     "rating": 2.2,
     "confidence": 60,
-    "rank": 9,
+    "rank": 11,
     "ratingGames": 16,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.2
@@ -1842,6 +1738,210 @@
     "name": "Thomas Davis",
     "n": 4,
     "synergy": -0.9
+   }
+  ]
+ },
+ "6270ce6c-5c21-44ea-a042-d7cd453f9e8a": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "A",
+    "w": 6,
+    "l": 2,
+    "gp": 8,
+    "pf": 159,
+    "pa": 137,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     2
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "LBF Pickleball Buddies",
+    "homeAway": "A",
+    "w": 5,
+    "l": 3,
+    "gp": 8,
+    "pf": 150,
+    "pa": 141,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     3
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.2,
+    "confidence": 40,
+    "rank": 44,
+    "ratingGames": 8,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": -0.4
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 0,
+    "confidence": 59,
+    "rank": 63,
+    "ratingGames": 16,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": -0.3
+   }
+  ],
+  "partners": [
+   {
+    "pid": "451b42bb-a359-47ed-a5e6-45a2212aa949",
+    "name": "Robert De Notaristefani",
+    "n": 4,
+    "synergy": 0
+   },
+   {
+    "pid": "21277f01-5086-42c3-a156-c7b1a503e75b",
+    "name": "Kenneth Margolin",
+    "n": 4,
+    "synergy": -0.2
+   },
+   {
+    "pid": "8cb65d71-32c7-4195-b605-49653fa57a86",
+    "name": "Poo Lin",
+    "n": 4,
+    "synergy": -0.2
+   }
+  ]
+ },
+ "21277f01-5086-42c3-a156-c7b1a503e75b": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "A",
+    "w": 5,
+    "l": 2,
+    "gp": 7,
+    "pf": 139,
+    "pa": 110,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     2
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "LBF Pickleball Buddies",
+    "homeAway": "A",
+    "w": 5,
+    "l": 3,
+    "gp": 8,
+    "pf": 161,
+    "pa": 136,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     3
+    ],
+    "cl": [
+     2,
+     2
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 1.9,
+    "confidence": 37,
+    "rank": 11,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 0
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 2,
+    "confidence": 57,
+    "rank": 14,
+    "ratingGames": 15,
+    "strengthOfPartners": 0.9,
+    "strengthOfOpponents": 0.1
+   }
+  ],
+  "partners": [
+   {
+    "pid": "6a920cba-2ad9-47c0-b07a-450fc6e0b311",
+    "name": "Jimmy Ruban",
+    "n": 4,
+    "synergy": 0.7
+   },
+   {
+    "pid": "6270ce6c-5c21-44ea-a042-d7cd453f9e8a",
+    "name": "Parvesh Kopparapu",
+    "n": 4,
+    "synergy": -0.2
+   },
+   {
+    "pid": "6911ac70-9d4e-4e38-a483-30b4dbb1b292",
+    "name": "Mike Walters",
+    "n": 3,
+    "synergy": -2.2
    }
   ]
  },
@@ -1893,7 +1993,7 @@
     "label": "2",
     "rating": 1.7,
     "confidence": 36,
-    "rank": 19,
+    "rank": 22,
     "ratingGames": 6,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.1
@@ -1947,11 +2047,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.4,
+    "rating": 0.5,
     "confidence": 36,
-    "rank": 52,
+    "rank": 49,
     "ratingGames": 6,
-    "strengthOfPartners": 1.7,
+    "strengthOfPartners": 1.3,
     "strengthOfOpponents": -0.2
    }
   ],
@@ -2032,10 +2132,10 @@
     "label": "2",
     "rating": 1.5,
     "confidence": 52,
-    "rank": 25,
+    "rank": 28,
     "ratingGames": 12,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.2
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": []
@@ -2086,12 +2186,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.6,
+    "rating": 1.9,
     "confidence": 36,
-    "rank": 21,
+    "rank": 16,
     "ratingGames": 6,
-    "strengthOfPartners": 0.8,
-    "strengthOfOpponents": 0.2
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": []
@@ -2133,7 +2233,7 @@
     "label": "2",
     "rating": -2.3,
     "confidence": 30,
-    "rank": 115,
+    "rank": 117,
     "ratingGames": 6,
     "strengthOfPartners": 0.9,
     "strengthOfOpponents": -2.3
@@ -2187,12 +2287,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0,
+    "rating": -0.2,
     "confidence": 51,
-    "rank": 66,
+    "rank": 69,
     "ratingGames": 6,
     "strengthOfPartners": 1.3,
-    "strengthOfOpponents": -0.7
+    "strengthOfOpponents": -0.8
    }
   ],
   "partners": []
@@ -2234,7 +2334,7 @@
     "label": "2",
     "rating": -0.9,
     "confidence": 35,
-    "rank": 93,
+    "rank": 91,
     "ratingGames": 6,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": -1.7
@@ -2281,8 +2381,8 @@
     "confidence": 38,
     "rank": 13,
     "ratingGames": 6,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": 0.5
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": []
@@ -2324,7 +2424,7 @@
     "label": "2",
     "rating": 1.7,
     "confidence": 36,
-    "rank": 18,
+    "rank": 21,
     "ratingGames": 6,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.6
@@ -2380,7 +2480,7 @@
     "label": "2",
     "rating": 0.4,
     "confidence": 37,
-    "rank": 51,
+    "rank": 50,
     "ratingGames": 6,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 0.4
@@ -2463,7 +2563,7 @@
     "label": "2",
     "rating": 1.5,
     "confidence": 55,
-    "rank": 24,
+    "rank": 27,
     "ratingGames": 14,
     "strengthOfPartners": 1.1,
     "strengthOfOpponents": 0.6
@@ -2551,12 +2651,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.6,
-    "confidence": 47,
-    "rank": 48,
+    "rating": 0.1,
+    "confidence": 50,
+    "rank": 60,
     "ratingGames": 11,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": -0.4
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": -0.9
    }
   ],
   "partners": [
@@ -2641,12 +2741,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.1,
-    "confidence": 67,
-    "rank": 64,
+    "rating": -0.3,
+    "confidence": 68,
+    "rank": 72,
     "ratingGames": 11,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": 0.1
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": []
@@ -2699,7 +2799,7 @@
     "label": "2",
     "rating": 1.2,
     "confidence": 41,
-    "rank": 32,
+    "rank": 35,
     "ratingGames": 8,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -1.8
@@ -2763,6 +2863,102 @@
   ],
   "partners": []
  },
+ "2b5ef7ee-a894-44c4-bc05-180b5d913ee0": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 7,
+    "l": 1,
+    "gp": 8,
+    "pf": 166,
+    "pa": 128,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     7,
+     1
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Watchung",
+    "homeAway": "H",
+    "w": 3,
+    "l": 5,
+    "gp": 8,
+    "pf": 142,
+    "pa": 145,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     5
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 8,
+    "teamGL": 24,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 3.1,
+    "confidence": 38,
+    "rank": 3,
+    "ratingGames": 8,
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": 0.4
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 2.8,
+    "confidence": 58,
+    "rank": 5,
+    "ratingGames": 16,
+    "strengthOfPartners": -0.4,
+    "strengthOfOpponents": 0.7
+   }
+  ],
+  "partners": [
+   {
+    "pid": "c708c5a0-0724-4c90-bba9-7ef0b8b3c409",
+    "name": "Thomas Kwok",
+    "n": 4,
+    "synergy": 1.5
+   },
+   {
+    "pid": "76ad1c55-bbb8-4ea7-9ff4-7fa3f1c96f3f",
+    "name": "Jonathan Weisbrod",
+    "n": 4,
+    "synergy": 1.2
+   }
+  ]
+ },
  "ae373c3b-ec05-453c-8a3a-7c6bbcbf4df7": {
   "log": [
    {
@@ -2810,11 +3006,11 @@
     "seq": 1,
     "label": "2",
     "rating": 1.4,
-    "confidence": 43,
-    "rank": 27,
+    "confidence": 44,
+    "rank": 29,
     "ratingGames": 8,
-    "strengthOfPartners": -0.4,
-    "strengthOfOpponents": 0.3
+    "strengthOfPartners": -0.7,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": []
@@ -2867,7 +3063,7 @@
     "label": "2",
     "rating": 0.2,
     "confidence": 41,
-    "rank": 62,
+    "rank": 56,
     "ratingGames": 8,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": -1
@@ -2912,13 +3108,109 @@
     "label": "2",
     "rating": 0.8,
     "confidence": 42,
-    "rank": 41,
+    "rank": 43,
     "ratingGames": 8,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.1
    }
   ],
   "partners": []
+ },
+ "6911ac70-9d4e-4e38-a483-30b4dbb1b292": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "A",
+    "w": 4,
+    "l": 4,
+    "gp": 8,
+    "pf": 140,
+    "pa": 136,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     4
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "LBF Pickleball Buddies",
+    "homeAway": "A",
+    "w": 5,
+    "l": 2,
+    "gp": 7,
+    "pf": 138,
+    "pa": 118,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     2
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0,
+    "confidence": 42,
+    "rank": 50,
+    "ratingGames": 8,
+    "strengthOfPartners": 0.8,
+    "strengthOfOpponents": -0.3
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -0.1,
+    "confidence": 59,
+    "rank": 65,
+    "ratingGames": 15,
+    "strengthOfPartners": 0.9,
+    "strengthOfOpponents": -0.6
+   }
+  ],
+  "partners": [
+   {
+    "pid": "451b42bb-a359-47ed-a5e6-45a2212aa949",
+    "name": "Robert De Notaristefani",
+    "n": 3,
+    "synergy": 1.5
+   },
+   {
+    "pid": "21277f01-5086-42c3-a156-c7b1a503e75b",
+    "name": "Kenneth Margolin",
+    "n": 3,
+    "synergy": -2.2
+   }
+  ]
  },
  "dba57d37-2d91-4c25-96ae-cbc287043db4": {
   "log": [
@@ -2966,12 +3258,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.3,
-    "confidence": 33,
-    "rank": 59,
+    "rating": 0.1,
+    "confidence": 34,
+    "rank": 62,
     "ratingGames": 5,
-    "strengthOfPartners": -0.2,
-    "strengthOfOpponents": -0.9
+    "strengthOfPartners": -0.4,
+    "strengthOfOpponents": -1.3
    }
   ],
   "partners": []
@@ -3011,12 +3303,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.4,
+    "rating": 1.3,
     "confidence": 30,
-    "rank": 29,
+    "rank": 33,
     "ratingGames": 5,
     "strengthOfPartners": 0.3,
-    "strengthOfOpponents": 0.5
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": []
@@ -3058,10 +3350,10 @@
     "label": "2",
     "rating": 0.8,
     "confidence": 32,
-    "rank": 44,
+    "rank": 45,
     "ratingGames": 5,
-    "strengthOfPartners": 0.6,
-    "strengthOfOpponents": 0.3
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": []
@@ -3103,7 +3395,7 @@
     "label": "2",
     "rating": 0.4,
     "confidence": 32,
-    "rank": 55,
+    "rank": 52,
     "ratingGames": 5,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": -0.3
@@ -3184,12 +3476,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.2,
-    "confidence": 53,
-    "rank": 60,
+    "rating": 0.1,
+    "confidence": 54,
+    "rank": 59,
     "ratingGames": 15,
     "strengthOfPartners": -0.7,
-    "strengthOfOpponents": 0.3
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -3198,6 +3490,108 @@
     "name": "Reuben Zilber",
     "n": 3,
     "synergy": 1.6
+   }
+  ]
+ },
+ "76ad1c55-bbb8-4ea7-9ff4-7fa3f1c96f3f": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 5,
+    "l": 2,
+    "gp": 7,
+    "pf": 137,
+    "pa": 121,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     2
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Watchung",
+    "homeAway": "H",
+    "w": 3,
+    "l": 4,
+    "gp": 7,
+    "pf": 130,
+    "pa": 129,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     4
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 8,
+    "teamGL": 24,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 1.1,
+    "confidence": 40,
+    "rank": 26,
+    "ratingGames": 7,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.2
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 1.6,
+    "confidence": 57,
+    "rank": 24,
+    "ratingGames": 14,
+    "strengthOfPartners": -0.8,
+    "strengthOfOpponents": 0.4
+   }
+  ],
+  "partners": [
+   {
+    "pid": "2b5ef7ee-a894-44c4-bc05-180b5d913ee0",
+    "name": "Juri Solano",
+    "n": 4,
+    "synergy": 1.2
+   },
+   {
+    "pid": "701e03fd-2baa-4b7d-a582-20ec3db55057",
+    "name": "Matthew Kwok",
+    "n": 3,
+    "synergy": 0.6
+   },
+   {
+    "pid": "c708c5a0-0724-4c90-bba9-7ef0b8b3c409",
+    "name": "Thomas Kwok",
+    "n": 3,
+    "synergy": -0.5
    }
   ]
  },
@@ -3249,7 +3643,7 @@
     "label": "2",
     "rating": -2,
     "confidence": 38,
-    "rank": 110,
+    "rank": 112,
     "ratingGames": 7,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": 0.5
@@ -3332,7 +3726,7 @@
     "label": "2",
     "rating": 1.9,
     "confidence": 59,
-    "rank": 14,
+    "rank": 15,
     "ratingGames": 16,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": 0.3
@@ -3432,12 +3826,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.3,
-    "confidence": 42,
-    "rank": 58,
+    "rating": -0.2,
+    "confidence": 45,
+    "rank": 70,
     "ratingGames": 9,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -0.7
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": -1.2
    }
   ],
   "partners": []
@@ -3517,13 +3911,115 @@
     "label": "2",
     "rating": 0.3,
     "confidence": 53,
-    "rank": 57,
+    "rank": 54,
     "ratingGames": 11,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": -0.3
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": []
+ },
+ "6a920cba-2ad9-47c0-b07a-450fc6e0b311": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "A",
+    "w": 3,
+    "l": 4,
+    "gp": 7,
+    "pf": 127,
+    "pa": 128,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     4
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "LBF Pickleball Buddies",
+    "homeAway": "A",
+    "w": 4,
+    "l": 2,
+    "gp": 6,
+    "pf": 119,
+    "pa": 91,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     2
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0,
+    "confidence": 37,
+    "rank": 51,
+    "ratingGames": 7,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": 0.7
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 0.6,
+    "confidence": 53,
+    "rank": 48,
+    "ratingGames": 13,
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": 0
+   }
+  ],
+  "partners": [
+   {
+    "pid": "21277f01-5086-42c3-a156-c7b1a503e75b",
+    "name": "Kenneth Margolin",
+    "n": 4,
+    "synergy": 0.7
+   },
+   {
+    "pid": "8cb65d71-32c7-4195-b605-49653fa57a86",
+    "name": "Poo Lin",
+    "n": 3,
+    "synergy": 0.1
+   },
+   {
+    "pid": "3383dc77-6aed-499b-ac62-cefafa3b8e90",
+    "name": "Todd Baron",
+    "n": 3,
+    "synergy": -0.5
+   }
+  ]
  },
  "4dc234ca-c486-4a9f-adb5-0ab8e257379d": {
   "log": [
@@ -3598,12 +4094,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.4,
+    "rating": 0.1,
     "confidence": 55,
-    "rank": 49,
+    "rank": 58,
     "ratingGames": 13,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": 0.5
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": [
@@ -3611,13 +4107,13 @@
     "pid": "66cca19b-c691-4ee2-addb-f8344943103e",
     "name": "Brian Seligson",
     "n": 3,
-    "synergy": 0.6
+    "synergy": 0.5
    },
    {
     "pid": "12febf17-8650-40dd-92ca-a0bda06caf0f",
     "name": "Alan Weissman",
     "n": 3,
-    "synergy": -0.8
+    "synergy": -1
    }
   ]
  },
@@ -3695,8 +4191,8 @@
     "seq": 1,
     "label": "2",
     "rating": 1.6,
-    "confidence": 56,
-    "rank": 20,
+    "confidence": 58,
+    "rank": 23,
     "ratingGames": 15,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": 0.3
@@ -3804,7 +4300,7 @@
     "label": "2",
     "rating": -0.6,
     "confidence": 37,
-    "rank": 85,
+    "rank": 84,
     "ratingGames": 6,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": -1.5
@@ -3849,66 +4345,10 @@
     "label": "2",
     "rating": 0.1,
     "confidence": 38,
-    "rank": 65,
+    "rank": 61,
     "ratingGames": 6,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.2
-   }
-  ],
-  "partners": []
- },
- "6911ac70-9d4e-4e38-a483-30b4dbb1b292": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Kingdom Hillsborough",
-    "homeAway": "A",
-    "w": 4,
-    "l": 4,
-    "gp": 8,
-    "pf": 140,
-    "pa": 136,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     4,
-     4
-    ],
-    "cl": [
-     1,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0,
-    "confidence": 42,
-    "rank": 50,
-    "ratingGames": 8,
-    "strengthOfPartners": 0.8,
-    "strengthOfOpponents": -0.3
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": -0.1,
-    "confidence": 43,
-    "rank": 70,
-    "ratingGames": 8,
-    "strengthOfPartners": 0.7,
-    "strengthOfOpponents": -0.4
    }
   ],
   "partners": []
@@ -3950,7 +4390,7 @@
     "label": "2",
     "rating": 0.4,
     "confidence": 35,
-    "rank": 53,
+    "rank": 51,
     "ratingGames": 6,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.1
@@ -4006,7 +4446,7 @@
     "label": "2",
     "rating": 0.8,
     "confidence": 35,
-    "rank": 43,
+    "rank": 44,
     "ratingGames": 6,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.4
@@ -4089,7 +4529,7 @@
     "label": "2",
     "rating": -0.1,
     "confidence": 58,
-    "rank": 67,
+    "rank": 66,
     "ratingGames": 16,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0
@@ -4156,12 +4596,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -2.3,
-    "confidence": 25,
-    "rank": 117,
+    "rating": -2,
+    "confidence": 27,
+    "rank": 113,
     "ratingGames": 4,
-    "strengthOfPartners": 0.3,
-    "strengthOfOpponents": -1.3
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": -1.1
    }
   ],
   "partners": []
@@ -4201,11 +4641,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -2.3,
+    "rating": -2.2,
     "confidence": 35,
-    "rank": 113,
+    "rank": 114,
     "ratingGames": 6,
-    "strengthOfPartners": -0.4,
+    "strengthOfPartners": -0.5,
     "strengthOfOpponents": -2
    }
   ],
@@ -4262,7 +4702,7 @@
     "rank": 78,
     "ratingGames": 2,
     "strengthOfPartners": 0.6,
-    "strengthOfOpponents": -0.9
+    "strengthOfOpponents": -0.8
    }
   ],
   "partners": []
@@ -4315,66 +4755,10 @@
     "label": "2",
     "rating": -0.1,
     "confidence": 52,
-    "rank": 68,
+    "rank": 67,
     "ratingGames": 6,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 0.3
-   }
-  ],
-  "partners": []
- },
- "203aaba2-bfa0-4e22-a51c-74d75d259188": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Montville",
-    "homeAway": "A",
-    "w": 3,
-    "l": 3,
-    "gp": 6,
-    "pf": 108,
-    "pa": 115,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     3
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 15,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.2,
-    "confidence": 49,
-    "rank": 55,
-    "ratingGames": 6,
-    "strengthOfPartners": -0.8,
-    "strengthOfOpponents": 0
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": -0.1,
-    "confidence": 51,
-    "rank": 69,
-    "ratingGames": 6,
-    "strengthOfPartners": -0.8,
-    "strengthOfOpponents": 0.1
    }
   ],
   "partners": []
@@ -4427,7 +4811,7 @@
     "label": "2",
     "rating": -0.5,
     "confidence": 41,
-    "rank": 81,
+    "rank": 80,
     "ratingGames": 8,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.3
@@ -4472,7 +4856,7 @@
     "label": "2",
     "rating": -0.9,
     "confidence": 36,
-    "rank": 92,
+    "rank": 90,
     "ratingGames": 6,
     "strengthOfPartners": 1.3,
     "strengthOfOpponents": 0.3
@@ -4610,11 +4994,11 @@
     "seq": 1,
     "label": "2",
     "rating": 0.6,
-    "confidence": 55,
+    "confidence": 56,
     "rank": 47,
     "ratingGames": 14,
-    "strengthOfPartners": -1,
-    "strengthOfOpponents": 0.5
+    "strengthOfPartners": -0.9,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -4622,7 +5006,7 @@
     "pid": "812eedea-eef8-4f59-a41b-8c2f02f45fc1",
     "name": "James Carter",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.8
    }
   ]
  },
@@ -4674,7 +5058,7 @@
     "label": "2",
     "rating": -0.9,
     "confidence": 37,
-    "rank": 91,
+    "rank": 89,
     "ratingGames": 6,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.3
@@ -4730,7 +5114,7 @@
     "label": "2",
     "rating": -3,
     "confidence": 41,
-    "rank": 125,
+    "rank": 126,
     "ratingGames": 8,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": -1.2
@@ -4786,7 +5170,7 @@
     "label": "2",
     "rating": -2.6,
     "confidence": 37,
-    "rank": 120,
+    "rank": 121,
     "ratingGames": 6,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": -0.4
@@ -4867,12 +5251,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.5,
-    "confidence": 51,
-    "rank": 79,
+    "rating": -0.6,
+    "confidence": 52,
+    "rank": 83,
     "ratingGames": 11,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": 0.1
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": [
@@ -4880,7 +5264,7 @@
     "pid": "ec84c9c2-24ea-4e70-add7-5c0713df6fad",
     "name": "Ed Knox",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.5
    }
   ]
  },
@@ -4959,7 +5343,7 @@
     "label": "2",
     "rating": 1,
     "confidence": 57,
-    "rank": 37,
+    "rank": 38,
     "ratingGames": 16,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.7
@@ -5028,98 +5412,69 @@
     "label": "2",
     "rating": 0.3,
     "confidence": 55,
-    "rank": 56,
+    "rank": 53,
     "ratingGames": 7,
-    "strengthOfPartners": 0.1,
+    "strengthOfPartners": -0.1,
     "strengthOfOpponents": -0.5
    }
   ],
   "partners": []
  },
- "6a920cba-2ad9-47c0-b07a-450fc6e0b311": {
+ "2a05bac5-f8e0-4e68-928e-bb0ac69f1921": {
   "log": [
    {
     "week": 1,
-    "opp": "Pickleball Kingdom Hillsborough",
-    "homeAway": "A",
-    "w": 3,
-    "l": 4,
+    "opp": "Pickleball Palace",
+    "homeAway": "H",
+    "w": 5,
+    "l": 2,
     "gp": 7,
-    "pf": 127,
-    "pa": 128,
+    "pf": 129,
+    "pa": 106,
     "mx": [
      0,
      0
     ],
     "gn": [
-     3,
-     4
+     5,
+     2
     ],
     "cl": [
      0,
      0
     ],
     "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
+    "teamGW": 16,
+    "teamGL": 16,
     "sub": 0,
     "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0,
-    "confidence": 37,
-    "rank": 51,
-    "ratingGames": 7,
-    "strengthOfPartners": 1,
-    "strengthOfOpponents": 0.7
    },
    {
     "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 0.2,
-    "confidence": 37,
-    "rank": 63,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.9,
-    "strengthOfOpponents": 0.8
-   }
-  ],
-  "partners": []
- },
- "6f91440e-c0fa-4105-aa1b-2ec0b84a5a82": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Montville",
-    "homeAway": "A",
-    "w": 3,
-    "l": 4,
+    "opp": "Pickleball Kingdom Watchung",
+    "homeAway": "H",
+    "w": 1,
+    "l": 6,
     "gp": 7,
-    "pf": 127,
-    "pa": 140,
+    "pf": 103,
+    "pa": 143,
     "mx": [
      0,
      0
     ],
     "gn": [
-     3,
-     4
+     1,
+     6
     ],
     "cl": [
-     2,
+     0,
      2
     ],
     "teamRes": "L",
-    "teamGW": 15,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
+    "teamGW": 8,
+    "teamGL": 24,
+    "sub": 1,
+    "subFor": "LBF Pickleball Buddies"
    }
   ],
   "ratingHistory": [
@@ -5127,26 +5482,33 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.6,
-    "confidence": 58,
-    "rank": 65,
+    "rating": 0.7,
+    "confidence": 36,
+    "rank": 33,
     "ratingGames": 7,
-    "strengthOfPartners": 0,
-    "strengthOfOpponents": 0.4
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": -1
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
     "rating": -0.6,
-    "confidence": 59,
-    "rank": 83,
-    "ratingGames": 7,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0.4
+    "confidence": 55,
+    "rank": 82,
+    "ratingGames": 14,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 0.3
    }
   ],
-  "partners": []
+  "partners": [
+   {
+    "pid": "7ee3f8a9-3ffc-47c8-871e-57a3a7223881",
+    "name": "Michael Nenna",
+    "n": 4,
+    "synergy": 0.1
+   }
+  ]
  },
  "b49f166d-9cd4-4b86-961d-380dd8189a87": {
   "log": [
@@ -5192,6 +5554,186 @@
    }
   ],
   "partners": []
+ },
+ "3d42cfa3-1b3f-49e0-9955-6832d51e6318": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 3,
+    "l": 5,
+    "gp": 8,
+    "pf": 132,
+    "pa": 152,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     5
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Watchung",
+    "homeAway": "H",
+    "w": 3,
+    "l": 4,
+    "gp": 7,
+    "pf": 107,
+    "pa": 140,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     4
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 8,
+    "teamGL": 24,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -2.2,
+    "confidence": 41,
+    "rank": 82,
+    "ratingGames": 8,
+    "strengthOfPartners": -0.3,
+    "strengthOfOpponents": -0.3
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -1.5,
+    "confidence": 59,
+    "rank": 104,
+    "ratingGames": 15,
+    "strengthOfPartners": -1.1,
+    "strengthOfOpponents": 0.5
+   }
+  ],
+  "partners": [
+   {
+    "pid": "701e03fd-2baa-4b7d-a582-20ec3db55057",
+    "name": "Matthew Kwok",
+    "n": 3,
+    "synergy": 1.1
+   }
+  ]
+ },
+ "7ee3f8a9-3ffc-47c8-871e-57a3a7223881": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Palace",
+    "homeAway": "H",
+    "w": 1,
+    "l": 5,
+    "gp": 6,
+    "pf": 85,
+    "pa": 115,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     5
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 16,
+    "teamGL": 16,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Watchung",
+    "homeAway": "H",
+    "w": 4,
+    "l": 3,
+    "gp": 7,
+    "pf": 132,
+    "pa": 131,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     3
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 8,
+    "teamGL": 24,
+    "sub": 1,
+    "subFor": "LBF Pickleball Buddies"
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -2,
+    "confidence": 51,
+    "rank": 78,
+    "ratingGames": 6,
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": 0.9
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -0.1,
+    "confidence": 70,
+    "rank": 64,
+    "ratingGames": 13,
+    "strengthOfPartners": -0.4,
+    "strengthOfOpponents": 0.9
+   }
+  ],
+  "partners": [
+   {
+    "pid": "2a05bac5-f8e0-4e68-928e-bb0ac69f1921",
+    "name": "Louis Sapirman",
+    "n": 4,
+    "synergy": 0.1
+   }
+  ]
  },
  "6d4e3d3a-9162-4ee5-a04f-f82a10552bd5": {
   "log": [
@@ -5241,7 +5783,7 @@
     "label": "2",
     "rating": -0.3,
     "confidence": 42,
-    "rank": 75,
+    "rank": 74,
     "ratingGames": 8,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -0.5
@@ -5345,62 +5887,6 @@
    }
   ]
  },
- "c708c5a0-0724-4c90-bba9-7ef0b8b3c409": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Montville",
-    "homeAway": "A",
-    "w": 3,
-    "l": 5,
-    "gp": 8,
-    "pf": 133,
-    "pa": 147,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     5
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 15,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.7,
-    "confidence": 55,
-    "rank": 66,
-    "ratingGames": 8,
-    "strengthOfPartners": 0,
-    "strengthOfOpponents": 0.4
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": -0.7,
-    "confidence": 57,
-    "rank": 86,
-    "ratingGames": 8,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0.3
-   }
-  ],
-  "partners": []
- },
  "e598eb46-d277-4995-b472-44773b0fb3f4": {
   "log": [
    {
@@ -5438,7 +5924,7 @@
     "label": "2",
     "rating": -0.3,
     "confidence": 42,
-    "rank": 74,
+    "rank": 73,
     "ratingGames": 8,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.3
@@ -5548,62 +6034,6 @@
    }
   ]
  },
- "3d42cfa3-1b3f-49e0-9955-6832d51e6318": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Montville",
-    "homeAway": "A",
-    "w": 3,
-    "l": 5,
-    "gp": 8,
-    "pf": 132,
-    "pa": 152,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     5
-    ],
-    "cl": [
-     1,
-     0
-    ],
-    "teamRes": "L",
-    "teamGW": 15,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -2.2,
-    "confidence": 41,
-    "rank": 82,
-    "ratingGames": 8,
-    "strengthOfPartners": -0.3,
-    "strengthOfOpponents": -0.3
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": -2.2,
-    "confidence": 41,
-    "rank": 111,
-    "ratingGames": 8,
-    "strengthOfPartners": -0.4,
-    "strengthOfOpponents": -0.3
-   }
-  ],
-  "partners": []
- },
  "09ada0c9-eb03-4599-9ded-019e496939ba": {
   "log": [
    {
@@ -5641,13 +6071,109 @@
     "label": "2",
     "rating": -1.5,
     "confidence": 56,
-    "rank": 104,
+    "rank": 105,
     "ratingGames": 8,
     "strengthOfPartners": -1.2,
     "strengthOfOpponents": -0.4
    }
   ],
   "partners": []
+ },
+ "8cb65d71-32c7-4195-b605-49653fa57a86": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Hillsborough",
+    "homeAway": "A",
+    "w": 2,
+    "l": 6,
+    "gp": 8,
+    "pf": 131,
+    "pa": 151,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     6
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "LBF Pickleball Buddies",
+    "homeAway": "A",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 103,
+    "pa": 109,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     3
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.5,
+    "confidence": 36,
+    "rank": 63,
+    "ratingGames": 8,
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": 0.2
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -1,
+    "confidence": 54,
+    "rank": 92,
+    "ratingGames": 14,
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": -0.1
+   }
+  ],
+  "partners": [
+   {
+    "pid": "6a920cba-2ad9-47c0-b07a-450fc6e0b311",
+    "name": "Jimmy Ruban",
+    "n": 3,
+    "synergy": 0.1
+   },
+   {
+    "pid": "6270ce6c-5c21-44ea-a042-d7cd453f9e8a",
+    "name": "Parvesh Kopparapu",
+    "n": 4,
+    "synergy": -0.2
+   }
+  ]
  },
  "0af54bea-0457-4869-a92b-5cd95f184477": {
   "log": [
@@ -5688,8 +6214,8 @@
     "confidence": 36,
     "rank": 71,
     "ratingGames": 6,
-    "strengthOfPartners": 1.1,
-    "strengthOfOpponents": 0.8
+    "strengthOfPartners": 0.9,
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": []
@@ -5796,12 +6322,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.7,
+    "rating": 0.3,
     "confidence": 48,
-    "rank": 45,
+    "rank": 55,
     "ratingGames": 6,
-    "strengthOfPartners": 0.3,
-    "strengthOfOpponents": 1.6
+    "strengthOfPartners": 1,
+    "strengthOfOpponents": 1.7
    }
   ],
   "partners": []
@@ -5841,12 +6367,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1.3,
+    "rating": -1.4,
     "confidence": 36,
-    "rank": 102,
+    "rank": 103,
     "ratingGames": 6,
-    "strengthOfPartners": -1,
-    "strengthOfOpponents": 0.2
+    "strengthOfPartners": -1.2,
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": []
@@ -5942,12 +6468,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.5,
+    "rating": -0.7,
     "confidence": 34,
-    "rank": 82,
+    "rank": 85,
     "ratingGames": 6,
-    "strengthOfPartners": -1.6,
-    "strengthOfOpponents": 0.8
+    "strengthOfPartners": -1.7,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -6000,13 +6526,109 @@
     "label": "2",
     "rating": -0.8,
     "confidence": 51,
-    "rank": 88,
+    "rank": 86,
     "ratingGames": 6,
     "strengthOfPartners": -2.6,
     "strengthOfOpponents": 0.7
    }
   ],
   "partners": []
+ },
+ "203aaba2-bfa0-4e22-a51c-74d75d259188": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 108,
+    "pa": 115,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     3
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Watchung",
+    "homeAway": "H",
+    "w": 0,
+    "l": 4,
+    "gp": 4,
+    "pf": 49,
+    "pa": 84,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 8,
+    "teamGL": 24,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.2,
+    "confidence": 49,
+    "rank": 55,
+    "ratingGames": 6,
+    "strengthOfPartners": -0.8,
+    "strengthOfOpponents": 0
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -1.3,
+    "confidence": 63,
+    "rank": 102,
+    "ratingGames": 10,
+    "strengthOfPartners": -1.7,
+    "strengthOfOpponents": 0.4
+   }
+  ],
+  "partners": [
+   {
+    "pid": "6f91440e-c0fa-4105-aa1b-2ec0b84a5a82",
+    "name": "Sudeep Sinha",
+    "n": 3,
+    "synergy": 0.4
+   },
+   {
+    "pid": "25db4299-16c8-47b6-84d5-bcf3bafba874",
+    "name": "Alexey Kudymov",
+    "n": 4,
+    "synergy": -1.4
+   }
+  ]
  },
  "69b99d4e-f80c-480a-a008-33ff326a3c93": {
   "log": [
@@ -6043,12 +6665,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.4,
-    "confidence": 38,
-    "rank": 76,
+    "rating": -0.5,
+    "confidence": 39,
+    "rank": 81,
     "ratingGames": 7,
     "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -0.2
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": []
@@ -6128,7 +6750,7 @@
     "label": "2",
     "rating": -1.7,
     "confidence": 71,
-    "rank": 105,
+    "rank": 108,
     "ratingGames": 14,
     "strengthOfPartners": -1.5,
     "strengthOfOpponents": -0.3
@@ -6139,7 +6761,7 @@
     "pid": "812eedea-eef8-4f59-a41b-8c2f02f45fc1",
     "name": "James Carter",
     "n": 4,
-    "synergy": -0.9
+    "synergy": -0.8
    }
   ]
  },
@@ -6217,11 +6839,11 @@
     "seq": 1,
     "label": "2",
     "rating": -0.9,
-    "confidence": 50,
-    "rank": 90,
+    "confidence": 51,
+    "rank": 88,
     "ratingGames": 11,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": 0
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": [
@@ -6229,7 +6851,7 @@
     "pid": "9532aa49-295e-4942-8943-479212c177df",
     "name": "Peter Morello",
     "n": 3,
-    "synergy": -0.7
+    "synergy": -0.5
    }
   ]
  },
@@ -6281,7 +6903,7 @@
     "label": "2",
     "rating": -1.7,
     "confidence": 60,
-    "rank": 106,
+    "rank": 109,
     "ratingGames": 8,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": -1.4
@@ -6324,68 +6946,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.3,
+    "rating": -0.4,
     "confidence": 44,
-    "rank": 73,
+    "rank": 76,
     "ratingGames": 4,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0.6
-   }
-  ],
-  "partners": []
- },
- "8cb65d71-32c7-4195-b605-49653fa57a86": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Kingdom Hillsborough",
-    "homeAway": "A",
-    "w": 2,
-    "l": 6,
-    "gp": 8,
-    "pf": 131,
-    "pa": 151,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     2,
-     6
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.5,
-    "confidence": 36,
-    "rank": 63,
-    "ratingGames": 8,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.2
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": -0.7,
-    "confidence": 38,
-    "rank": 87,
-    "ratingGames": 8,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0
+    "strengthOfPartners": -0.3,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -6438,7 +7004,7 @@
     "label": "2",
     "rating": -2.7,
     "confidence": 32,
-    "rank": 121,
+    "rank": 124,
     "ratingGames": 8,
     "strengthOfPartners": 1,
     "strengthOfOpponents": 0.2
@@ -6519,12 +7085,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1,
+    "rating": -1.1,
     "confidence": 55,
     "rank": 94,
     "ratingGames": 13,
     "strengthOfPartners": 0.7,
-    "strengthOfOpponents": 0.6
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -6532,13 +7098,103 @@
     "pid": "a16c6053-9417-4888-ab5d-7c08b327c117",
     "name": "John Dick",
     "n": 3,
-    "synergy": -0.4
+    "synergy": -0.5
    },
    {
     "pid": "4dc234ca-c486-4a9f-adb5-0ab8e257379d",
     "name": "Jose Chariez",
     "n": 3,
-    "synergy": -0.8
+    "synergy": -1
+   }
+  ]
+ },
+ "6f91440e-c0fa-4105-aa1b-2ec0b84a5a82": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 3,
+    "l": 4,
+    "gp": 7,
+    "pf": 127,
+    "pa": 140,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     4
+    ],
+    "cl": [
+     2,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Watchung",
+    "homeAway": "H",
+    "w": 0,
+    "l": 7,
+    "gp": 7,
+    "pf": 97,
+    "pa": 147,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     7
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 8,
+    "teamGL": 24,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.6,
+    "confidence": 58,
+    "rank": 65,
+    "ratingGames": 7,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.4
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -1.6,
+    "confidence": 74,
+    "rank": 107,
+    "ratingGames": 14,
+    "strengthOfPartners": -0.8,
+    "strengthOfOpponents": 0.9
+   }
+  ],
+  "partners": [
+   {
+    "pid": "203aaba2-bfa0-4e22-a51c-74d75d259188",
+    "name": "Bharat Yadav",
+    "n": 3,
+    "synergy": 0.4
    }
   ]
  },
@@ -6577,12 +7233,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.3,
+    "rating": -0.4,
     "confidence": 50,
-    "rank": 72,
+    "rank": 75,
     "ratingGames": 5,
-    "strengthOfPartners": -0.9,
-    "strengthOfOpponents": 0.3
+    "strengthOfPartners": -1,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": []
@@ -6680,7 +7336,7 @@
     "label": "2",
     "rating": -2.3,
     "confidence": 34,
-    "rank": 114,
+    "rank": 116,
     "ratingGames": 5,
     "strengthOfPartners": -1.6,
     "strengthOfOpponents": -0.6
@@ -6736,7 +7392,7 @@
     "label": "2",
     "rating": -3.9,
     "confidence": 32,
-    "rank": 128,
+    "rank": 130,
     "ratingGames": 5,
     "strengthOfPartners": -1.6,
     "strengthOfOpponents": -0.8
@@ -6779,12 +7435,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1.3,
+    "rating": -1.5,
     "confidence": 33,
-    "rank": 103,
+    "rank": 106,
     "ratingGames": 5,
-    "strengthOfPartners": -1,
-    "strengthOfOpponents": 0.6
+    "strengthOfPartners": -1.1,
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": []
@@ -6845,6 +7501,210 @@
   ],
   "partners": []
  },
+ "c708c5a0-0724-4c90-bba9-7ef0b8b3c409": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 3,
+    "l": 5,
+    "gp": 8,
+    "pf": 133,
+    "pa": 147,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     5
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Watchung",
+    "homeAway": "H",
+    "w": 0,
+    "l": 7,
+    "gp": 7,
+    "pf": 102,
+    "pa": 147,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     7
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 8,
+    "teamGL": 24,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.7,
+    "confidence": 55,
+    "rank": 66,
+    "ratingGames": 8,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.4
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -2.7,
+    "confidence": 73,
+    "rank": 122,
+    "ratingGames": 15,
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": 0.3
+   }
+  ],
+  "partners": [
+   {
+    "pid": "2b5ef7ee-a894-44c4-bc05-180b5d913ee0",
+    "name": "Juri Solano",
+    "n": 4,
+    "synergy": 1.5
+   },
+   {
+    "pid": "76ad1c55-bbb8-4ea7-9ff4-7fa3f1c96f3f",
+    "name": "Jonathan Weisbrod",
+    "n": 3,
+    "synergy": -0.5
+   },
+   {
+    "pid": "701e03fd-2baa-4b7d-a582-20ec3db55057",
+    "name": "Matthew Kwok",
+    "n": 4,
+    "synergy": -2
+   }
+  ]
+ },
+ "701e03fd-2baa-4b7d-a582-20ec3db55057": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 1,
+    "l": 7,
+    "gp": 8,
+    "pf": 124,
+    "pa": 162,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     7
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Watchung",
+    "homeAway": "H",
+    "w": 2,
+    "l": 5,
+    "gp": 7,
+    "pf": 104,
+    "pa": 143,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     5
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 8,
+    "teamGL": 24,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -2.6,
+    "confidence": 57,
+    "rank": 89,
+    "ratingGames": 8,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 0.4
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -2.6,
+    "confidence": 73,
+    "rank": 120,
+    "ratingGames": 15,
+    "strengthOfPartners": -0.7,
+    "strengthOfOpponents": 0.5
+   }
+  ],
+  "partners": [
+   {
+    "pid": "3d42cfa3-1b3f-49e0-9955-6832d51e6318",
+    "name": "Joshua Reyes",
+    "n": 3,
+    "synergy": 1.1
+   },
+   {
+    "pid": "76ad1c55-bbb8-4ea7-9ff4-7fa3f1c96f3f",
+    "name": "Jonathan Weisbrod",
+    "n": 3,
+    "synergy": 0.6
+   },
+   {
+    "pid": "c708c5a0-0724-4c90-bba9-7ef0b8b3c409",
+    "name": "Thomas Kwok",
+    "n": 4,
+    "synergy": -2
+   }
+  ]
+ },
  "556d556b-ef6b-4535-b702-64028b5c522c": {
   "log": [
    {
@@ -6895,7 +7755,7 @@
     "confidence": 36,
     "rank": 46,
     "ratingGames": 6,
-    "strengthOfPartners": -0.1,
+    "strengthOfPartners": -0.3,
     "strengthOfOpponents": 0.9
    }
   ],
@@ -6947,11 +7807,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.6,
-    "confidence": 51,
-    "rank": 84,
+    "rating": -1.1,
+    "confidence": 52,
+    "rank": 95,
     "ratingGames": 6,
-    "strengthOfPartners": -0.4,
+    "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.8
    }
   ],
@@ -7005,66 +7865,10 @@
     "label": "2",
     "rating": -1.8,
     "confidence": 38,
-    "rank": 108,
+    "rank": 111,
     "ratingGames": 6,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0.4
-   }
-  ],
-  "partners": []
- },
- "7ee3f8a9-3ffc-47c8-871e-57a3a7223881": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Palace",
-    "homeAway": "H",
-    "w": 1,
-    "l": 5,
-    "gp": 6,
-    "pf": 85,
-    "pa": 115,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     1,
-     5
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -2,
-    "confidence": 51,
-    "rank": 78,
-    "ratingGames": 6,
-    "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 0.9
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": -2,
-    "confidence": 51,
-    "rank": 109,
-    "ratingGames": 6,
-    "strengthOfPartners": 0.3,
-    "strengthOfOpponents": 0.9
    }
   ],
   "partners": []
@@ -7142,12 +7946,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -2.8,
-    "confidence": 55,
-    "rank": 122,
+    "rating": -2.7,
+    "confidence": 56,
+    "rank": 123,
     "ratingGames": 14,
     "strengthOfPartners": -1.5,
-    "strengthOfOpponents": 0.3
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -7155,7 +7959,7 @@
     "pid": "ec0da4c0-f52a-4ab9-a579-6ca3d815f19c",
     "name": "Matthew Marciani",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.8
    },
    {
     "pid": "17d83f5c-38ad-4048-afbb-7302f3aff397",
@@ -7167,7 +7971,7 @@
     "pid": "abb70312-b0cf-452f-85d3-6d1ac50dbe01",
     "name": "Pablo Sanchez",
     "n": 4,
-    "synergy": -0.9
+    "synergy": -0.8
    }
   ]
  },
@@ -7246,7 +8050,7 @@
     "label": "2",
     "rating": -4.3,
     "confidence": 58,
-    "rank": 130,
+    "rank": 132,
     "ratingGames": 14,
     "strengthOfPartners": -1,
     "strengthOfOpponents": 0.2
@@ -7257,65 +8061,9 @@
     "pid": "17d83f5c-38ad-4048-afbb-7302f3aff397",
     "name": "Jerry Ridder",
     "n": 3,
-    "synergy": -0.1
+    "synergy": 0
    }
   ]
- },
- "701e03fd-2baa-4b7d-a582-20ec3db55057": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Montville",
-    "homeAway": "A",
-    "w": 1,
-    "l": 7,
-    "gp": 8,
-    "pf": 124,
-    "pa": 162,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     1,
-     7
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 15,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -2.6,
-    "confidence": 57,
-    "rank": 89,
-    "ratingGames": 8,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0.4
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": -2.9,
-    "confidence": 58,
-    "rank": 124,
-    "ratingGames": 8,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0.1
-   }
-  ],
-  "partners": []
  },
  "a16c6053-9417-4888-ab5d-7c08b327c117": {
   "log": [
@@ -7391,10 +8139,10 @@
     "seq": 1,
     "label": "2",
     "rating": -1.8,
-    "confidence": 47,
-    "rank": 107,
+    "confidence": 48,
+    "rank": 110,
     "ratingGames": 11,
-    "strengthOfPartners": -1,
+    "strengthOfPartners": -1.2,
     "strengthOfOpponents": 0.6
    }
   ],
@@ -7403,7 +8151,7 @@
     "pid": "12febf17-8650-40dd-92ca-a0bda06caf0f",
     "name": "Alan Weissman",
     "n": 3,
-    "synergy": -0.4
+    "synergy": -0.5
    }
   ]
  },
@@ -7454,67 +8202,11 @@
     "seq": 1,
     "label": "2",
     "rating": -2.2,
-    "confidence": 17,
-    "rank": 112,
+    "confidence": 18,
+    "rank": 115,
     "ratingGames": 2,
-    "strengthOfPartners": -0.4,
+    "strengthOfPartners": -0.5,
     "strengthOfOpponents": 1.1
-   }
-  ],
-  "partners": []
- },
- "25db4299-16c8-47b6-84d5-bcf3bafba874": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Montville",
-    "homeAway": "A",
-    "w": 0,
-    "l": 4,
-    "gp": 4,
-    "pf": 53,
-    "pa": 84,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     0,
-     4
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 15,
-    "teamGL": 17,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -2.3,
-    "confidence": 25,
-    "rank": 84,
-    "ratingGames": 4,
-    "strengthOfPartners": -1.2,
-    "strengthOfOpponents": 0.5
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": -2.3,
-    "confidence": 26,
-    "rank": 116,
-    "ratingGames": 4,
-    "strengthOfPartners": -1.1,
-    "strengthOfOpponents": 0.6
    }
   ],
   "partners": []
@@ -7622,8 +8314,8 @@
     "seq": 1,
     "label": "2",
     "rating": -0.8,
-    "confidence": 36,
-    "rank": 89,
+    "confidence": 37,
+    "rank": 87,
     "ratingGames": 6,
     "strengthOfPartners": -2,
     "strengthOfOpponents": 1.1
@@ -7678,11 +8370,11 @@
     "seq": 1,
     "label": "2",
     "rating": -2.8,
-    "confidence": 32,
-    "rank": 123,
+    "confidence": 33,
+    "rank": 125,
     "ratingGames": 5,
-    "strengthOfPartners": -2.3,
-    "strengthOfOpponents": 0.4
+    "strengthOfPartners": -2.4,
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": []
@@ -7735,13 +8427,103 @@
     "label": "2",
     "rating": -4.3,
     "confidence": 46,
-    "rank": 131,
+    "rank": 133,
     "ratingGames": 5,
     "strengthOfPartners": -2.3,
     "strengthOfOpponents": 1
    }
   ],
   "partners": []
+ },
+ "25db4299-16c8-47b6-84d5-bcf3bafba874": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 0,
+    "l": 4,
+    "gp": 4,
+    "pf": 53,
+    "pa": 84,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     4
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Watchung",
+    "homeAway": "H",
+    "w": 0,
+    "l": 3,
+    "gp": 3,
+    "pf": 26,
+    "pa": 63,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     0,
+     3
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 8,
+    "teamGL": 24,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -2.3,
+    "confidence": 25,
+    "rank": 84,
+    "ratingGames": 4,
+    "strengthOfPartners": -1.2,
+    "strengthOfOpponents": 0.5
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -3.4,
+    "confidence": 38,
+    "rank": 127,
+    "ratingGames": 7,
+    "strengthOfPartners": -1.4,
+    "strengthOfOpponents": 0.8
+   }
+  ],
+  "partners": [
+   {
+    "pid": "203aaba2-bfa0-4e22-a51c-74d75d259188",
+    "name": "Bharat Yadav",
+    "n": 4,
+    "synergy": -1.4
+   }
+  ]
  },
  "06e2a8cb-2b54-4a46-aae2-b97c0d42f46f": {
   "log": [
@@ -7791,7 +8573,7 @@
     "label": "2",
     "rating": -3.8,
     "confidence": 37,
-    "rank": 127,
+    "rank": 129,
     "ratingGames": 5,
     "strengthOfPartners": -2.8,
     "strengthOfOpponents": 2
@@ -7872,12 +8654,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -3.6,
-    "confidence": 45,
-    "rank": 126,
+    "rating": -3.8,
+    "confidence": 46,
+    "rank": 128,
     "ratingGames": 9,
     "strengthOfPartners": -1.1,
-    "strengthOfOpponents": 0.6
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": []
@@ -7956,8 +8738,8 @@
     "seq": 1,
     "label": "2",
     "rating": -4,
-    "confidence": 55,
-    "rank": 129,
+    "confidence": 56,
+    "rank": 131,
     "ratingGames": 14,
     "strengthOfPartners": -1.5,
     "strengthOfOpponents": 0.2
@@ -7974,7 +8756,7 @@
     "pid": "f225a962-293d-49e9-92bb-0c29b0d8aabd",
     "name": "Brian Taylor",
     "n": 3,
-    "synergy": -0.1
+    "synergy": 0
    }
   ]
  }
