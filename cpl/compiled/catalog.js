@@ -13,10 +13,10 @@ window.CPL_CATALOG = {
      "landingSlug": "a0d5ca8d",
      "divisions": [
       {"slug":"8b1c2590","divisionName":"3.0 Mens","typicalDay":"Thursdays","asOf":"2026-12-18T14:41:45.978Z"},
-      {"slug":"460d2b26","divisionName":"3.0 Womens","typicalDay":"Sundays","asOf":"2026-12-19T12:34:40.920Z"},
-      {"slug":"27ab7236","divisionName":"3.5 Mens","typicalDay":"Tuesdays","asOf":"2026-12-16T14:41:46.669Z"},
-      {"slug":"09475e06","divisionName":"3.5 Womens","typicalDay":"Wednesdays","asOf":"2026-12-17T06:12:20.314Z"},
-      {"slug":"022234f5","divisionName":"4.0 Mens","typicalDay":"Mondays","asOf":"2026-12-15T08:41:54.495Z"},
+      {"slug":"460d2b26","divisionName":"3.0 Womens","typicalDay":"Sundays","asOf":"2026-12-19T20:41:24.269Z"},
+      {"slug":"27ab7236","divisionName":"3.5 Mens","typicalDay":"Tuesdays","asOf":"2026-12-19T20:40:58.383Z"},
+      {"slug":"09475e06","divisionName":"3.5 Womens","typicalDay":"Wednesdays","asOf":"2026-12-19T20:40:41.981Z"},
+      {"slug":"022234f5","divisionName":"4.0 Mens","typicalDay":"Mondays","asOf":"2026-12-19T20:40:51.912Z"},
       {"slug":"a0d5ca8d","divisionName":"4.0 Womens","typicalDay":"Thursdays","asOf":"2026-12-18T05:39:19.650Z"}
      ]
     },

@@ -1493,6 +1493,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Davis Kahl",
+   "playerId": "76b19538-3ce3-4569-b273-34c14544ce30",
+   "team": "Forward",
+   "slug": "022234f5",
+   "gender": "Male"
+  },
+  {
    "name": "Dawn Willemsen",
    "playerId": "34d7bcec-00db-4531-a2f3-95b962aa748e",
    "team": "LBF Pickleball",

@@ -3052,7 +3052,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 115,
+   "leagueRank": 117,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3081,7 +3081,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 113,
+   "leagueRank": 115,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3110,7 +3110,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 111,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3139,7 +3139,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 110,
+   "leagueRank": 112,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -8041,7 +8041,9 @@
   "Eden Ksendzovsky": "75496a80-8064-40ae-ba4b-36c156d70885",
   "William Waggenspack": "8aaeb517-ab68-4f67-9b9b-e347909f52e7",
   "Gary White": "9a26eab9-96be-45e1-b380-2845a0e8e668",
-  "Richard Damacela": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e"
+  "Jake Cohen": "a6be8670-4787-48dd-83ff-b2157062cb84",
+  "Richard Damacela": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e",
+  "Joe Johnson": "fc139d5b-7881-4bdf-bf06-91354a4deab7"
  },
  "availableSubs": [
   {
@@ -8141,6 +8143,14 @@
    "outsideSub": true
   },
   {
+   "name": "Jake Cohen",
+   "playerId": "a6be8670-4787-48dd-83ff-b2157062cb84",
+   "gender": "Male",
+   "team": "Ballers Philly",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Jared Rapoport",
    "playerId": "b19f3a31-ce60-4c40-b903-1fd60c95f649",
    "gender": "Male",
@@ -8161,6 +8171,14 @@
    "playerId": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e",
    "gender": "Male",
    "team": "Pickleball Kingdom Hillsborough",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Joe Johnson",
+   "playerId": "fc139d5b-7881-4bdf-bf06-91354a4deab7",
+   "gender": "Male",
+   "team": "Dill Dinkers Newport",
    "isCaptain": false,
    "outsideSub": true
   }
@@ -8212,7 +8230,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-16T14:41:46.669Z";
+  DATA.meta.asOf = "2026-12-19T20:40:58.383Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;

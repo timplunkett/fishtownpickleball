@@ -2882,8 +2882,8 @@
    "power": 1.2,
    "powerRank": 1,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "North",
+   "podName": "North / South",
    "fmt": {
     "mixed": [
      0,
@@ -2910,10 +2910,10 @@
    "diff": 102,
    "gameDiff": 16,
    "power": -0.1,
-   "powerRank": 5,
+   "powerRank": 2,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "South",
+   "podName": "North / South",
    "fmt": {
     "mixed": [
      0,
@@ -2940,10 +2940,10 @@
    "diff": 65,
    "gameDiff": 10,
    "power": 0.6,
-   "powerRank": 2,
+   "powerRank": 1,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "South",
+   "podName": "North / South",
    "fmt": {
     "mixed": [
      0,
@@ -2970,10 +2970,10 @@
    "diff": -62,
    "gameDiff": -12,
    "power": 0.1,
-   "powerRank": 3,
+   "powerRank": 2,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "North",
+   "podName": "North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3000,10 +3000,10 @@
    "diff": -116,
    "gameDiff": -14,
    "power": -0.9,
-   "powerRank": 7,
+   "powerRank": 3,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "South",
+   "podName": "North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3030,10 +3030,10 @@
    "diff": -21,
    "gameDiff": -6,
    "power": -0.3,
-   "powerRank": 6,
+   "powerRank": 4,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "North",
+   "podName": "North / South",
    "fmt": {
     "mixed": [
      0,
@@ -3060,10 +3060,10 @@
    "diff": -117,
    "gameDiff": -18,
    "power": 0,
-   "powerRank": 4,
+   "powerRank": 3,
    "pod": 1,
-   "reportedPod": null,
-   "podName": null,
+   "reportedPod": "North",
+   "podName": "North / South",
    "fmt": {
     "mixed": [
      0,
@@ -6601,12 +6601,45 @@
   "seasonStatus": "current",
   "singleGender": "Female",
   "podCount": 1,
-  "podNames": null,
-  "podSource": "schedule",
-  "reportedPods": null
+  "podNames": [
+   "North / South"
+  ],
+  "podSource": "api",
+  "reportedPods": [
+   "North",
+   "South"
+  ],
+  "podMismatch": {
+   "crossPodMatchups": 12,
+   "totalMatchups": 30,
+   "reported": {
+    "North": [
+     "Flemington",
+     "Montville",
+     "Pickleball Kingdom Tinton Falls",
+     "Premiere"
+    ],
+    "South": [
+     "Ballers Philly",
+     "Dill Dinkers Hatboro",
+     "Picklr Newtown"
+    ]
+   },
+   "schedule": {
+    "Pod 1": [
+     "Ballers Philly",
+     "Dill Dinkers Hatboro",
+     "Flemington",
+     "Montville",
+     "Pickleball Kingdom Tinton Falls",
+     "Picklr Newtown",
+     "Premiere"
+    ]
+   }
+  }
  }
 };
-  DATA.meta.asOf = "2026-12-17T06:12:20.314Z";
+  DATA.meta.asOf = "2026-12-19T20:40:41.981Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["09475e06"] = DATA;
