@@ -1259,7 +1259,7 @@
    "strengthOfPartners": 0.3,
    "strengthOfOpponents": -1.2,
    "playerId": "9d482306-b810-484f-832c-9c75a9b8b0e3",
-   "ratingStart": -0.1
+   "ratingStart": -0.2
   },
   {
    "name": "Mary Fair",
@@ -2656,7 +2656,7 @@
    "diff": 7,
    "ppg": 18.8,
    "leagueRank": 91,
-   "rating": -2.3,
+   "rating": -2.4,
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": 0,
@@ -3135,7 +3135,7 @@
    "diff": -17,
    "ppg": 17.2,
    "leagueRank": 127,
-   "rating": -1.7,
+   "rating": -1.8,
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": 0.9,
@@ -3314,7 +3314,7 @@
    "diff": -2,
    "ppg": 18.1,
    "leagueRank": 101,
-   "rating": 1.8,
+   "rating": 1.7,
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": -0.8,
@@ -4182,7 +4182,7 @@
    "diff": -28,
    "ppg": 15.7,
    "leagueRank": 146,
-   "rating": 0.9,
+   "rating": 0.8,
    "ratingGames": 6,
    "confidence": 31,
    "strengthOfPartners": -2.1,
@@ -4276,7 +4276,7 @@
    "strengthOfPartners": -0.3,
    "strengthOfOpponents": -0.2,
    "playerId": "2e21c36f-b03b-4fe1-9f71-3121e467adee",
-   "ratingStart": 1.8
+   "ratingStart": 1.7
   },
   {
    "name": "Lauren Ricks",
@@ -4362,7 +4362,7 @@
    "rating": -1.4,
    "ratingGames": 7,
    "confidence": 37,
-   "strengthOfPartners": -0.6,
+   "strengthOfPartners": -0.7,
    "strengthOfOpponents": -0.3,
    "playerId": "1c3b8ddb-6596-4a83-ac12-05bfbf4610ce",
    "ratingStart": -0.6
@@ -4693,7 +4693,7 @@
    "strengthOfPartners": -0.5,
    "strengthOfOpponents": -1.3,
    "playerId": "055f3bbb-3d19-4709-b29e-0e4ad54ba0cb",
-   "ratingStart": -0.2
+   "ratingStart": -0.3
   },
   {
    "name": "Poonyanuch Hicks",
@@ -4927,7 +4927,7 @@
    "diff": -13,
    "ppg": 16.8,
    "leagueRank": 150,
-   "rating": 0.7,
+   "rating": 0.6,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": -1.3,
@@ -4961,7 +4961,7 @@
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": -0.5,
-   "strengthOfOpponents": -0.3,
+   "strengthOfOpponents": -0.4,
    "playerId": "579de169-dd5e-4a80-8aa7-8329437cdb7a",
    "ratingStart": -2.6
   },
@@ -8176,7 +8176,7 @@
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": -2.4,
-   "strengthOfOpponents": 1.8,
+   "strengthOfOpponents": 1.7,
    "playerId": "68cbf4f5-a41e-4724-a1b5-b8d3d06767e1",
    "ratingStart": -3
   },
