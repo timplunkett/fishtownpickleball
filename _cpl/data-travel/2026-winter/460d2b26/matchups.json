@@ -133,18 +133,6 @@
       "awayName": "Pickleball Palace"
     },
     {
-      "matchupId": "cfa71b1f-5192-486d-bd8b-7156fbec2da6",
-      "weekNumber": 2,
-      "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
-      "awayTeamId": "26e6e0df-027d-4877-a8a4-a7ab984559b9",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2026-12-20T12:00:00",
-      "homeName": "Dill Dinkers Hatboro",
-      "awayName": "Forward"
-    },
-    {
       "matchupId": "d4bc5a69-409c-41bb-8ccd-6b2b21449eb5",
       "weekNumber": 2,
       "homeTeamId": "d66bdb04-03d3-4167-8b12-f2c57ecc9ca2",
@@ -167,6 +155,18 @@
       "scheduledTime": "2026-12-20T12:00:00",
       "homeName": "Open Play",
       "awayName": "One Love"
+    },
+    {
+      "matchupId": "cfa71b1f-5192-486d-bd8b-7156fbec2da6",
+      "weekNumber": 2,
+      "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
+      "awayTeamId": "26e6e0df-027d-4877-a8a4-a7ab984559b9",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2026-12-20T12:30:00",
+      "homeName": "Dill Dinkers Hatboro",
+      "awayName": "Forward"
     },
     {
       "matchupId": "103fdc75-5af9-4c01-948f-4f2a577855d7",
@@ -241,18 +241,6 @@
       "awayName": "Dill Dinkers Newport"
     },
     {
-      "matchupId": "1e7d3376-7862-4e4e-b3e5-3674fd873d18",
-      "weekNumber": 3,
-      "homeTeamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
-      "awayTeamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2026-12-27T12:00:00",
-      "homeName": "Dill Dinkers Newport",
-      "awayName": "Ballers Philly"
-    },
-    {
       "matchupId": "56241510-3297-46bc-a46d-494a83ead3c0",
       "weekNumber": 3,
       "homeTeamId": "22d84662-b5bf-4b07-ae94-3184fb63775d",
@@ -265,18 +253,6 @@
       "awayName": "Montville"
     },
     {
-      "matchupId": "f000cf4f-15a6-4ffe-afef-7b5eabcd946b",
-      "weekNumber": 3,
-      "homeTeamId": "66b2868d-5c48-432a-8cc2-9a55e07be5b2",
-      "awayTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2026-12-27T12:00:00",
-      "homeName": "Picklr Exton",
-      "awayName": "Dill Dinkers Hatboro"
-    },
-    {
       "matchupId": "164d44aa-4ce6-4896-9a9a-754bc0741563",
       "weekNumber": 3,
       "homeTeamId": "cf00671f-332a-44e4-a466-cfc010cd3699",
@@ -287,42 +263,6 @@
       "scheduledTime": "2026-12-27T13:00:00",
       "homeName": "Pickleball Kingdom Hillsborough",
       "awayName": "Flemington"
-    },
-    {
-      "matchupId": "61ddd617-7310-4db9-b149-cf76484edc66",
-      "weekNumber": 3,
-      "homeTeamId": "9fbf069e-3489-41a5-a7d9-84f8572ed2bd",
-      "awayTeamId": "18572eac-af06-4d02-bcce-d41735f743dd",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2026-12-27T14:00:00",
-      "homeName": "ACE Moorestown",
-      "awayName": "Pickleball Kingdom Hamilton"
-    },
-    {
-      "matchupId": "72f26cd8-2179-4c64-8805-06c2af2253a6",
-      "weekNumber": 3,
-      "homeTeamId": "380119a2-0570-49c7-bfa1-cb739e16d267",
-      "awayTeamId": "d66bdb04-03d3-4167-8b12-f2c57ecc9ca2",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2026-12-27T14:00:00",
-      "homeName": "One Love",
-      "awayName": "Pickleball Kingdom Watchung"
-    },
-    {
-      "matchupId": "a5a143ea-c3dc-485a-96c3-0c541cd020eb",
-      "weekNumber": 3,
-      "homeTeamId": "590bf1c2-ff12-4521-9241-5a23a4261b71",
-      "awayTeamId": "52992dbf-1b34-4f11-8860-cad7af0cd0ac",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2026-12-27T14:00:00",
-      "homeName": "Pickleball Palace",
-      "awayName": "Game On New Jersey"
     },
     {
       "matchupId": "2f610221-c016-4131-8e92-128bbb6b6690",
@@ -457,18 +397,6 @@
       "awayName": "Players Courtyard"
     },
     {
-      "matchupId": "9f8652f6-5816-43a8-94e0-9642329079b2",
-      "weekNumber": 5,
-      "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
-      "awayTeamId": "66b2868d-5c48-432a-8cc2-9a55e07be5b2",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-01-10T12:00:00",
-      "homeName": "Dill Dinkers Hatboro",
-      "awayName": "Picklr Exton"
-    },
-    {
       "matchupId": "bbdc06dc-9cf1-44b7-8cca-b46b1009ce3b",
       "weekNumber": 5,
       "homeTeamId": "61991753-23b2-4289-96dc-d68ac3b19961",
@@ -479,6 +407,18 @@
       "scheduledTime": "2027-01-10T12:00:00",
       "homeName": "Flemington",
       "awayName": "Open Play"
+    },
+    {
+      "matchupId": "9f8652f6-5816-43a8-94e0-9642329079b2",
+      "weekNumber": 5,
+      "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
+      "awayTeamId": "66b2868d-5c48-432a-8cc2-9a55e07be5b2",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-10T12:30:00",
+      "homeName": "Dill Dinkers Hatboro",
+      "awayName": "Picklr Exton"
     },
     {
       "matchupId": "a8ccf62d-0cac-4d7d-896e-82dc6895522f",
@@ -565,18 +505,6 @@
       "awayName": "Pickleball Kingdom Hillsborough"
     },
     {
-      "matchupId": "c75d95e5-387e-43f5-ad7c-ca550480b11e",
-      "weekNumber": 6,
-      "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
-      "awayTeamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-01-17T12:00:00",
-      "homeName": "Dill Dinkers Hatboro",
-      "awayName": "Dill Dinkers Newport"
-    },
-    {
       "matchupId": "dd6b6f42-b19f-47a6-b491-18cafbdaf896",
       "weekNumber": 6,
       "homeTeamId": "7f965bc3-ca27-4325-9cf0-1bcf2512f525",
@@ -599,6 +527,18 @@
       "scheduledTime": "2027-01-17T12:00:00",
       "homeName": "Open Play",
       "awayName": "Flemington"
+    },
+    {
+      "matchupId": "c75d95e5-387e-43f5-ad7c-ca550480b11e",
+      "weekNumber": 6,
+      "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
+      "awayTeamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-17T12:30:00",
+      "homeName": "Dill Dinkers Hatboro",
+      "awayName": "Dill Dinkers Newport"
     },
     {
       "matchupId": "f1f90db7-d421-447c-b7bc-b3f03464e339",
@@ -817,6 +757,30 @@
       "awayName": "PKLD"
     },
     {
+      "matchupId": "1e7d3376-7862-4e4e-b3e5-3674fd873d18",
+      "weekNumber": 8,
+      "homeTeamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
+      "awayTeamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-30T12:00:00",
+      "homeName": "Dill Dinkers Newport",
+      "awayName": "Ballers Philly"
+    },
+    {
+      "matchupId": "f000cf4f-15a6-4ffe-afef-7b5eabcd946b",
+      "weekNumber": 8,
+      "homeTeamId": "66b2868d-5c48-432a-8cc2-9a55e07be5b2",
+      "awayTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-30T12:00:00",
+      "homeName": "Picklr Exton",
+      "awayName": "Dill Dinkers Hatboro"
+    },
+    {
       "matchupId": "459ed822-3bf0-4055-9c51-eae1d4959675",
       "weekNumber": 8,
       "homeTeamId": "287c7f02-485c-45c4-ada9-9eb72f344d77",
@@ -841,6 +805,42 @@
       "awayName": "LBF Pickleball"
     },
     {
+      "matchupId": "61ddd617-7310-4db9-b149-cf76484edc66",
+      "weekNumber": 8,
+      "homeTeamId": "9fbf069e-3489-41a5-a7d9-84f8572ed2bd",
+      "awayTeamId": "18572eac-af06-4d02-bcce-d41735f743dd",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-30T14:00:00",
+      "homeName": "ACE Moorestown",
+      "awayName": "Pickleball Kingdom Hamilton"
+    },
+    {
+      "matchupId": "72f26cd8-2179-4c64-8805-06c2af2253a6",
+      "weekNumber": 8,
+      "homeTeamId": "380119a2-0570-49c7-bfa1-cb739e16d267",
+      "awayTeamId": "d66bdb04-03d3-4167-8b12-f2c57ecc9ca2",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-30T14:00:00",
+      "homeName": "One Love",
+      "awayName": "Pickleball Kingdom Watchung"
+    },
+    {
+      "matchupId": "a5a143ea-c3dc-485a-96c3-0c541cd020eb",
+      "weekNumber": 8,
+      "homeTeamId": "590bf1c2-ff12-4521-9241-5a23a4261b71",
+      "awayTeamId": "52992dbf-1b34-4f11-8860-cad7af0cd0ac",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-30T14:00:00",
+      "homeName": "Pickleball Palace",
+      "awayName": "Game On New Jersey"
+    },
+    {
       "matchupId": "108c281c-4810-4e9c-87bb-e7be080a8c3c",
       "weekNumber": 8,
       "homeTeamId": "d66bdb04-03d3-4167-8b12-f2c57ecc9ca2",
@@ -851,18 +851,6 @@
       "scheduledTime": "2027-01-31T12:00:00",
       "homeName": "Pickleball Kingdom Watchung",
       "awayName": "Flemington"
-    },
-    {
-      "matchupId": "61e41370-3653-4cd2-9269-6f858127b5ce",
-      "weekNumber": 8,
-      "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
-      "awayTeamId": "287c7f02-485c-45c4-ada9-9eb72f344d77",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-01-31T12:00:00",
-      "homeName": "Dill Dinkers Hatboro",
-      "awayName": "Pickle House"
     },
     {
       "matchupId": "b5619b3c-00d1-4ef3-a35c-1c2aa11eed80",
@@ -899,6 +887,18 @@
       "scheduledTime": "2027-01-31T12:00:00",
       "homeName": "Jersey Pickleball Club",
       "awayName": "Game On New Jersey"
+    },
+    {
+      "matchupId": "61e41370-3653-4cd2-9269-6f858127b5ce",
+      "weekNumber": 8,
+      "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
+      "awayTeamId": "287c7f02-485c-45c4-ada9-9eb72f344d77",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-01-31T12:30:00",
+      "homeName": "Dill Dinkers Hatboro",
+      "awayName": "Pickle House"
     },
     {
       "matchupId": "2d6db7de-a389-40ee-be88-df789897ec10",
@@ -1081,18 +1081,6 @@
       "awayName": "Pickleball Kingdom Hamilton"
     },
     {
-      "matchupId": "29e4d740-10a7-4259-8624-d727a76d8c84",
-      "weekNumber": 10,
-      "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
-      "awayTeamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
-      "scheduledTime": "2027-02-13T12:00:00",
-      "homeName": "Dill Dinkers Hatboro",
-      "awayName": "Ballers Philly"
-    },
-    {
       "matchupId": "324f47ae-d533-4ec9-842b-795b6007bbbd",
       "weekNumber": 10,
       "homeTeamId": "7f965bc3-ca27-4325-9cf0-1bcf2512f525",
@@ -1139,6 +1127,18 @@
       "scheduledTime": "2027-02-13T12:00:00",
       "homeName": "Pickleball Kingdom Watchung",
       "awayName": "LBF Pickleball"
+    },
+    {
+      "matchupId": "29e4d740-10a7-4259-8624-d727a76d8c84",
+      "weekNumber": 10,
+      "homeTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
+      "awayTeamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
+      "homePoints": 0,
+      "awayPoints": 0,
+      "endResult": null,
+      "scheduledTime": "2027-02-13T12:30:00",
+      "homeName": "Dill Dinkers Hatboro",
+      "awayName": "Ballers Philly"
     },
     {
       "matchupId": "ee56578d-13e0-4b7a-81c6-e7b0bf2406d3",
