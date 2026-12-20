@@ -29,7 +29,7 @@
    "strengthOfPartners": 0.9,
    "strengthOfOpponents": -1.7,
    "playerId": "9d9eff5c-bb8e-47b7-b1e6-7e4c7055bb8b",
-   "ratingStart": -0.9
+   "ratingStart": -0.8
   },
   {
    "name": "Chris Frangipane",
@@ -57,7 +57,7 @@
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": 1,
-   "strengthOfOpponents": 0.8,
+   "strengthOfOpponents": 0.9,
    "playerId": "e8bb81fd-869a-459d-8108-b9ac6bc1b84d",
    "ratingStart": 2.7
   },
@@ -83,7 +83,7 @@
    "diff": 32,
    "ppg": 21,
    "leagueRank": 3,
-   "rating": 0.7,
+   "rating": 0.8,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": 0.7,
@@ -125,8 +125,8 @@
    "name": "Matthew Marletta",
    "gender": "Male",
    "team": "Montville",
-   "matches": 0,
-   "outsideSub": true,
+   "matches": 2,
+   "outsideSub": false,
    "isCaptain": false,
    "gamesPlayed": 15,
    "wins": 14,
@@ -143,7 +143,7 @@
    "diff": 80,
    "ppg": 20.9,
    "leagueRank": 6,
-   "rating": 3.1,
+   "rating": 3.2,
    "ratingGames": 15,
    "confidence": 58,
    "strengthOfPartners": 1.4,
@@ -179,7 +179,7 @@
    "strengthOfPartners": 1.2,
    "strengthOfOpponents": 0.9,
    "playerId": "39de9a31-d9b0-4377-8be8-e4391ef91bbb",
-   "ratingStart": 2
+   "ratingStart": 2.1
   },
   {
    "name": "Ryan Rosen",
@@ -233,10 +233,10 @@
    "diff": 57,
    "ppg": 20.6,
    "leagueRank": 8,
-   "rating": 1.9,
+   "rating": 2,
    "ratingGames": 12,
    "confidence": 52,
-   "strengthOfPartners": 1.4,
+   "strengthOfPartners": 1.5,
    "strengthOfOpponents": -0.2,
    "playerId": "765b48a2-1800-4796-9b6e-39f78b3dfe8c",
    "ratingStart": 0.6
@@ -326,7 +326,7 @@
    "rating": 3.7,
    "ratingGames": 15,
    "confidence": 55,
-   "strengthOfPartners": 0.5,
+   "strengthOfPartners": 0.6,
    "strengthOfOpponents": 0.4,
    "playerId": "bb0bdc33-be20-4a45-9de9-0a52a88d7af9",
    "ratingStart": 3
@@ -353,10 +353,10 @@
    "diff": 35,
    "ppg": 19.8,
    "leagueRank": 12,
-   "rating": 1.7,
+   "rating": 1.8,
    "ratingGames": 15,
    "confidence": 57,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": 0,
    "strengthOfOpponents": 0.3,
    "playerId": "ade57877-7c11-4a46-88bf-789a50906901",
    "ratingStart": -0.6
@@ -503,13 +503,13 @@
    "diff": 39,
    "ppg": 19.4,
    "leagueRank": 23,
-   "rating": 1,
+   "rating": 1.1,
    "ratingGames": 14,
    "confidence": 55,
    "strengthOfPartners": -0.4,
    "strengthOfOpponents": -0.5,
    "playerId": "7a1c361f-c7d3-4c22-b956-97042b883e96",
-   "ratingStart": -0.9
+   "ratingStart": -0.8
   },
   {
    "name": "Nicolas Ha",
@@ -533,7 +533,7 @@
    "diff": 67,
    "ppg": 20.2,
    "leagueRank": 13,
-   "rating": 1.8,
+   "rating": 1.9,
    "ratingGames": 13,
    "confidence": 52,
    "strengthOfPartners": 1.3,
@@ -563,10 +563,10 @@
    "diff": 36,
    "ppg": 19,
    "leagueRank": 24,
-   "rating": 1.6,
+   "rating": 1.7,
    "ratingGames": 13,
    "confidence": 52,
-   "strengthOfPartners": 0.5,
+   "strengthOfPartners": 0.6,
    "strengthOfOpponents": -0.1,
    "playerId": "f07038ef-9bd8-4959-8ffd-cc939d3488ee",
    "ratingStart": 1.1
@@ -717,7 +717,7 @@
    "ratingGames": 14,
    "confidence": 53,
    "strengthOfPartners": 1.3,
-   "strengthOfOpponents": -0.1,
+   "strengthOfOpponents": 0,
    "playerId": "17ae7f68-32f9-4610-8c29-4ffcad3ff0d8",
    "ratingStart": 1
   },
@@ -776,7 +776,7 @@
    "rating": 2.1,
    "ratingGames": 7,
    "confidence": 38,
-   "strengthOfPartners": 1.6,
+   "strengthOfPartners": 1.7,
    "strengthOfOpponents": 0.5,
    "playerId": "a286a593-65d0-4119-a211-3cd57bba652a",
    "ratingStart": 2.4
@@ -809,7 +809,7 @@
    "strengthOfPartners": 1.9,
    "strengthOfOpponents": -1.2,
    "playerId": "5b439439-36f5-421f-afaa-5d8b1a547954",
-   "ratingStart": 0
+   "ratingStart": 0.1
   },
   {
    "name": "Shalin Rawal",
@@ -833,11 +833,11 @@
    "diff": 9,
    "ppg": 20,
    "leagueRank": 27,
-   "rating": 1.8,
+   "rating": 1.9,
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": 1.3,
-   "strengthOfOpponents": 1.5,
+   "strengthOfOpponents": 1.6,
    "playerId": "08530d21-2dc5-4f71-9d49-9191ec192860",
    "ratingStart": 0.8
   },
@@ -893,7 +893,7 @@
    "diff": 1,
    "ppg": 18.9,
    "leagueRank": 50,
-   "rating": -0.8,
+   "rating": -0.7,
    "ratingGames": 13,
    "confidence": 53,
    "strengthOfPartners": -0.2,
@@ -926,7 +926,7 @@
    "rating": 1.9,
    "ratingGames": 15,
    "confidence": 58,
-   "strengthOfPartners": 0.9,
+   "strengthOfPartners": 1,
    "strengthOfOpponents": 0.1,
    "playerId": "3c27afe7-2382-44c1-a50d-cf7326aa325a",
    "ratingStart": 1.5
@@ -983,7 +983,7 @@
    "diff": 21,
    "ppg": 19,
    "leagueRank": 37,
-   "rating": 0.1,
+   "rating": 0.2,
    "ratingGames": 12,
    "confidence": 53,
    "strengthOfPartners": 1.2,
@@ -1226,7 +1226,7 @@
    "rating": 0.6,
    "ratingGames": 16,
    "confidence": 58,
-   "strengthOfPartners": 0.4,
+   "strengthOfPartners": 0.5,
    "strengthOfOpponents": 0.1,
    "playerId": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8",
    "ratingStart": 0.5
@@ -1316,7 +1316,7 @@
    "rating": 1.8,
    "ratingGames": 15,
    "confidence": 56,
-   "strengthOfPartners": 0.4,
+   "strengthOfPartners": 0.5,
    "strengthOfOpponents": 0.4,
    "playerId": "0b84dcdf-2b96-4a9e-9eae-5523bf89c4f6",
    "ratingStart": 1.7
@@ -1347,7 +1347,7 @@
    "ratingGames": 5,
    "confidence": 35,
    "strengthOfPartners": 1,
-   "strengthOfOpponents": 1.1,
+   "strengthOfOpponents": 1.2,
    "playerId": "7c8310a8-1a97-4c04-bbc0-519fe4132685",
    "ratingStart": 1.4
   },
@@ -1496,7 +1496,7 @@
    "rating": -0.2,
    "ratingGames": 7,
    "confidence": 39,
-   "strengthOfPartners": -0.9,
+   "strengthOfPartners": -0.8,
    "strengthOfOpponents": -0.8,
    "playerId": "5a16df6a-43c6-40a7-bfe7-52e5e2ad1948",
    "ratingStart": -0.6
@@ -1523,11 +1523,11 @@
    "diff": 6,
    "ppg": 19.1,
    "leagueRank": 53,
-   "rating": 0.5,
+   "rating": 0.6,
    "ratingGames": 14,
    "confidence": 57,
    "strengthOfPartners": 0.5,
-   "strengthOfOpponents": 0.4,
+   "strengthOfOpponents": 0.5,
    "playerId": "3bdfa83e-2025-4441-b347-fade413a4179",
    "ratingStart": 0.1
   },
@@ -1586,7 +1586,7 @@
    "rating": 1.4,
    "ratingGames": 14,
    "confidence": 57,
-   "strengthOfPartners": -0.3,
+   "strengthOfPartners": -0.2,
    "strengthOfOpponents": 0.3,
    "playerId": "c33f3ff1-2c81-4630-8980-64fa03a7b102",
    "ratingStart": 2
@@ -1706,7 +1706,7 @@
    "rating": 1.8,
    "ratingGames": 16,
    "confidence": 58,
-   "strengthOfPartners": -0.2,
+   "strengthOfPartners": -0.1,
    "strengthOfOpponents": 0.5,
    "playerId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6",
    "ratingStart": 1.3
@@ -1799,7 +1799,7 @@
    "strengthOfPartners": 1,
    "strengthOfOpponents": 0.2,
    "playerId": "861c3f68-2c96-4a96-a75e-645020f73a5c",
-   "ratingStart": -0.1
+   "ratingStart": 0
   },
   {
    "name": "Kyle Korman",
@@ -1823,7 +1823,7 @@
    "diff": 25,
    "ppg": 20,
    "leagueRank": 41,
-   "rating": 2,
+   "rating": 2.1,
    "ratingGames": 13,
    "confidence": 56,
    "strengthOfPartners": -0.7,
@@ -1913,13 +1913,13 @@
    "diff": 12,
    "ppg": 18.5,
    "leagueRank": 71,
-   "rating": -1,
+   "rating": -0.9,
    "ratingGames": 13,
    "confidence": 55,
    "strengthOfPartners": 1.5,
-   "strengthOfOpponents": -0.2,
+   "strengthOfOpponents": -0.1,
    "playerId": "06d52e99-941a-4ced-9968-f56e6075105a",
-   "ratingStart": -1.2
+   "ratingStart": -1.1
   },
   {
    "name": "Jesse Mynahan",
@@ -2036,7 +2036,7 @@
    "rating": -0.3,
    "ratingGames": 12,
    "confidence": 52,
-   "strengthOfPartners": -1.1,
+   "strengthOfPartners": -1,
    "strengthOfOpponents": -1,
    "playerId": "62677973-769a-4bbb-a645-06442c103c58",
    "ratingStart": -0.5
@@ -2067,7 +2067,7 @@
    "ratingGames": 6,
    "confidence": 39,
    "strengthOfPartners": 0.3,
-   "strengthOfOpponents": 0.1,
+   "strengthOfOpponents": 0.2,
    "playerId": "2b9bdb08-5299-4462-b2f3-badf1ff81b85",
    "ratingStart": -2.5
   },
@@ -2153,7 +2153,7 @@
    "diff": 4,
    "ppg": 18.8,
    "leagueRank": 68,
-   "rating": -0.8,
+   "rating": -0.7,
    "ratingGames": 12,
    "confidence": 52,
    "strengthOfPartners": 1.6,
@@ -2183,11 +2183,11 @@
    "diff": 4,
    "ppg": 18.8,
    "leagueRank": 66,
-   "rating": 1.3,
+   "rating": 1.4,
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": 1.3,
-   "strengthOfOpponents": 1.3,
+   "strengthOfOpponents": 1.4,
    "playerId": "99779531-e32b-47d5-b580-171a74844d91",
    "ratingStart": 0.8
   },
@@ -2216,7 +2216,7 @@
    "rating": -0.8,
    "ratingGames": 12,
    "confidence": 52,
-   "strengthOfPartners": -0.2,
+   "strengthOfPartners": -0.1,
    "strengthOfOpponents": -0.7,
    "playerId": "df0934fe-e584-4b4f-a549-a90499016d33",
    "ratingStart": -0.4
@@ -2243,13 +2243,13 @@
    "diff": -1,
    "ppg": 19.7,
    "leagueRank": 67,
-   "rating": 0.7,
+   "rating": 0.8,
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": 0.4,
    "strengthOfOpponents": 0.9,
    "playerId": "1949e493-55f0-4373-8c61-6a266543ddbf",
-   "ratingStart": 0.4
+   "ratingStart": 0.5
   },
   {
    "name": "Jim Darcangelo",
@@ -2273,13 +2273,13 @@
    "diff": -3,
    "ppg": 18.5,
    "leagueRank": 79,
-   "rating": -0.3,
+   "rating": -0.2,
    "ratingGames": 6,
    "confidence": 38,
    "strengthOfPartners": 0,
    "strengthOfOpponents": -0.5,
    "playerId": "0530512b-466d-4ff7-9e89-7961b4a63110",
-   "ratingStart": 0.6
+   "ratingStart": 0.7
   },
   {
    "name": "Nick Morrissey",
@@ -2306,7 +2306,7 @@
    "rating": -0.6,
    "ratingGames": 6,
    "confidence": 35,
-   "strengthOfPartners": -0.8,
+   "strengthOfPartners": -0.7,
    "strengthOfOpponents": -1.1,
    "playerId": "4c6d8c96-cd3a-44b2-98a5-2dcf594c57b8",
    "ratingStart": 0.6
@@ -2457,7 +2457,7 @@
    "ratingGames": 13,
    "confidence": 57,
    "strengthOfPartners": -1.3,
-   "strengthOfOpponents": 0.2,
+   "strengthOfOpponents": 0.3,
    "playerId": "0466f02a-bbcd-450c-9e5c-0424ab18cb28",
    "ratingStart": -0.7
   },
@@ -2517,7 +2517,7 @@
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": 0.2,
-   "strengthOfOpponents": 0,
+   "strengthOfOpponents": 0.1,
    "playerId": "5eccfff7-0902-4be1-a70e-361ff447bf6a",
    "ratingStart": 1.1
   },
@@ -2577,7 +2577,7 @@
    "ratingGames": 14,
    "confidence": 57,
    "strengthOfPartners": 0,
-   "strengthOfOpponents": 1,
+   "strengthOfOpponents": 1.1,
    "playerId": "972856ec-207d-4f89-9d97-6fda7c0e083b",
    "ratingStart": 0.8
   },
@@ -2609,7 +2609,7 @@
    "strengthOfPartners": 1.7,
    "strengthOfOpponents": 0.7,
    "playerId": "55816295-00f5-4b9b-bec7-6192da7c66c2",
-   "ratingStart": -1.3
+   "ratingStart": -1.2
   },
   {
    "name": "Jordan Brochin",
@@ -2667,9 +2667,9 @@
    "ratingGames": 12,
    "confidence": 51,
    "strengthOfPartners": -0.6,
-   "strengthOfOpponents": -0.6,
+   "strengthOfOpponents": -0.5,
    "playerId": "4d20f87d-068f-4cce-806d-6941153e72be",
-   "ratingStart": -1.5
+   "ratingStart": -1.4
   },
   {
    "name": "Matthew Brigle",
@@ -2727,9 +2727,9 @@
    "ratingGames": 12,
    "confidence": 52,
    "strengthOfPartners": -0.6,
-   "strengthOfOpponents": -0.8,
+   "strengthOfOpponents": -0.7,
    "playerId": "b4df3298-b7ff-41ed-8453-9aa5e64a26de",
-   "ratingStart": -1.6
+   "ratingStart": -1.5
   },
   {
    "name": "Ram Dr",
@@ -2783,13 +2783,13 @@
    "diff": -18,
    "ppg": 16.4,
    "leagueRank": 111,
-   "rating": -1,
+   "rating": -0.9,
    "ratingGames": 5,
    "confidence": 33,
    "strengthOfPartners": 0.7,
-   "strengthOfOpponents": 1.4,
+   "strengthOfOpponents": 1.5,
    "playerId": "4f34c672-f457-467f-98d8-7d5d6c8add16",
-   "ratingStart": -0.7
+   "ratingStart": -0.6
   },
   {
    "name": "Ethan Rosen",
@@ -2903,10 +2903,10 @@
    "diff": -22,
    "ppg": 17.8,
    "leagueRank": 98,
-   "rating": -1,
+   "rating": -0.9,
    "ratingGames": 13,
    "confidence": 55,
-   "strengthOfPartners": 0.3,
+   "strengthOfPartners": 0.4,
    "strengthOfOpponents": 0.4,
    "playerId": "f902ef24-02e2-46ed-a636-7b347d91e387",
    "ratingStart": -0.5
@@ -3023,7 +3023,7 @@
    "diff": -10,
    "ppg": 18.9,
    "leagueRank": 90,
-   "rating": -0.2,
+   "rating": -0.1,
    "ratingGames": 16,
    "confidence": 59,
    "strengthOfPartners": 0.8,
@@ -3059,7 +3059,7 @@
    "strengthOfPartners": 0.8,
    "strengthOfOpponents": 0,
    "playerId": "a00f55b9-a52a-4982-8ffc-9dbe4e66469e",
-   "ratingStart": -0.9
+   "ratingStart": -0.8
   },
   {
    "name": "Anthony Simonetti",
@@ -3089,7 +3089,7 @@
    "strengthOfPartners": 0.8,
    "strengthOfOpponents": 0.2,
    "playerId": "3a2b64a1-6eb6-41e4-92fe-8da3d95af11b",
-   "ratingStart": -0.4
+   "ratingStart": -0.3
   },
   {
    "name": "Eric Berlinger",
@@ -3143,13 +3143,13 @@
    "diff": 3,
    "ppg": 18.7,
    "leagueRank": 97,
-   "rating": -0.7,
+   "rating": -0.6,
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": -1.1,
    "strengthOfOpponents": -1.3,
    "playerId": "45ea05c6-ef48-4b0a-9f71-a640be038d08",
-   "ratingStart": -0.4
+   "ratingStart": -0.3
   },
   {
    "name": "Ryan Hathaway",
@@ -3173,13 +3173,13 @@
    "diff": -4,
    "ppg": 18.5,
    "leagueRank": 94,
-   "rating": -0.1,
+   "rating": 0,
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": -0.6,
    "strengthOfOpponents": -0.3,
    "playerId": "8b8ebfab-9618-4bba-a52b-6aa7679d3390",
-   "ratingStart": 0.4
+   "ratingStart": 0.5
   },
   {
    "name": "Erik Reilly",
@@ -3419,7 +3419,7 @@
    "strengthOfPartners": 0.6,
    "strengthOfOpponents": 0.1,
    "playerId": "9790dabb-8be3-48df-9fc4-eecb920ec98c",
-   "ratingStart": -0.4
+   "ratingStart": -0.3
   },
   {
    "name": "Joseph Mizrahi",
@@ -3537,7 +3537,7 @@
    "ratingGames": 14,
    "confidence": 58,
    "strengthOfPartners": -1.6,
-   "strengthOfOpponents": 0.4,
+   "strengthOfOpponents": 0.5,
    "playerId": "f5831f41-366b-4666-b780-448fc7971ad7",
    "ratingStart": 1.1
   },
@@ -3566,7 +3566,7 @@
    "rating": -0.8,
    "ratingGames": 14,
    "confidence": 55,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": 0,
    "strengthOfOpponents": 0.4,
    "playerId": "1ddcd805-f965-4357-9567-35920e191f8c",
    "ratingStart": 0.4
@@ -3746,7 +3746,7 @@
    "rating": -2.3,
    "ratingGames": 5,
    "confidence": 33,
-   "strengthOfPartners": -1.3,
+   "strengthOfPartners": -1.2,
    "strengthOfOpponents": 0.1,
    "playerId": "7f44421c-476c-4857-99ed-3376b32289ca",
    "ratingStart": -1.5
@@ -3833,7 +3833,7 @@
    "diff": -20,
    "ppg": 15.7,
    "leagueRank": 131,
-   "rating": -0.5,
+   "rating": -0.4,
    "ratingGames": 6,
    "confidence": 38,
    "strengthOfPartners": -0.3,
@@ -3893,11 +3893,11 @@
    "diff": -29,
    "ppg": 15.3,
    "leagueRank": 135,
-   "rating": -2.6,
+   "rating": -2.5,
    "ratingGames": 6,
    "confidence": 38,
    "strengthOfPartners": 0.3,
-   "strengthOfOpponents": -0.2,
+   "strengthOfOpponents": -0.1,
    "playerId": "19d10737-b8cb-4106-9b6d-1c9aced87b19",
    "ratingStart": -0.4
   },
@@ -3953,7 +3953,7 @@
    "diff": -63,
    "ppg": 15.8,
    "leagueRank": 128,
-   "rating": 0.1,
+   "rating": 0.2,
    "ratingGames": 13,
    "confidence": 54,
    "strengthOfPartners": -1.4,
@@ -3983,11 +3983,11 @@
    "diff": -26,
    "ppg": 16.4,
    "leagueRank": 132,
-   "rating": -1.3,
+   "rating": -1.2,
    "ratingGames": 7,
    "confidence": 41,
    "strengthOfPartners": -0.5,
-   "strengthOfOpponents": -0.3,
+   "strengthOfOpponents": -0.2,
    "playerId": "9f205d60-6056-482a-bcca-3dfdbacf1e8d",
    "ratingStart": 0.9
   },
@@ -4013,7 +4013,7 @@
    "diff": -53,
    "ppg": 13.1,
    "leagueRank": 137,
-   "rating": -2.3,
+   "rating": -2.2,
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": -1.2,
@@ -4109,7 +4109,7 @@
    "strengthOfPartners": -1.5,
    "strengthOfOpponents": 0.7,
    "playerId": "ebc8788f-79c2-4204-a14a-47b6bc480d5d",
-   "ratingStart": -1.4
+   "ratingStart": -1.3
   },
   {
    "name": "Ritesh Patel",
@@ -4137,9 +4137,9 @@
    "ratingGames": 14,
    "confidence": 57,
    "strengthOfPartners": -1.3,
-   "strengthOfOpponents": 0.8,
+   "strengthOfOpponents": 0.9,
    "playerId": "e2f86c8b-755e-42a0-8828-f2965f4fbbe7",
-   "ratingStart": -1.3
+   "ratingStart": -1.2
   },
   {
    "name": "Rob Pandolfi",
@@ -4403,6 +4403,35 @@
    "playerId": "e3d7c7c2-6222-4f4d-b6b3-37931f24274b"
   },
   {
+   "name": "Neal Pfeiffenberger",
+   "gender": "Male",
+   "team": "Pickle Place",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 172,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "4248e2e1-3057-4235-9c1a-a722f13176b1"
+  },
+  {
    "name": "Jonathan Goldner",
    "gender": "Male",
    "team": "Pickle Place",
@@ -4461,6 +4490,35 @@
    "playerId": "a131a707-f20e-4838-9dcf-7cecb40c2705"
   },
   {
+   "name": "William Dyer",
+   "gender": "Male",
+   "team": "Pickle Place",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 152,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "b1bae185-5290-437c-a0ff-fb21dda3275b"
+  },
+  {
    "name": "Santhosh Kumar Kalipalayam Kandasamy",
    "gender": "Male",
    "team": "Forward",
@@ -4488,6 +4546,35 @@
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "c04784f5-f05c-4f1e-8e1d-5fbbed7a09a9"
+  },
+  {
+   "name": "Ken Weinstein",
+   "gender": "Male",
+   "team": "Pickle Place",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 178,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "d07bda42-9d33-4c03-a7f3-a8a468083bdd"
   },
   {
    "name": "Ryan Gerstel",
@@ -4570,13 +4657,13 @@
    "diff": -33,
    "ppg": 15.5,
    "leagueRank": 138,
-   "rating": -2.8,
+   "rating": -2.7,
    "ratingGames": 6,
    "confidence": 38,
    "strengthOfPartners": -1.6,
-   "strengthOfOpponents": -0.2,
+   "strengthOfOpponents": -0.1,
    "playerId": "e8e0daa2-a3f5-4fb0-a621-b2a5d146c2d4",
-   "ratingStart": -1.7
+   "ratingStart": -1.6
   },
   {
    "name": "Robert Block",
@@ -4603,10 +4690,10 @@
    "rating": -2.5,
    "ratingGames": 4,
    "confidence": 29,
-   "strengthOfPartners": -1.5,
-   "strengthOfOpponents": 1.9,
+   "strengthOfPartners": -1.4,
+   "strengthOfOpponents": 2,
    "playerId": "23d1d322-f31d-46b3-bf95-d86faab58b06",
-   "ratingStart": -1.3
+   "ratingStart": -1.2
   },
   {
    "name": "Matthew Carrington",
@@ -4660,13 +4747,13 @@
    "diff": -56,
    "ppg": 11.7,
    "leagueRank": 144,
-   "rating": -4,
+   "rating": -3.9,
    "ratingGames": 6,
    "confidence": 39,
    "strengthOfPartners": -1.6,
    "strengthOfOpponents": 0.9,
    "playerId": "5127c0b9-aaf8-49c5-a94f-bf92e7ae60f8",
-   "ratingStart": -2.5
+   "ratingStart": -2.4
   },
   {
    "name": "Kevin Bane",
@@ -4690,7 +4777,7 @@
    "diff": -66,
    "ppg": 11.6,
    "leagueRank": 143,
-   "rating": -1.2,
+   "rating": -1.1,
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": -2.2,
@@ -4740,7 +4827,7 @@
    "gl": 19,
    "diff": 179,
    "gameDiff": 26,
-   "power": 1,
+   "power": 1.1,
    "powerRank": 1,
    "pod": 1,
    "reportedPod": "North",
@@ -4860,7 +4947,7 @@
    "gl": 26,
    "diff": 26,
    "gameDiff": 12,
-   "power": -0.4,
+   "power": -0.3,
    "powerRank": 3,
    "pod": 3,
    "reportedPod": "South",
@@ -5070,7 +5157,7 @@
    "gl": 52,
    "diff": -302,
    "gameDiff": -40,
-   "power": -1.4,
+   "power": -1.3,
    "powerRank": 4,
    "pod": 3,
    "reportedPod": "South",
@@ -5106,19 +5193,6 @@
    "bId": "a00f55b9-a52a-4982-8ffc-9dbe4e66469e"
   },
   {
-   "a": "Matthew Marletta",
-   "b": "Iassen Christov",
-   "team": "Montville",
-   "n": 4,
-   "w": 4,
-   "l": 0,
-   "synergy": 1.5,
-   "avgActual": 9,
-   "avgExpected": 6,
-   "aId": "c3c6b787-5356-467d-8268-08e5f3cbc450",
-   "bId": "f07038ef-9bd8-4959-8ffd-cc939d3488ee"
-  },
-  {
    "a": "Daniel Borgia",
    "b": "Elliott Bauer",
    "team": "Bounce Philly",
@@ -5145,6 +5219,19 @@
    "bId": "be10853a-1f2c-4b56-8fd7-902ddc686401"
   },
   {
+   "a": "Matthew Marletta",
+   "b": "Iassen Christov",
+   "team": "Montville",
+   "n": 4,
+   "w": 4,
+   "l": 0,
+   "synergy": 1.4,
+   "avgActual": 9,
+   "avgExpected": 6.2,
+   "aId": "c3c6b787-5356-467d-8268-08e5f3cbc450",
+   "bId": "f07038ef-9bd8-4959-8ffd-cc939d3488ee"
+  },
+  {
    "a": "Jake Anderson",
    "b": "Dev Patel",
    "team": "Forward",
@@ -5153,7 +5240,7 @@
    "l": 0,
    "synergy": 1.4,
    "avgActual": 3.3,
-   "avgExpected": 0.1,
+   "avgExpected": 0,
    "aId": "41e02aef-d06c-4fda-87a1-61d609cec74f",
    "bId": "db4a522e-d5e2-4244-b527-8ecafa929bc0"
   },
@@ -5166,7 +5253,7 @@
    "l": 0,
    "synergy": 1.4,
    "avgActual": 4,
-   "avgExpected": 1.2,
+   "avgExpected": 1.3,
    "aId": "51dd0df2-d833-4037-a26d-5da2eb3d570e",
    "bId": "ade57877-7c11-4a46-88bf-789a50906901"
   },
@@ -5210,19 +5297,6 @@
    "bId": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7"
   },
   {
-   "a": "Davis Kahl",
-   "b": "Dev Patel",
-   "team": "Forward",
-   "n": 3,
-   "w": 3,
-   "l": 0,
-   "synergy": 1.1,
-   "avgActual": 3.3,
-   "avgExpected": 0.8,
-   "aId": "76b19538-3ce3-4569-b273-34c14544ce30",
-   "bId": "db4a522e-d5e2-4244-b527-8ecafa929bc0"
-  },
-  {
    "a": "Christopher Hendrickson",
    "b": "Jimmy Ramja",
    "team": "Pickleball HQ",
@@ -5231,9 +5305,22 @@
    "l": 0,
    "synergy": 1.1,
    "avgActual": 5,
-   "avgExpected": 2.8,
+   "avgExpected": 2.9,
    "aId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6",
    "bId": "ade57877-7c11-4a46-88bf-789a50906901"
+  },
+  {
+   "a": "Davis Kahl",
+   "b": "Dev Patel",
+   "team": "Forward",
+   "n": 3,
+   "w": 3,
+   "l": 0,
+   "synergy": 1,
+   "avgActual": 3.3,
+   "avgExpected": 0.9,
+   "aId": "76b19538-3ce3-4569-b273-34c14544ce30",
+   "bId": "db4a522e-d5e2-4244-b527-8ecafa929bc0"
   },
   {
    "a": "Eshan Kanetkar",
@@ -5244,7 +5331,7 @@
    "l": 0,
    "synergy": 1,
    "avgActual": 6.5,
-   "avgExpected": 4.4,
+   "avgExpected": 4.5,
    "aId": "0f8e4988-5c5f-4023-bb2f-a9452618ce52",
    "bId": "78c6db04-57fc-4d21-ada7-80390f74e5c4"
   },
@@ -5255,11 +5342,24 @@
    "n": 3,
    "w": 2,
    "l": 1,
-   "synergy": 0.9,
+   "synergy": 1,
    "avgActual": 4.3,
-   "avgExpected": 2.2,
+   "avgExpected": 2.1,
    "aId": "445e89c8-a23c-440c-bd3c-7eab366bdd85",
    "bId": "51352d99-02ac-4299-abac-a688bfade22f"
+  },
+  {
+   "a": "Luc Legaspi",
+   "b": "Mike Martellacci",
+   "team": "Forward",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 0.9,
+   "avgActual": 1.7,
+   "avgExpected": -0.3,
+   "aId": "4d20f87d-068f-4cce-806d-6941153e72be",
+   "bId": "fe5f5565-3a59-4eb6-9857-7dcb007f4900"
   },
   {
    "a": "Pat Wilson",
@@ -5288,16 +5388,16 @@
    "bId": "98bd685a-3161-45fc-941f-3a8c9f4849cf"
   },
   {
-   "a": "Luc Legaspi",
+   "a": "Cole Neimetz",
    "b": "Mike Martellacci",
    "team": "Forward",
-   "n": 3,
-   "w": 2,
+   "n": 4,
+   "w": 3,
    "l": 1,
    "synergy": 0.8,
-   "avgActual": 1.7,
-   "avgExpected": -0.3,
-   "aId": "4d20f87d-068f-4cce-806d-6941153e72be",
+   "avgActual": 3,
+   "avgExpected": 1.5,
+   "aId": "005c1a4c-4d04-4923-baea-1a720a4082ea",
    "bId": "fe5f5565-3a59-4eb6-9857-7dcb007f4900"
   },
   {
@@ -5335,7 +5435,7 @@
    "l": 1,
    "synergy": 0.7,
    "avgActual": 3.7,
-   "avgExpected": 2.1,
+   "avgExpected": 2,
    "aId": "313be714-0a3e-4163-9a5d-eb56c17f638d",
    "bId": "66b5f8fe-1456-4ca5-ba6a-9ee4de2052cb"
   },
@@ -5351,19 +5451,6 @@
    "avgExpected": -2.3,
    "aId": "f5831f41-366b-4666-b780-448fc7971ad7",
    "bId": "ff43e224-f380-42ae-ab2d-d135dc7f9905"
-  },
-  {
-   "a": "Cole Neimetz",
-   "b": "Mike Martellacci",
-   "team": "Forward",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": 0.7,
-   "avgActual": 3,
-   "avgExpected": 1.5,
-   "aId": "005c1a4c-4d04-4923-baea-1a720a4082ea",
-   "bId": "fe5f5565-3a59-4eb6-9857-7dcb007f4900"
   },
   {
    "a": "Jesse Mynahan",
@@ -5392,17 +5479,17 @@
    "bId": "68c18c2b-7123-40f4-bf13-e795d12a7583"
   },
   {
-   "a": "Ernest Kinkel",
-   "b": "Dev Patel",
-   "team": "Forward",
-   "n": 4,
-   "w": 3,
+   "a": "Jordan Demcher",
+   "b": "Harvey Mitchell",
+   "team": "Bounce Malvern",
+   "n": 3,
+   "w": 2,
    "l": 1,
    "synergy": 0.5,
-   "avgActual": 3,
-   "avgExpected": 2.1,
-   "aId": "7a1c361f-c7d3-4c22-b956-97042b883e96",
-   "bId": "db4a522e-d5e2-4244-b527-8ecafa929bc0"
+   "avgActual": 1.3,
+   "avgExpected": 0.3,
+   "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
+   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
   },
   {
    "a": "Eshan Kanetkar",
@@ -5413,7 +5500,7 @@
    "l": 1,
    "synergy": 0.5,
    "avgActual": 4.3,
-   "avgExpected": 3.3,
+   "avgExpected": 3.2,
    "aId": "0f8e4988-5c5f-4023-bb2f-a9452618ce52",
    "bId": "17ae7f68-32f9-4610-8c29-4ffcad3ff0d8"
   },
@@ -5478,22 +5565,22 @@
    "l": 1,
    "synergy": 0.5,
    "avgActual": 4.8,
-   "avgExpected": 3.8,
+   "avgExpected": 3.7,
    "aId": "3c27afe7-2382-44c1-a50d-cf7326aa325a",
    "bId": "bb0bdc33-be20-4a45-9de9-0a52a88d7af9"
   },
   {
-   "a": "Jordan Demcher",
-   "b": "Harvey Mitchell",
-   "team": "Bounce Malvern",
-   "n": 3,
-   "w": 2,
+   "a": "Ernest Kinkel",
+   "b": "Dev Patel",
+   "team": "Forward",
+   "n": 4,
+   "w": 3,
    "l": 1,
    "synergy": 0.4,
-   "avgActual": 1.3,
-   "avgExpected": 0.4,
-   "aId": "6d1beb10-bd5c-456f-95b5-1823752e8c62",
-   "bId": "c5fa38d0-add2-462c-b3de-5b62dd4d1386"
+   "avgActual": 3,
+   "avgExpected": 2.1,
+   "aId": "7a1c361f-c7d3-4c22-b956-97042b883e96",
+   "bId": "db4a522e-d5e2-4244-b527-8ecafa929bc0"
   },
   {
    "a": "Anthony Simonetti",
@@ -5517,35 +5604,9 @@
    "l": 1,
    "synergy": 0.4,
    "avgActual": 5,
-   "avgExpected": 4.2,
+   "avgExpected": 4.1,
    "aId": "80138d68-a74a-4f8c-aea1-7d31e682efa8",
    "bId": "bb0bdc33-be20-4a45-9de9-0a52a88d7af9"
-  },
-  {
-   "a": "Xhulio Kola",
-   "b": "Jake Maske",
-   "team": "Montville",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": 0.3,
-   "avgActual": 4.8,
-   "avgExpected": 4.2,
-   "aId": "765b48a2-1800-4796-9b6e-39f78b3dfe8c",
-   "bId": "dae921b5-d9da-47cb-9f22-0b6863940dd5"
-  },
-  {
-   "a": "Luca Hendrickson",
-   "b": "Kyle Korman",
-   "team": "Pickleball HQ",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": 0.3,
-   "avgActual": 1.3,
-   "avgExpected": 0.7,
-   "aId": "bd14255e-c654-49a4-99a1-26e02c67c7c7",
-   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
   {
    "a": "Varun Gurram",
@@ -5561,6 +5622,19 @@
    "bId": "dae9f061-a8d1-4c21-97b1-cf7cd9e60322"
   },
   {
+   "a": "Xhulio Kola",
+   "b": "Jake Maske",
+   "team": "Montville",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": 0.2,
+   "avgActual": 4.8,
+   "avgExpected": 4.3,
+   "aId": "765b48a2-1800-4796-9b6e-39f78b3dfe8c",
+   "bId": "dae921b5-d9da-47cb-9f22-0b6863940dd5"
+  },
+  {
    "a": "Michael Rapaglia",
    "b": "Daniel Antonelli",
    "team": "Premiere",
@@ -5572,6 +5646,19 @@
    "avgExpected": 0.8,
    "aId": "0b84dcdf-2b96-4a9e-9eae-5523bf89c4f6",
    "bId": "cd0eb94b-4d32-4ba9-bcdc-3fba205d90f0"
+  },
+  {
+   "a": "Luca Hendrickson",
+   "b": "Kyle Korman",
+   "team": "Pickleball HQ",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": 0.2,
+   "avgActual": 1.3,
+   "avgExpected": 0.8,
+   "aId": "bd14255e-c654-49a4-99a1-26e02c67c7c7",
+   "bId": "d61a3828-6dfc-480a-b26a-534b0fe58268"
   },
   {
    "a": "Alexander King",
@@ -5595,7 +5682,7 @@
    "l": 1,
    "synergy": 0.2,
    "avgActual": -0.3,
-   "avgExpected": -0.8,
+   "avgExpected": -0.7,
    "aId": "3bdfa83e-2025-4441-b347-fade413a4179",
    "bId": "e022118e-9373-4e2a-94f6-391f4fb84a54"
   },
@@ -5608,9 +5695,22 @@
    "l": 2,
    "synergy": 0.1,
    "avgActual": 3.5,
-   "avgExpected": 3.3,
+   "avgExpected": 3.4,
    "aId": "78c6db04-57fc-4d21-ada7-80390f74e5c4",
    "bId": "eea6a616-e242-4a3c-9a46-098432e0ab91"
+  },
+  {
+   "a": "Eshan Kanetkar",
+   "b": "Josh Knupp",
+   "team": "Bounce Philly",
+   "n": 3,
+   "w": 3,
+   "l": 0,
+   "synergy": 0.1,
+   "avgActual": 7.3,
+   "avgExpected": 7.2,
+   "aId": "0f8e4988-5c5f-4023-bb2f-a9452618ce52",
+   "bId": "292c729f-c522-4f41-8208-e1caf7f94498"
   },
   {
    "a": "Nick Babinsky",
@@ -5634,22 +5734,9 @@
    "l": 2,
    "synergy": 0,
    "avgActual": -2,
-   "avgExpected": -2,
+   "avgExpected": -2.1,
    "aId": "6a70d918-9cd3-47d0-a40a-901a406452b6",
    "bId": "78166efd-32b0-4f51-b7d1-74da45ef9d50"
-  },
-  {
-   "a": "Eshan Kanetkar",
-   "b": "Josh Knupp",
-   "team": "Bounce Philly",
-   "n": 3,
-   "w": 3,
-   "l": 0,
-   "synergy": 0,
-   "avgActual": 7.3,
-   "avgExpected": 7.2,
-   "aId": "0f8e4988-5c5f-4023-bb2f-a9452618ce52",
-   "bId": "292c729f-c522-4f41-8208-e1caf7f94498"
   },
   {
    "a": "Neil Ottrando",
@@ -5660,7 +5747,7 @@
    "l": 2,
    "synergy": 0,
    "avgActual": 1.5,
-   "avgExpected": 1.5,
+   "avgExpected": 1.4,
    "aId": "4de9fd52-8910-4c2f-9aad-e2e55a0e33a1",
    "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
   },
@@ -5676,6 +5763,32 @@
    "avgExpected": 3.5,
    "aId": "3c27afe7-2382-44c1-a50d-cf7326aa325a",
    "bId": "80138d68-a74a-4f8c-aea1-7d31e682efa8"
+  },
+  {
+   "a": "Aadhar Rohila",
+   "b": "Pranav Tailor",
+   "team": "Montville",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": -0.2,
+   "avgActual": 2,
+   "avgExpected": 2.5,
+   "aId": "05dac392-82dc-4f06-bfea-39887b921722",
+   "bId": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7"
+  },
+  {
+   "a": "Jake Anderson",
+   "b": "Matthew Brigle",
+   "team": "Forward",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -0.2,
+   "avgActual": -2.5,
+   "avgExpected": -2,
+   "aId": "41e02aef-d06c-4fda-87a1-61d609cec74f",
+   "bId": "6aa60ea2-e7b6-49d6-80b1-a933dd6c475c"
   },
   {
    "a": "Josh Knupp",
@@ -5699,35 +5812,9 @@
    "l": 1,
    "synergy": -0.2,
    "avgActual": -0.3,
-   "avgExpected": 0.1,
+   "avgExpected": 0.2,
    "aId": "0e8c08b7-0e58-434b-8830-f37779f821dc",
    "bId": "5636cdc5-7a65-4202-abbb-5999eee35ab3"
-  },
-  {
-   "a": "Aadhar Rohila",
-   "b": "Pranav Tailor",
-   "team": "Montville",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": -0.3,
-   "avgActual": 2,
-   "avgExpected": 2.5,
-   "aId": "05dac392-82dc-4f06-bfea-39887b921722",
-   "bId": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7"
-  },
-  {
-   "a": "Jake Anderson",
-   "b": "Matthew Brigle",
-   "team": "Forward",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": -0.3,
-   "avgActual": -2.5,
-   "avgExpected": -2,
-   "aId": "41e02aef-d06c-4fda-87a1-61d609cec74f",
-   "bId": "6aa60ea2-e7b6-49d6-80b1-a933dd6c475c"
   },
   {
    "a": "Jb Harrington",
@@ -5738,22 +5825,9 @@
    "l": 3,
    "synergy": -0.3,
    "avgActual": -4.2,
-   "avgExpected": -3.6,
+   "avgExpected": -3.7,
    "aId": "73ed4fb9-ec9c-4203-952a-1a52b70ffc3e",
    "bId": "ff43e224-f380-42ae-ab2d-d135dc7f9905"
-  },
-  {
-   "a": "Davis Kahl",
-   "b": "Mike Martellacci",
-   "team": "Forward",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": -0.3,
-   "avgActual": -0.2,
-   "avgExpected": 0.4,
-   "aId": "76b19538-3ce3-4569-b273-34c14544ce30",
-   "bId": "fe5f5565-3a59-4eb6-9857-7dcb007f4900"
   },
   {
    "a": "Luc Legaspi",
@@ -5769,17 +5843,30 @@
    "bId": "68c18c2b-7123-40f4-bf13-e795d12a7583"
   },
   {
-   "a": "Luc Legaspi",
-   "b": "Davis Kahl",
+   "a": "Davis Kahl",
+   "b": "Mike Martellacci",
    "team": "Forward",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": -0.4,
+   "avgActual": -0.2,
+   "avgExpected": 0.5,
+   "aId": "76b19538-3ce3-4569-b273-34c14544ce30",
+   "bId": "fe5f5565-3a59-4eb6-9857-7dcb007f4900"
+  },
+  {
+   "a": "Anuj Mehta",
+   "b": "Daniel Borgia",
+   "team": "Bounce Philly",
    "n": 4,
    "w": 2,
    "l": 2,
    "synergy": -0.4,
-   "avgActual": -3,
-   "avgExpected": -2.1,
-   "aId": "4d20f87d-068f-4cce-806d-6941153e72be",
-   "bId": "76b19538-3ce3-4569-b273-34c14544ce30"
+   "avgActual": 1.8,
+   "avgExpected": 2.7,
+   "aId": "17ae7f68-32f9-4610-8c29-4ffcad3ff0d8",
+   "bId": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2"
   },
   {
    "a": "Michael Rapaglia",
@@ -5790,9 +5877,35 @@
    "l": 1,
    "synergy": -0.4,
    "avgActual": 0.3,
-   "avgExpected": 1.4,
+   "avgExpected": 1.3,
    "aId": "0b84dcdf-2b96-4a9e-9eae-5523bf89c4f6",
    "bId": "5636cdc5-7a65-4202-abbb-5999eee35ab3"
+  },
+  {
+   "a": "Pranav Tailor",
+   "b": "Jake Maske",
+   "team": "Montville",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -0.5,
+   "avgActual": 3,
+   "avgExpected": 4.1,
+   "aId": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
+   "bId": "dae921b5-d9da-47cb-9f22-0b6863940dd5"
+  },
+  {
+   "a": "Luc Legaspi",
+   "b": "Davis Kahl",
+   "team": "Forward",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -0.5,
+   "avgActual": -3,
+   "avgExpected": -2,
+   "aId": "4d20f87d-068f-4cce-806d-6941153e72be",
+   "bId": "76b19538-3ce3-4569-b273-34c14544ce30"
   },
   {
    "a": "Jake Anderson",
@@ -5803,35 +5916,9 @@
    "l": 1,
    "synergy": -0.5,
    "avgActual": 0.3,
-   "avgExpected": 1.2,
+   "avgExpected": 1.3,
    "aId": "41e02aef-d06c-4fda-87a1-61d609cec74f",
    "bId": "7a1c361f-c7d3-4c22-b956-97042b883e96"
-  },
-  {
-   "a": "Anuj Mehta",
-   "b": "Daniel Borgia",
-   "team": "Bounce Philly",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": -0.5,
-   "avgActual": 1.8,
-   "avgExpected": 2.7,
-   "aId": "17ae7f68-32f9-4610-8c29-4ffcad3ff0d8",
-   "bId": "ae3cd925-c856-44dd-9cf5-3a2bd343adf2"
-  },
-  {
-   "a": "Pranav Tailor",
-   "b": "Jake Maske",
-   "team": "Montville",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": -0.6,
-   "avgActual": 3,
-   "avgExpected": 4.1,
-   "aId": "ca17b2c0-9b3b-47e2-b370-c53ec37675e7",
-   "bId": "dae921b5-d9da-47cb-9f22-0b6863940dd5"
   },
   {
    "a": "Aadhar Rohila",
@@ -5855,7 +5942,7 @@
    "l": 2,
    "synergy": -0.6,
    "avgActual": -4,
-   "avgExpected": -2.7,
+   "avgExpected": -2.6,
    "aId": "439cf2c1-044c-450c-9dcc-4fdeafbb81cd",
    "bId": "f902ef24-02e2-46ed-a636-7b347d91e387"
   },
@@ -5873,6 +5960,19 @@
    "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
   },
   {
+   "a": "Varun Gurram",
+   "b": "Charlie Wood",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": -0.8,
+   "avgActual": 0.7,
+   "avgExpected": 2.6,
+   "aId": "44864b51-f901-4470-a6bd-891495ffd132",
+   "bId": "80208c7c-8a40-4f68-b43f-e0c0d5f87ad3"
+  },
+  {
    "a": "Daniel Phillips",
    "b": "Xavier Yandoli",
    "team": "Pickleball HQ",
@@ -5886,19 +5986,6 @@
    "bId": "51dd0df2-d833-4037-a26d-5da2eb3d570e"
   },
   {
-   "a": "Varun Gurram",
-   "b": "Charlie Wood",
-   "team": "Pickleball Kingdom Tinton Falls",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": -0.9,
-   "avgActual": 0.7,
-   "avgExpected": 2.7,
-   "aId": "44864b51-f901-4470-a6bd-891495ffd132",
-   "bId": "80208c7c-8a40-4f68-b43f-e0c0d5f87ad3"
-  },
-  {
    "a": "Michael Taylor",
    "b": "Ethan Le",
    "team": "Bounce Philly",
@@ -5907,7 +5994,7 @@
    "l": 3,
    "synergy": -1,
    "avgActual": -2.3,
-   "avgExpected": 0.1,
+   "avgExpected": 0,
    "aId": "23871699-a12b-4eb6-89cb-62fec790e3fb",
    "bId": "8bfd04ae-7aa7-4373-9302-bd7940a71ebe"
   },
@@ -5918,7 +6005,7 @@
    "n": 4,
    "w": 1,
    "l": 3,
-   "synergy": -1,
+   "synergy": -1.1,
    "avgActual": -2,
    "avgExpected": 0.1,
    "aId": "7fc1ed1b-4763-49b4-a077-46a92c0df3d6",
@@ -5931,9 +6018,9 @@
    "n": 4,
    "w": 2,
    "l": 2,
-   "synergy": -1.3,
+   "synergy": -1.4,
    "avgActual": -2.7,
-   "avgExpected": -0.2,
+   "avgExpected": 0,
    "aId": "06d52e99-941a-4ced-9968-f56e6075105a",
    "bId": "f07038ef-9bd8-4959-8ffd-cc939d3488ee"
   },
@@ -5959,7 +6046,7 @@
    "l": 3,
    "synergy": -1.4,
    "avgActual": -11,
-   "avgExpected": -7.8,
+   "avgExpected": -7.7,
    "aId": "7d36c311-938a-48ca-b27f-f86ceeed88b5",
    "bId": "8db75058-7f84-48bc-9a6c-e15a8fa1a71e"
   }
@@ -6428,7 +6515,6 @@
    ],
    "subs": [
     "Krupesh Ray",
-    "Matthew Marletta",
     "Pranav Tailor"
    ]
   },
@@ -10147,7 +10233,6 @@
    "subs": [
     "Joseph Fortunato",
     "Benjamin Chen",
-    "Matthew Marletta",
     "Pranav Tailor"
    ]
   },
@@ -11945,7 +12030,429 @@
    "home": "Bounce Malvern",
    "away": "Pickle Place",
    "time": "2026-12-21T19:30:00",
-   "complete": false
+   "complete": false,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jb Harrington",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Berman",
+      "Evan Grabowski"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Charles Evans",
+      "Neal Pfeiffenberger"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ken Weinstein",
+      "Sal Bwint"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Vincent Demarco",
+      "Matthew Berman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "William Dyer",
+      "Neal Pfeiffenberger"
+     ],
+     "aSub": [
+      1,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Charles Evans",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jb Harrington",
+      "Ken Weinstein"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "William Dyer",
+      "Matthew Berman"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Charles Evans",
+      "Vincent Demarco"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jeremy Workman",
+      "Sal Bwint"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Evan Grabowski",
+      "Neal Pfeiffenberger"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "William Dyer",
+      "Vic Nguyen"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jb Harrington",
+      "Jeremy Workman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Berman",
+      "Sal Bwint"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Evan Grabowski",
+      "Ken Weinstein"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Berman",
+      "Vincent Demarco"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Charles Evans",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Ken Weinstein",
+      "Sal Bwint"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Evan Grabowski",
+      "Neal Pfeiffenberger"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "William Dyer",
+      "Vic Nguyen"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Charles Evans",
+      "Vincent Demarco"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jb Harrington",
+      "Ken Weinstein"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jeremy Workman",
+      "Sal Bwint"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "William Dyer",
+      "Matthew Berman"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jb Harrington",
+      "Jeremy Workman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Evan Grabowski",
+      "Vincent Demarco"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Neal Pfeiffenberger",
+      "Sal Bwint"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "William Dyer",
+      "Vincent Demarco"
+     ],
+     "aSub": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jb Harrington",
+      "Vic Nguyen"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jeremy Workman",
+      "Ken Weinstein"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Charles Evans",
+      "Neal Pfeiffenberger"
+     ],
+     "aSub": [
+      0,
+      1
+     ]
+    }
+   ]
   },
   {
    "result": null,
@@ -11953,7 +12460,361 @@
    "home": "Pickleball Kingdom Tinton Falls",
    "away": "Pickleball HQ",
    "time": "2026-12-21T19:30:00",
-   "complete": false
+   "complete": false,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jimmy Ramja",
+      "Christopher Hendrickson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Phillips",
+      "Samuel Levinson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kyle Korman",
+      "Luca Hendrickson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Juan Millan",
+      "Erik Reilly"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jimmy Ramja",
+      "Christopher Hendrickson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Phillips",
+      "Samuel Levinson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kyle Korman",
+      "Luca Hendrickson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Erik Reilly",
+      "Anthony Simonetti"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christopher Hendrickson",
+      "Anthony Simonetti"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Phillips",
+      "Jimmy Ramja"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Luca Hendrickson",
+      "Samuel Levinson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kyle Korman",
+      "Erik Reilly"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christopher Hendrickson",
+      "Anthony Simonetti"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Phillips",
+      "Jimmy Ramja"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Luca Hendrickson",
+      "Samuel Levinson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kyle Korman",
+      "Juan Millan"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christopher Hendrickson",
+      "Daniel Phillips"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Anthony Simonetti",
+      "Samuel Levinson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Luca Hendrickson",
+      "Juan Millan"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jimmy Ramja",
+      "Erik Reilly"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christopher Hendrickson",
+      "Daniel Phillips"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Anthony Simonetti",
+      "Kyle Korman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Luca Hendrickson",
+      "Juan Millan"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jimmy Ramja",
+      "Samuel Levinson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christopher Hendrickson",
+      "Samuel Levinson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Anthony Simonetti",
+      "Erik Reilly"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Luca Hendrickson",
+      "Jimmy Ramja"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Kyle Korman",
+      "Juan Millan"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Christopher Hendrickson",
+      "Luca Hendrickson"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Anthony Simonetti",
+      "Kyle Korman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jimmy Ramja",
+      "Erik Reilly"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Phillips",
+      "Juan Millan"
+     ]
+    }
+   ]
   },
   {
    "result": null,
@@ -12323,7 +13184,361 @@
    "home": "Pickle House",
    "away": "Premiere",
    "time": "2026-12-21T19:30:00",
-   "complete": false
+   "complete": false,
+   "games": [
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chris Frangipane",
+      "Michael Rapaglia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Schwartz",
+      "Gary White"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Neil Ottrando",
+      "Nicholas Como"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Joseph Lynskey",
+      "Rob Pandolfi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nicholas Como",
+      "Rob Pandolfi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jason Feldman",
+      "Daniel Antonelli"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chris Frangipane",
+      "Michael Rapaglia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Neil Ottrando",
+      "Gary White"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chris Frangipane",
+      "Rob Pandolfi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nicholas Como",
+      "Matthew Schwartz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Neil Ottrando",
+      "Joseph Lynskey"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Daniel Antonelli",
+      "Jason Feldman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chris Frangipane",
+      "Jason Feldman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gary White",
+      "Michael Rapaglia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Neil Ottrando",
+      "Joseph Lynskey"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Schwartz",
+      "Daniel Antonelli"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nicholas Como",
+      "Joseph Lynskey"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gary White",
+      "Daniel Antonelli"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Michael Rapaglia",
+      "Rob Pandolfi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jason Feldman",
+      "Matthew Schwartz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chris Frangipane",
+      "Nicholas Como"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Joseph Lynskey",
+      "Rob Pandolfi"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Neil Ottrando",
+      "Daniel Antonelli"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Schwartz",
+      "Gary White"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chris Frangipane",
+      "Daniel Antonelli"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Nicholas Como",
+      "Michael Rapaglia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Matthew Schwartz",
+      "Joseph Lynskey"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Jason Feldman",
+      "Neil Ottrando"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Chris Frangipane",
+      "Nicholas Como"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Gary White",
+      "Michael Rapaglia"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Joseph Lynskey",
+      "Jason Feldman"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
+      "Rob Pandolfi",
+      "Neil Ottrando"
+     ]
+    }
+   ]
   },
   {
    "result": null,
@@ -12352,7 +13567,7 @@
      ],
      "a": [
       "Ernest Kinkel",
-      "Jon Wheel"
+      "Davis Kahl"
      ]
     },
     {
@@ -12410,12 +13625,12 @@
       ""
      ],
      "a": [
-      "Ryan Gerstel",
-      "Mike Martellacci"
+      "Mike Martellacci",
+      "Ryan Gerstel"
      ],
      "aSub": [
-      1,
-      0
+      0,
+      1
      ]
     },
     {
@@ -12426,17 +13641,6 @@
      ],
      "a": [
       "Luc Legaspi",
-      "Jon Wheel"
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "",
-      ""
-     ],
-     "a": [
-      "Mike Martellacci",
       "Jon Wheel"
      ]
     },
@@ -12462,6 +13666,17 @@
       ""
      ],
      "a": [
+      "Ernest Kinkel",
+      "Cole Neimetz"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "",
+      ""
+     ],
+     "a": [
       "Jake Anderson",
       "Santhosh Kumar Kalipalayam Kandasamy"
      ],
@@ -12478,7 +13693,7 @@
      ],
      "a": [
       "Dev Patel",
-      "Cole Neimetz"
+      "Davis Kahl"
      ]
     },
     {
@@ -12488,7 +13703,7 @@
       ""
      ],
      "a": [
-      "Dev Patel",
+      "Davis Kahl",
       "Santhosh Kumar Kalipalayam Kandasamy"
      ],
      "aSub": [
@@ -12504,7 +13719,7 @@
      ],
      "a": [
       "Mike Martellacci",
-      "Luc Legaspi"
+      "Cole Neimetz"
      ]
     },
     {
@@ -12555,8 +13770,8 @@
       ""
      ],
      "a": [
-      "Dev Patel",
-      "Ernest Kinkel"
+      "Mike Martellacci",
+      "Davis Kahl"
      ]
     },
     {
@@ -12577,12 +13792,12 @@
       ""
      ],
      "a": [
-      "Mike Martellacci",
-      "Santhosh Kumar Kalipalayam Kandasamy"
+      "Santhosh Kumar Kalipalayam Kandasamy",
+      "Dev Patel"
      ],
      "aSub": [
-      0,
-      1
+      1,
+      0
      ]
     },
     {
@@ -12604,7 +13819,7 @@
      ],
      "a": [
       "Dev Patel",
-      "Cole Neimetz"
+      "Davis Kahl"
      ]
     },
     {
@@ -12644,8 +13859,12 @@
       ""
      ],
      "a": [
-      "Ernest Kinkel",
-      "Jon Wheel"
+      "Jon Wheel",
+      "Santhosh Kumar Kalipalayam Kandasamy"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -12667,11 +13886,7 @@
      ],
      "a": [
       "Dev Patel",
-      "Santhosh Kumar Kalipalayam Kandasamy"
-     ],
-     "aSub": [
-      0,
-      1
+      "Ernest Kinkel"
      ]
     },
     {
@@ -12697,11 +13912,7 @@
      ],
      "a": [
       "Luc Legaspi",
-      "Ryan Gerstel"
-     ],
-     "aSub": [
-      0,
-      1
+      "Mike Martellacci"
      ]
     },
     {
@@ -12712,11 +13923,7 @@
      ],
      "a": [
       "Cole Neimetz",
-      "Santhosh Kumar Kalipalayam Kandasamy"
-     ],
-     "aSub": [
-      0,
-      1
+      "Jon Wheel"
      ]
     },
     {
@@ -12738,7 +13945,7 @@
      ],
      "a": [
       "Ernest Kinkel",
-      "Mike Martellacci"
+      "Davis Kahl"
      ]
     }
    ]
@@ -13040,18 +14247,15 @@
   "Sergey Sprikut": "28b4b9e6-0b25-473c-8386-2876bf60efab",
   "Michael Mazzola": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
   "Umang Pathak": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
-  "Neal Pfeiffenberger": "4248e2e1-3057-4235-9c1a-a722f13176b1",
   "Vyas Maddukuri": "4c208ee3-c374-413b-8941-b1ad278acfb5",
   "Ricard Benjamin Fuentes": "6162bdd8-43b3-411d-985f-8cdd4f0a4453",
   "Alex Ortiz": "6c8439ce-73d5-4395-aa1f-29224af29b89",
   "Nicholas Lagrua": "6f1df3a0-bfc7-4d3b-a5f5-0ee9f40da488",
   "Ping Peng": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9",
-  "William Dyer": "b1bae185-5290-437c-a0ff-fb21dda3275b",
   "Brian Barenbaum": "b95f46c6-d374-4e13-a57b-abd171b1c847",
   "Rodney Sanchez": "baebeba7-cf9d-47cb-b73b-03849bc01a04",
   "Robert Theryoung": "c18d25ad-f96b-49ee-a9ec-c2cfaad26c01",
   "Brandon Tsang": "c80b5964-35f3-46b9-a0fa-9c3c9c673161",
-  "Ken Weinstein": "d07bda42-9d33-4c03-a7f3-a8a468083bdd",
   "Jason Ilkowitz": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17",
   "Andrew Martin": "e8b51e9c-3814-42e1-8413-2c1734514ea1",
   "Nicholas Brow": "fdbf0c0b-a961-47e4-abbe-5a56ad7a7bec"
@@ -13282,14 +14486,6 @@
    "outsideSub": true
   },
   {
-   "name": "Matthew Marletta",
-   "playerId": "c3c6b787-5356-467d-8268-08e5f3cbc450",
-   "gender": "Male",
-   "team": "Montville",
-   "isCaptain": false,
-   "outsideSub": true
-  },
-  {
    "name": "Brandon Tsang",
    "playerId": "c80b5964-35f3-46b9-a0fa-9c3c9c673161",
    "gender": "Male",
@@ -13350,7 +14546,7 @@
   "matchesPlayed": 12,
   "provisionalMatches": 0,
   "weeks": "1-2",
-  "totalPlayers": 158,
+  "totalPlayers": 161,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -13395,7 +14591,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-19T20:40:51.912Z";
+  DATA.meta.asOf = "2026-12-20T02:41:48.065Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["022234f5"] = DATA;

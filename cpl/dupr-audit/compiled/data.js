@@ -4146,6 +4146,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Matthew Marletta",
+   "playerId": "c3c6b787-5356-467d-8268-08e5f3cbc450",
+   "team": "Montville",
+   "slug": "022234f5",
+   "gender": "Male"
+  },
+  {
    "name": "Matthew Peletier",
    "playerId": "7ca5a039-420c-4a5b-8721-c87b378b9a5f",
    "team": "Pickle House",
