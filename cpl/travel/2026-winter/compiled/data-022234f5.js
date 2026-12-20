@@ -13287,8 +13287,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tusharkant Lenka",
+      "Nick Babinsky"
      ],
      "a": [
       "Chris Frangipane",
@@ -13298,8 +13298,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Damato",
+      "Jim Pagano"
      ],
      "a": [
       "Matthew Schwartz",
@@ -13309,8 +13309,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Derek Callihan",
+      "Ryan Ciaccio"
      ],
      "a": [
       "Neil Ottrando",
@@ -13320,8 +13320,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Craig Frame",
+      "Christopher Venuto"
      ],
      "a": [
       "Joseph Lynskey",
@@ -13342,7 +13342,7 @@
     {
      "t": "male",
      "h": [
-      "",
+      "Chris Damato",
       ""
      ],
      "a": [
@@ -13386,7 +13386,7 @@
     {
      "t": "male",
      "h": [
-      "",
+      "Chris Damato",
       ""
      ],
      "a": [
@@ -13485,7 +13485,7 @@
     {
      "t": "male",
      "h": [
-      "",
+      "Chris Damato",
       ""
      ],
      "a": [
@@ -13507,8 +13507,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jim Pagano",
+      "Tusharkant Lenka"
      ],
      "a": [
       "Chris Frangipane",
@@ -13518,7 +13518,7 @@
     {
      "t": "male",
      "h": [
-      "",
+      "Chris Damato",
       ""
      ],
      "a": [
@@ -13551,8 +13551,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Damato",
+      "Christopher Venuto"
      ],
      "a": [
       "Chris Frangipane",
@@ -13562,8 +13562,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Babinsky",
+      "Tusharkant Lenka"
      ],
      "a": [
       "Nicholas Como",
@@ -13573,8 +13573,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Craig Frame",
+      "Jason Van Lieu"
      ],
      "a": [
       "Matthew Schwartz",
@@ -13584,8 +13584,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jim Pagano",
+      "Derek Callihan"
      ],
      "a": [
       "Jason Feldman",
@@ -13595,8 +13595,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Van Lieu",
+      "Ryan Ciaccio"
      ],
      "a": [
       "Chris Frangipane",
@@ -13606,8 +13606,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Derek Callihan",
+      "Marc Pellicane"
      ],
      "a": [
       "Gary White",
@@ -13617,8 +13617,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jim Pagano",
+      "Christopher Venuto"
      ],
      "a": [
       "Joseph Lynskey",
@@ -13628,8 +13628,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Damato",
+      "Tusharkant Lenka"
      ],
      "a": [
       "Rob Pandolfi",
@@ -14351,6 +14351,7 @@
   "Ping Peng": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9",
   "Brian Barenbaum": "b95f46c6-d374-4e13-a57b-abd171b1c847",
   "Rodney Sanchez": "baebeba7-cf9d-47cb-b73b-03849bc01a04",
+  "Jacob Yandoli": "be9bc229-2d57-4236-a951-11a2f91a09a3",
   "Robert Theryoung": "c18d25ad-f96b-49ee-a9ec-c2cfaad26c01",
   "Jason Ilkowitz": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17",
   "Andrew Martin": "e8b51e9c-3814-42e1-8413-2c1734514ea1",
@@ -14566,6 +14567,14 @@
    "outsideSub": true
   },
   {
+   "name": "Jacob Yandoli",
+   "playerId": "be9bc229-2d57-4236-a951-11a2f91a09a3",
+   "gender": "Male",
+   "team": "Premiere",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Santhosh Kumar Kalipalayam Kandasamy",
    "playerId": "c04784f5-f05c-4f1e-8e1d-5fbbed7a09a9",
    "gender": "Male",
@@ -14687,7 +14696,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-20T20:41:45.392Z";
+  DATA.meta.asOf = "2026-12-20T21:47:56.978Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["022234f5"] = DATA;

@@ -44,7 +44,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 179
+      "ranking": 180
     },
     {
       "playerId": "0466f02a-bbcd-450c-9e5c-0424ab18cb28",
@@ -3219,6 +3219,29 @@
       "genderWins": 9,
       "genderLosses": 3,
       "ranking": 15
+    },
+    {
+      "playerId": "be9bc229-2d57-4236-a951-11a2f91a09a3",
+      "firstName": "Jacob",
+      "lastName": "Yandoli",
+      "gender": "Male",
+      "dupr": "NY5296",
+      "isCaptain": false,
+      "isSub": true,
+      "teamId": "2838a1b8-72b2-46e4-a575-c7b98677a288",
+      "teamName": "Premiere",
+      "wins": 0,
+      "losses": 0,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
+      "clutchWins": 0,
+      "clutchLosses": 0,
+      "mixedWins": 0,
+      "mixedLosses": 0,
+      "genderWins": 0,
+      "genderLosses": 0,
+      "ranking": 179
     },
     {
       "playerId": "c04784f5-f05c-4f1e-8e1d-5fbbed7a09a9",
