@@ -11641,8 +11641,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Al Davies",
+      "Ritesh Patel"
      ],
      "a": [
       "Kevin Lo",
@@ -11652,8 +11652,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "John Fallone",
+      "Jun Zhi Tan"
      ],
      "a": [
       "Marc Padre",
@@ -11667,8 +11667,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Berlinger",
+      "Mark Bernstein"
      ],
      "a": [
       "Andrew Lin",
@@ -11678,8 +11678,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Lavalette",
+      "Josh Fink"
      ],
      "a": [
       "Alexander King",
@@ -11689,8 +11689,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Al Davies",
+      "Eric Berlinger"
      ],
      "a": [
       "Kevin Lo",
@@ -11700,8 +11700,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Lavalette",
+      "Paul Ricciardi"
      ],
      "a": [
       "Marc Padre",
@@ -11715,8 +11715,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jun Zhi Tan",
+      "Mark Bernstein"
      ],
      "a": [
       "Andrew Lin",
@@ -11726,8 +11726,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Fink",
+      "John Fallone"
      ],
      "a": [
       "Alexander King",
@@ -11737,8 +11737,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Al Davies",
+      "Jun Zhi Tan"
      ],
      "a": [
       "Kevin Lo",
@@ -11748,8 +11748,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "John Fallone",
+      "Paul Ricciardi"
      ],
      "a": [
       "Marc Padre",
@@ -11763,8 +11763,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mark Bernstein",
+      "Ritesh Patel"
      ],
      "a": [
       "Andrew Lin",
@@ -11774,8 +11774,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Berlinger",
+      "Nick Lavalette"
      ],
      "a": [
       "Saif Mohamed",
@@ -11785,8 +11785,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Al Davies",
+      "Paul Ricciardi"
      ],
      "a": [
       "Kevin Lo",
@@ -11796,8 +11796,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Berlinger",
+      "Ritesh Patel"
      ],
      "a": [
       "Marc Padre",
@@ -11811,8 +11811,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "John Fallone",
+      "Jun Zhi Tan"
      ],
      "a": [
       "Andrew Lin",
@@ -11822,8 +11822,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Fink",
+      "Mark Bernstein"
      ],
      "a": [
       "Saif Mohamed",
@@ -11833,8 +11833,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Al Davies",
+      "John Fallone"
      ],
      "a": [
       "Kevin Lo",
@@ -11844,8 +11844,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Fink",
+      "Jun Zhi Tan"
      ],
      "a": [
       "Marc Padre",
@@ -11859,8 +11859,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Mark Bernstein",
+      "Paul Ricciardi"
      ],
      "a": [
       "Allan Orchard",
@@ -11870,8 +11870,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Lavalette",
+      "Ritesh Patel"
      ],
      "a": [
       "Alexander King",
@@ -11881,8 +11881,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Berlinger",
+      "Mark Bernstein"
      ],
      "a": [
       "Kevin Lo",
@@ -11892,8 +11892,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Al Davies",
+      "Josh Fink"
      ],
      "a": [
       "Marc Padre",
@@ -11907,8 +11907,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jun Zhi Tan",
+      "Nick Lavalette"
      ],
      "a": [
       "Allan Orchard",
@@ -11918,8 +11918,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Paul Ricciardi",
+      "Ritesh Patel"
      ],
      "a": [
       "Alexander King",
@@ -11929,8 +11929,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Al Davies",
+      "Nick Lavalette"
      ],
      "a": [
       "Kevin Lo",
@@ -11940,8 +11940,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Berlinger",
+      "Paul Ricciardi"
      ],
      "a": [
       "Marc Padre",
@@ -11955,8 +11955,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "John Fallone",
+      "Mark Bernstein"
      ],
      "a": [
       "Andrew Lin",
@@ -11966,8 +11966,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Fink",
+      "Ritesh Patel"
      ],
      "a": [
       "Saif Mohamed",
@@ -11977,8 +11977,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Al Davies",
+      "Paul Ricciardi"
      ],
      "a": [
       "Kevin Lo",
@@ -11988,8 +11988,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eric Berlinger",
+      "John Fallone"
      ],
      "a": [
       "Marc Padre",
@@ -12003,8 +12003,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Lavalette",
+      "Josh Fink"
      ],
      "a": [
       "Andrew Lin",
@@ -12014,8 +12014,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jun Zhi Tan",
+      "Ritesh Patel"
      ],
      "a": [
       "Saif Mohamed",
@@ -12035,8 +12035,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Austin Gow"
      ],
      "a": [
       "Jb Harrington",
@@ -12046,8 +12046,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Jordan Demcher"
      ],
      "a": [
       "Matthew Berman",
@@ -12057,8 +12057,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Matt Enz"
      ],
      "a": [
       "Charles Evans",
@@ -12072,8 +12072,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Hathaway",
+      "Anushk Gupta"
      ],
      "a": [
       "Ken Weinstein",
@@ -12087,8 +12087,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Jordan Demcher"
      ],
      "a": [
       "Vincent Demarco",
@@ -12098,8 +12098,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Jim Darcangelo"
      ],
      "a": [
       "William Dyer",
@@ -12113,8 +12113,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Austin Gow"
      ],
      "a": [
       "Charles Evans",
@@ -12124,8 +12124,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matt Enz",
+      "Sandro Stefanelli"
      ],
      "a": [
       "Jb Harrington",
@@ -12139,8 +12139,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Anushk Gupta"
      ],
      "a": [
       "William Dyer",
@@ -12154,8 +12154,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jim Darcangelo",
+      "Austin Gow"
      ],
      "a": [
       "Charles Evans",
@@ -12165,8 +12165,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Matt Enz"
      ],
      "a": [
       "Jeremy Workman",
@@ -12176,8 +12176,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Hathaway",
+      "Sandro Stefanelli"
      ],
      "a": [
       "Evan Grabowski",
@@ -12191,8 +12191,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Anushk Gupta"
      ],
      "a": [
       "William Dyer",
@@ -12206,8 +12206,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Hathaway",
+      "Austin Gow"
      ],
      "a": [
       "Jb Harrington",
@@ -12217,8 +12217,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jim Darcangelo",
+      "Sandro Stefanelli"
      ],
      "a": [
       "Matthew Berman",
@@ -12228,8 +12228,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Jordan Demcher"
      ],
      "a": [
       "Evan Grabowski",
@@ -12243,8 +12243,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Hathaway",
+      "Matt Enz"
      ],
      "a": [
       "Matthew Berman",
@@ -12254,8 +12254,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Sandro Stefanelli"
      ],
      "a": [
       "Charles Evans",
@@ -12265,8 +12265,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Austin Gow"
      ],
      "a": [
       "Ken Weinstein",
@@ -12280,8 +12280,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jim Darcangelo",
+      "Anushk Gupta"
      ],
      "a": [
       "Evan Grabowski",
@@ -12295,8 +12295,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Matt Enz"
      ],
      "a": [
       "William Dyer",
@@ -12310,8 +12310,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Anushk Gupta"
      ],
      "a": [
       "Charles Evans",
@@ -12321,8 +12321,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jim Darcangelo",
+      "Jordan Demcher"
      ],
      "a": [
       "Jb Harrington",
@@ -12336,8 +12336,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Sandro Stefanelli"
      ],
      "a": [
       "Jeremy Workman",
@@ -12347,8 +12347,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Anushk Gupta",
+      "Austin Gow"
      ],
      "a": [
       "William Dyer",
@@ -12362,8 +12362,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Sandro Stefanelli"
      ],
      "a": [
       "Jb Harrington",
@@ -12373,8 +12373,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Matt Enz"
      ],
      "a": [
       "Evan Grabowski",
@@ -12384,8 +12384,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Hathaway",
+      "Jordan Demcher"
      ],
      "a": [
       "Neal Pfeiffenberger",
@@ -12399,8 +12399,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Chris Fratinardo",
+      "Austin Gow"
      ],
      "a": [
       "William Dyer",
@@ -12414,8 +12414,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Hathaway",
+      "Anushk Gupta"
      ],
      "a": [
       "Jb Harrington",
@@ -12425,8 +12425,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Rosen",
+      "Jim Darcangelo"
      ],
      "a": [
       "Jeremy Workman",
@@ -12440,8 +12440,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Raaj Singh",
+      "Jordan Demcher"
      ],
      "a": [
       "Charles Evans",
@@ -14591,7 +14591,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-20T02:41:48.065Z";
+  DATA.meta.asOf = "2026-12-20T15:17:22.362Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["022234f5"] = DATA;
