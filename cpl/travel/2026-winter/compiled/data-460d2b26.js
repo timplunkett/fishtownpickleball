@@ -17701,7 +17701,6 @@
    "away": "Players Courtyard",
    "time": "2026-12-20T13:00:00",
    "complete": true,
-   "provisional": true,
    "homePoints": 487,
    "awayPoints": 678,
    "homeGW": 3,
@@ -18157,9 +18156,9 @@
     }
    ],
    "subs": [
-    "Lynn Man",
     "Lydia Madrilejos",
-    "Shirley Lim"
+    "Shirley Lim",
+    "Lynn Man"
    ]
   },
   {
@@ -20701,7 +20700,7 @@
  ],
  "meta": {
   "matchesPlayed": 20,
-  "provisionalMatches": 1,
+  "provisionalMatches": 0,
   "weeks": "1-2",
   "totalPlayers": 292,
   "ratingHistoryWeeks": [
@@ -20808,7 +20807,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-21T04:42:10.238Z";
+  DATA.meta.asOf = "2026-12-21T13:42:23.096Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["460d2b26"] = DATA;
