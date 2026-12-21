@@ -89,6 +89,34 @@ test('50+ travel brackets are uncapped from 4.0', () => {
   );
 });
 
+// Winter 2026 topped out at 4.0, and the league capped those divisions at 4.75.
+// The override is keyed on the season, so the same names in any other season
+// keep the usual ladder.
+test('Winter 2026 4.0 travel divisions are capped at 4.75', () => {
+  for (const divisionName of ['4.0 Mens', '4.0 Womens']) {
+    assert.deepEqual(
+      getDivisionBracket({ divisionName, leagueType: 'travel', seasonSlug: '2026-winter' }),
+      { min: 4, max: 4.75 },
+      `${divisionName} in Winter 2026`,
+    );
+    assert.deepEqual(
+      getDivisionBracket({ divisionName, leagueType: 'travel', seasonSlug: '2026-fall' }),
+      { min: 4, max: 4.5 },
+      `${divisionName} in Fall 2026`,
+    );
+  }
+  // Only the 4.0 level is overridden.
+  assert.deepEqual(
+    getDivisionBracket({ divisionName: '3.5 Mens', leagueType: 'travel', seasonSlug: '2026-winter' }),
+    { min: 3.5, max: 4 },
+  );
+  // A local division sharing the slug is untouched.
+  assert.deepEqual(
+    getDivisionBracket({ divisionName: '4.0 - 4.5', leagueType: 'local', seasonSlug: '2026-winter' }),
+    { min: 4, max: 4.5 },
+  );
+});
+
 test('unparseable names yield null', () => {
   assert.equal(getDivisionBracket({ divisionName: 'Open Play', leagueType: 'local' }), null);
   assert.equal(getDivisionBracket({ divisionName: '', leagueType: 'travel' }), null);

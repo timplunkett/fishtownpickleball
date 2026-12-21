@@ -6,7 +6,7 @@ window.DUPR_AUDIT = {
    "season": "2026-winter",
    "seasonLabel": "Winter 2026",
    "min": 4,
-   "max": 4.5
+   "max": 4.75
   },
   "09475e06": {
    "division": "3.5 Womens",
@@ -46,7 +46,7 @@ window.DUPR_AUDIT = {
    "season": "2026-winter",
    "seasonLabel": "Winter 2026",
    "min": 4,
-   "max": 4.5
+   "max": 4.75
   }
  },
  "rows": [

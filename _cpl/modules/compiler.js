@@ -1842,12 +1842,12 @@ function buildPlayerIndex({ asOfBySlug = new Map(), ratingsBySlug = new Map() } 
       // changing.
       const ratingByPid = ratingsBySlug.get(`${league}/${season.slug}/${div.slug}`)
         || readCompiledRatings(seasonCompiledDir(rootDir, league, season.slug), div.slug);
-      const bracket = getDivisionBracket({ divisionName: div.divisionName, leagueType: league });
+      const bracket = getDivisionBracket({ divisionName: div.divisionName, leagueType: league, seasonSlug: season.slug });
       const raw = JSON.parse(fs.readFileSync(playersPath, 'utf8'));
       const players = selectCanonicalRosterPlayers(
         (raw && raw.$values) ? raw.$values : (Array.isArray(raw) ? raw : []),
         Object.fromEntries(duprByPlayerId.entries()),
-        { divisionName: div.divisionName, leagueType: league },
+        { divisionName: div.divisionName, leagueType: league, seasonSlug: season.slug },
         // compileDivision already warned about this division's collisions
         // (every division passes through there first — see compileSeason).
         // The finder just needs the same kept-vs-merged answer, without
