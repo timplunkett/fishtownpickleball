@@ -51743,5 +51743,15 @@
     "lastSeen": "2026-12",
     "duprNumericId": 7887603957,
     "duprProvisional": false
+  },
+  {
+    "playerId": "f60c7c16-50c7-49ba-85a2-feff7f86e7e7",
+    "firstName": "Tyler",
+    "lastName": "Davis",
+    "dupr": "5YNLNV",
+    "duprRating": 3.518,
+    "lastSeen": "2026-12",
+    "duprNumericId": 6699936841,
+    "duprProvisional": true
   }
 ]

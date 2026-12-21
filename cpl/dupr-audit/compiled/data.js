@@ -5826,6 +5826,13 @@ window.DUPR_AUDIT = {
    "gender": "Male"
   },
   {
+   "name": "Tyler Davis",
+   "playerId": "f60c7c16-50c7-49ba-85a2-feff7f86e7e7",
+   "team": "Pickle House",
+   "slug": "27ab7236",
+   "gender": "Male"
+  },
+  {
    "name": "Vanessa Rhoades",
    "playerId": "2d00c1a4-78ae-4fe3-9192-2622842e354d",
    "team": "Dill Dinkers Hatboro",

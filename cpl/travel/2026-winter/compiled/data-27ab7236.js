@@ -3052,7 +3052,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 118,
+   "leagueRank": 119,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3081,7 +3081,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 115,
+   "leagueRank": 116,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3110,7 +3110,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 111,
+   "leagueRank": 112,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3139,13 +3139,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 112,
+   "leagueRank": 113,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "e652b254-402f-46be-90e9-ed5fcd575154"
+  },
+  {
+   "name": "Tyler Davis",
+   "gender": "Male",
+   "team": "Pickle House",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 109,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "f60c7c16-50c7-49ba-85a2-feff7f86e7e7"
   },
   {
    "name": "Rob Stever",
@@ -3168,7 +3197,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 119,
+   "leagueRank": 120,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3197,7 +3226,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 117,
+   "leagueRank": 118,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3226,7 +3255,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 121,
+   "leagueRank": 122,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3255,7 +3284,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 110,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -8327,19 +8356,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Hamad Rashid",
+      "Jared Rapoport"
      ],
      "a": [
       "Jayadeep Reddy Kamireddy",
       "Felipe Tellez"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Moscony",
+      "Tang Vu"
      ],
      "a": [
       "Alex Bey",
@@ -8349,8 +8382,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Mcshane",
+      "Ben Van Handel"
      ],
      "a": [
       "Keith Brittingham",
@@ -8360,8 +8393,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Lichty",
+      "Thomas Nguyen"
      ],
      "a": [
       "Prithvi Arora",
@@ -8371,8 +8404,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Moscony",
+      "Thomas Nguyen"
      ],
      "a": [
       "Willie Simmons",
@@ -8386,8 +8419,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Lichty",
+      "Hamad Rashid"
      ],
      "a": [
       "Prithvi Arora",
@@ -8401,7 +8434,7 @@
     {
      "t": "male",
      "h": [
-      "",
+      "Ben Van Handel",
       ""
      ],
      "a": [
@@ -9091,8 +9124,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Laurence Whittam",
+      "Nesip Cengiz"
      ],
      "a": [
       "Gabe Lantos",
@@ -9102,8 +9135,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Lew",
+      "Aseem Sharma"
      ],
      "a": [
       "Lakshmikanth Chaluvadi",
@@ -9117,8 +9150,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shymon Pankajakshan",
+      "Jose Campos"
      ],
      "a": [
       "David Bailey",
@@ -9128,8 +9161,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shawn Mayer",
+      "Niman Ahmeti"
      ],
      "a": [
       "Ken Carlson",
@@ -9139,8 +9172,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shymon Pankajakshan",
+      "Jose Campos"
      ],
      "a": [
       "Ken Carlson",
@@ -9150,8 +9183,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aseem Sharma",
+      "Kevin Lew"
      ],
      "a": [
       "Rob Stever",
@@ -9165,19 +9198,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jonathan Wong",
+      "Shawn Mayer"
      ],
      "a": [
       "Lakshmikanth Chaluvadi",
       "Michael Capone"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Laurence Whittam",
+      "Nesip Cengiz"
      ],
      "a": [
       "Gabe Lantos",
@@ -9187,8 +9224,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jose Campos",
+      "Laurence Whittam"
      ],
      "a": [
       "Lakshmikanth Chaluvadi",
@@ -9198,8 +9235,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nesip Cengiz",
+      "Matthew Rafaniello"
      ],
      "a": [
       "Ken Carlson",
@@ -9209,8 +9246,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Lew",
+      "Shymon Pankajakshan"
      ],
      "a": [
       "Rob Stever",
@@ -9224,23 +9261,31 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Niman Ahmeti",
+      "Jonathan Wong"
      ],
      "a": [
       "Paul Matzko",
       "Michael Capone"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jonathan Wong",
+      "Nesip Cengiz"
      ],
      "a": [
       "Rob Stever",
       "Ken Carlson"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       1,
@@ -9250,8 +9295,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shawn Mayer",
+      "Kevin Lew"
      ],
      "a": [
       "David Bailey",
@@ -9261,8 +9306,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Rafaniello",
+      "Shymon Pankajakshan"
      ],
      "a": [
       "Michael Capone",
@@ -9272,8 +9317,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aseem Sharma",
+      "Laurence Whittam"
      ],
      "a": [
       "Lakshmikanth Chaluvadi",
@@ -9283,12 +9328,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aseem Sharma",
+      "Jonathan Wong"
      ],
      "a": [
       "Rob Stever",
       "David Bailey"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       1,
@@ -9298,8 +9347,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jose Campos",
+      "Shawn Mayer"
      ],
      "a": [
       "Michael Capone",
@@ -9309,8 +9358,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Rafaniello",
+      "Kevin Lew"
      ],
      "a": [
       "Lakshmikanth Chaluvadi",
@@ -9320,8 +9369,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Laurence Whittam",
+      "Niman Ahmeti"
      ],
      "a": [
       "Ken Carlson",
@@ -9331,8 +9380,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Lew",
+      "Laurence Whittam"
      ],
      "a": [
       "Michael Capone",
@@ -9342,19 +9391,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Niman Ahmeti",
+      "Jonathan Wong"
      ],
      "a": [
       "Gabe Lantos",
       "David Bailey"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shawn Mayer",
+      "Aseem Sharma"
      ],
      "a": [
       "Ken Carlson",
@@ -9364,8 +9417,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nesip Cengiz",
+      "Matthew Rafaniello"
      ],
      "a": [
       "Toby Athron",
@@ -9379,8 +9432,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matthew Rafaniello",
+      "Shawn Mayer"
      ],
      "a": [
       "Michael Capone",
@@ -9390,8 +9443,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Niman Ahmeti",
+      "Shymon Pankajakshan"
      ],
      "a": [
       "Lakshmikanth Chaluvadi",
@@ -9401,12 +9454,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jonathan Wong",
+      "Nesip Cengiz"
      ],
      "a": [
       "Ken Carlson",
       "Rob Stever"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       0,
@@ -9416,8 +9473,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Kevin Lew",
+      "Jose Campos"
      ],
      "a": [
       "David Bailey",
@@ -9427,8 +9484,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Shymon Pankajakshan",
+      "Nesip Cengiz"
      ],
      "a": [
       "David Bailey",
@@ -9438,8 +9495,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jose Campos",
+      "Shawn Mayer"
      ],
      "a": [
       "Ken Carlson",
@@ -9449,8 +9506,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Niman Ahmeti",
+      "Matthew Rafaniello"
      ],
      "a": [
       "Gabe Lantos",
@@ -9460,12 +9517,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aseem Sharma",
+      "Jonathan Wong"
      ],
      "a": [
       "Lakshmikanth Chaluvadi",
       "Rob Stever"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       0,
@@ -9844,7 +9905,7 @@
   "matchesPlayed": 8,
   "provisionalMatches": 0,
   "weeks": "1-2",
-  "totalPlayers": 113,
+  "totalPlayers": 114,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -9887,7 +9948,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-21T19:41:53.119Z";
+  DATA.meta.asOf = "2026-12-21T22:41:52.692Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;
