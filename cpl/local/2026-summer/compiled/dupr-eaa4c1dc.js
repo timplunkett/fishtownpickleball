@@ -1,6 +1,6 @@
 window.DUPR_RATINGS = {
  "001c2d38-829b-4fd0-b249-472f78337387": {"rating":3.94,"numericId":4337362630,"provisional":false},
- "03c7bdf6-926c-4d90-9416-117cd3478b50": {"rating":4.632,"numericId":8114014016,"provisional":false},
+ "03c7bdf6-926c-4d90-9416-117cd3478b50": {"rating":4.508,"numericId":8114014016,"provisional":false},
  "07a0e948-6308-4920-a6a8-1d5945552ecb": {"rating":4.37,"numericId":6700462312,"provisional":false},
  "099e3831-88c1-4907-9869-f193db58b64b": {"rating":3.742,"numericId":4633778377,"provisional":false},
  "0b80a91d-626d-40b7-9cd9-e9ea96ec7e59": {"rating":3.963,"numericId":8361369876,"provisional":false},
@@ -29,7 +29,7 @@ window.DUPR_RATINGS = {
  "7f851011-9322-43f9-aff2-754565a615c7": {"rating":4.054,"numericId":8099110510,"provisional":false},
  "8344fbda-35c2-4ce0-94ad-158090d2d5ba": {"rating":4.729,"numericId":4832090586,"provisional":false},
  "8ebf2370-8a82-495e-97ea-5168dd2b14c4": {"rating":4.16,"numericId":4358044552,"provisional":false},
- "8fb87112-3824-4d16-96d1-3f4abcb2ae45": {"rating":3.637,"numericId":7120932897,"provisional":false},
+ "8fb87112-3824-4d16-96d1-3f4abcb2ae45": {"rating":3.669,"numericId":7120932897,"provisional":false},
  "9e2b45ad-e99b-4786-915c-d89e1d1bfee2": {"rating":3.65,"numericId":4860369652,"provisional":false},
  "a3dbb909-29a5-4aa0-a40f-42bed311f9cd": {"rating":4.034,"numericId":8570462444,"provisional":false},
  "a4c54a14-35b4-4b90-aabd-3d81ad719f4d": {"rating":3.492,"numericId":7302225524,"provisional":false},
@@ -51,6 +51,6 @@ window.DUPR_RATINGS = {
  "e76985fb-efd1-4180-a340-e4f36abbc8b4": {"rating":4.17,"numericId":4612983031,"provisional":false},
  "eb9d0f6d-f22b-4928-9f8e-1641ed6a946b": {"rating":5.143,"numericId":7711172634,"provisional":false},
  "ef423f8a-5c2c-4a12-9f37-b41ff6d6c530": {"rating":4.078,"numericId":6996108972,"provisional":false},
- "f4cd45db-8d83-423a-8936-c7d7a3b0ffad": {"rating":4.901,"numericId":4599308482,"provisional":false},
+ "f4cd45db-8d83-423a-8936-c7d7a3b0ffad": {"rating":4.904,"numericId":4599308482,"provisional":false},
  "ffe0a04b-eb97-4dda-8bc0-0ebe0fd1089e": {"rating":3.903,"numericId":4705653171,"provisional":false}
 };
