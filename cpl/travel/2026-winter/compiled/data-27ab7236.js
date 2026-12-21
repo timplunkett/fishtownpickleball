@@ -8676,8 +8676,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Seth Kaufmann",
+      "Ben Junker"
      ],
      "a": [
       "Anthony Oliver",
@@ -8687,8 +8687,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rosenberg",
+      "Aaron Sanchez"
      ],
      "a": [
       "Justin Pollock",
@@ -8698,8 +8698,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jack Schmidt",
+      "Sam Junker"
      ],
      "a": [
       "Jesse Pettit",
@@ -8709,8 +8709,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matt Demarco",
+      "Jeffrey Cooper"
      ],
      "a": [
       "Aleks Mirkovic",
@@ -8720,8 +8720,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Giacomo Ward",
+      "Carlos Hernandez"
      ],
      "a": [
       "Nick Adams",
@@ -8731,8 +8731,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Dyba",
+      "Jason Rosenberg"
      ],
      "a": [
       "Henry Brenes",
@@ -8742,8 +8742,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ben Junker",
+      "Sam Junker"
      ],
      "a": [
       "Anthony Oliver",
@@ -8753,8 +8753,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jack Schmidt",
+      "Joseph Walton"
      ],
      "a": [
       "Jesse Pettit",
@@ -8764,8 +8764,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Seth Kaufmann",
+      "Matt Demarco"
      ],
      "a": [
       "Nick Adams",
@@ -8775,8 +8775,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joseph Walton",
+      "Giacomo Ward"
      ],
      "a": [
       "Anthony Oliver",
@@ -8786,8 +8786,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Cooper",
+      "Aaron Sanchez"
      ],
      "a": [
       "Henry Brenes",
@@ -8797,8 +8797,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Dyba",
+      "Ben Junker"
      ],
      "a": [
       "Zach Victor",
@@ -8808,8 +8808,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Hernandez",
+      "Ben Junker"
      ],
      "a": [
       "Jesse Pettit",
@@ -8819,8 +8819,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Giacomo Ward",
+      "Seth Kaufmann"
      ],
      "a": [
       "Anthony Oliver",
@@ -8830,8 +8830,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sam Junker",
+      "Aaron Sanchez"
      ],
      "a": [
       "Henry Brenes",
@@ -8841,8 +8841,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Dyba",
+      "Matt Demarco"
      ],
      "a": [
       "Zach Victor",
@@ -8852,8 +8852,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ben Junker",
+      "Giacomo Ward"
      ],
      "a": [
       "Jesse Pettit",
@@ -8863,8 +8863,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Aaron Sanchez",
+      "Matt Demarco"
      ],
      "a": [
       "Nickolas Noone",
@@ -8874,8 +8874,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Seth Kaufmann",
+      "Jack Schmidt"
      ],
      "a": [
       "Aleks Mirkovic",
@@ -8885,8 +8885,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joseph Walton",
+      "Jeffrey Cooper"
      ],
      "a": [
       "Henry Brenes",
@@ -8896,8 +8896,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Hernandez",
+      "Sam Junker"
      ],
      "a": [
       "Zach Victor",
@@ -8907,8 +8907,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Giacomo Ward",
+      "Aaron Sanchez"
      ],
      "a": [
       "Anthony Oliver",
@@ -8918,8 +8918,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rosenberg",
+      "Jeffrey Cooper"
      ],
      "a": [
       "Nickolas Noone",
@@ -8929,8 +8929,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Seth Kaufmann",
+      "Joseph Walton"
      ],
      "a": [
       "Henry Brenes",
@@ -8940,8 +8940,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Michael Dyba",
+      "Jason Rosenberg"
      ],
      "a": [
       "Simon Darlington",
@@ -8951,8 +8951,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jack Schmidt",
+      "Jeffrey Cooper"
      ],
      "a": [
       "Henry Brenes",
@@ -8962,8 +8962,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matt Demarco",
+      "Joseph Walton"
      ],
      "a": [
       "Nick Adams",
@@ -8973,8 +8973,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sam Junker",
+      "Ben Junker"
      ],
      "a": [
       "Zach Victor",
@@ -8984,8 +8984,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jack Schmidt",
+      "Michael Dyba"
      ],
      "a": [
       "Nick Adams",
@@ -8995,8 +8995,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Rosenberg",
+      "Jeffrey Cooper"
      ],
      "a": [
       "Jesse Pettit",
@@ -9006,8 +9006,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joseph Walton",
+      "Aaron Sanchez"
      ],
      "a": [
       "Aleks Mirkovic",
@@ -9017,8 +9017,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Matt Demarco",
+      "Seth Kaufmann"
      ],
      "a": [
       "Nickolas Noone",
@@ -9835,7 +9835,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-21T01:07:05.698Z";
+  DATA.meta.asOf = "2026-12-21T04:41:52.219Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;
