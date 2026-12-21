@@ -228,7 +228,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 117
+      "ranking": 118
     },
     {
       "playerId": "0ae368c3-2417-42c2-bf5b-5b9f314c9da5",
@@ -734,7 +734,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 118
+      "ranking": 119
     },
     {
       "playerId": "525db6fc-8fd4-42f1-97c6-51fb915cb21b",
@@ -965,6 +965,29 @@
       "genderWins": 5,
       "genderLosses": 2,
       "ranking": 22
+    },
+    {
+      "playerId": "6981b9f3-602e-46f8-b6d7-d50870bafb61",
+      "firstName": "Krunal",
+      "lastName": "Modi",
+      "gender": "Male",
+      "dupr": "P5YLXQ",
+      "isCaptain": false,
+      "isSub": true,
+      "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
+      "teamName": "Dill Dinkers Newport",
+      "wins": 0,
+      "losses": 0,
+      "gamesPlayed": 0,
+      "pointsWon": 0,
+      "totalPointsAgainst": 0,
+      "clutchWins": 0,
+      "clutchLosses": 0,
+      "mixedWins": 0,
+      "mixedLosses": 0,
+      "genderWins": 0,
+      "genderLosses": 0,
+      "ranking": 117
     },
     {
       "playerId": "6a5e3aab-f58c-4083-8d31-e9b4492ec1e1",
@@ -1309,7 +1332,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 119
+      "ranking": 120
     },
     {
       "playerId": "8c5b8075-b7ba-47b5-bee1-1e11cee6c905",
@@ -1470,7 +1493,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 120
+      "ranking": 121
     },
     {
       "playerId": "9ae1e374-e878-450b-9552-e80472590d9e",

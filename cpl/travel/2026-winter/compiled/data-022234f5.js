@@ -747,7 +747,7 @@
    "ratingGames": 14,
    "confidence": 55,
    "strengthOfPartners": 1.2,
-   "strengthOfOpponents": -0.5,
+   "strengthOfOpponents": -0.6,
    "playerId": "dae921b5-d9da-47cb-9f22-0b6863940dd5",
    "ratingStart": 1.3
   },
@@ -1043,7 +1043,7 @@
    "diff": 11,
    "ppg": 18.7,
    "leagueRank": 34,
-   "rating": 0.8,
+   "rating": 0.7,
    "ratingGames": 6,
    "confidence": 38,
    "strengthOfPartners": 0.5,
@@ -1107,7 +1107,7 @@
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": 0.4,
-   "strengthOfOpponents": 1.5,
+   "strengthOfOpponents": 1.4,
    "playerId": "1a851b17-0445-4807-b476-575fd261f774",
    "ratingStart": 1.7
   },
@@ -3563,7 +3563,7 @@
    "diff": -33,
    "ppg": 17.2,
    "leagueRank": 119,
-   "rating": -0.7,
+   "rating": -0.8,
    "ratingGames": 14,
    "confidence": 55,
    "strengthOfPartners": 0,
@@ -4403,6 +4403,35 @@
    "playerId": "e3d7c7c2-6222-4f4d-b6b3-37931f24274b"
   },
   {
+   "name": "Joshua Kim",
+   "gender": "Male",
+   "team": "Bounce Philly",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 157,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "24c3c526-8dd1-4ed0-adcf-ca7857e8b0ec"
+  },
+  {
    "name": "Neal Pfeiffenberger",
    "gender": "Male",
    "team": "Pickle Place",
@@ -4490,6 +4519,35 @@
    "playerId": "5142be9e-adb4-4f40-8632-1f6daa6d824b"
   },
   {
+   "name": "Ricard Benjamin Fuentes",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 153,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "6162bdd8-43b3-411d-985f-8cdd4f0a4453"
+  },
+  {
    "name": "Marc Padre",
    "gender": "Male",
    "team": "Allstar Pickler",
@@ -4546,6 +4604,35 @@
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "b1bae185-5290-437c-a0ff-fb21dda3275b"
+  },
+  {
+   "name": "Brian Barenbaum",
+   "gender": "Male",
+   "team": "Bounce Philly",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 148,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "b95f46c6-d374-4e13-a57b-abd171b1c847"
   },
   {
    "name": "Santhosh Kumar Kalipalayam Kandasamy",
@@ -5532,7 +5619,7 @@
    "l": 1,
    "synergy": 0.6,
    "avgActual": 1.7,
-   "avgExpected": 0.2,
+   "avgExpected": 0.3,
    "aId": "005c1a4c-4d04-4923-baea-1a720a4082ea",
    "bId": "68c18c2b-7123-40f4-bf13-e795d12a7583"
   },
@@ -5597,7 +5684,7 @@
    "l": 1,
    "synergy": 0.5,
    "avgActual": 1,
-   "avgExpected": -0.2,
+   "avgExpected": -0.1,
    "aId": "d54e2349-4533-4eae-861d-94842e36fe5c",
    "bId": "fe8af1d3-ff62-430d-90af-32794cc7b912"
   },
@@ -5888,19 +5975,6 @@
    "bId": "5636cdc5-7a65-4202-abbb-5999eee35ab3"
   },
   {
-   "a": "Davis Kahl",
-   "b": "Mike Martellacci",
-   "team": "Forward",
-   "n": 4,
-   "w": 3,
-   "l": 1,
-   "synergy": -0.3,
-   "avgActual": -0.2,
-   "avgExpected": 0.4,
-   "aId": "76b19538-3ce3-4569-b273-34c14544ce30",
-   "bId": "fe5f5565-3a59-4eb6-9857-7dcb007f4900"
-  },
-  {
    "a": "Luc Legaspi",
    "b": "Sagar Punjabi",
    "team": "Forward",
@@ -5912,6 +5986,19 @@
    "avgExpected": -0.6,
    "aId": "4d20f87d-068f-4cce-806d-6941153e72be",
    "bId": "68c18c2b-7123-40f4-bf13-e795d12a7583"
+  },
+  {
+   "a": "Davis Kahl",
+   "b": "Mike Martellacci",
+   "team": "Forward",
+   "n": 4,
+   "w": 3,
+   "l": 1,
+   "synergy": -0.4,
+   "avgActual": -0.2,
+   "avgExpected": 0.5,
+   "aId": "76b19538-3ce3-4569-b273-34c14544ce30",
+   "bId": "fe5f5565-3a59-4eb6-9857-7dcb007f4900"
   },
   {
    "a": "Michael Rapaglia",
@@ -5948,7 +6035,7 @@
    "l": 2,
    "synergy": -0.5,
    "avgActual": -3,
-   "avgExpected": -2,
+   "avgExpected": -1.9,
    "aId": "4d20f87d-068f-4cce-806d-6941153e72be",
    "bId": "76b19538-3ce3-4569-b273-34c14544ce30"
   },
@@ -6005,19 +6092,6 @@
    "bId": "f902ef24-02e2-46ed-a636-7b347d91e387"
   },
   {
-   "a": "Michael Rapaglia",
-   "b": "Gary White",
-   "team": "Premiere",
-   "n": 4,
-   "w": 1,
-   "l": 3,
-   "synergy": -0.8,
-   "avgActual": -1.5,
-   "avgExpected": 0.2,
-   "aId": "0b84dcdf-2b96-4a9e-9eae-5523bf89c4f6",
-   "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
-  },
-  {
    "a": "Varun Gurram",
    "b": "Charlie Wood",
    "team": "Pickleball Kingdom Tinton Falls",
@@ -6039,9 +6113,22 @@
    "l": 2,
    "synergy": -0.9,
    "avgActual": -4.3,
-   "avgExpected": -2.2,
+   "avgExpected": -2.3,
    "aId": "1ddcd805-f965-4357-9567-35920e191f8c",
    "bId": "51dd0df2-d833-4037-a26d-5da2eb3d570e"
+  },
+  {
+   "a": "Michael Rapaglia",
+   "b": "Gary White",
+   "team": "Premiere",
+   "n": 4,
+   "w": 1,
+   "l": 3,
+   "synergy": -0.9,
+   "avgActual": -1.5,
+   "avgExpected": 0.3,
+   "aId": "0b84dcdf-2b96-4a9e-9eae-5523bf89c4f6",
+   "bId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
   },
   {
    "a": "Christopher Hendrickson",
@@ -12523,8 +12610,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eugene Yudelson",
+      "Steven Perillo"
      ],
      "a": [
       "Jimmy Ramja",
@@ -12534,8 +12621,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ethan Rosen",
+      "Charlie Wood"
      ],
      "a": [
       "Daniel Phillips",
@@ -12545,19 +12632,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Brochin",
+      "Ricard Benjamin Fuentes"
      ],
      "a": [
       "Kyle Korman",
       "Luca Hendrickson"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Abhishekh Mehra",
+      "Sree Harsha Konduru"
      ],
      "a": [
       "Juan Millan",
@@ -12567,8 +12658,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eugene Yudelson",
+      "Steven Perillo"
      ],
      "a": [
       "Jimmy Ramja",
@@ -12578,8 +12669,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ethan Rosen",
+      "Charlie Wood"
      ],
      "a": [
       "Daniel Phillips",
@@ -12589,19 +12680,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Brochin",
+      "Ricard Benjamin Fuentes"
      ],
      "a": [
       "Kyle Korman",
       "Luca Hendrickson"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Abhishekh Mehra",
+      "Sree Harsha Konduru"
      ],
      "a": [
       "Erik Reilly",
@@ -12611,19 +12706,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sree Harsha Konduru",
+      "Ricard Benjamin Fuentes"
      ],
      "a": [
       "Christopher Hendrickson",
       "Anthony Simonetti"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ethan Rosen",
+      "Eugene Yudelson"
      ],
      "a": [
       "Daniel Phillips",
@@ -12633,8 +12732,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charlie Wood",
+      "James Cooper"
      ],
      "a": [
       "Luca Hendrickson",
@@ -12644,8 +12743,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Brochin",
+      "Abhishekh Mehra"
      ],
      "a": [
       "Kyle Korman",
@@ -12655,8 +12754,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charlie Wood",
+      "James Cooper"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -12666,8 +12765,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Brochin",
+      "Abhishekh Mehra"
      ],
      "a": [
       "Daniel Phillips",
@@ -12677,19 +12776,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ethan Rosen",
+      "Ricard Benjamin Fuentes"
      ],
      "a": [
       "Luca Hendrickson",
       "Samuel Levinson"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sree Harsha Konduru",
+      "Steven Perillo"
      ],
      "a": [
       "Kyle Korman",
@@ -12699,19 +12802,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ethan Rosen",
+      "Ricard Benjamin Fuentes"
      ],
      "a": [
       "Christopher Hendrickson",
       "Daniel Phillips"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charlie Wood",
+      "Jordan Brochin"
      ],
      "a": [
       "Anthony Simonetti",
@@ -12721,8 +12828,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sree Harsha Konduru",
+      "Eugene Yudelson"
      ],
      "a": [
       "Luca Hendrickson",
@@ -12732,8 +12839,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Abhishekh Mehra",
+      "Steven Perillo"
      ],
      "a": [
       "Jimmy Ramja",
@@ -12743,8 +12850,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eugene Yudelson",
+      "James Cooper"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -12754,8 +12861,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ethan Rosen",
+      "Jordan Brochin"
      ],
      "a": [
       "Anthony Simonetti",
@@ -12765,19 +12872,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ricard Benjamin Fuentes",
+      "Abhishekh Mehra"
      ],
      "a": [
       "Luca Hendrickson",
       "Juan Millan"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charlie Wood",
+      "Sree Harsha Konduru"
      ],
      "a": [
       "Jimmy Ramja",
@@ -12787,8 +12898,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sree Harsha Konduru",
+      "James Cooper"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -12798,19 +12909,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ricard Benjamin Fuentes",
+      "Abhishekh Mehra"
      ],
      "a": [
       "Anthony Simonetti",
       "Erik Reilly"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charlie Wood",
+      "Jordan Brochin"
      ],
      "a": [
       "Luca Hendrickson",
@@ -12820,8 +12935,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ethan Rosen",
+      "Steven Perillo"
      ],
      "a": [
       "Kyle Korman",
@@ -12831,8 +12946,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Sree Harsha Konduru",
+      "Steven Perillo"
      ],
      "a": [
       "Christopher Hendrickson",
@@ -12842,8 +12957,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ethan Rosen",
+      "Jordan Brochin"
      ],
      "a": [
       "Anthony Simonetti",
@@ -12853,19 +12968,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Charlie Wood",
+      "Ricard Benjamin Fuentes"
      ],
      "a": [
       "Jimmy Ramja",
       "Erik Reilly"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eugene Yudelson",
+      "Abhishekh Mehra"
      ],
      "a": [
       "Daniel Phillips",
@@ -12896,8 +13015,8 @@
     {
      "t": "male",
      "h": [
-      "Xhulio Kola",
-      "Aadhar Rohila"
+      "Aadhar Rohila",
+      "Iassen Christov"
      ],
      "a": [
       "Kyle Wilson",
@@ -12918,19 +13037,23 @@
     {
      "t": "male",
      "h": [
-      "Iassen Christov",
+      "Brandon Tsang",
       "Ram Dr"
      ],
      "a": [
       "Marc Kunesch",
       "Nick Morrissey"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "Jake Maske",
-      "Shalin Rawal"
+      "Shalin Rawal",
+      "Jake Maske"
      ],
      "a": [
       "Austin Williams",
@@ -12966,27 +13089,16 @@
     {
      "t": "male",
      "h": [
-      "Aadhar Rohila",
-      "Vyas Maddukuri"
+      "Vyas Maddukuri",
+      "Aadhar Rohila"
      ],
      "a": [
       "Ryan Johnson",
       "Marc Kunesch"
      ],
      "hSub": [
-      0,
-      1
-     ]
-    },
-    {
-     "t": "male",
-     "h": [
-      "Xhulio Kola",
-      "Aadhar Rohila"
-     ],
-     "a": [
-      "Austin Williams",
-      "Matthew Carrington"
+      1,
+      0
      ]
     },
     {
@@ -12996,6 +13108,17 @@
       "Shalin Rawal"
      ],
      "a": [
+      "Austin Williams",
+      "Matthew Carrington"
+     ]
+    },
+    {
+     "t": "male",
+     "h": [
+      "Iassen Christov",
+      "Aadhar Rohila"
+     ],
+     "a": [
       "Ryan Johnson",
       "Nick Morrissey"
      ]
@@ -13003,8 +13126,8 @@
     {
      "t": "male",
      "h": [
-      "Matthew Marletta",
-      "Jeff Laniado"
+      "Jeff Laniado",
+      "Matthew Marletta"
      ],
      "a": [
       "Kyle Wilson",
@@ -13014,8 +13137,8 @@
     {
      "t": "male",
      "h": [
-      "Brandon Tsang",
-      "Ram Dr"
+      "Vyas Maddukuri",
+      "Brandon Tsang"
      ],
      "a": [
       "Michael Vincent",
@@ -13023,7 +13146,7 @@
      ],
      "hSub": [
       1,
-      0
+      1
      ]
     },
     {
@@ -13040,7 +13163,7 @@
     {
      "t": "male",
      "h": [
-      "Xhulio Kola",
+      "Aadhar Rohila",
       "Shalin Rawal"
      ],
      "a": [
@@ -13052,15 +13175,11 @@
      "t": "male",
      "h": [
       "Jeff Laniado",
-      "Brandon Tsang"
+      "Jake Maske"
      ],
      "a": [
       "Jacob Yoo",
       "Kyle Wilson"
-     ],
-     "hSub": [
-      0,
-      1
      ]
     },
     {
@@ -13081,8 +13200,8 @@
     {
      "t": "male",
      "h": [
-      "Shalin Rawal",
-      "Abdullah Osman"
+      "Matthew Marletta",
+      "Aadhar Rohila"
      ],
      "a": [
       "Austin Williams",
@@ -13092,8 +13211,8 @@
     {
      "t": "male",
      "h": [
-      "Xhulio Kola",
-      "Jeff Laniado"
+      "Shalin Rawal",
+      "Abdullah Osman"
      ],
      "a": [
       "Bryan Mccourt",
@@ -13114,7 +13233,7 @@
     {
      "t": "male",
      "h": [
-      "Aadhar Rohila",
+      "Jeff Laniado",
       "Vyas Maddukuri"
      ],
      "a": [
@@ -13152,7 +13271,7 @@
      "t": "male",
      "h": [
       "Brandon Tsang",
-      "Xhulio Kola"
+      "Shalin Rawal"
      ],
      "a": [
       "Bryan Mccourt",
@@ -13188,7 +13307,7 @@
     {
      "t": "male",
      "h": [
-      "Xhulio Kola",
+      "Aadhar Rohila",
       "Shalin Rawal"
      ],
      "a": [
@@ -13215,15 +13334,11 @@
      "t": "male",
      "h": [
       "Ram Dr",
-      "Vyas Maddukuri"
+      "Jake Maske"
      ],
      "a": [
       "Bryan Mccourt",
       "Michael Vincent"
-     ],
-     "hSub": [
-      0,
-      1
      ]
     },
     {
@@ -13240,8 +13355,8 @@
     {
      "t": "male",
      "h": [
-      "Jake Maske",
-      "Aadhar Rohila"
+      "Aadhar Rohila",
+      "Jake Maske"
      ],
      "a": [
       "Kyle Wilson",
@@ -13251,7 +13366,7 @@
     {
      "t": "male",
      "h": [
-      "Xhulio Kola",
+      "Iassen Christov",
       "Abdullah Osman"
      ],
      "a": [
@@ -13262,7 +13377,7 @@
     {
      "t": "male",
      "h": [
-      "Iassen Christov",
+      "Ram Dr",
       "Vyas Maddukuri"
      ],
      "a": [
@@ -13325,25 +13440,25 @@
      ],
      "a": [
       "Joseph Lynskey",
-      "Rob Pandolfi"
+      "Jason Feldman"
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jason Van Lieu",
+      "Craig Frame"
      ],
      "a": [
       "Nicholas Como",
-      "Rob Pandolfi"
+      "Joseph Lynskey"
      ]
     },
     {
      "t": "male",
      "h": [
       "Chris Damato",
-      ""
+      "Christopher Venuto"
      ],
      "a": [
       "Jason Feldman",
@@ -13353,8 +13468,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Marc Pellicane",
+      "Ryan Ciaccio"
      ],
      "a": [
       "Chris Frangipane",
@@ -13364,8 +13479,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Babinsky",
+      "Derek Callihan"
      ],
      "a": [
       "Neil Ottrando",
@@ -13375,19 +13490,19 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Derek Callihan",
+      "Jim Pagano"
      ],
      "a": [
       "Chris Frangipane",
-      "Rob Pandolfi"
+      "Gary White"
      ]
     },
     {
      "t": "male",
      "h": [
       "Chris Damato",
-      ""
+      "Jason Van Lieu"
      ],
      "a": [
       "Nicholas Como",
@@ -13397,8 +13512,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tusharkant Lenka",
+      "Christopher Venuto"
      ],
      "a": [
       "Neil Ottrando",
@@ -13408,8 +13523,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Ciaccio",
+      "Nick Babinsky"
      ],
      "a": [
       "Daniel Antonelli",
@@ -13419,8 +13534,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Derek Callihan",
+      "Nick Babinsky"
      ],
      "a": [
       "Chris Frangipane",
@@ -13430,8 +13545,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Craig Frame",
+      "Jim Pagano"
      ],
      "a": [
       "Gary White",
@@ -13441,8 +13556,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tusharkant Lenka",
+      "Marc Pellicane"
      ],
      "a": [
       "Neil Ottrando",
@@ -13452,8 +13567,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ryan Ciaccio",
+      "Jason Van Lieu"
      ],
      "a": [
       "Matthew Schwartz",
@@ -13463,8 +13578,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nick Babinsky",
+      "Jim Pagano"
      ],
      "a": [
       "Nicholas Como",
@@ -13474,8 +13589,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Venuto",
+      "Derek Callihan"
      ],
      "a": [
       "Gary White",
@@ -13486,18 +13601,18 @@
      "t": "male",
      "h": [
       "Chris Damato",
-      ""
+      "Craig Frame"
      ],
      "a": [
       "Michael Rapaglia",
-      "Rob Pandolfi"
+      "Chris Frangipane"
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tusharkant Lenka",
+      "Marc Pellicane"
      ],
      "a": [
       "Jason Feldman",
@@ -13519,18 +13634,18 @@
      "t": "male",
      "h": [
       "Chris Damato",
-      ""
+      "Marc Pellicane"
      ],
      "a": [
       "Joseph Lynskey",
-      "Rob Pandolfi"
+      "Jason Feldman"
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Craig Frame",
+      "Ryan Ciaccio"
      ],
      "a": [
       "Neil Ottrando",
@@ -13540,8 +13655,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Venuto",
+      "Jason Van Lieu"
      ],
      "a": [
       "Matthew Schwartz",
@@ -13584,7 +13699,7 @@
     {
      "t": "male",
      "h": [
-      "Jim Pagano",
+      "Marc Pellicane",
       "Derek Callihan"
      ],
      "a": [
@@ -13632,7 +13747,7 @@
       "Tusharkant Lenka"
      ],
      "a": [
-      "Rob Pandolfi",
+      "Matthew Schwartz",
       "Neil Ottrando"
      ]
     }
@@ -13649,19 +13764,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Brandolph",
+      "Paul Perumaly"
      ],
      "a": [
       "Jake Anderson",
       "Dev Patel"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nicolas Ha",
+      "Daniel Borgia"
      ],
      "a": [
       "Ernest Kinkel",
@@ -13671,8 +13790,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Knupp",
+      "Eshan Kanetkar"
      ],
      "a": [
       "Cole Neimetz",
@@ -13686,19 +13805,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Clever",
+      "Brian Barenbaum"
      ],
      "a": [
       "Mike Martellacci",
       "Luc Legaspi"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Brandolph",
+      "John Price"
      ],
      "a": [
       "Jake Anderson",
@@ -13708,8 +13831,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Knupp",
+      "Jordan Clever"
      ],
      "a": [
       "Dev Patel",
@@ -13719,8 +13842,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eshan Kanetkar",
+      "Nicolas Ha"
      ],
      "a": [
       "Mike Martellacci",
@@ -13734,23 +13857,31 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joshua Kim",
+      "Brian Barenbaum"
      ],
      "a": [
       "Luc Legaspi",
       "Jon Wheel"
+     ],
+     "hSub": [
+      1,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joshua Kim",
+      "Paul Perumaly"
      ],
      "a": [
       "Luc Legaspi",
       "Ryan Gerstel"
+     ],
+     "hSub": [
+      1,
+      1
      ],
      "aSub": [
       0,
@@ -13760,8 +13891,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Brandolph",
+      "Daniel Borgia"
      ],
      "a": [
       "Ernest Kinkel",
@@ -13771,8 +13902,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Knupp",
+      "Nicolas Ha"
      ],
      "a": [
       "Jake Anderson",
@@ -13786,23 +13917,31 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eshan Kanetkar",
+      "Brian Barenbaum"
      ],
      "a": [
       "Dev Patel",
       "Davis Kahl"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Brandolph",
+      "Paul Perumaly"
      ],
      "a": [
       "Davis Kahl",
       "Santhosh Kumar Kalipalayam Kandasamy"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       0,
@@ -13812,8 +13951,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Knupp",
+      "John Price"
      ],
      "a": [
       "Mike Martellacci",
@@ -13823,12 +13962,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joshua Kim",
+      "Nicolas Ha"
      ],
      "a": [
       "Jon Wheel",
       "Ryan Gerstel"
+     ],
+     "hSub": [
+      1,
+      0
      ],
      "aSub": [
       0,
@@ -13838,8 +13981,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Clever",
+      "Daniel Borgia"
      ],
      "a": [
       "Jake Anderson",
@@ -13849,12 +13992,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Brandolph",
+      "Brian Barenbaum"
      ],
      "a": [
       "Ryan Gerstel",
       "Cole Neimetz"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       1,
@@ -13864,8 +14011,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Knupp",
+      "John Price"
      ],
      "a": [
       "Mike Martellacci",
@@ -13875,19 +14022,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Clever",
+      "Paul Perumaly"
      ],
      "a": [
       "Luc Legaspi",
       "Jon Wheel"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Nicolas Ha",
+      "Eshan Kanetkar"
      ],
      "a": [
       "Santhosh Kumar Kalipalayam Kandasamy",
@@ -13901,19 +14052,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Paul Perumaly",
+      "Daniel Borgia"
      ],
      "a": [
       "Jake Anderson",
       "Ernest Kinkel"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Knupp",
+      "Eshan Kanetkar"
      ],
      "a": [
       "Dev Patel",
@@ -13923,8 +14078,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Brandolph",
+      "John Price"
      ],
      "a": [
       "Santhosh Kumar Kalipalayam Kandasamy",
@@ -13938,13 +14093,17 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joshua Kim",
+      "Brian Barenbaum"
      ],
      "a": [
       "Jon Wheel",
       "Ryan Gerstel"
      ],
+     "hSub": [
+      1,
+      1
+     ],
      "aSub": [
       0,
       1
@@ -13953,13 +14112,17 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eshan Kanetkar",
+      "Joshua Kim"
      ],
      "a": [
       "Jon Wheel",
       "Santhosh Kumar Kalipalayam Kandasamy"
      ],
+     "hSub": [
+      0,
+      1
+     ],
      "aSub": [
       0,
       1
@@ -13968,19 +14131,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Paul Perumaly",
+      "Daniel Borgia"
      ],
      "a": [
       "Jake Anderson",
       "Cole Neimetz"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Knupp",
+      "Nicolas Ha"
      ],
      "a": [
       "Dev Patel",
@@ -13990,8 +14157,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Clever",
+      "John Price"
      ],
      "a": [
       "Mike Martellacci",
@@ -14005,8 +14172,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Eshan Kanetkar",
+      "John Price"
      ],
      "a": [
       "Luc Legaspi",
@@ -14016,8 +14183,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jordan Clever",
+      "Daniel Borgia"
      ],
      "a": [
       "Cole Neimetz",
@@ -14027,23 +14194,31 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "David Brandolph",
+      "Brian Barenbaum"
      ],
      "a": [
       "Jake Anderson",
       "Dev Patel"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Joshua Kim",
+      "Nicolas Ha"
      ],
      "a": [
       "Ernest Kinkel",
       "Davis Kahl"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     }
    ]
@@ -14341,15 +14516,12 @@
  "extraPlayerIds": {
   "Franklin Yiu": "020affa0-bff4-49cb-94c0-a9eb9ba09b77",
   "Zachary Adler": "1a45849d-879b-40a2-a0df-ec262414d1c3",
-  "Joshua Kim": "24c3c526-8dd1-4ed0-adcf-ca7857e8b0ec",
   "Sergey Sprikut": "28b4b9e6-0b25-473c-8386-2876bf60efab",
   "Michael Mazzola": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
   "Umang Pathak": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
-  "Ricard Benjamin Fuentes": "6162bdd8-43b3-411d-985f-8cdd4f0a4453",
   "Alex Ortiz": "6c8439ce-73d5-4395-aa1f-29224af29b89",
   "Nicholas Lagrua": "6f1df3a0-bfc7-4d3b-a5f5-0ee9f40da488",
   "Ping Peng": "7af65ce9-d7e3-4d00-b19b-653e6d2dc8d9",
-  "Brian Barenbaum": "b95f46c6-d374-4e13-a57b-abd171b1c847",
   "Rodney Sanchez": "baebeba7-cf9d-47cb-b73b-03849bc01a04",
   "Jacob Yandoli": "be9bc229-2d57-4236-a951-11a2f91a09a3",
   "Robert Theryoung": "c18d25ad-f96b-49ee-a9ec-c2cfaad26c01",
@@ -14651,7 +14823,7 @@
   "matchesPlayed": 12,
   "provisionalMatches": 0,
   "weeks": "1-2",
-  "totalPlayers": 163,
+  "totalPlayers": 166,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -14696,7 +14868,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-20T21:47:56.978Z";
+  DATA.meta.asOf = "2026-12-21T01:06:59.770Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["022234f5"] = DATA;
