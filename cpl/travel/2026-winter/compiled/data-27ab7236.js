@@ -477,7 +477,7 @@
    "ratingGames": 5,
    "confidence": 26,
    "strengthOfPartners": 0.9,
-   "strengthOfOpponents": -1.1,
+   "strengthOfOpponents": -1,
    "playerId": "6bc511e7-c686-4a9b-866a-d109aed9104d",
    "ratingStart": -0.2
   },
@@ -1047,7 +1047,7 @@
    "ratingGames": 13,
    "confidence": 54,
    "strengthOfPartners": 1,
-   "strengthOfOpponents": -0.4,
+   "strengthOfOpponents": -0.3,
    "playerId": "021fbd88-6b98-47eb-aa92-96ed959d8a4b",
    "ratingStart": -0.8
   },
@@ -1199,7 +1199,7 @@
    "strengthOfPartners": 0,
    "strengthOfOpponents": 0.2,
    "playerId": "d6e30691-3b20-465b-8fa8-560017c20c15",
-   "ratingStart": 0.9
+   "ratingStart": 1
   },
   {
    "name": "Ritesh Patel",
@@ -1613,7 +1613,7 @@
    "diff": -16,
    "ppg": 17.3,
    "leagueRank": 59,
-   "rating": -1,
+   "rating": -0.9,
    "ratingGames": 12,
    "confidence": 54,
    "strengthOfPartners": -0.6,
@@ -2067,7 +2067,7 @@
    "ratingGames": 6,
    "confidence": 38,
    "strengthOfPartners": -1.4,
-   "strengthOfOpponents": -0.8,
+   "strengthOfOpponents": -0.7,
    "playerId": "ce12bbc9-1bf3-48fa-8c54-15afb33e1dcb",
    "ratingStart": -1.1
   },
@@ -2157,7 +2157,7 @@
    "ratingGames": 12,
    "confidence": 53,
    "strengthOfPartners": 0.3,
-   "strengthOfOpponents": 0.6,
+   "strengthOfOpponents": 0.7,
    "playerId": "039bf1ef-ec42-4568-b0c6-49e514e8dba1",
    "ratingStart": 0.2
   },
@@ -2429,7 +2429,7 @@
    "strengthOfPartners": 0,
    "strengthOfOpponents": 0.2,
    "playerId": "fed512a2-1ec3-42c8-b81d-fe88d4bcae63",
-   "ratingStart": -1.6
+   "ratingStart": -1.5
   },
   {
    "name": "Jack Schmidt",
@@ -3934,6 +3934,19 @@
    "bId": "d2a90f0c-03ec-40af-af17-e1616571a1b8"
   },
   {
+   "a": "Simon Darlington",
+   "b": "Jesse Pettit",
+   "team": "Pickle Juice Blackwood",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": 0,
+   "avgActual": 1.8,
+   "avgExpected": 1.9,
+   "aId": "9ae1e374-e878-450b-9552-e80472590d9e",
+   "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
+  },
+  {
    "a": "Sam Junker",
    "b": "Ben Junker",
    "team": "Forward",
@@ -3945,19 +3958,6 @@
    "avgExpected": -2.9,
    "aId": "2bd6809a-4764-4edc-a79d-4f625bf9470d",
    "bId": "f7020873-ee62-47ff-b080-f28aa19bf56b"
-  },
-  {
-   "a": "Simon Darlington",
-   "b": "Jesse Pettit",
-   "team": "Pickle Juice Blackwood",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": -0.1,
-   "avgActual": 1.8,
-   "avgExpected": 1.9,
-   "aId": "9ae1e374-e878-450b-9552-e80472590d9e",
-   "bId": "d6e30691-3b20-465b-8fa8-560017c20c15"
   },
   {
    "a": "Willie Simmons",
@@ -4007,7 +4007,7 @@
    "l": 1,
    "synergy": -0.3,
    "avgActual": -1.7,
-   "avgExpected": -1,
+   "avgExpected": -0.9,
    "aId": "abb4e0e1-709f-425f-ac7d-b6209b29ddd0",
    "bId": "b9cd3f6d-4513-4966-881c-72f6cf5b7746"
   },
@@ -4116,6 +4116,19 @@
    "bId": "a614a6ea-fcba-464e-afbd-d57c043d4582"
   },
   {
+   "a": "Jack Schmidt",
+   "b": "Michael Dyba",
+   "team": "Forward",
+   "n": 3,
+   "w": 0,
+   "l": 3,
+   "synergy": -0.7,
+   "avgActual": -6.7,
+   "avgExpected": -4.9,
+   "aId": "9e4cc3dd-eb52-4836-b61d-5b09601bccd7",
+   "bId": "c81acb97-fe8a-46b2-a6f5-611133095f5b"
+  },
+  {
    "a": "Jayadeep Reddy Kamireddy",
    "b": "Savan Patel",
    "team": "Dill Dinkers Newport",
@@ -4127,19 +4140,6 @@
    "avgExpected": 1.4,
    "aId": "93805af5-9ac7-4fa5-8761-b7dab7f9dd9b",
    "bId": "cfd1cb28-21ad-43c7-bbac-fa013f72aba4"
-  },
-  {
-   "a": "Jack Schmidt",
-   "b": "Michael Dyba",
-   "team": "Forward",
-   "n": 3,
-   "w": 0,
-   "l": 3,
-   "synergy": -0.8,
-   "avgActual": -6.7,
-   "avgExpected": -4.9,
-   "aId": "9e4cc3dd-eb52-4836-b61d-5b09601bccd7",
-   "bId": "c81acb97-fe8a-46b2-a6f5-611133095f5b"
   },
   {
    "a": "Kevin Lew",
@@ -8382,7 +8382,7 @@
     {
      "t": "male",
      "h": [
-      "Jeffrey Mcshane",
+      "Josh Mermelstein",
       "Ben Van Handel"
      ],
      "a": [
@@ -8435,7 +8435,7 @@
      "t": "male",
      "h": [
       "Ben Van Handel",
-      ""
+      "Josh Mermelstein"
      ],
      "a": [
       "Alex Bey",
@@ -8445,19 +8445,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jared Rapoport",
+      "Jeffrey Mcshane"
      ],
      "a": [
       "Felipe Tellez",
       "Keith Brittingham"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tang Vu",
+      "Josh Mermelstein"
      ],
      "a": [
       "Alex Bey",
@@ -8467,8 +8471,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Mcshane",
+      "Thomas Nguyen"
      ],
      "a": [
       "Jayadeep Reddy Kamireddy",
@@ -8482,8 +8486,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Moscony",
+      "Carlos Lichty"
      ],
      "a": [
       "Willie Simmons",
@@ -8493,13 +8497,17 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jared Rapoport",
+      "Ben Van Handel"
      ],
      "a": [
       "Matthew Landis",
       "Krunal Modi"
      ],
+     "hSub": [
+      1,
+      0
+     ],
      "aSub": [
       0,
       1
@@ -8508,19 +8516,23 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jared Rapoport",
+      "Thomas Nguyen"
      ],
      "a": [
       "Willie Simmons",
       "Keith Brittingham"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Mcshane",
+      "Hamad Rashid"
      ],
      "a": [
       "Jayadeep Reddy Kamireddy",
@@ -8534,8 +8546,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Lichty",
+      "Tang Vu"
      ],
      "a": [
       "Felipe Tellez",
@@ -8549,8 +8561,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Mermelstein",
+      "Christopher Moscony"
      ],
      "a": [
       "Prithvi Arora",
@@ -8560,8 +8572,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Lichty",
+      "Thomas Nguyen"
      ],
      "a": [
       "Leland Weinert",
@@ -8571,12 +8583,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Christopher Moscony",
+      "Jared Rapoport"
      ],
      "a": [
       "Alex Bey",
       "Joe Johnson"
+     ],
+     "hSub": [
+      0,
+      1
      ],
      "aSub": [
       0,
@@ -8586,8 +8602,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Hamad Rashid",
+      "Jeffrey Mcshane"
      ],
      "a": [
       "Jayadeep Reddy Kamireddy",
@@ -8601,8 +8617,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tang Vu",
+      "Ben Van Handel"
      ],
      "a": [
       "Felipe Tellez",
@@ -8612,8 +8628,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tang Vu",
+      "Josh Mermelstein"
      ],
      "a": [
       "Alex Bey",
@@ -8623,13 +8639,17 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jared Rapoport",
+      "Hamad Rashid"
      ],
      "a": [
       "Keith Brittingham",
       "Joe Johnson"
      ],
+     "hSub": [
+      1,
+      0
+     ],
      "aSub": [
       0,
       1
@@ -8638,8 +8658,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Mcshane",
+      "Thomas Nguyen"
      ],
      "a": [
       "Felipe Tellez",
@@ -8653,8 +8673,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Ben Van Handel",
+      "Carlos Lichty"
      ],
      "a": [
       "Prithvi Arora",
@@ -8664,8 +8684,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Lichty",
+      "Tang Vu"
      ],
      "a": [
       "Willie Simmons",
@@ -8675,8 +8695,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Mcshane",
+      "Ben Van Handel"
      ],
      "a": [
       "Leland Weinert",
@@ -8686,8 +8706,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Josh Mermelstein",
+      "Christopher Moscony"
      ],
      "a": [
       "Alex Bey",
@@ -8697,8 +8717,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Thomas Nguyen",
+      "Hamad Rashid"
      ],
      "a": [
       "Jayadeep Reddy Kamireddy",
@@ -8708,8 +8728,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Carlos Lichty",
+      "Hamad Rashid"
      ],
      "a": [
       "Alex Bey",
@@ -8719,8 +8739,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Tang Vu",
+      "Christopher Moscony"
      ],
      "a": [
       "Prithvi Arora",
@@ -8730,8 +8750,8 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Thomas Nguyen",
+      "Ben Van Handel"
      ],
      "a": [
       "Matthew Landis",
@@ -8741,12 +8761,16 @@
     {
      "t": "male",
      "h": [
-      "",
-      ""
+      "Jeffrey Mcshane",
+      "Jared Rapoport"
      ],
      "a": [
       "Jayadeep Reddy Kamireddy",
       "Felipe Tellez"
+     ],
+     "hSub": [
+      0,
+      1
      ]
     }
    ]
@@ -9948,7 +9972,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-21T22:41:52.692Z";
+  DATA.meta.asOf = "2026-12-22T00:51:09.416Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;

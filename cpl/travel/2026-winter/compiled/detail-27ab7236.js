@@ -1075,7 +1075,7 @@
     "rank": 33,
     "ratingGames": 5,
     "strengthOfPartners": 0.9,
-    "strengthOfOpponents": -1.1
+    "strengthOfOpponents": -1
    }
   ],
   "partners": []
@@ -2613,7 +2613,7 @@
     "rank": 61,
     "ratingGames": 13,
     "strengthOfPartners": 1,
-    "strengthOfOpponents": -0.4
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": [
@@ -2698,7 +2698,7 @@
     "rank": 15,
     "ratingGames": 7,
     "strengthOfPartners": -0.2,
-    "strengthOfOpponents": 1
+    "strengthOfOpponents": 1.1
    },
    {
     "week": 2,
@@ -3076,7 +3076,7 @@
     "pid": "9ae1e374-e878-450b-9552-e80472590d9e",
     "name": "Simon Darlington",
     "n": 4,
-    "synergy": -0.1
+    "synergy": 0
    }
   ]
  },
@@ -3974,9 +3974,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1,
+    "rating": -0.9,
     "confidence": 54,
-    "rank": 76,
+    "rank": 75,
     "ratingGames": 12,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": -0.5
@@ -4077,7 +4077,7 @@
     "pid": "d6e30691-3b20-465b-8fa8-560017c20c15",
     "name": "Jesse Pettit",
     "n": 4,
-    "synergy": -0.1
+    "synergy": 0
    }
   ]
  },
@@ -4949,7 +4949,7 @@
     "label": "2",
     "rating": -0.9,
     "confidence": 53,
-    "rank": 75,
+    "rank": 76,
     "ratingGames": 13,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.2
@@ -5143,7 +5143,7 @@
     "rank": 82,
     "ratingGames": 6,
     "strengthOfPartners": -1.4,
-    "strengthOfOpponents": -0.8
+    "strengthOfOpponents": -0.7
    }
   ],
   "partners": []
@@ -5354,7 +5354,7 @@
     "rank": 50,
     "ratingGames": 12,
     "strengthOfPartners": 0.3,
-    "strengthOfOpponents": 0.6
+    "strengthOfOpponents": 0.7
    }
   ],
   "partners": [
@@ -6024,7 +6024,7 @@
     "pid": "c81acb97-fe8a-46b2-a6f5-611133095f5b",
     "name": "Michael Dyba",
     "n": 3,
-    "synergy": -0.8
+    "synergy": -0.7
    }
   ]
  },
@@ -7167,7 +7167,7 @@
     "pid": "9e4cc3dd-eb52-4836-b61d-5b09601bccd7",
     "name": "Jack Schmidt",
     "n": 3,
-    "synergy": -0.8
+    "synergy": -0.7
    }
   ]
  },
