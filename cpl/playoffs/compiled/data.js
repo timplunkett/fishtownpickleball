@@ -65,10 +65,10 @@ window.CPL_PLAYOFFS = {
    "slug": "022234f5",
    "division": "4.0 Mens",
    "teams": 12,
-   "asOf": "2026-12-21T01:06:59.770Z",
+   "asOf": "2026-12-22T04:41:44.871Z",
    "stage": "regular",
-   "regular": {"played":12,"total":54,"times":["2026-12-21T19:00:00","2026-12-21T19:30:00","2027-01-04T19:00:00","2027-01-04T19:30:00","2027-01-11T19:00:00","2027-01-11T19:30:00","2027-01-18T19:00:00","2027-01-18T19:30:00","2027-01-25T19:00:00","2027-01-25T19:30:00","2027-02-01T19:00:00","2027-02-01T19:30:00","2027-02-08T19:30:00"]},
-   "leaders": [{"label":"Central","teams":[{"name":"Premiere","w":2,"l":0,"pw":2,"pl":0},{"name":"Pickle House","w":1,"l":1,"pw":1,"pl":1},{"name":"Pickleball HQ","w":1,"l":1,"pw":1,"pl":1},{"name":"Pickleball Kingdom Tinton Falls","w":0,"l":2,"pw":0,"pl":2}]},{"label":"North","teams":[{"name":"Montville","w":2,"l":0,"pw":2,"pl":0},{"name":"Home Court","w":1,"l":1,"pw":1,"pl":1},{"name":"Allstar Pickler","w":1,"l":1,"pw":1,"pl":1},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":2,"pw":0,"pl":2}]},{"label":"South","teams":[{"name":"Bounce Malvern","w":2,"l":0,"pw":2,"pl":0},{"name":"Bounce Philly","w":1,"l":1,"pw":1,"pl":1},{"name":"Forward","w":1,"l":1,"pw":1,"pl":1},{"name":"Pickle Place","w":0,"l":2,"pw":0,"pl":2}]}]
+   "regular": {"played":18,"total":54,"times":["2027-01-04T19:00:00","2027-01-04T19:30:00","2027-01-11T19:00:00","2027-01-11T19:30:00","2027-01-18T19:00:00","2027-01-18T19:30:00","2027-01-25T19:00:00","2027-01-25T19:30:00","2027-02-01T19:00:00","2027-02-01T19:30:00","2027-02-08T19:30:00"]},
+   "leaders": [{"label":"Central","teams":[{"name":"Premiere","w":3,"l":0,"pw":3,"pl":0},{"name":"Pickleball HQ","w":1,"l":2,"pw":1,"pl":2},{"name":"Pickleball Kingdom Tinton Falls","w":1,"l":2,"pw":1,"pl":2},{"name":"Pickle House","w":1,"l":2,"pw":1,"pl":2}]},{"label":"North","teams":[{"name":"Montville","w":3,"l":0,"pw":3,"pl":0},{"name":"Allstar Pickler","w":2,"l":1,"pw":2,"pl":1},{"name":"Home Court","w":1,"l":2,"pw":1,"pl":2},{"name":"Pickleball Kingdom Hillsborough","w":0,"l":3,"pw":0,"pl":3}]},{"label":"South","teams":[{"name":"Bounce Malvern","w":3,"l":0,"pw":3,"pl":0},{"name":"Bounce Philly","w":2,"l":1,"pw":2,"pl":1},{"name":"Forward","w":1,"l":2,"pw":1,"pl":2},{"name":"Pickle Place","w":0,"l":3,"pw":0,"pl":3}]}]
   },
   {
    "season": "2026-winter",
