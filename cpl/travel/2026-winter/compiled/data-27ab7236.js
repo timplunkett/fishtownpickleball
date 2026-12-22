@@ -203,7 +203,7 @@
    "diff": 47,
    "ppg": 20.5,
    "leagueRank": 7,
-   "rating": 2.3,
+   "rating": 2.4,
    "ratingGames": 12,
    "confidence": 54,
    "strengthOfPartners": 0.9,
@@ -266,7 +266,7 @@
    "rating": 2.8,
    "ratingGames": 8,
    "confidence": 42,
-   "strengthOfPartners": 0.9,
+   "strengthOfPartners": 1,
    "strengthOfOpponents": 0.7,
    "playerId": "be19bf10-b8a5-4626-8c10-f13ac708231d",
    "ratingStart": 1.6
@@ -386,7 +386,7 @@
    "rating": -1.3,
    "ratingGames": 6,
    "confidence": 36,
-   "strengthOfPartners": 0.7,
+   "strengthOfPartners": 0.8,
    "strengthOfOpponents": -0.6,
    "playerId": "c0accbf8-5c7d-4af4-8f1b-6ebda068a52a",
    "ratingStart": -2.6
@@ -417,7 +417,7 @@
    "ratingGames": 6,
    "confidence": 36,
    "strengthOfPartners": 0,
-   "strengthOfOpponents": -0.5,
+   "strengthOfOpponents": -0.4,
    "playerId": "34f3ac90-3b92-469c-8ae9-b88fea16ffa1",
    "ratingStart": -0.4
   },
@@ -1529,7 +1529,7 @@
    "strengthOfPartners": 0.9,
    "strengthOfOpponents": 0.5,
    "playerId": "95fdba0f-fc53-412d-b050-19808558761f",
-   "ratingStart": 0.2
+   "ratingStart": 0.3
   },
   {
    "name": "Aidan Fredericks",
@@ -1706,7 +1706,7 @@
    "rating": -1.6,
    "ratingGames": 11,
    "confidence": 52,
-   "strengthOfPartners": -0.8,
+   "strengthOfPartners": -0.7,
    "strengthOfOpponents": -0.5,
    "playerId": "b9cd3f6d-4513-4966-881c-72f6cf5b7746",
    "ratingStart": -1.2
@@ -1887,7 +1887,7 @@
    "ratingGames": 5,
    "confidence": 31,
    "strengthOfPartners": 0.4,
-   "strengthOfOpponents": -0.2,
+   "strengthOfOpponents": -0.1,
    "playerId": "f53cbe34-439d-4183-8c32-7264fbca23fa",
    "ratingStart": 0
   },
@@ -2306,7 +2306,7 @@
    "rating": -1.2,
    "ratingGames": 7,
    "confidence": 41,
-   "strengthOfPartners": 0.4,
+   "strengthOfPartners": 0.5,
    "strengthOfOpponents": 0.5,
    "playerId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c",
    "ratingStart": 0.4
@@ -2543,7 +2543,7 @@
    "diff": -35,
    "ppg": 17,
    "leagueRank": 85,
-   "rating": -1.2,
+   "rating": -1.1,
    "ratingGames": 12,
    "confidence": 54,
    "strengthOfPartners": -0.9,
@@ -2996,7 +2996,7 @@
    "rating": -1.8,
    "ratingGames": 12,
    "confidence": 52,
-   "strengthOfPartners": -1.1,
+   "strengthOfPartners": -1,
    "strengthOfOpponents": 1.4,
    "playerId": "a614a6ea-fcba-464e-afbd-d57c043d4582",
    "ratingStart": -0.7
@@ -3052,7 +3052,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 119,
+   "leagueRank": 120,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3081,7 +3081,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 116,
+   "leagueRank": 117,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3110,7 +3110,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 112,
+   "leagueRank": 113,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3139,7 +3139,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 113,
+   "leagueRank": 114,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3168,7 +3168,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 109,
+   "leagueRank": 110,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3197,7 +3197,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 120,
+   "leagueRank": 121,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3226,7 +3226,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 118,
+   "leagueRank": 119,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3255,13 +3255,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 122,
+   "leagueRank": 123,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "9a26eab9-96be-45e1-b380-2845a0e8e668"
+  },
+  {
+   "name": "Richard Damacela",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Hillsborough",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 108,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e"
   },
   {
    "name": "Joe Johnson",
@@ -3284,7 +3313,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 110,
+   "leagueRank": 111,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -3408,7 +3437,7 @@
    "ratingGames": 12,
    "confidence": 53,
    "strengthOfPartners": -1.1,
-   "strengthOfOpponents": 1.1,
+   "strengthOfOpponents": 1.2,
    "playerId": "97cffaba-9558-4b66-be2a-d117631f33ef",
    "ratingStart": -0.9
   }
@@ -3708,7 +3737,7 @@
    "l": 0,
    "synergy": 1.8,
    "avgActual": 8.7,
-   "avgExpected": 4.6,
+   "avgExpected": 4.5,
    "aId": "2ce370f9-8949-4f1d-8f43-f5a80f285a92",
    "bId": "cfd1cb28-21ad-43c7-bbac-fa013f72aba4"
   },
@@ -3719,7 +3748,7 @@
    "n": 3,
    "w": 2,
    "l": 1,
-   "synergy": 1.3,
+   "synergy": 1.4,
    "avgActual": 3.7,
    "avgExpected": 0.5,
    "aId": "039bf1ef-ec42-4568-b0c6-49e514e8dba1",
@@ -3734,7 +3763,7 @@
    "l": 0,
    "synergy": 1.2,
    "avgActual": 5,
-   "avgExpected": 2.2,
+   "avgExpected": 2.3,
    "aId": "91a1f6e0-eb47-44ff-957d-2b2120ecaa28",
    "bId": "df50b777-55ba-476a-bff9-12f1f19a539b"
   },
@@ -3968,7 +3997,7 @@
    "l": 1,
    "synergy": -0.1,
    "avgActual": 1,
-   "avgExpected": 1.1,
+   "avgExpected": 1.2,
    "aId": "525db6fc-8fd4-42f1-97c6-51fb915cb21b",
    "bId": "df50b777-55ba-476a-bff9-12f1f19a539b"
   },
@@ -4046,7 +4075,7 @@
    "l": 1,
    "synergy": -0.4,
    "avgActual": 1.8,
-   "avgExpected": 2.7,
+   "avgExpected": 2.6,
    "aId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
    "bId": "525db6fc-8fd4-42f1-97c6-51fb915cb21b"
   },
@@ -4202,7 +4231,7 @@
    "l": 3,
    "synergy": -1.5,
    "avgActual": -6,
-   "avgExpected": -2.5,
+   "avgExpected": -2.4,
    "aId": "8c5b8075-b7ba-47b5-bee1-1e11cee6c905",
    "bId": "b63ea04d-154d-4da3-bd90-d3125f4f41c9"
   },
@@ -9153,7 +9182,11 @@
      ],
      "a": [
       "Gabe Lantos",
-      "Toby Athron"
+      "Richard Damacela"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -9212,11 +9245,11 @@
      ],
      "a": [
       "Rob Stever",
-      "Toby Athron"
+      "Richard Damacela"
      ],
      "aSub": [
       1,
-      0
+      1
      ]
     },
     {
@@ -9253,7 +9286,11 @@
      ],
      "a": [
       "Lakshmikanth Chaluvadi",
-      "Toby Athron"
+      "Richard Damacela"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -9324,7 +9361,11 @@
      ],
      "a": [
       "David Bailey",
-      "Toby Athron"
+      "Richard Damacela"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -9387,7 +9428,11 @@
      ],
      "a": [
       "Lakshmikanth Chaluvadi",
-      "Toby Athron"
+      "Richard Damacela"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -9445,11 +9490,11 @@
       "Matthew Rafaniello"
      ],
      "a": [
-      "Toby Athron",
+      "Richard Damacela",
       "Rob Stever"
      ],
      "aSub": [
-      0,
+      1,
       1
      ]
     },
@@ -9502,7 +9547,11 @@
      ],
      "a": [
       "David Bailey",
-      "Toby Athron"
+      "Richard Damacela"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -9535,7 +9584,11 @@
      ],
      "a": [
       "Gabe Lantos",
-      "Toby Athron"
+      "Richard Damacela"
+     ],
+     "aSub": [
+      0,
+      1
      ]
     },
     {
@@ -9776,8 +9829,7 @@
   "Robert Maticchio": "730f2b12-9d9b-4016-accb-05a7a74f5244",
   "Eden Ksendzovsky": "75496a80-8064-40ae-ba4b-36c156d70885",
   "William Waggenspack": "8aaeb517-ab68-4f67-9b9b-e347909f52e7",
-  "Jake Cohen": "a6be8670-4787-48dd-83ff-b2157062cb84",
-  "Richard Damacela": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e"
+  "Jake Cohen": "a6be8670-4787-48dd-83ff-b2157062cb84"
  },
  "availableSubs": [
   {
@@ -9929,7 +9981,7 @@
   "matchesPlayed": 8,
   "provisionalMatches": 0,
   "weeks": "1-2",
-  "totalPlayers": 114,
+  "totalPlayers": 115,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -9972,7 +10024,7 @@
   ]
  }
 };
-  DATA.meta.asOf = "2026-12-22T00:51:09.416Z";
+  DATA.meta.asOf = "2026-12-22T19:41:47.075Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["27ab7236"] = DATA;
