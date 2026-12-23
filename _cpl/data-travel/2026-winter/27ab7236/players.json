@@ -10,18 +10,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 8,
-      "losses": 5,
-      "gamesPlayed": 13,
-      "pointsWon": 252,
-      "totalPointsAgainst": 231,
-      "clutchWins": 2,
+      "wins": 13,
+      "losses": 6,
+      "gamesPlayed": 19,
+      "pointsWon": 372,
+      "totalPointsAgainst": 341,
+      "clutchWins": 4,
       "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 8,
-      "genderLosses": 5,
-      "ranking": 36
+      "genderWins": 13,
+      "genderLosses": 6,
+      "ranking": 30
     },
     {
       "playerId": "02225bc8-b771-4167-90dc-370a93c81153",
@@ -44,7 +44,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 2,
-      "ranking": 28
+      "ranking": 21
     },
     {
       "playerId": "02ee33bb-1cb7-4890-8af1-1ef99a62ddcd",
@@ -67,7 +67,7 @@
       "mixedLosses": 0,
       "genderWins": 7,
       "genderLosses": 1,
-      "ranking": 11
+      "ranking": 10
     },
     {
       "playerId": "03886b04-b474-4dda-b7f3-eb4f4954399c",
@@ -79,18 +79,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 10,
-      "losses": 3,
-      "gamesPlayed": 13,
-      "pointsWon": 260,
-      "totalPointsAgainst": 219,
-      "clutchWins": 3,
+      "wins": 16,
+      "losses": 4,
+      "gamesPlayed": 20,
+      "pointsWon": 401,
+      "totalPointsAgainst": 332,
+      "clutchWins": 5,
       "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 10,
-      "genderLosses": 3,
-      "ranking": 17
+      "genderWins": 16,
+      "genderLosses": 4,
+      "ranking": 14
     },
     {
       "playerId": "039bf1ef-ec42-4568-b0c6-49e514e8dba1",
@@ -113,7 +113,7 @@
       "mixedLosses": 0,
       "genderWins": 4,
       "genderLosses": 8,
-      "ranking": 65
+      "ranking": 64
     },
     {
       "playerId": "05e56a30-43ef-4324-a6f4-d306e5ef7103",
@@ -136,7 +136,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 118
+      "ranking": 120
     },
     {
       "playerId": "072dd3e0-43bd-4c1a-ba08-3dec77ae24a2",
@@ -159,7 +159,7 @@
       "mixedLosses": 0,
       "genderWins": 4,
       "genderLosses": 3,
-      "ranking": 49
+      "ranking": 46
     },
     {
       "playerId": "0834d1b4-cca5-4633-9ed9-41b158ee8132",
@@ -182,7 +182,7 @@
       "mixedLosses": 0,
       "genderWins": 12,
       "genderLosses": 3,
-      "ranking": 20
+      "ranking": 18
     },
     {
       "playerId": "0950b24a-62d0-4b35-9b74-8dcb3b61f818",
@@ -194,18 +194,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 8,
-      "losses": 5,
-      "gamesPlayed": 13,
-      "pointsWon": 245,
-      "totalPointsAgainst": 229,
-      "clutchWins": 2,
+      "wins": 12,
+      "losses": 6,
+      "gamesPlayed": 18,
+      "pointsWon": 346,
+      "totalPointsAgainst": 310,
+      "clutchWins": 3,
       "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 8,
-      "genderLosses": 5,
-      "ranking": 38
+      "genderWins": 12,
+      "genderLosses": 6,
+      "ranking": 31
     },
     {
       "playerId": "0adc78f0-0318-418d-bae1-f92d3ca5443d",
@@ -228,7 +228,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 120
+      "ranking": 121
     },
     {
       "playerId": "0ae368c3-2417-42c2-bf5b-5b9f314c9da5",
@@ -251,7 +251,7 @@
       "mixedLosses": 0,
       "genderWins": 4,
       "genderLosses": 10,
-      "ranking": 84
+      "ranking": 82
     },
     {
       "playerId": "100b45a8-5de7-4526-bc31-23e4587ba950",
@@ -274,7 +274,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 3,
-      "ranking": 57
+      "ranking": 72
     },
     {
       "playerId": "10eba8b1-6e12-4d4b-994c-8bc62f617909",
@@ -297,7 +297,7 @@
       "mixedLosses": 0,
       "genderWins": 1,
       "genderLosses": 5,
-      "ranking": 81
+      "ranking": 80
     },
     {
       "playerId": "148387a8-f20a-44df-981d-0d9d2e7bf443",
@@ -320,7 +320,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 5,
-      "ranking": 100
+      "ranking": 105
     },
     {
       "playerId": "174b58b7-71e6-43ec-8264-c021a0d3a0aa",
@@ -343,7 +343,7 @@
       "mixedLosses": 0,
       "genderWins": 6,
       "genderLosses": 0,
-      "ranking": 1
+      "ranking": 5
     },
     {
       "playerId": "197e3b9a-eded-4a87-8391-13a7c6d18c8f",
@@ -355,18 +355,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 7,
+      "wins": 13,
       "losses": 6,
-      "gamesPlayed": 13,
-      "pointsWon": 243,
-      "totalPointsAgainst": 234,
-      "clutchWins": 2,
+      "gamesPlayed": 19,
+      "pointsWon": 369,
+      "totalPointsAgainst": 320,
+      "clutchWins": 3,
       "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 7,
+      "genderWins": 13,
       "genderLosses": 6,
-      "ranking": 45
+      "ranking": 28
     },
     {
       "playerId": "1e9cfa27-aa4b-4a04-a260-100b90d1d2e6",
@@ -389,7 +389,7 @@
       "mixedLosses": 0,
       "genderWins": 15,
       "genderLosses": 1,
-      "ranking": 6
+      "ranking": 4
     },
     {
       "playerId": "2bd6809a-4764-4edc-a79d-4f625bf9470d",
@@ -412,7 +412,7 @@
       "mixedLosses": 0,
       "genderWins": 1,
       "genderLosses": 8,
-      "ranking": 96
+      "ranking": 99
     },
     {
       "playerId": "2c36f9fd-14b2-4be0-b006-331d920b352f",
@@ -435,7 +435,7 @@
       "mixedLosses": 0,
       "genderWins": 4,
       "genderLosses": 6,
-      "ranking": 71
+      "ranking": 69
     },
     {
       "playerId": "2ce370f9-8949-4f1d-8f43-f5a80f285a92",
@@ -447,18 +447,18 @@
       "isSub": false,
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
-      "wins": 10,
-      "losses": 4,
-      "gamesPlayed": 14,
-      "pointsWon": 272,
-      "totalPointsAgainst": 233,
+      "wins": 15,
+      "losses": 6,
+      "gamesPlayed": 21,
+      "pointsWon": 401,
+      "totalPointsAgainst": 347,
       "clutchWins": 2,
       "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 10,
-      "genderLosses": 4,
-      "ranking": 27
+      "genderWins": 15,
+      "genderLosses": 6,
+      "ranking": 26
     },
     {
       "playerId": "2d37c246-0ab5-45ca-bb7b-c869e24452b5",
@@ -481,7 +481,7 @@
       "mixedLosses": 0,
       "genderWins": 8,
       "genderLosses": 0,
-      "ranking": 3
+      "ranking": 2
     },
     {
       "playerId": "3196f425-e79a-4def-b7c3-bc3205976ba3",
@@ -493,18 +493,18 @@
       "isSub": false,
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
-      "wins": 10,
-      "losses": 3,
-      "gamesPlayed": 13,
-      "pointsWon": 266,
-      "totalPointsAgainst": 220,
+      "wins": 15,
+      "losses": 5,
+      "gamesPlayed": 20,
+      "pointsWon": 403,
+      "totalPointsAgainst": 334,
       "clutchWins": 2,
       "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 10,
-      "genderLosses": 3,
-      "ranking": 16
+      "genderWins": 15,
+      "genderLosses": 5,
+      "ranking": 15
     },
     {
       "playerId": "33baac8e-fe7f-4c97-8443-0687777b2ed2",
@@ -527,7 +527,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 112
+      "ranking": 114
     },
     {
       "playerId": "34f3ac90-3b92-469c-8ae9-b88fea16ffa1",
@@ -550,7 +550,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 1,
-      "ranking": 19
+      "ranking": 29
     },
     {
       "playerId": "377302a4-12da-4449-bbfc-a28248436679",
@@ -562,18 +562,18 @@
       "isSub": false,
       "teamId": "61991753-23b2-4289-96dc-d68ac3b19961",
       "teamName": "Flemington",
-      "wins": 3,
-      "losses": 3,
-      "gamesPlayed": 6,
-      "pointsWon": 108,
-      "totalPointsAgainst": 113,
+      "wins": 6,
+      "losses": 8,
+      "gamesPlayed": 14,
+      "pointsWon": 245,
+      "totalPointsAgainst": 263,
       "clutchWins": 1,
-      "clutchLosses": 1,
+      "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 3,
-      "genderLosses": 3,
-      "ranking": 52
+      "genderWins": 6,
+      "genderLosses": 8,
+      "ranking": 56
     },
     {
       "playerId": "3ad66345-8802-4489-b13c-e5d5dc89dd5d",
@@ -596,7 +596,7 @@
       "mixedLosses": 0,
       "genderWins": 1,
       "genderLosses": 6,
-      "ranking": 82
+      "ranking": 91
     },
     {
       "playerId": "3edc72f0-c23d-4ad5-9842-cde023cd7514",
@@ -619,7 +619,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 7,
-      "ranking": 102
+      "ranking": 104
     },
     {
       "playerId": "4009508f-3759-4929-92e6-6bd9f850a74f",
@@ -642,7 +642,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 4,
-      "ranking": 53
+      "ranking": 49
     },
     {
       "playerId": "40681083-620d-4293-829f-91121323135c",
@@ -654,18 +654,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 5,
-      "losses": 7,
-      "gamesPlayed": 12,
-      "pointsWon": 213,
-      "totalPointsAgainst": 226,
-      "clutchWins": 2,
+      "wins": 10,
+      "losses": 8,
+      "gamesPlayed": 18,
+      "pointsWon": 331,
+      "totalPointsAgainst": 329,
+      "clutchWins": 3,
       "clutchLosses": 0,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 5,
-      "genderLosses": 7,
-      "ranking": 67
+      "genderWins": 10,
+      "genderLosses": 8,
+      "ranking": 52
     },
     {
       "playerId": "46bf7843-5d6d-4db2-a255-774126c2017a",
@@ -677,18 +677,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 6,
-      "losses": 8,
-      "gamesPlayed": 14,
-      "pointsWon": 254,
-      "totalPointsAgainst": 257,
-      "clutchWins": 1,
+      "wins": 11,
+      "losses": 9,
+      "gamesPlayed": 20,
+      "pointsWon": 372,
+      "totalPointsAgainst": 360,
+      "clutchWins": 2,
       "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 6,
-      "genderLosses": 8,
-      "ranking": 60
+      "genderWins": 11,
+      "genderLosses": 9,
+      "ranking": 47
     },
     {
       "playerId": "4d89659f-a86c-4416-93f2-5c868fe0e984",
@@ -711,7 +711,7 @@
       "mixedLosses": 0,
       "genderWins": 1,
       "genderLosses": 5,
-      "ranking": 94
+      "ranking": 96
     },
     {
       "playerId": "519426b7-932a-4dd5-9865-ebaadb3d226d",
@@ -724,17 +724,17 @@
       "teamId": "61991753-23b2-4289-96dc-d68ac3b19961",
       "teamName": "Flemington",
       "wins": 0,
-      "losses": 0,
-      "gamesPlayed": 0,
-      "pointsWon": 0,
-      "totalPointsAgainst": 0,
+      "losses": 8,
+      "gamesPlayed": 8,
+      "pointsWon": 128,
+      "totalPointsAgainst": 168,
       "clutchWins": 0,
-      "clutchLosses": 0,
+      "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
       "genderWins": 0,
-      "genderLosses": 0,
-      "ranking": 121
+      "genderLosses": 8,
+      "ranking": 106
     },
     {
       "playerId": "525db6fc-8fd4-42f1-97c6-51fb915cb21b",
@@ -746,18 +746,18 @@
       "isSub": false,
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
-      "wins": 6,
-      "losses": 3,
-      "gamesPlayed": 9,
-      "pointsWon": 178,
-      "totalPointsAgainst": 163,
-      "clutchWins": 2,
-      "clutchLosses": 1,
+      "wins": 8,
+      "losses": 8,
+      "gamesPlayed": 16,
+      "pointsWon": 310,
+      "totalPointsAgainst": 306,
+      "clutchWins": 4,
+      "clutchLosses": 3,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 6,
-      "genderLosses": 3,
-      "ranking": 30
+      "genderWins": 8,
+      "genderLosses": 8,
+      "ranking": 48
     },
     {
       "playerId": "5309d94e-5f39-4cca-a25d-cba3773abe73",
@@ -780,7 +780,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 4,
-      "ranking": 61
+      "ranking": 73
     },
     {
       "playerId": "56b5eb0f-585d-4de2-9bc3-ae0cca5488d1",
@@ -803,7 +803,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 117
+      "ranking": 119
     },
     {
       "playerId": "5715e0bd-d15e-40e7-9719-de638108b00b",
@@ -826,7 +826,7 @@
       "mixedLosses": 0,
       "genderWins": 12,
       "genderLosses": 0,
-      "ranking": 4
+      "ranking": 3
     },
     {
       "playerId": "5b619b72-b78a-49ba-872d-c64db6084a67",
@@ -849,7 +849,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 113
+      "ranking": 115
     },
     {
       "playerId": "5c5c0d00-e20c-456e-b53e-890845310916",
@@ -861,18 +861,18 @@
       "isSub": false,
       "teamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
       "teamName": "Ballers Philly",
-      "wins": 12,
-      "losses": 1,
-      "gamesPlayed": 13,
-      "pointsWon": 271,
-      "totalPointsAgainst": 215,
-      "clutchWins": 5,
-      "clutchLosses": 1,
+      "wins": 18,
+      "losses": 3,
+      "gamesPlayed": 21,
+      "pointsWon": 435,
+      "totalPointsAgainst": 350,
+      "clutchWins": 6,
+      "clutchLosses": 3,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 12,
-      "genderLosses": 1,
-      "ranking": 5
+      "genderWins": 18,
+      "genderLosses": 3,
+      "ranking": 6
     },
     {
       "playerId": "5eb63fde-a52b-4ec5-a771-a1a8c3776732",
@@ -885,17 +885,17 @@
       "teamId": "61991753-23b2-4289-96dc-d68ac3b19961",
       "teamName": "Flemington",
       "wins": 1,
-      "losses": 5,
-      "gamesPlayed": 6,
-      "pointsWon": 85,
-      "totalPointsAgainst": 124,
+      "losses": 12,
+      "gamesPlayed": 13,
+      "pointsWon": 201,
+      "totalPointsAgainst": 271,
       "clutchWins": 1,
-      "clutchLosses": 1,
+      "clutchLosses": 4,
       "mixedWins": 0,
       "mixedLosses": 0,
       "genderWins": 1,
-      "genderLosses": 5,
-      "ranking": 95
+      "genderLosses": 12,
+      "ranking": 100
     },
     {
       "playerId": "5fa834df-5bb9-4aac-9980-66962cb6f0a1",
@@ -918,7 +918,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 106
+      "ranking": 110
     },
     {
       "playerId": "65e91297-9d8e-4aad-a836-8458adc59a75",
@@ -941,7 +941,7 @@
       "mixedLosses": 0,
       "genderWins": 1,
       "genderLosses": 11,
-      "ranking": 103
+      "ranking": 107
     },
     {
       "playerId": "689297e9-fd2b-4cb4-b21e-8f2576b58c6f",
@@ -964,7 +964,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 2,
-      "ranking": 22
+      "ranking": 34
     },
     {
       "playerId": "6981b9f3-602e-46f8-b6d7-d50870bafb61",
@@ -976,18 +976,18 @@
       "isSub": true,
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
-      "wins": 0,
-      "losses": 0,
-      "gamesPlayed": 0,
-      "pointsWon": 0,
-      "totalPointsAgainst": 0,
+      "wins": 2,
+      "losses": 3,
+      "gamesPlayed": 5,
+      "pointsWon": 86,
+      "totalPointsAgainst": 92,
       "clutchWins": 0,
-      "clutchLosses": 0,
+      "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 0,
-      "genderLosses": 0,
-      "ranking": 119
+      "genderWins": 2,
+      "genderLosses": 3,
+      "ranking": 90
     },
     {
       "playerId": "6a5e3aab-f58c-4083-8d31-e9b4492ec1e1",
@@ -1010,7 +1010,7 @@
       "mixedLosses": 0,
       "genderWins": 2,
       "genderLosses": 5,
-      "ranking": 79
+      "ranking": 89
     },
     {
       "playerId": "6bc511e7-c686-4a9b-866a-d109aed9104d",
@@ -1022,18 +1022,18 @@
       "isSub": true,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 4,
+      "wins": 11,
       "losses": 1,
-      "gamesPlayed": 5,
-      "pointsWon": 103,
-      "totalPointsAgainst": 80,
-      "clutchWins": 1,
+      "gamesPlayed": 12,
+      "pointsWon": 250,
+      "totalPointsAgainst": 196,
+      "clutchWins": 4,
       "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 4,
+      "genderWins": 11,
       "genderLosses": 1,
-      "ranking": 13
+      "ranking": 9
     },
     {
       "playerId": "6c182803-54c7-439a-b269-17b063a0b3a7",
@@ -1056,7 +1056,7 @@
       "mixedLosses": 0,
       "genderWins": 8,
       "genderLosses": 4,
-      "ranking": 24
+      "ranking": 20
     },
     {
       "playerId": "6d960ed5-a7da-4345-b1ee-4ffe7e49675e",
@@ -1079,7 +1079,7 @@
       "mixedLosses": 0,
       "genderWins": 7,
       "genderLosses": 7,
-      "ranking": 51
+      "ranking": 50
     },
     {
       "playerId": "730f2b12-9d9b-4016-accb-05a7a74f5244",
@@ -1102,7 +1102,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 116
+      "ranking": 118
     },
     {
       "playerId": "75496a80-8064-40ae-ba4b-36c156d70885",
@@ -1125,7 +1125,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 115
+      "ranking": 117
     },
     {
       "playerId": "76ed2cc0-dd44-484b-80ad-27ce53e644d1",
@@ -1148,7 +1148,7 @@
       "mixedLosses": 0,
       "genderWins": 13,
       "genderLosses": 2,
-      "ranking": 12
+      "ranking": 11
     },
     {
       "playerId": "77cbf169-63d7-4ce8-a5b7-9e930e1a9846",
@@ -1171,7 +1171,7 @@
       "mixedLosses": 0,
       "genderWins": 8,
       "genderLosses": 0,
-      "ranking": 2
+      "ranking": 1
     },
     {
       "playerId": "79a3d198-0295-4bed-b0d7-bcda477d6b3a",
@@ -1194,7 +1194,7 @@
       "mixedLosses": 0,
       "genderWins": 2,
       "genderLosses": 6,
-      "ranking": 80
+      "ranking": 78
     },
     {
       "playerId": "8302852a-f3d0-449f-a45f-efa2757b56e0",
@@ -1217,7 +1217,7 @@
       "mixedLosses": 0,
       "genderWins": 4,
       "genderLosses": 7,
-      "ranking": 74
+      "ranking": 75
     },
     {
       "playerId": "834f3d3e-bde3-4b30-af4c-d1eadb344dfd",
@@ -1240,7 +1240,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 5,
-      "ranking": 66
+      "ranking": 65
     },
     {
       "playerId": "87637937-3a92-4bbd-bc21-627094ef39c5",
@@ -1253,17 +1253,17 @@
       "teamId": "61991753-23b2-4289-96dc-d68ac3b19961",
       "teamName": "Flemington",
       "wins": 2,
-      "losses": 10,
-      "gamesPlayed": 12,
-      "pointsWon": 183,
-      "totalPointsAgainst": 245,
+      "losses": 17,
+      "gamesPlayed": 19,
+      "pointsWon": 304,
+      "totalPointsAgainst": 392,
       "clutchWins": 0,
-      "clutchLosses": 2,
+      "clutchLosses": 5,
       "mixedWins": 0,
       "mixedLosses": 0,
       "genderWins": 2,
-      "genderLosses": 10,
-      "ranking": 93
+      "genderLosses": 17,
+      "ranking": 97
     },
     {
       "playerId": "87bb696f-03f4-44cd-bd89-72107aef36c1",
@@ -1309,7 +1309,7 @@
       "mixedLosses": 0,
       "genderWins": 2,
       "genderLosses": 5,
-      "ranking": 73
+      "ranking": 70
     },
     {
       "playerId": "8aaeb517-ab68-4f67-9b9b-e347909f52e7",
@@ -1355,7 +1355,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 9,
-      "ranking": 85
+      "ranking": 84
     },
     {
       "playerId": "91a1f6e0-eb47-44ff-957d-2b2120ecaa28",
@@ -1367,18 +1367,18 @@
       "isSub": false,
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
-      "wins": 9,
-      "losses": 6,
-      "gamesPlayed": 15,
-      "pointsWon": 287,
-      "totalPointsAgainst": 267,
-      "clutchWins": 1,
-      "clutchLosses": 3,
+      "wins": 14,
+      "losses": 8,
+      "gamesPlayed": 22,
+      "pointsWon": 425,
+      "totalPointsAgainst": 390,
+      "clutchWins": 3,
+      "clutchLosses": 4,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 9,
-      "genderLosses": 6,
-      "ranking": 37
+      "genderWins": 14,
+      "genderLosses": 8,
+      "ranking": 33
     },
     {
       "playerId": "93805af5-9ac7-4fa5-8761-b7dab7f9dd9b",
@@ -1390,18 +1390,18 @@
       "isSub": false,
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
-      "wins": 8,
-      "losses": 4,
-      "gamesPlayed": 12,
-      "pointsWon": 234,
-      "totalPointsAgainst": 216,
-      "clutchWins": 3,
-      "clutchLosses": 1,
+      "wins": 13,
+      "losses": 5,
+      "gamesPlayed": 18,
+      "pointsWon": 358,
+      "totalPointsAgainst": 321,
+      "clutchWins": 4,
+      "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 8,
-      "genderLosses": 4,
-      "ranking": 32
+      "genderWins": 13,
+      "genderLosses": 5,
+      "ranking": 23
     },
     {
       "playerId": "95c59647-7821-46fd-86d3-2300e6eb3da7",
@@ -1424,7 +1424,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 3,
-      "ranking": 47
+      "ranking": 60
     },
     {
       "playerId": "95fdba0f-fc53-412d-b050-19808558761f",
@@ -1447,7 +1447,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 3,
-      "ranking": 54
+      "ranking": 51
     },
     {
       "playerId": "97cffaba-9558-4b66-be2a-d117631f33ef",
@@ -1460,17 +1460,17 @@
       "teamId": "61991753-23b2-4289-96dc-d68ac3b19961",
       "teamName": "Flemington",
       "wins": 0,
-      "losses": 12,
-      "gamesPlayed": 12,
-      "pointsWon": 170,
-      "totalPointsAgainst": 252,
+      "losses": 20,
+      "gamesPlayed": 20,
+      "pointsWon": 296,
+      "totalPointsAgainst": 420,
       "clutchWins": 0,
-      "clutchLosses": 2,
+      "clutchLosses": 6,
       "mixedWins": 0,
       "mixedLosses": 0,
       "genderWins": 0,
-      "genderLosses": 12,
-      "ranking": 104
+      "genderLosses": 20,
+      "ranking": 108
     },
     {
       "playerId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
@@ -1516,7 +1516,7 @@
       "mixedLosses": 0,
       "genderWins": 6,
       "genderLosses": 7,
-      "ranking": 46
+      "ranking": 43
     },
     {
       "playerId": "9c6d4e1a-71eb-4c19-af5b-7efc2758939a",
@@ -1528,18 +1528,18 @@
       "isSub": false,
       "teamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
       "teamName": "Ballers Philly",
-      "wins": 2,
-      "losses": 4,
-      "gamesPlayed": 6,
-      "pointsWon": 112,
-      "totalPointsAgainst": 122,
-      "clutchWins": 2,
-      "clutchLosses": 2,
+      "wins": 6,
+      "losses": 8,
+      "gamesPlayed": 14,
+      "pointsWon": 261,
+      "totalPointsAgainst": 276,
+      "clutchWins": 4,
+      "clutchLosses": 4,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 2,
-      "genderLosses": 4,
-      "ranking": 68
+      "genderWins": 6,
+      "genderLosses": 8,
+      "ranking": 57
     },
     {
       "playerId": "9e4cc3dd-eb52-4836-b61d-5b09601bccd7",
@@ -1562,7 +1562,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 8,
-      "ranking": 83
+      "ranking": 85
     },
     {
       "playerId": "a4310f70-ee30-4e55-b189-2efd837b7189",
@@ -1585,7 +1585,7 @@
       "mixedLosses": 0,
       "genderWins": 1,
       "genderLosses": 4,
-      "ranking": 92
+      "ranking": 95
     },
     {
       "playerId": "a614a6ea-fcba-464e-afbd-d57c043d4582",
@@ -1608,7 +1608,7 @@
       "mixedLosses": 0,
       "genderWins": 1,
       "genderLosses": 11,
-      "ranking": 101
+      "ranking": 103
     },
     {
       "playerId": "a6be8670-4787-48dd-83ff-b2157062cb84",
@@ -1631,7 +1631,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 107
+      "ranking": 111
     },
     {
       "playerId": "a6d48fe9-1e3d-470b-8a0c-6061231f34ce",
@@ -1654,7 +1654,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 3,
-      "ranking": 48
+      "ranking": 45
     },
     {
       "playerId": "a745d19b-cba3-4564-8c57-9d08812c5108",
@@ -1677,7 +1677,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 8,
-      "ranking": 64
+      "ranking": 62
     },
     {
       "playerId": "abb4e0e1-709f-425f-ac7d-b6209b29ddd0",
@@ -1689,18 +1689,18 @@
       "isSub": false,
       "teamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
       "teamName": "Ballers Philly",
-      "wins": 6,
-      "losses": 6,
-      "gamesPlayed": 12,
-      "pointsWon": 207,
-      "totalPointsAgainst": 223,
-      "clutchWins": 3,
-      "clutchLosses": 2,
+      "wins": 9,
+      "losses": 10,
+      "gamesPlayed": 19,
+      "pointsWon": 331,
+      "totalPointsAgainst": 363,
+      "clutchWins": 5,
+      "clutchLosses": 3,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 6,
-      "genderLosses": 6,
-      "ranking": 59
+      "genderWins": 9,
+      "genderLosses": 10,
+      "ranking": 61
     },
     {
       "playerId": "ac3c96d1-826e-47ef-be99-6e97e16867b4",
@@ -1746,7 +1746,7 @@
       "mixedLosses": 0,
       "genderWins": 6,
       "genderLosses": 2,
-      "ranking": 25
+      "ranking": 22
     },
     {
       "playerId": "ae0b50b8-595f-4b83-aa42-303d0b56843c",
@@ -1758,18 +1758,18 @@
       "isSub": false,
       "teamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
       "teamName": "Ballers Philly",
-      "wins": 3,
-      "losses": 8,
-      "gamesPlayed": 11,
-      "pointsWon": 195,
-      "totalPointsAgainst": 209,
+      "wins": 4,
+      "losses": 13,
+      "gamesPlayed": 17,
+      "pointsWon": 294,
+      "totalPointsAgainst": 332,
       "clutchWins": 0,
-      "clutchLosses": 2,
+      "clutchLosses": 4,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 3,
-      "genderLosses": 8,
-      "ranking": 76
+      "genderWins": 4,
+      "genderLosses": 13,
+      "ranking": 83
     },
     {
       "playerId": "af3ce205-4f9a-4382-8128-4a20fe26737b",
@@ -1781,18 +1781,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 9,
+      "wins": 16,
       "losses": 4,
-      "gamesPlayed": 13,
-      "pointsWon": 256,
-      "totalPointsAgainst": 214,
-      "clutchWins": 2,
+      "gamesPlayed": 20,
+      "pointsWon": 403,
+      "totalPointsAgainst": 323,
+      "clutchWins": 6,
       "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 9,
+      "genderWins": 16,
       "genderLosses": 4,
-      "ranking": 26
+      "ranking": 13
     },
     {
       "playerId": "b19f3a31-ce60-4c40-b903-1fd60c95f649",
@@ -1804,18 +1804,18 @@
       "isSub": true,
       "teamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
       "teamName": "Ballers Philly",
-      "wins": 1,
-      "losses": 5,
-      "gamesPlayed": 6,
-      "pointsWon": 96,
-      "totalPointsAgainst": 119,
-      "clutchWins": 0,
+      "wins": 5,
+      "losses": 8,
+      "gamesPlayed": 13,
+      "pointsWon": 231,
+      "totalPointsAgainst": 250,
+      "clutchWins": 2,
       "clutchLosses": 0,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 1,
-      "genderLosses": 5,
-      "ranking": 91
+      "genderWins": 5,
+      "genderLosses": 8,
+      "ranking": 63
     },
     {
       "playerId": "b205e6a7-d62d-42bf-b2d5-e7e5d0c109ec",
@@ -1838,7 +1838,7 @@
       "mixedLosses": 0,
       "genderWins": 4,
       "genderLosses": 4,
-      "ranking": 50
+      "ranking": 44
     },
     {
       "playerId": "b549a93c-acec-4419-9e30-5d8375518d2d",
@@ -1861,7 +1861,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 3,
-      "ranking": 29
+      "ranking": 25
     },
     {
       "playerId": "b63ea04d-154d-4da3-bd90-d3125f4f41c9",
@@ -1884,7 +1884,7 @@
       "mixedLosses": 0,
       "genderWins": 1,
       "genderLosses": 10,
-      "ranking": 98
+      "ranking": 101
     },
     {
       "playerId": "b925cfcd-a7a4-4c6c-a604-5b7997bceebb",
@@ -1907,7 +1907,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 11,
-      "ranking": 88
+      "ranking": 87
     },
     {
       "playerId": "b93dc821-ad17-49b2-8561-0c9da7614364",
@@ -1920,17 +1920,17 @@
       "teamId": "61991753-23b2-4289-96dc-d68ac3b19961",
       "teamName": "Flemington",
       "wins": 1,
-      "losses": 5,
-      "gamesPlayed": 6,
-      "pointsWon": 99,
-      "totalPointsAgainst": 124,
+      "losses": 13,
+      "gamesPlayed": 14,
+      "pointsWon": 223,
+      "totalPointsAgainst": 292,
       "clutchWins": 1,
-      "clutchLosses": 2,
+      "clutchLosses": 4,
       "mixedWins": 0,
       "mixedLosses": 0,
       "genderWins": 1,
-      "genderLosses": 5,
-      "ranking": 90
+      "genderLosses": 13,
+      "ranking": 98
     },
     {
       "playerId": "b9cd3f6d-4513-4966-881c-72f6cf5b7746",
@@ -1942,18 +1942,18 @@
       "isSub": false,
       "teamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
       "teamName": "Ballers Philly",
-      "wins": 5,
-      "losses": 6,
-      "gamesPlayed": 11,
-      "pointsWon": 196,
-      "totalPointsAgainst": 214,
-      "clutchWins": 3,
-      "clutchLosses": 1,
+      "wins": 7,
+      "losses": 11,
+      "gamesPlayed": 18,
+      "pointsWon": 319,
+      "totalPointsAgainst": 349,
+      "clutchWins": 4,
+      "clutchLosses": 3,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 5,
-      "genderLosses": 6,
-      "ranking": 63
+      "genderWins": 7,
+      "genderLosses": 11,
+      "ranking": 66
     },
     {
       "playerId": "bab14d37-9fbb-46a2-a3a0-cf3d9820fe94",
@@ -1976,7 +1976,7 @@
       "mixedLosses": 0,
       "genderWins": 4,
       "genderLosses": 8,
-      "ranking": 70
+      "ranking": 67
     },
     {
       "playerId": "be19bf10-b8a5-4626-8c10-f13ac708231d",
@@ -1999,7 +1999,7 @@
       "mixedLosses": 0,
       "genderWins": 7,
       "genderLosses": 1,
-      "ranking": 8
+      "ranking": 7
     },
     {
       "playerId": "c0accbf8-5c7d-4af4-8f1b-6ebda068a52a",
@@ -2022,7 +2022,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 1,
-      "ranking": 15
+      "ranking": 24
     },
     {
       "playerId": "c5d07eb6-d276-4503-a077-c092e89c2ae8",
@@ -2045,7 +2045,7 @@
       "mixedLosses": 0,
       "genderWins": 2,
       "genderLosses": 5,
-      "ranking": 87
+      "ranking": 94
     },
     {
       "playerId": "c737d3dd-dfe2-4f58-a095-fb40fc601866",
@@ -2057,18 +2057,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 8,
+      "wins": 14,
       "losses": 5,
-      "gamesPlayed": 13,
-      "pointsWon": 244,
-      "totalPointsAgainst": 237,
-      "clutchWins": 3,
+      "gamesPlayed": 19,
+      "pointsWon": 370,
+      "totalPointsAgainst": 339,
+      "clutchWins": 6,
       "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 8,
+      "genderWins": 14,
       "genderLosses": 5,
-      "ranking": 41
+      "ranking": 27
     },
     {
       "playerId": "c81acb97-fe8a-46b2-a6f5-611133095f5b",
@@ -2091,7 +2091,7 @@
       "mixedLosses": 0,
       "genderWins": 1,
       "genderLosses": 10,
-      "ranking": 99
+      "ranking": 102
     },
     {
       "playerId": "c9f0e72d-9f24-4740-ae4e-79fb3628e2f0",
@@ -2103,18 +2103,18 @@
       "isSub": false,
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
-      "wins": 4,
-      "losses": 2,
-      "gamesPlayed": 6,
-      "pointsWon": 121,
-      "totalPointsAgainst": 93,
-      "clutchWins": 0,
-      "clutchLosses": 1,
+      "wins": 6,
+      "losses": 7,
+      "gamesPlayed": 13,
+      "pointsWon": 247,
+      "totalPointsAgainst": 233,
+      "clutchWins": 1,
+      "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 4,
-      "genderLosses": 2,
-      "ranking": 23
+      "genderWins": 6,
+      "genderLosses": 7,
+      "ranking": 54
     },
     {
       "playerId": "ca6af12a-17d5-44b7-a137-49789e9eac2c",
@@ -2137,7 +2137,7 @@
       "mixedLosses": 0,
       "genderWins": 7,
       "genderLosses": 4,
-      "ranking": 34
+      "ranking": 36
     },
     {
       "playerId": "cc8cfbf1-a6d3-40d7-99a9-eb20343774eb",
@@ -2160,7 +2160,7 @@
       "mixedLosses": 0,
       "genderWins": 2,
       "genderLosses": 12,
-      "ranking": 89
+      "ranking": 88
     },
     {
       "playerId": "ce12bbc9-1bf3-48fa-8c54-15afb33e1dcb",
@@ -2183,7 +2183,7 @@
       "mixedLosses": 0,
       "genderWins": 2,
       "genderLosses": 4,
-      "ranking": 69
+      "ranking": 81
     },
     {
       "playerId": "cf86f914-08ca-4df6-9cdb-74a23afc2478",
@@ -2206,7 +2206,7 @@
       "mixedLosses": 0,
       "genderWins": 2,
       "genderLosses": 6,
-      "ranking": 77
+      "ranking": 76
     },
     {
       "playerId": "cfd1cb28-21ad-43c7-bbac-fa013f72aba4",
@@ -2229,7 +2229,7 @@
       "mixedLosses": 0,
       "genderWins": 11,
       "genderLosses": 3,
-      "ranking": 18
+      "ranking": 17
     },
     {
       "playerId": "cfde52cc-d4a3-4d57-bf17-121d9c5eb4ea",
@@ -2252,7 +2252,7 @@
       "mixedLosses": 0,
       "genderWins": 8,
       "genderLosses": 5,
-      "ranking": 35
+      "ranking": 37
     },
     {
       "playerId": "d2a90f0c-03ec-40af-af17-e1616571a1b8",
@@ -2264,18 +2264,18 @@
       "isSub": false,
       "teamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
       "teamName": "Ballers Philly",
-      "wins": 6,
-      "losses": 5,
-      "gamesPlayed": 11,
-      "pointsWon": 208,
-      "totalPointsAgainst": 203,
-      "clutchWins": 3,
-      "clutchLosses": 2,
+      "wins": 10,
+      "losses": 8,
+      "gamesPlayed": 18,
+      "pointsWon": 345,
+      "totalPointsAgainst": 335,
+      "clutchWins": 5,
+      "clutchLosses": 3,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 6,
-      "genderLosses": 5,
-      "ranking": 44
+      "genderWins": 10,
+      "genderLosses": 8,
+      "ranking": 41
     },
     {
       "playerId": "d6e30691-3b20-465b-8fa8-560017c20c15",
@@ -2298,7 +2298,7 @@
       "mixedLosses": 0,
       "genderWins": 8,
       "genderLosses": 6,
-      "ranking": 31
+      "ranking": 32
     },
     {
       "playerId": "dba4c9d8-6ffb-49ae-99d1-79c341a68de7",
@@ -2321,7 +2321,7 @@
       "mixedLosses": 0,
       "genderWins": 2,
       "genderLosses": 4,
-      "ranking": 72
+      "ranking": 68
     },
     {
       "playerId": "dcd4414c-5981-4a70-a4dc-fd943d6d5e17",
@@ -2344,7 +2344,7 @@
       "mixedLosses": 0,
       "genderWins": 11,
       "genderLosses": 3,
-      "ranking": 21
+      "ranking": 19
     },
     {
       "playerId": "df50b777-55ba-476a-bff9-12f1f19a539b",
@@ -2356,18 +2356,18 @@
       "isSub": false,
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
-      "wins": 11,
-      "losses": 1,
-      "gamesPlayed": 12,
-      "pointsWon": 246,
-      "totalPointsAgainst": 199,
-      "clutchWins": 3,
+      "wins": 17,
+      "losses": 2,
+      "gamesPlayed": 19,
+      "pointsWon": 389,
+      "totalPointsAgainst": 316,
+      "clutchWins": 5,
       "clutchLosses": 0,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 11,
-      "genderLosses": 1,
-      "ranking": 7
+      "genderWins": 17,
+      "genderLosses": 2,
+      "ranking": 8
     },
     {
       "playerId": "e2cadea3-93ad-4e20-8d63-a8ce8e60dabe",
@@ -2390,7 +2390,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 8,
-      "ranking": 105
+      "ranking": 109
     },
     {
       "playerId": "e2f86c8b-755e-42a0-8828-f2965f4fbbe7",
@@ -2436,7 +2436,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 114
+      "ranking": 116
     },
     {
       "playerId": "e6b9c2db-12bc-4252-8b44-07cbd31c55aa",
@@ -2448,18 +2448,18 @@
       "isSub": false,
       "teamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
       "teamName": "Ballers Philly",
-      "wins": 5,
-      "losses": 1,
-      "gamesPlayed": 6,
-      "pointsWon": 124,
-      "totalPointsAgainst": 97,
+      "wins": 6,
+      "losses": 7,
+      "gamesPlayed": 13,
+      "pointsWon": 240,
+      "totalPointsAgainst": 236,
       "clutchWins": 2,
-      "clutchLosses": 1,
+      "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 5,
-      "genderLosses": 1,
-      "ranking": 10
+      "genderWins": 6,
+      "genderLosses": 7,
+      "ranking": 53
     },
     {
       "playerId": "e6deea54-c0bb-40c7-83d0-b65c6eb1fcb2",
@@ -2482,7 +2482,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 7,
-      "ranking": 62
+      "ranking": 59
     },
     {
       "playerId": "e99589b9-dcaa-405f-ad41-0cda95a5f236",
@@ -2505,7 +2505,7 @@
       "mixedLosses": 0,
       "genderWins": 9,
       "genderLosses": 6,
-      "ranking": 33
+      "ranking": 35
     },
     {
       "playerId": "ec3a5b94-4b3c-4467-a3fa-f23141cb8f69",
@@ -2517,18 +2517,18 @@
       "isSub": false,
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
-      "wins": 2,
-      "losses": 5,
-      "gamesPlayed": 7,
-      "pointsWon": 127,
-      "totalPointsAgainst": 138,
-      "clutchWins": 1,
-      "clutchLosses": 3,
+      "wins": 4,
+      "losses": 9,
+      "gamesPlayed": 13,
+      "pointsWon": 241,
+      "totalPointsAgainst": 260,
+      "clutchWins": 3,
+      "clutchLosses": 6,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 2,
-      "genderLosses": 5,
-      "ranking": 75
+      "genderWins": 4,
+      "genderLosses": 9,
+      "ranking": 74
     },
     {
       "playerId": "efd507a8-9626-47ba-b98d-3406a951f838",
@@ -2540,18 +2540,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 10,
-      "losses": 3,
-      "gamesPlayed": 13,
-      "pointsWon": 259,
-      "totalPointsAgainst": 199,
-      "clutchWins": 0,
+      "wins": 15,
+      "losses": 4,
+      "gamesPlayed": 19,
+      "pointsWon": 381,
+      "totalPointsAgainst": 296,
+      "clutchWins": 2,
       "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 10,
-      "genderLosses": 3,
-      "ranking": 14
+      "genderWins": 15,
+      "genderLosses": 4,
+      "ranking": 12
     },
     {
       "playerId": "f006963a-4e8e-433d-8c9a-e278ac32ea9c",
@@ -2574,7 +2574,7 @@
       "mixedLosses": 0,
       "genderWins": 2,
       "genderLosses": 5,
-      "ranking": 86
+      "ranking": 93
     },
     {
       "playerId": "f162d414-3460-4952-bfa7-2448415fdb32",
@@ -2597,7 +2597,7 @@
       "mixedLosses": 0,
       "genderWins": 6,
       "genderLosses": 1,
-      "ranking": 9
+      "ranking": 16
     },
     {
       "playerId": "f53cbe34-439d-4183-8c32-7264fbca23fa",
@@ -2620,7 +2620,7 @@
       "mixedLosses": 0,
       "genderWins": 2,
       "genderLosses": 3,
-      "ranking": 56
+      "ranking": 77
     },
     {
       "playerId": "f60c7c16-50c7-49ba-85a2-feff7f86e7e7",
@@ -2643,7 +2643,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 110
+      "ranking": 113
     },
     {
       "playerId": "f64241ba-e625-4065-b72f-777f5a8fb2bd",
@@ -2655,18 +2655,18 @@
       "isSub": false,
       "teamId": "c0b58e91-0345-4df0-9312-569c8010fd3a",
       "teamName": "Ballers Philly",
-      "wins": 4,
-      "losses": 2,
-      "gamesPlayed": 6,
-      "pointsWon": 109,
-      "totalPointsAgainst": 109,
+      "wins": 5,
+      "losses": 8,
+      "gamesPlayed": 13,
+      "pointsWon": 224,
+      "totalPointsAgainst": 252,
       "clutchWins": 2,
-      "clutchLosses": 0,
+      "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 4,
-      "genderLosses": 2,
-      "ranking": 42
+      "genderWins": 5,
+      "genderLosses": 8,
+      "ranking": 71
     },
     {
       "playerId": "f7020873-ee62-47ff-b080-f28aa19bf56b",
@@ -2701,18 +2701,18 @@
       "isSub": false,
       "teamId": "61991753-23b2-4289-96dc-d68ac3b19961",
       "teamName": "Flemington",
-      "wins": 1,
-      "losses": 5,
-      "gamesPlayed": 6,
-      "pointsWon": 84,
-      "totalPointsAgainst": 122,
+      "wins": 3,
+      "losses": 11,
+      "gamesPlayed": 14,
+      "pointsWon": 208,
+      "totalPointsAgainst": 278,
       "clutchWins": 0,
-      "clutchLosses": 0,
+      "clutchLosses": 2,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 1,
-      "genderLosses": 5,
-      "ranking": 97
+      "genderWins": 3,
+      "genderLosses": 11,
+      "ranking": 92
     },
     {
       "playerId": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e",
@@ -2724,18 +2724,18 @@
       "isSub": true,
       "teamId": "61991753-23b2-4289-96dc-d68ac3b19961",
       "teamName": "Flemington",
-      "wins": 0,
-      "losses": 0,
-      "gamesPlayed": 0,
-      "pointsWon": 0,
-      "totalPointsAgainst": 0,
+      "wins": 1,
+      "losses": 7,
+      "gamesPlayed": 8,
+      "pointsWon": 144,
+      "totalPointsAgainst": 162,
       "clutchWins": 0,
-      "clutchLosses": 0,
+      "clutchLosses": 3,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 0,
-      "genderLosses": 0,
-      "ranking": 109
+      "genderWins": 1,
+      "genderLosses": 7,
+      "ranking": 86
     },
     {
       "playerId": "fc0abf38-c240-44e7-b6e1-67d0a2618d2e",
@@ -2758,7 +2758,7 @@
       "mixedLosses": 0,
       "genderWins": 0,
       "genderLosses": 0,
-      "ranking": 108
+      "ranking": 112
     },
     {
       "playerId": "fc139d5b-7881-4bdf-bf06-91354a4deab7",
@@ -2770,18 +2770,18 @@
       "isSub": true,
       "teamId": "e620dd0d-f470-4b11-add5-7ba38422130d",
       "teamName": "Dill Dinkers Newport",
-      "wins": 0,
-      "losses": 0,
-      "gamesPlayed": 0,
-      "pointsWon": 0,
-      "totalPointsAgainst": 0,
-      "clutchWins": 0,
-      "clutchLosses": 0,
+      "wins": 4,
+      "losses": 1,
+      "gamesPlayed": 5,
+      "pointsWon": 103,
+      "totalPointsAgainst": 92,
+      "clutchWins": 2,
+      "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 0,
-      "genderLosses": 0,
-      "ranking": 111
+      "genderWins": 4,
+      "genderLosses": 1,
+      "ranking": 38
     },
     {
       "playerId": "fed512a2-1ec3-42c8-b81d-fe88d4bcae63",
@@ -2804,7 +2804,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 8,
-      "ranking": 78
+      "ranking": 79
     },
     {
       "playerId": "ff459940-e11e-4582-9096-185af859dfc0",
@@ -2827,7 +2827,7 @@
       "mixedLosses": 0,
       "genderWins": 3,
       "genderLosses": 3,
-      "ranking": 43
+      "ranking": 42
     }
   ]
 }
