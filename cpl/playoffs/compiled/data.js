@@ -37,10 +37,10 @@ window.CPL_PLAYOFFS = {
    "slug": "27ab7236",
    "division": "3.5 Mens",
    "teams": 9,
-   "asOf": "2026-12-23T14:05:16.803Z",
+   "asOf": "2026-12-23T19:41:46.454Z",
    "stage": "regular",
-   "regular": {"played":11,"total":38,"times":["2026-12-22T19:30:00","2027-01-05T19:00:00","2027-01-05T19:30:00","2027-01-12T19:30:00","2027-01-19T19:00:00","2027-01-19T19:30:00","2027-01-26T19:00:00","2027-01-26T19:30:00","2027-02-02T19:00:00","2027-02-02T19:30:00","2027-02-09T19:00:00","2027-02-09T19:30:00","2027-02-16T19:00:00","2027-02-16T19:30:00"]},
-   "leaders": [{"label":"North","teams":[{"name":"Premiere","w":3,"l":0,"pw":3,"pl":0},{"name":"Pickleball Kingdom Hillsborough","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickleball HQ","w":2,"l":1,"pw":2,"pl":1},{"name":"Pickle House","w":0,"l":2,"pw":0,"pl":2}]},{"label":"South","teams":[{"name":"Dill Dinkers Newport","w":3,"l":0,"pw":3,"pl":0},{"name":"Pickle Juice Blackwood","w":1,"l":1,"pw":1,"pl":1},{"name":"Ballers Philly","w":1,"l":2,"pw":1,"pl":2},{"name":"Forward","w":0,"l":2,"pw":0,"pl":2}]}]
+   "regular": {"played":12,"total":38,"times":["2027-01-05T19:00:00","2027-01-05T19:30:00","2027-01-12T19:30:00","2027-01-19T19:00:00","2027-01-19T19:30:00","2027-01-26T19:00:00","2027-01-26T19:30:00","2027-02-02T19:00:00","2027-02-02T19:30:00","2027-02-09T19:00:00","2027-02-09T19:30:00","2027-02-16T19:00:00","2027-02-16T19:30:00"]},
+   "leaders": [{"label":"North","teams":[{"name":"Premiere","w":3,"l":0,"pw":3,"pl":0},{"name":"Pickleball Kingdom Hillsborough","w":1,"l":0,"pw":1,"pl":0},{"name":"Pickleball HQ","w":2,"l":1,"pw":2,"pl":1},{"name":"Pickle House","w":0,"l":2,"pw":0,"pl":2}]},{"label":"South","teams":[{"name":"Dill Dinkers Newport","w":3,"l":0,"pw":3,"pl":0},{"name":"Pickle Juice Blackwood","w":2,"l":1,"pw":2,"pl":1},{"name":"Ballers Philly","w":1,"l":2,"pw":1,"pl":2},{"name":"Forward","w":0,"l":3,"pw":0,"pl":3}]}]
   },
   {
    "season": "2026-winter",
