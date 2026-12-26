@@ -50096,8 +50096,8 @@
   },
   {
     "playerId": "d1b2820a-921b-48c3-87e8-eb3109504ce0",
-    "firstName": "HELEN",
-    "lastName": "SUN",
+    "firstName": "Helen",
+    "lastName": "Sun",
     "dupr": "EPEKYE",
     "duprRating": "2.569",
     "lastSeen": "2026-12",
@@ -51753,5 +51753,15 @@
     "lastSeen": "2026-12",
     "duprNumericId": 6699936841,
     "duprProvisional": true
+  },
+  {
+    "playerId": "bd0da073-ae07-43de-a816-30f00657b911",
+    "firstName": "Mayra",
+    "lastName": "Howell",
+    "dupr": "7ZDXMM",
+    "duprRating": "2.813",
+    "lastSeen": "2026-12",
+    "duprNumericId": 8363555276,
+    "duprProvisional": false
   }
 ]

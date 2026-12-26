@@ -183,7 +183,7 @@
     "label": "2",
     "rating": 0.4,
     "confidence": 34,
-    "rank": 108,
+    "rank": 107,
     "ratingGames": 6,
     "strengthOfPartners": 1,
     "strengthOfOpponents": -1.7
@@ -322,7 +322,7 @@
     "pid": "a9094665-d5af-440c-b9b1-05403739512c",
     "name": "Ricki Cohen",
     "n": 4,
-    "synergy": 0
+    "synergy": -0.1
    }
   ]
  },
@@ -501,7 +501,7 @@
     "pid": "40f98b81-c10a-4e0b-9154-3a8ffa3d784c",
     "name": "Sophie O’Driscoll",
     "n": 4,
-    "synergy": 0
+    "synergy": -0.1
    }
   ]
  },
@@ -601,6 +601,96 @@
    }
   ]
  },
+ "cb063892-906f-4769-8815-2a87da5bf426": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 6,
+    "l": 0,
+    "gp": 6,
+    "pf": 126,
+    "pa": 94,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     0
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 27,
+    "teamGL": 5,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickle House",
+    "homeAway": "H",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 138,
+    "pa": 119,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     3,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 1.6,
+    "confidence": 35,
+    "rank": 32,
+    "ratingGames": 6,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": -0.8
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 1.8,
+    "confidence": 54,
+    "rank": 38,
+    "ratingGames": 13,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": -0.4
+   }
+  ],
+  "partners": [
+   {
+    "pid": "fae801e4-0589-4d19-a58b-2c4d3586299a",
+    "name": "Petra Jones",
+    "n": 4,
+    "synergy": 0.4
+   }
+  ]
+ },
  "eb92331b-662d-4f91-bf8a-aa8b93c0c02b": {
   "log": [
    {
@@ -674,9 +764,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 2.3,
+    "rating": 2.2,
     "confidence": 53,
-    "rank": 23,
+    "rank": 25,
     "ratingGames": 12,
     "strengthOfPartners": 1.7,
     "strengthOfOpponents": -0.4
@@ -844,8 +934,8 @@
      0
     ],
     "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 17,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -870,8 +960,8 @@
     "confidence": 58,
     "rank": 16,
     "ratingGames": 14,
-    "strengthOfPartners": -0.3,
-    "strengthOfOpponents": -0.1
+    "strengthOfPartners": -0.2,
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": [
@@ -880,6 +970,96 @@
     "name": "Antoinette Mccormick",
     "n": 4,
     "synergy": -0.1
+   }
+  ]
+ },
+ "fae801e4-0589-4d19-a58b-2c4d3586299a": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 7,
+    "l": 0,
+    "gp": 7,
+    "pf": 147,
+    "pa": 109,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     7,
+     0
+    ],
+    "cl": [
+     3,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 27,
+    "teamGL": 5,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickle House",
+    "homeAway": "H",
+    "w": 5,
+    "l": 2,
+    "gp": 7,
+    "pf": 134,
+    "pa": 114,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     2
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 17,
+    "teamGL": 15,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.8,
+    "confidence": 37,
+    "rank": 60,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": -1.5
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 0.9,
+    "confidence": 56,
+    "rank": 77,
+    "ratingGames": 14,
+    "strengthOfPartners": 0.8,
+    "strengthOfOpponents": -0.9
+   }
+  ],
+  "partners": [
+   {
+    "pid": "cb063892-906f-4769-8815-2a87da5bf426",
+    "name": "Marina Volpe",
+    "n": 4,
+    "synergy": 0.4
    }
   ]
  },
@@ -1088,10 +1268,10 @@
     "label": "2",
     "rating": 2.3,
     "confidence": 39,
-    "rank": 24,
+    "rank": 23,
     "ratingGames": 7,
     "strengthOfPartners": 0.9,
-    "strengthOfOpponents": 0.1
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": []
@@ -1234,96 +1414,6 @@
     "name": "Rachel Baluyot",
     "n": 4,
     "synergy": -0.3
-   }
-  ]
- },
- "cb063892-906f-4769-8815-2a87da5bf426": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Dill Dinkers Hatboro",
-    "homeAway": "H",
-    "w": 6,
-    "l": 0,
-    "gp": 6,
-    "pf": 126,
-    "pa": 94,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     6,
-     0
-    ],
-    "cl": [
-     2,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 27,
-    "teamGL": 5,
-    "sub": 0,
-    "subFor": null
-   },
-   {
-    "week": 2,
-    "opp": "Pickle House",
-    "homeAway": "H",
-    "w": 5,
-    "l": 2,
-    "gp": 7,
-    "pf": 136,
-    "pa": 121,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     2
-    ],
-    "cl": [
-     2,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.6,
-    "confidence": 35,
-    "rank": 32,
-    "ratingGames": 6,
-    "strengthOfPartners": 0.6,
-    "strengthOfOpponents": -0.8
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 1.7,
-    "confidence": 54,
-    "rank": 43,
-    "ratingGames": 13,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -0.4
-   }
-  ],
-  "partners": [
-   {
-    "pid": "fae801e4-0589-4d19-a58b-2c4d3586299a",
-    "name": "Petra Jones",
-    "n": 4,
-    "synergy": 0.1
    }
   ]
  },
@@ -1613,7 +1703,7 @@
     "confidence": 36,
     "rank": 34,
     "ratingGames": 6,
-    "strengthOfPartners": 0.1,
+    "strengthOfPartners": 0.2,
     "strengthOfOpponents": -0.5
    }
   ],
@@ -1766,9 +1856,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.2,
+    "rating": -0.1,
     "confidence": 36,
-    "rank": 139,
+    "rank": 133,
     "ratingGames": 6,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": -1.1
@@ -1816,7 +1906,7 @@
     "rank": 191,
     "ratingGames": 6,
     "strengthOfPartners": 1.8,
-    "strengthOfOpponents": -1.3
+    "strengthOfOpponents": -1.4
    }
   ],
   "partners": []
@@ -1925,7 +2015,7 @@
     "label": "2",
     "rating": 0.4,
     "confidence": 37,
-    "rank": 107,
+    "rank": 106,
     "ratingGames": 6,
     "strengthOfPartners": 1.6,
     "strengthOfOpponents": 0.4
@@ -1981,7 +2071,7 @@
     "label": "2",
     "rating": 0.9,
     "confidence": 36,
-    "rank": 81,
+    "rank": 82,
     "ratingGames": 6,
     "strengthOfPartners": -1.9,
     "strengthOfOpponents": -0.2
@@ -2167,9 +2257,9 @@
     "label": "2",
     "rating": 0.4,
     "confidence": 34,
-    "rank": 109,
+    "rank": 108,
     "ratingGames": 5,
-    "strengthOfPartners": 1.6,
+    "strengthOfPartners": 1.7,
     "strengthOfOpponents": -0.2
    }
   ],
@@ -2212,7 +2302,7 @@
     "label": "2",
     "rating": -0.1,
     "confidence": 31,
-    "rank": 133,
+    "rank": 134,
     "ratingGames": 5,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": -1
@@ -2525,96 +2615,6 @@
   ],
   "partners": []
  },
- "fae801e4-0589-4d19-a58b-2c4d3586299a": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Dill Dinkers Hatboro",
-    "homeAway": "H",
-    "w": 7,
-    "l": 0,
-    "gp": 7,
-    "pf": 147,
-    "pa": 109,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     7,
-     0
-    ],
-    "cl": [
-     3,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 27,
-    "teamGL": 5,
-    "sub": 0,
-    "subFor": null
-   },
-   {
-    "week": 2,
-    "opp": "Pickle House",
-    "homeAway": "H",
-    "w": 4,
-    "l": 3,
-    "gp": 7,
-    "pf": 132,
-    "pa": 116,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     4,
-     3
-    ],
-    "cl": [
-     0,
-     2
-    ],
-    "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.8,
-    "confidence": 37,
-    "rank": 60,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -1.5
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 0.7,
-    "confidence": 56,
-    "rank": 89,
-    "ratingGames": 14,
-    "strengthOfPartners": 0.8,
-    "strengthOfOpponents": -0.9
-   }
-  ],
-  "partners": [
-   {
-    "pid": "cb063892-906f-4769-8815-2a87da5bf426",
-    "name": "Marina Volpe",
-    "n": 4,
-    "synergy": 0.1
-   }
-  ]
- },
  "a04312ab-d364-478d-8329-503d278a6824": {
   "log": [
    {
@@ -2773,7 +2773,7 @@
     "label": "2",
     "rating": 0.8,
     "confidence": 56,
-    "rank": 84,
+    "rank": 83,
     "ratingGames": 14,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": -0.7
@@ -2863,7 +2863,7 @@
     "label": "2",
     "rating": 2.2,
     "confidence": 57,
-    "rank": 25,
+    "rank": 24,
     "ratingGames": 14,
     "strengthOfPartners": 1.8,
     "strengthOfOpponents": 0.7
@@ -3049,7 +3049,7 @@
     "label": "2",
     "rating": 1.7,
     "confidence": 56,
-    "rank": 41,
+    "rank": 42,
     "ratingGames": 13,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -0.5
@@ -3139,7 +3139,7 @@
     "label": "2",
     "rating": 1.7,
     "confidence": 56,
-    "rank": 42,
+    "rank": 43,
     "ratingGames": 13,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": -0.2
@@ -3229,7 +3229,7 @@
     "label": "2",
     "rating": 0.6,
     "confidence": 54,
-    "rank": 91,
+    "rank": 90,
     "ratingGames": 13,
     "strengthOfPartners": 1.4,
     "strengthOfOpponents": 0.1
@@ -3603,108 +3603,6 @@
    }
   ]
  },
- "0a1213eb-97d7-475b-a8d3-bc1828c31027": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Kingdom Hamilton",
-    "homeAway": "H",
-    "w": 6,
-    "l": 2,
-    "gp": 8,
-    "pf": 164,
-    "pa": 130,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     6,
-     2
-    ],
-    "cl": [
-     0,
-     2
-    ],
-    "teamRes": "W",
-    "teamGW": 19,
-    "teamGL": 13,
-    "sub": 0,
-    "subFor": null
-   },
-   {
-    "week": 2,
-    "opp": "PKLD",
-    "homeAway": "A",
-    "w": 6,
-    "l": 2,
-    "gp": 8,
-    "pf": 151,
-    "pa": 148,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     6,
-     2
-    ],
-    "cl": [
-     4,
-     0
-    ],
-    "teamRes": "L",
-    "teamGW": 16,
-    "teamGL": 16,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.7,
-    "confidence": 39,
-    "rank": 65,
-    "ratingGames": 8,
-    "strengthOfPartners": 0.8,
-    "strengthOfOpponents": -0.8
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 0.8,
-    "confidence": 59,
-    "rank": 82,
-    "ratingGames": 16,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": -0.2
-   }
-  ],
-  "partners": [
-   {
-    "pid": "4013952e-b72e-4647-a22c-8ce9cf862a9a",
-    "name": "Anabel Mesa",
-    "n": 4,
-    "synergy": 1.2
-   },
-   {
-    "pid": "ffd29340-40ba-4a85-a922-f93075d9b0df",
-    "name": "Natalia Maciejewicz",
-    "n": 4,
-    "synergy": 0.6
-   },
-   {
-    "pid": "b54eb3c6-a8b7-4a05-9f14-83d697a50dcc",
-    "name": "Ruth Suguna",
-    "n": 3,
-    "synergy": -0.1
-   }
-  ]
- },
  "14e5edae-ff22-415b-8267-d46a2117ed8d": {
   "log": [
    {
@@ -3960,7 +3858,7 @@
     "label": "2",
     "rating": 0.6,
     "confidence": 50,
-    "rank": 92,
+    "rank": 91,
     "ratingGames": 11,
     "strengthOfPartners": 0.9,
     "strengthOfOpponents": -0.1
@@ -4365,11 +4263,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.5,
+    "rating": -0.6,
     "confidence": 39,
-    "rank": 155,
+    "rank": 161,
     "ratingGames": 7,
-    "strengthOfPartners": -0.1,
+    "strengthOfPartners": 0,
     "strengthOfOpponents": -1.1
    }
   ],
@@ -4630,7 +4528,7 @@
     "label": "2",
     "rating": 1.7,
     "confidence": 56,
-    "rank": 40,
+    "rank": 41,
     "ratingGames": 13,
     "strengthOfPartners": 1.3,
     "strengthOfOpponents": -0.4
@@ -4713,7 +4611,7 @@
     "label": "2",
     "rating": 0.4,
     "confidence": 55,
-    "rank": 105,
+    "rank": 104,
     "ratingGames": 13,
     "strengthOfPartners": 1.8,
     "strengthOfOpponents": -0.2
@@ -4971,8 +4869,8 @@
      0
     ],
     "teamRes": "L",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 15,
+    "teamGL": 17,
     "sub": 1,
     "subFor": "Pickle House"
    }
@@ -4997,7 +4895,7 @@
     "confidence": 58,
     "rank": 57,
     "ratingGames": 16,
-    "strengthOfPartners": -0.2,
+    "strengthOfPartners": -0.3,
     "strengthOfOpponents": -0.6
    }
   ],
@@ -5012,7 +4910,7 @@
     "pid": "368e1b23-b666-493d-a355-c3424c95b0b2",
     "name": "Shelley Matthys",
     "n": 4,
-    "synergy": 0.9
+    "synergy": 1
    },
    {
     "pid": "b54eb3c6-a8b7-4a05-9f14-83d697a50dcc",
@@ -5025,6 +4923,108 @@
     "name": "Katie O'Mara",
     "n": 3,
     "synergy": -0.6
+   }
+  ]
+ },
+ "0a1213eb-97d7-475b-a8d3-bc1828c31027": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Hamilton",
+    "homeAway": "H",
+    "w": 6,
+    "l": 2,
+    "gp": 8,
+    "pf": 164,
+    "pa": 130,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     2
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "W",
+    "teamGW": 19,
+    "teamGL": 13,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "PKLD",
+    "homeAway": "A",
+    "w": 5,
+    "l": 3,
+    "gp": 8,
+    "pf": 149,
+    "pa": 150,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     3
+    ],
+    "cl": [
+     3,
+     1
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.7,
+    "confidence": 39,
+    "rank": 65,
+    "ratingGames": 8,
+    "strengthOfPartners": 0.8,
+    "strengthOfOpponents": -0.8
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 0.6,
+    "confidence": 59,
+    "rank": 89,
+    "ratingGames": 16,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": -0.2
+   }
+  ],
+  "partners": [
+   {
+    "pid": "4013952e-b72e-4647-a22c-8ce9cf862a9a",
+    "name": "Anabel Mesa",
+    "n": 4,
+    "synergy": 1.2
+   },
+   {
+    "pid": "ffd29340-40ba-4a85-a922-f93075d9b0df",
+    "name": "Natalia Maciejewicz",
+    "n": 4,
+    "synergy": 0.7
+   },
+   {
+    "pid": "b54eb3c6-a8b7-4a05-9f14-83d697a50dcc",
+    "name": "Ruth Suguna",
+    "n": 3,
+    "synergy": -0.1
    }
   ]
  },
@@ -5103,7 +5103,7 @@
     "label": "2",
     "rating": 0.3,
     "confidence": 59,
-    "rank": 111,
+    "rank": 110,
     "ratingGames": 15,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": -0.8
@@ -5269,7 +5269,7 @@
     "label": "2",
     "rating": 0.9,
     "confidence": 51,
-    "rank": 78,
+    "rank": 79,
     "ratingGames": 12,
     "strengthOfPartners": 1.6,
     "strengthOfOpponents": -0.1
@@ -5470,8 +5470,8 @@
      2
     ],
     "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 17,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -5680,7 +5680,7 @@
     "label": "2",
     "rating": 0.9,
     "confidence": 38,
-    "rank": 80,
+    "rank": 81,
     "ratingGames": 6,
     "strengthOfPartners": 0.9,
     "strengthOfOpponents": 0.3
@@ -5739,8 +5739,8 @@
      1
     ],
     "teamRes": "L",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 15,
+    "teamGL": 17,
     "sub": 0,
     "subFor": null
    }
@@ -6243,7 +6243,7 @@
     "label": "2",
     "rating": 0.8,
     "confidence": 43,
-    "rank": 86,
+    "rank": 85,
     "ratingGames": 8,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": -0.3
@@ -6661,8 +6661,8 @@
      0
     ],
     "teamRes": "L",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 15,
+    "teamGL": 17,
     "sub": 0,
     "subFor": null
    }
@@ -6683,11 +6683,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.4,
+    "rating": 0.5,
     "confidence": 57,
-    "rank": 104,
+    "rank": 94,
     "ratingGames": 15,
-    "strengthOfPartners": -0.5,
+    "strengthOfPartners": -0.6,
     "strengthOfOpponents": -0.6
    }
   ],
@@ -6702,13 +6702,13 @@
     "pid": "0a1213eb-97d7-475b-a8d3-bc1828c31027",
     "name": "Susan Bluni",
     "n": 4,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
     "pid": "368e1b23-b666-493d-a355-c3424c95b0b2",
     "name": "Shelley Matthys",
     "n": 4,
-    "synergy": -1.6
+    "synergy": -1.7
    }
   ]
  },
@@ -6749,7 +6749,7 @@
     "label": "2",
     "rating": 0.8,
     "confidence": 33,
-    "rank": 87,
+    "rank": 86,
     "ratingGames": 5,
     "strengthOfPartners": 1.7,
     "strengthOfOpponents": 0.3
@@ -6850,7 +6850,7 @@
     "label": "2",
     "rating": -0.4,
     "confidence": 34,
-    "rank": 152,
+    "rank": 153,
     "ratingGames": 5,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.1
@@ -7034,7 +7034,7 @@
     "label": "2",
     "rating": 0.9,
     "confidence": 52,
-    "rank": 77,
+    "rank": 78,
     "ratingGames": 12,
     "strengthOfPartners": 2.3,
     "strengthOfOpponents": 0.6
@@ -7130,7 +7130,7 @@
     "label": "2",
     "rating": -1.8,
     "confidence": 55,
-    "rank": 219,
+    "rank": 218,
     "ratingGames": 12,
     "strengthOfPartners": 1.7,
     "strengthOfOpponents": -0.7
@@ -7279,8 +7279,8 @@
      1
     ],
     "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 17,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -7305,7 +7305,7 @@
     "confidence": 52,
     "rank": 216,
     "ratingGames": 12,
-    "strengthOfPartners": 0.6,
+    "strengthOfPartners": 0.7,
     "strengthOfOpponents": -0.2
    }
   ],
@@ -7459,8 +7459,8 @@
      2
     ],
     "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 17,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -7579,7 +7579,7 @@
     "label": "2",
     "rating": 1.7,
     "confidence": 57,
-    "rank": 39,
+    "rank": 40,
     "ratingGames": 14,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.2
@@ -7855,8 +7855,8 @@
      2
     ],
     "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 17,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -7866,9 +7866,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.4,
+    "rating": 1.3,
     "confidence": 41,
-    "rank": 60,
+    "rank": 61,
     "ratingGames": 7,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0
@@ -7900,8 +7900,8 @@
      1
     ],
     "teamRes": "L",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 15,
+    "teamGL": 17,
     "sub": 1,
     "subFor": "Pickle House"
    }
@@ -7913,7 +7913,7 @@
     "label": "2",
     "rating": 1.4,
     "confidence": 39,
-    "rank": 61,
+    "rank": 60,
     "ratingGames": 7,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": -0.2
@@ -8035,8 +8035,8 @@
      2
     ],
     "teamRes": "L",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 15,
+    "teamGL": 17,
     "sub": 1,
     "subFor": "Pickle House"
    }
@@ -8232,7 +8232,7 @@
     "label": "2",
     "rating": -0.5,
     "confidence": 47,
-    "rank": 153,
+    "rank": 154,
     "ratingGames": 9,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": -1.3
@@ -8412,102 +8412,6 @@
    }
   ],
   "partners": []
- },
- "368e1b23-b666-493d-a355-c3424c95b0b2": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Kingdom Hamilton",
-    "homeAway": "H",
-    "w": 5,
-    "l": 3,
-    "gp": 8,
-    "pf": 152,
-    "pa": 130,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     3
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 19,
-    "teamGL": 13,
-    "sub": 0,
-    "subFor": null
-   },
-   {
-    "week": 2,
-    "opp": "PKLD",
-    "homeAway": "A",
-    "w": 3,
-    "l": 4,
-    "gp": 7,
-    "pf": 129,
-    "pa": 125,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     4
-    ],
-    "cl": [
-     1,
-     1
-    ],
-    "teamRes": "L",
-    "teamGW": 16,
-    "teamGL": 16,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.6,
-    "confidence": 41,
-    "rank": 68,
-    "ratingGames": 8,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -0.7
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 0.5,
-    "confidence": 58,
-    "rank": 94,
-    "ratingGames": 15,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -0.3
-   }
-  ],
-  "partners": [
-   {
-    "pid": "4013952e-b72e-4647-a22c-8ce9cf862a9a",
-    "name": "Anabel Mesa",
-    "n": 4,
-    "synergy": 0.9
-   },
-   {
-    "pid": "ffd29340-40ba-4a85-a922-f93075d9b0df",
-    "name": "Natalia Maciejewicz",
-    "n": 4,
-    "synergy": -1.6
-   }
-  ]
  },
  "333e0329-a73a-445a-9140-f06a9516c7ef": {
   "log": [
@@ -8750,7 +8654,7 @@
     "label": "2",
     "rating": 0.8,
     "confidence": 55,
-    "rank": 85,
+    "rank": 84,
     "ratingGames": 12,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": -0.8
@@ -8961,8 +8865,8 @@
      3
     ],
     "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 17,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -8977,7 +8881,7 @@
     "rank": 118,
     "ratingGames": 6,
     "strengthOfPartners": 0.1,
-    "strengthOfOpponents": -0.3
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": []
@@ -9223,7 +9127,7 @@
     "label": "2",
     "rating": 0.9,
     "confidence": 50,
-    "rank": 79,
+    "rank": 80,
     "ratingGames": 10,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": -0.6
@@ -9396,7 +9300,7 @@
     "label": "2",
     "rating": -0.2,
     "confidence": 59,
-    "rank": 137,
+    "rank": 138,
     "ratingGames": 8,
     "strengthOfPartners": -1.1,
     "strengthOfOpponents": -1.1
@@ -9623,9 +9527,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.7,
+    "rating": 0.6,
     "confidence": 36,
-    "rank": 90,
+    "rank": 93,
     "ratingGames": 6,
     "strengthOfPartners": 1.3,
     "strengthOfOpponents": 1.2
@@ -9753,7 +9657,7 @@
     "label": "2",
     "rating": 0.4,
     "confidence": 28,
-    "rank": 110,
+    "rank": 109,
     "ratingGames": 4,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.9
@@ -9854,7 +9758,7 @@
     "label": "2",
     "rating": 0.4,
     "confidence": 38,
-    "rank": 106,
+    "rank": 105,
     "ratingGames": 6,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.1
@@ -9899,7 +9803,7 @@
     "label": "2",
     "rating": -0.1,
     "confidence": 28,
-    "rank": 134,
+    "rank": 135,
     "ratingGames": 4,
     "strengthOfPartners": 1.8,
     "strengthOfOpponents": 1.4
@@ -10000,7 +9904,7 @@
     "label": "2",
     "rating": -0.1,
     "confidence": 17,
-    "rank": 135,
+    "rank": 136,
     "ratingGames": 2,
     "strengthOfPartners": 2.1,
     "strengthOfOpponents": 1.5
@@ -10258,7 +10162,7 @@
     "label": "2",
     "rating": -0.5,
     "confidence": 36,
-    "rank": 157,
+    "rank": 156,
     "ratingGames": 6,
     "strengthOfPartners": 2,
     "strengthOfOpponents": 1
@@ -10484,6 +10388,102 @@
   ],
   "partners": []
  },
+ "368e1b23-b666-493d-a355-c3424c95b0b2": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Hamilton",
+    "homeAway": "H",
+    "w": 5,
+    "l": 3,
+    "gp": 8,
+    "pf": 152,
+    "pa": 130,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     5,
+     3
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 19,
+    "teamGL": 13,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "PKLD",
+    "homeAway": "A",
+    "w": 2,
+    "l": 5,
+    "gp": 7,
+    "pf": 127,
+    "pa": 127,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     5
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 15,
+    "teamGL": 17,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.6,
+    "confidence": 41,
+    "rank": 68,
+    "ratingGames": 8,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": -0.7
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 0.3,
+    "confidence": 58,
+    "rank": 111,
+    "ratingGames": 15,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": -0.3
+   }
+  ],
+  "partners": [
+   {
+    "pid": "4013952e-b72e-4647-a22c-8ce9cf862a9a",
+    "name": "Anabel Mesa",
+    "n": 4,
+    "synergy": 1
+   },
+   {
+    "pid": "ffd29340-40ba-4a85-a922-f93075d9b0df",
+    "name": "Natalia Maciejewicz",
+    "n": 4,
+    "synergy": -1.7
+   }
+  ]
+ },
  "cce11776-3ad2-4727-8b1d-7e848a1343de": {
   "log": [
    {
@@ -10559,7 +10559,7 @@
     "label": "2",
     "rating": 1.7,
     "confidence": 58,
-    "rank": 38,
+    "rank": 39,
     "ratingGames": 15,
     "strengthOfPartners": -1.9,
     "strengthOfOpponents": 1
@@ -10721,8 +10721,8 @@
      1
     ],
     "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 17,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -10747,7 +10747,7 @@
     "confidence": 51,
     "rank": 211,
     "ratingGames": 11,
-    "strengthOfPartners": 1.2,
+    "strengthOfPartners": 1.3,
     "strengthOfOpponents": -0.1
    }
   ],
@@ -11171,7 +11171,7 @@
     "label": "2",
     "rating": -0.6,
     "confidence": 41,
-    "rank": 161,
+    "rank": 160,
     "ratingGames": 7,
     "strengthOfPartners": -1,
     "strengthOfOpponents": -0.4
@@ -11395,7 +11395,7 @@
     "label": "2",
     "rating": -1.8,
     "confidence": 40,
-    "rank": 223,
+    "rank": 222,
     "ratingGames": 7,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": 0.4
@@ -11568,7 +11568,7 @@
     "label": "2",
     "rating": -0.6,
     "confidence": 52,
-    "rank": 159,
+    "rank": 158,
     "ratingGames": 12,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": -0.1
@@ -11906,7 +11906,7 @@
     "label": "2",
     "rating": -0.5,
     "confidence": 32,
-    "rank": 158,
+    "rank": 157,
     "ratingGames": 5,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": -0.4
@@ -12063,7 +12063,7 @@
     "label": "2",
     "rating": -2,
     "confidence": 30,
-    "rank": 228,
+    "rank": 229,
     "ratingGames": 5,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": -1.2
@@ -12236,7 +12236,7 @@
     "label": "2",
     "rating": -0.6,
     "confidence": 48,
-    "rank": 160,
+    "rank": 159,
     "ratingGames": 10,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.2
@@ -12864,9 +12864,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.8,
+    "rating": 0.7,
     "confidence": 58,
-    "rank": 83,
+    "rank": 87,
     "ratingGames": 15,
     "strengthOfPartners": -1.1,
     "strengthOfOpponents": 0.9
@@ -13206,7 +13206,7 @@
     "confidence": 42,
     "rank": 145,
     "ratingGames": 8,
-    "strengthOfPartners": 0,
+    "strengthOfPartners": -0.1,
     "strengthOfOpponents": -0.9
    }
   ],
@@ -13353,8 +13353,8 @@
      2
     ],
     "teamRes": "L",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 15,
+    "teamGL": 17,
     "sub": 0,
     "subFor": null
    }
@@ -13377,7 +13377,7 @@
     "label": "2",
     "rating": -2.1,
     "confidence": 61,
-    "rank": 229,
+    "rank": 230,
     "ratingGames": 16,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": -0.2
@@ -14006,16 +14006,16 @@
   ],
   "partners": [
    {
-    "pid": "2e3f6b02-9848-4a08-90af-b49006f9848b",
-    "name": "Marypat Lelinski",
-    "n": 3,
-    "synergy": 0
-   },
-   {
     "pid": "71b7fe55-42fb-4b59-a77c-c14d62384125",
     "name": "Mary Foster",
     "n": 3,
     "synergy": 0
+   },
+   {
+    "pid": "2e3f6b02-9848-4a08-90af-b49006f9848b",
+    "name": "Marypat Lelinski",
+    "n": 3,
+    "synergy": -0.1
    },
    {
     "pid": "ef6c941f-29da-4723-95a8-63a508079685",
@@ -14145,8 +14145,8 @@
      2
     ],
     "teamRes": "W",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 17,
+    "teamGL": 15,
     "sub": 0,
     "subFor": null
    }
@@ -14470,7 +14470,7 @@
     "label": "2",
     "rating": -1.8,
     "confidence": 53,
-    "rank": 220,
+    "rank": 219,
     "ratingGames": 12,
     "strengthOfPartners": -1.5,
     "strengthOfOpponents": -0.6
@@ -14722,7 +14722,7 @@
     "rank": 162,
     "ratingGames": 7,
     "strengthOfPartners": -0.9,
-    "strengthOfOpponents": 0
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": []
@@ -14924,8 +14924,8 @@
      1
     ],
     "teamRes": "L",
-    "teamGW": 16,
-    "teamGL": 16,
+    "teamGW": 15,
+    "teamGL": 17,
     "sub": 0,
     "subFor": null
    }
@@ -15399,7 +15399,7 @@
     "confidence": 58,
     "rank": 180,
     "ratingGames": 15,
-    "strengthOfPartners": -1.2,
+    "strengthOfPartners": -1.3,
     "strengthOfOpponents": 1
    }
   ],
@@ -15487,7 +15487,7 @@
     "label": "2",
     "rating": -2,
     "confidence": 54,
-    "rank": 227,
+    "rank": 228,
     "ratingGames": 12,
     "strengthOfPartners": -1.6,
     "strengthOfOpponents": -1.3
@@ -15651,7 +15651,7 @@
     "label": "2",
     "rating": -1.8,
     "confidence": 38,
-    "rank": 224,
+    "rank": 223,
     "ratingGames": 8,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": 0.7
@@ -15734,7 +15734,7 @@
     "label": "2",
     "rating": -0.2,
     "confidence": 60,
-    "rank": 136,
+    "rank": 137,
     "ratingGames": 16,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 1.1
@@ -15841,7 +15841,7 @@
     "pid": "c1a41fde-592a-4aef-8e7c-f8407d4da043",
     "name": "Wendy Lockhart",
     "n": 3,
-    "synergy": 0
+    "synergy": -0.1
    }
   ]
  },
@@ -15965,7 +15965,7 @@
     "label": "2",
     "rating": -1.8,
     "confidence": 50,
-    "rank": 221,
+    "rank": 220,
     "ratingGames": 5,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": 0.1
@@ -16569,7 +16569,7 @@
     "label": "2",
     "rating": -0.5,
     "confidence": 37,
-    "rank": 156,
+    "rank": 155,
     "ratingGames": 6,
     "strengthOfPartners": -1.7,
     "strengthOfOpponents": 1.1
@@ -16679,9 +16679,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1.7,
+    "rating": -1.8,
     "confidence": 35,
-    "rank": 217,
+    "rank": 224,
     "ratingGames": 6,
     "strengthOfPartners": -2.3,
     "strengthOfOpponents": 0.8
@@ -17096,7 +17096,7 @@
     "label": "2",
     "rating": -0.2,
     "confidence": 38,
-    "rank": 138,
+    "rank": 139,
     "ratingGames": 7,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 1
@@ -17152,7 +17152,7 @@
     "label": "2",
     "rating": 0.6,
     "confidence": 40,
-    "rank": 93,
+    "rank": 92,
     "ratingGames": 7,
     "strengthOfPartners": -1.1,
     "strengthOfOpponents": 0.8
@@ -17419,7 +17419,7 @@
     "label": "2",
     "rating": -1.8,
     "confidence": 57,
-    "rank": 218,
+    "rank": 217,
     "ratingGames": 14,
     "strengthOfPartners": -1.4,
     "strengthOfOpponents": 0.6
@@ -17507,9 +17507,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -2.4,
+    "rating": -2.5,
     "confidence": 57,
-    "rank": 237,
+    "rank": 238,
     "ratingGames": 14,
     "strengthOfPartners": -1.2,
     "strengthOfOpponents": 0.4
@@ -17570,9 +17570,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.5,
+    "rating": -0.4,
     "confidence": 43,
-    "rank": 154,
+    "rank": 152,
     "ratingGames": 8,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 0.4
@@ -17617,7 +17617,7 @@
     "label": "2",
     "rating": -1.8,
     "confidence": 43,
-    "rank": 222,
+    "rank": 221,
     "ratingGames": 8,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": 0.8
@@ -17718,7 +17718,7 @@
     "label": "2",
     "rating": -2.5,
     "confidence": 60,
-    "rank": 238,
+    "rank": 237,
     "ratingGames": 8,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 1.4
@@ -18055,12 +18055,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -2.1,
+    "rating": -2,
     "confidence": 56,
-    "rank": 230,
+    "rank": 227,
     "ratingGames": 14,
     "strengthOfPartners": -1.1,
-    "strengthOfOpponents": 0.3
+    "strengthOfOpponents": 0.4
    }
   ],
   "partners": [
@@ -18212,7 +18212,7 @@
     "confidence": 53,
     "rank": 208,
     "ratingGames": 6,
-    "strengthOfPartners": -1.2,
+    "strengthOfPartners": -1.1,
     "strengthOfOpponents": 0.6
    }
   ],
