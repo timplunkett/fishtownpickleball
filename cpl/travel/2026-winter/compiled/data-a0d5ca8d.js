@@ -8595,7 +8595,7 @@
    "week": 11,
    "home": "Bounce Malvern",
    "away": "Premiere",
-   "time": "2027-02-18T19:00:00",
+   "time": "2027-02-18T19:30:00",
    "complete": false
   },
   {
@@ -8944,7 +8944,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-18T05:39:19.650Z";
+  DATA.meta.asOf = "2026-12-27T16:19:25.181Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["a0d5ca8d"] = DATA;

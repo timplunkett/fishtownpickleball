@@ -1,5 +1,6 @@
 window.DUPR_RATINGS = {
  "029d9ce1-1951-4439-8ec5-4792ecf1e957": {"rating":3.044,"numericId":6779855426,"provisional":false},
+ "04e63587-956f-4c32-8ee3-4f255aad446c": {"rating":3.825,"numericId":6328430419,"provisional":false},
  "07767191-9167-4314-973d-3798ae6265a9": {"rating":3.526,"numericId":5132240717,"provisional":false},
  "0ac4f132-2c5c-4a1b-92a6-350f1952aa75": {"rating":3.19,"numericId":6617406821,"provisional":false},
  "0d736ba1-d552-490a-a21c-8aa58bec268e": {"rating":3.361,"numericId":7853769106,"provisional":false},

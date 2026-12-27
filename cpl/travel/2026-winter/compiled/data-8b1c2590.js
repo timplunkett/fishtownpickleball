@@ -4217,7 +4217,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 170,
+   "leagueRank": 171,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4275,7 +4275,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 167,
+   "leagueRank": 168,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4333,7 +4333,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 173,
+   "leagueRank": 174,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4362,7 +4362,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 174,
+   "leagueRank": 175,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4391,7 +4391,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 169,
+   "leagueRank": 170,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4478,7 +4478,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 179,
+   "leagueRank": 180,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4536,7 +4536,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 172,
+   "leagueRank": 173,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -4681,7 +4681,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 178,
+   "leagueRank": 179,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -12105,6 +12105,7 @@
   "Eric Giuliano": "b9c60aeb-6cb2-4983-928e-7b5d5fa7ce40",
   "Daniel Clavijo": "babeb7b0-e0e9-480b-909e-d5b33cb81caf",
   "Christopher Sebastian": "ce3da51d-eb14-4f6f-b303-0aa445d06244",
+  "William Hamilton": "e885196e-a9be-4940-beaa-fff382b627ee",
   "Erik Abramson": "ea77bb43-8f4b-49df-8931-43c6cc9729a2"
  },
  "availableSubs": [
@@ -12293,6 +12294,14 @@
    "outsideSub": true
   },
   {
+   "name": "William Hamilton",
+   "playerId": "e885196e-a9be-4940-beaa-fff382b627ee",
+   "gender": "Male",
+   "team": "Pickleball Kingdom Watchung",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Erik Abramson",
    "playerId": "ea77bb43-8f4b-49df-8931-43c6cc9729a2",
    "gender": "Male",
@@ -12393,7 +12402,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-21T22:42:01.756Z";
+  DATA.meta.asOf = "2026-12-27T16:19:53.350Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["8b1c2590"] = DATA;

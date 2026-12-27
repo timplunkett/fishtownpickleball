@@ -45096,7 +45096,7 @@
     "lastName": "Hamilton",
     "dupr": "7D57X9",
     "duprRating": "3.412",
-    "lastSeen": "2026-09-01",
+    "lastSeen": "2026-12",
     "duprNumericId": 7823609270,
     "duprProvisional": false
   },
@@ -51762,6 +51762,16 @@
     "duprRating": "2.813",
     "lastSeen": "2026-12",
     "duprNumericId": 8363555276,
+    "duprProvisional": false
+  },
+  {
+    "playerId": "5ef0aa15-dee2-46d3-909e-b5747aad3f46",
+    "firstName": "Rachel",
+    "lastName": "Yap",
+    "dupr": "YO99J4",
+    "duprRating": "NR",
+    "lastSeen": "2026-12",
+    "duprNumericId": 7926659627,
     "duprProvisional": false
   }
 ]

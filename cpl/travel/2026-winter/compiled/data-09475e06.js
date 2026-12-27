@@ -2421,7 +2421,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 103,
+   "leagueRank": 105,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2450,7 +2450,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 91,
+   "leagueRank": 92,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2537,7 +2537,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 98,
+   "leagueRank": 99,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2566,7 +2566,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 104,
+   "leagueRank": 106,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2595,7 +2595,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 92,
+   "leagueRank": 93,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2624,7 +2624,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 101,
+   "leagueRank": 102,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2653,7 +2653,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 100,
+   "leagueRank": 101,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2682,7 +2682,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 94,
+   "leagueRank": 95,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2711,7 +2711,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 97,
+   "leagueRank": 98,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2769,7 +2769,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 95,
+   "leagueRank": 96,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -6442,6 +6442,7 @@
  ],
  "playoffs": [],
  "extraPlayerIds": {
+  "Courtney Skolka": "04e63587-956f-4c32-8ee3-4f255aad446c",
   "Ariane Abadi": "25df407c-f249-4c32-838c-09cd2b88e9e6",
   "Thuy Heng": "276b5c47-aaf3-43e4-b59e-009bc65f355b",
   "Quynh Nguyen": "4b57327b-cf8c-41d3-8b29-6884a8d927f1",
@@ -6452,6 +6453,14 @@
   "Julia Barskiy": "df9c862e-77bf-4719-9c64-9d5716907ea2"
  },
  "availableSubs": [
+  {
+   "name": "Courtney Skolka",
+   "playerId": "04e63587-956f-4c32-8ee3-4f255aad446c",
+   "gender": "Female",
+   "team": "Dill Dinkers Hatboro",
+   "isCaptain": false,
+   "outsideSub": true
+  },
   {
    "name": "Ariane Abadi",
    "playerId": "25df407c-f249-4c32-838c-09cd2b88e9e6",
@@ -6639,7 +6648,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-19T20:40:41.981Z";
+  DATA.meta.asOf = "2026-12-27T16:19:01.996Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["09475e06"] = DATA;

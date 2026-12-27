@@ -7573,7 +7573,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 308,
+   "leagueRank": 309,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7718,7 +7718,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 307,
+   "leagueRank": 308,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7776,7 +7776,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 303,
+   "leagueRank": 304,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -7805,7 +7805,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 310,
+   "leagueRank": 311,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -8240,7 +8240,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 309,
+   "leagueRank": 310,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -8269,7 +8269,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 314,
+   "leagueRank": 315,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -20209,6 +20209,7 @@
   "Anette Schuetz": "156cabc5-a5d7-4235-8aa2-a5503557e479",
   "Jen Huang": "382d0871-3d11-4406-8214-0be9c7256390",
   "Christina Yu": "54f7a657-274d-4983-9cab-02744433ebd2",
+  "Rachel Yap": "5ef0aa15-dee2-46d3-909e-b5747aad3f46",
   "Elyssa Bray": "60b75c9f-5a92-44b6-9718-eccd97b4517c",
   "Jasmine Ho": "681fe702-3295-4dba-98a2-15e8aedc2873",
   "Naomi Kao": "79348283-3b79-473d-885a-8b84cd1d5b33",
@@ -20218,6 +20219,7 @@
   "Dionne Leblanc": "8c851d38-36a8-4077-bbe2-b39e56fb1b89",
   "Terri Briggs": "8dc50a96-2971-422c-aba4-b519ae2f2748",
   "Ting Chen": "9642a1bd-ed0a-4d65-9c6e-8f0c04721c75",
+  "Stella Ott": "a9c9b8dc-e4b6-49b3-9ec3-de99246526fa",
   "Denise Teter": "b1ad67fc-ade5-4907-b41e-30fa6af56d57",
   "Mayra Howell": "bd0da073-ae07-43de-a816-30f00657b911",
   "Jane Richter": "cecef5ab-4ecb-4d96-a84f-0e441f5fb284",
@@ -20387,6 +20389,14 @@
    "outsideSub": true
   },
   {
+   "name": "Rachel Yap",
+   "playerId": "5ef0aa15-dee2-46d3-909e-b5747aad3f46",
+   "gender": "Female",
+   "team": "Pickle House",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
    "name": "Tina Zhao",
    "playerId": "5f2e3f29-7b61-4d23-ba5a-23bfe5eac362",
    "gender": "Female",
@@ -20535,6 +20545,14 @@
    "playerId": "a8ff9958-d91e-4e7f-a381-ec83440e8af8",
    "gender": "Female",
    "team": "LBF Pickleball",
+   "isCaptain": false,
+   "outsideSub": true
+  },
+  {
+   "name": "Stella Ott",
+   "playerId": "a9c9b8dc-e4b6-49b3-9ec3-de99246526fa",
+   "gender": "Female",
+   "team": "Montville",
    "isCaptain": false,
    "outsideSub": true
   },
@@ -20816,7 +20834,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-26T01:41:56.533Z";
+  DATA.meta.asOf = "2026-12-27T16:19:43.283Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["460d2b26"] = DATA;

@@ -113,7 +113,7 @@
       "mixedLosses": 0,
       "genderWins": 17,
       "genderLosses": 5,
-      "ranking": 18
+      "ranking": 19
     },
     {
       "playerId": "06d52e99-941a-4ced-9968-f56e6075105a",
@@ -182,7 +182,7 @@
       "mixedLosses": 0,
       "genderWins": 11,
       "genderLosses": 4,
-      "ranking": 24
+      "ranking": 25
     },
     {
       "playerId": "08f3645c-2c99-4ed0-9b8b-62b9be1a97a8",
@@ -228,7 +228,7 @@
       "mixedLosses": 0,
       "genderWins": 14,
       "genderLosses": 7,
-      "ranking": 28
+      "ranking": 29
     },
     {
       "playerId": "0e577096-0b13-441d-b087-cc49cb55cfe2",
@@ -343,7 +343,7 @@
       "mixedLosses": 0,
       "genderWins": 10,
       "genderLosses": 4,
-      "ranking": 20
+      "ranking": 21
     },
     {
       "playerId": "1872d8d8-f958-4747-af3a-443d5f88a1c3",
@@ -412,7 +412,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 8,
-      "ranking": 119
+      "ranking": 118
     },
     {
       "playerId": "1a45849d-879b-40a2-a0df-ec262414d1c3",
@@ -458,7 +458,7 @@
       "mixedLosses": 0,
       "genderWins": 10,
       "genderLosses": 3,
-      "ranking": 25
+      "ranking": 26
     },
     {
       "playerId": "1c13f01f-aeb7-45db-9faf-a6567d22bb81",
@@ -619,7 +619,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 1,
-      "ranking": 30
+      "ranking": 31
     },
     {
       "playerId": "259fc7aa-7e69-4830-87d8-b9a758ec7fda",
@@ -849,7 +849,7 @@
       "mixedLosses": 0,
       "genderWins": 4,
       "genderLosses": 8,
-      "ranking": 124
+      "ranking": 123
     },
     {
       "playerId": "2fda2042-6613-42f8-ad93-c3cff9a58f3e",
@@ -872,7 +872,7 @@
       "mixedLosses": 0,
       "genderWins": 7,
       "genderLosses": 14,
-      "ranking": 121
+      "ranking": 120
     },
     {
       "playerId": "30ecad69-b82a-45aa-94c5-f0f7869a0d12",
@@ -918,7 +918,7 @@
       "mixedLosses": 0,
       "genderWins": 6,
       "genderLosses": 2,
-      "ranking": 19
+      "ranking": 20
     },
     {
       "playerId": "37355d05-aa6b-42d5-a4a2-874c8774bb5d",
@@ -999,18 +999,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 8,
+      "wins": 7,
       "losses": 13,
-      "gamesPlayed": 21,
-      "pointsWon": 364,
-      "totalPointsAgainst": 406,
+      "gamesPlayed": 20,
+      "pointsWon": 343,
+      "totalPointsAgainst": 392,
       "clutchWins": 3,
       "clutchLosses": 3,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 8,
+      "genderWins": 7,
       "genderLosses": 13,
-      "ranking": 118
+      "ranking": 124
     },
     {
       "playerId": "3bdfa83e-2025-4441-b347-fade413a4179",
@@ -1056,7 +1056,7 @@
       "mixedLosses": 0,
       "genderWins": 10,
       "genderLosses": 5,
-      "ranking": 29
+      "ranking": 30
     },
     {
       "playerId": "41e02aef-d06c-4fda-87a1-61d609cec74f",
@@ -1194,7 +1194,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 9,
-      "ranking": 123
+      "ranking": 122
     },
     {
       "playerId": "4572bf15-1066-42b7-ae74-94d6175b1b96",
@@ -1217,7 +1217,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 1,
-      "ranking": 27
+      "ranking": 28
     },
     {
       "playerId": "45ea05c6-ef48-4b0a-9f71-a640be038d08",
@@ -1424,7 +1424,7 @@
       "mixedLosses": 0,
       "genderWins": 8,
       "genderLosses": 6,
-      "ranking": 65
+      "ranking": 66
     },
     {
       "playerId": "5142be9e-adb4-4f40-8632-1f6daa6d824b",
@@ -1539,7 +1539,7 @@
       "mixedLosses": 0,
       "genderWins": 12,
       "genderLosses": 9,
-      "ranking": 66
+      "ranking": 65
     },
     {
       "playerId": "5a15e437-7769-4d60-bd0c-b6c48176289c",
@@ -1861,7 +1861,7 @@
       "mixedLosses": 0,
       "genderWins": 7,
       "genderLosses": 14,
-      "ranking": 122
+      "ranking": 121
     },
     {
       "playerId": "6aa4b196-23d0-4070-8825-2b1d4b80395d",
@@ -1953,7 +1953,7 @@
       "mixedLosses": 0,
       "genderWins": 13,
       "genderLosses": 6,
-      "ranking": 35
+      "ranking": 36
     },
     {
       "playerId": "6e92db16-8465-411e-bc3f-935badc74f47",
@@ -1976,7 +1976,7 @@
       "mixedLosses": 0,
       "genderWins": 10,
       "genderLosses": 4,
-      "ranking": 22
+      "ranking": 23
     },
     {
       "playerId": "6f1df3a0-bfc7-4d3b-a5f5-0ee9f40da488",
@@ -2367,7 +2367,7 @@
       "mixedLosses": 0,
       "genderWins": 16,
       "genderLosses": 8,
-      "ranking": 33
+      "ranking": 34
     },
     {
       "playerId": "80138d68-a74a-4f8c-aea1-7d31e682efa8",
@@ -2712,7 +2712,7 @@
       "mixedLosses": 0,
       "genderWins": 9,
       "genderLosses": 3,
-      "ranking": 21
+      "ranking": 22
     },
     {
       "playerId": "9a26eab9-96be-45e1-b380-2845a0e8e668",
@@ -2873,7 +2873,7 @@
       "mixedLosses": 0,
       "genderWins": 11,
       "genderLosses": 3,
-      "ranking": 17
+      "ranking": 18
     },
     {
       "playerId": "a4176c65-8252-4eee-b2cb-28b8b7f1f036",
@@ -2896,7 +2896,7 @@
       "mixedLosses": 0,
       "genderWins": 10,
       "genderLosses": 5,
-      "ranking": 32
+      "ranking": 33
     },
     {
       "playerId": "a432d3e0-17c2-4741-a4b2-7f72b7a81a5f",
@@ -2919,7 +2919,7 @@
       "mixedLosses": 0,
       "genderWins": 14,
       "genderLosses": 6,
-      "ranking": 34
+      "ranking": 35
     },
     {
       "playerId": "accc50ff-13a1-4349-9c6f-b725f2486931",
@@ -2988,7 +2988,7 @@
       "mixedLosses": 0,
       "genderWins": 11,
       "genderLosses": 6,
-      "ranking": 31
+      "ranking": 32
     },
     {
       "playerId": "aeaef27d-01b3-4fb2-91f3-4be8c7602aa3",
@@ -3586,7 +3586,7 @@
       "mixedLosses": 0,
       "genderWins": 5,
       "genderLosses": 1,
-      "ranking": 23
+      "ranking": 24
     },
     {
       "playerId": "dae921b5-d9da-47cb-9f22-0b6863940dd5",
@@ -3805,18 +3805,18 @@
       "isSub": false,
       "teamId": "842429da-28de-4fd8-af66-21557ba9fcf0",
       "teamName": "Pickleball HQ",
-      "wins": 5,
+      "wins": 6,
       "losses": 2,
-      "gamesPlayed": 7,
-      "pointsWon": 139,
-      "totalPointsAgainst": 116,
+      "gamesPlayed": 8,
+      "pointsWon": 160,
+      "totalPointsAgainst": 130,
       "clutchWins": 1,
       "clutchLosses": 1,
       "mixedWins": 0,
       "mixedLosses": 0,
-      "genderWins": 5,
+      "genderWins": 6,
       "genderLosses": 2,
-      "ranking": 36
+      "ranking": 17
     },
     {
       "playerId": "e8b51e9c-3814-42e1-8413-2c1734514ea1",
@@ -3977,7 +3977,7 @@
       "mixedLosses": 0,
       "genderWins": 15,
       "genderLosses": 5,
-      "ranking": 26
+      "ranking": 27
     },
     {
       "playerId": "f1012c67-b6ba-4270-8d7a-53a9aa34b7df",
@@ -4023,7 +4023,7 @@
       "mixedLosses": 0,
       "genderWins": 4,
       "genderLosses": 10,
-      "ranking": 120
+      "ranking": 119
     },
     {
       "playerId": "f902ef24-02e2-46ed-a636-7b347d91e387",
