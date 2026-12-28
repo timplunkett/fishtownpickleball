@@ -45,7 +45,7 @@ window.DUPR_RATINGS = {
  "8e010bbd-7dae-4dca-88cf-58f7d51b88a1": {"rating":3.07,"numericId":6196819642,"provisional":false},
  "9c3be52c-f139-4b47-bbd6-4a8b3da0aaca": {"rating":3.998,"numericId":7124822128,"provisional":false},
  "9d510d8c-d719-4546-acb3-d5d42ce6457b": {"rating":3.235,"numericId":5165933452,"provisional":false},
- "9d917e85-4861-459e-91f1-9906b08d8159": {"rating":3.737,"numericId":4428305685,"provisional":false},
+ "9d917e85-4861-459e-91f1-9906b08d8159": {"rating":3.889,"numericId":4428305685,"provisional":false},
  "9daed7c5-8f54-4d25-9fd2-05b66b27c589": {"rating":3.417,"numericId":7270569397,"provisional":false},
  "a68e22ff-587e-4b81-8045-cb0a6fafdaf0": {"rating":3.587,"numericId":8384488269,"provisional":false},
  "a6bb5bf6-2c0d-44b2-a1f7-85b6ba25bc8a": {"rating":3.595,"numericId":7725570131,"provisional":false},
