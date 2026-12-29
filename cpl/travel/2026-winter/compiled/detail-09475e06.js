@@ -46,11 +46,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.8,
+    "rating": 1.9,
     "confidence": 36,
-    "rank": 12,
+    "rank": 11,
     "ratingGames": 6,
-    "strengthOfPartners": 0.3,
+    "strengthOfPartners": 0.4,
     "strengthOfOpponents": -0.9
    }
   ],
@@ -295,7 +295,7 @@
     "label": "2",
     "rating": 0.3,
     "confidence": 39,
-    "rank": 36,
+    "rank": 37,
     "ratingGames": 7,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -1.1
@@ -383,9 +383,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.2,
+    "rating": -0.1,
     "confidence": 37,
-    "rank": 46,
+    "rank": 45,
     "ratingGames": 6,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": -1.3
@@ -531,7 +531,7 @@
     "label": "2",
     "rating": 1.7,
     "confidence": 35,
-    "rank": 14,
+    "rank": 15,
     "ratingGames": 6,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0
@@ -625,7 +625,7 @@
     "pid": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
     "name": "Addy Aquino",
     "n": 3,
-    "synergy": 2
+    "synergy": 2.1
    },
    {
     "pid": "c7d6417a-1519-48bd-831a-58e1714d70a9",
@@ -1269,9 +1269,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.1,
+    "rating": 1.2,
     "confidence": 39,
-    "rank": 19,
+    "rank": 16,
     "ratingGames": 7,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0
@@ -1354,7 +1354,7 @@
     "label": "1",
     "rating": 1.2,
     "confidence": 27,
-    "rank": 18,
+    "rank": 19,
     "ratingGames": 4,
     "strengthOfPartners": 1.7,
     "strengthOfOpponents": 0.3
@@ -1365,7 +1365,7 @@
     "label": "2",
     "rating": 1.8,
     "confidence": 49,
-    "rank": 11,
+    "rank": 12,
     "ratingGames": 10,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0
@@ -1463,7 +1463,7 @@
     "confidence": 58,
     "rank": 26,
     "ratingGames": 15,
-    "strengthOfPartners": 1.7,
+    "strengthOfPartners": 1.8,
     "strengthOfOpponents": 0.3
    }
   ],
@@ -1472,7 +1472,7 @@
     "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
     "name": "Maritoni Agatep",
     "n": 3,
-    "synergy": 2
+    "synergy": 2.1
    },
    {
     "pid": "c7d6417a-1519-48bd-831a-58e1714d70a9",
@@ -1568,12 +1568,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1.9,
+    "rating": -1.8,
     "confidence": 36,
     "rank": 72,
     "ratingGames": 6,
     "strengthOfPartners": 0,
-    "strengthOfOpponents": -1.5
+    "strengthOfOpponents": -1.4
    }
   ],
   "partners": []
@@ -1794,7 +1794,7 @@
     "label": "1",
     "rating": 1.2,
     "confidence": 38,
-    "rank": 16,
+    "rank": 17,
     "ratingGames": 7,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 1.3
@@ -1912,7 +1912,7 @@
     "pid": "a10029d9-c75f-4a33-98cd-6173faa99ddc",
     "name": "Elizabeth Biehl",
     "n": 4,
-    "synergy": -0.5
+    "synergy": -0.4
    }
   ]
  },
@@ -2361,7 +2361,7 @@
     "rank": 40,
     "ratingGames": 7,
     "strengthOfPartners": 0.5,
-    "strengthOfOpponents": -0.3
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": []
@@ -2457,9 +2457,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.6,
+    "rating": 1.7,
     "confidence": 39,
-    "rank": 15,
+    "rank": 14,
     "ratingGames": 7,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 1.1
@@ -2540,9 +2540,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.2,
+    "rating": 0.3,
     "confidence": 50,
-    "rank": 39,
+    "rank": 36,
     "ratingGames": 11,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": -0.7
@@ -2623,11 +2623,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.6,
+    "rating": -0.5,
     "confidence": 49,
-    "rank": 51,
+    "rank": 50,
     "ratingGames": 11,
-    "strengthOfPartners": 1.2,
+    "strengthOfPartners": 1.3,
     "strengthOfOpponents": 0.5
    }
   ],
@@ -2726,7 +2726,7 @@
     "pid": "80fbbb8f-8f4d-4a6f-bc08-925f29df32ea",
     "name": "Sarah Stangota",
     "n": 4,
-    "synergy": -0.5
+    "synergy": -0.4
    }
   ]
  },
@@ -3178,7 +3178,7 @@
     "label": "2",
     "rating": 0.3,
     "confidence": 35,
-    "rank": 37,
+    "rank": 38,
     "ratingGames": 6,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": 0.4
@@ -3351,7 +3351,7 @@
     "label": "2",
     "rating": -0.2,
     "confidence": 55,
-    "rank": 45,
+    "rank": 46,
     "ratingGames": 13,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.7
@@ -3444,7 +3444,7 @@
     "rank": 52,
     "ratingGames": 11,
     "strengthOfPartners": -0.6,
-    "strengthOfOpponents": -0.3
+    "strengthOfOpponents": -0.2
    }
   ],
   "partners": [
@@ -3537,7 +3537,7 @@
     "label": "2",
     "rating": 0.2,
     "confidence": 51,
-    "rank": 38,
+    "rank": 39,
     "ratingGames": 12,
     "strengthOfPartners": -1.1,
     "strengthOfOpponents": 0.1
@@ -4416,7 +4416,7 @@
     "rank": 75,
     "ratingGames": 7,
     "strengthOfPartners": -1,
-    "strengthOfOpponents": -1.4
+    "strengthOfOpponents": -1.3
    }
   ],
   "partners": []
@@ -4488,15 +4488,15 @@
     "rank": 51,
     "ratingGames": 8,
     "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 0.3
+    "strengthOfOpponents": 0.4
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1.6,
+    "rating": -1.5,
     "confidence": 57,
-    "rank": 68,
+    "rank": 66,
     "ratingGames": 14,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 0.7
@@ -4938,7 +4938,7 @@
     "label": "2",
     "rating": -0.6,
     "confidence": 53,
-    "rank": 50,
+    "rank": 51,
     "ratingGames": 12,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 1.1
@@ -5421,7 +5421,7 @@
     "label": "1",
     "rating": 1.2,
     "confidence": 31,
-    "rank": 17,
+    "rank": 18,
     "ratingGames": 5,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": 0.4
@@ -5443,7 +5443,7 @@
     "pid": "6997697d-b140-481f-a35f-d16f9712674f",
     "name": "Sheila Ash",
     "n": 4,
-    "synergy": -1.3
+    "synergy": -1.2
    }
   ]
  },
@@ -5533,7 +5533,7 @@
     "pid": "dd2bf155-cdc2-480c-9978-f3dbe796d749",
     "name": "Missy Fox Decker",
     "n": 4,
-    "synergy": -1.3
+    "synergy": -1.2
    }
   ]
  },
@@ -5585,7 +5585,7 @@
     "label": "2",
     "rating": -1.5,
     "confidence": 37,
-    "rank": 67,
+    "rank": 68,
     "ratingGames": 6,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.7
@@ -5740,7 +5740,7 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -2.8,
+    "rating": -2.7,
     "confidence": 32,
     "rank": 78,
     "ratingGames": 5,
@@ -5787,7 +5787,7 @@
     "label": "2",
     "rating": -1.5,
     "confidence": 37,
-    "rank": 66,
+    "rank": 67,
     "ratingGames": 6,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 1.5
