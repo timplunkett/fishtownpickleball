@@ -6808,8 +6808,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cristina Emerson",
+      "Samantha Calcutta"
      ],
      "a": [
       "Shania Bui",
@@ -6819,8 +6819,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lian Odonnell",
+      "Christina Schulz"
      ],
      "a": [
       "Thuy Le",
@@ -6830,8 +6830,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Whitney Situ",
+      "Savannah Kwan"
      ],
      "a": [
       "Helen Goh",
@@ -6841,8 +6841,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Abby Zhang",
+      "Genifer Lefkowitz"
      ],
      "a": [
       "Alexandra Pond",
@@ -6852,8 +6852,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lian Odonnell",
+      "Christina Schulz"
      ],
      "a": [
       "Shania Bui",
@@ -6863,8 +6863,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nicci Galioto",
+      "Savannah Kwan"
      ],
      "a": [
       "Thuy Le",
@@ -6878,8 +6878,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabriella Pernice",
+      "Cristina Emerson"
      ],
      "a": [
       "Jennifer Lynch",
@@ -6889,8 +6889,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Abby Zhang",
+      "Alexa Portaro"
      ],
      "a": [
       "Alexandra Pond",
@@ -6900,8 +6900,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Christina Schulz",
+      "Gabriella Pernice"
      ],
      "a": [
       "Shania Bui",
@@ -6911,8 +6911,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lian Odonnell",
+      "Cristina Emerson"
      ],
      "a": [
       "Thuy Le",
@@ -6922,8 +6922,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Whitney Situ",
+      "Nicci Galioto"
      ],
      "a": [
       "Alexandra Pond",
@@ -6933,8 +6933,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Alexa Portaro",
+      "Genifer Lefkowitz"
      ],
      "a": [
       "Pamela Toy",
@@ -6944,8 +6944,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cristina Emerson",
+      "Lian Odonnell"
      ],
      "a": [
       "Shania Bui",
@@ -6955,8 +6955,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Christina Schulz",
+      "Gabriella Pernice"
      ],
      "a": [
       "Lisa Dinh",
@@ -6970,8 +6970,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Whitney Situ",
+      "Savannah Kwan"
      ],
      "a": [
       "Jennifer Lynch",
@@ -6981,8 +6981,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Abby Zhang",
+      "Genifer Lefkowitz"
      ],
      "a": [
       "Pamela Toy",
@@ -6992,8 +6992,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Abby Zhang",
+      "Whitney Situ"
      ],
      "a": [
       "Shania Bui",
@@ -7007,8 +7007,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Genifer Lefkowitz",
+      "Savannah Kwan"
      ],
      "a": [
       "Lisa Dinh",
@@ -7018,8 +7018,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cristina Emerson",
+      "Gabriella Pernice"
      ],
      "a": [
       "Alexandra Pond",
@@ -7029,8 +7029,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Lian Odonnell",
+      "Samantha Calcutta"
      ],
      "a": [
       "Pamela Toy",
@@ -7040,8 +7040,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Abby Zhang",
+      "Christina Schulz"
      ],
      "a": [
       "Shania Bui",
@@ -7051,8 +7051,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nicci Galioto",
+      "Samantha Calcutta"
      ],
      "a": [
       "Jennifer Lynch",
@@ -7062,8 +7062,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Genifer Lefkowitz",
+      "Gabriella Pernice"
      ],
      "a": [
       "Pamela Toy",
@@ -7073,8 +7073,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Whitney Situ",
+      "Alexa Portaro"
      ],
      "a": [
       "Lisa Dinh",
@@ -7084,8 +7084,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Abby Zhang",
+      "Lian Odonnell"
      ],
      "a": [
       "Shania Bui",
@@ -7095,8 +7095,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Gabriella Pernice",
+      "Alexa Portaro"
      ],
      "a": [
       "Lisa Dinh",
@@ -7106,8 +7106,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Nicci Galioto",
+      "Savannah Kwan"
      ],
      "a": [
       "Alexandra Pond",
@@ -7121,8 +7121,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Christina Schulz",
+      "Cristina Emerson"
      ],
      "a": [
       "Thuy Le",
@@ -7132,8 +7132,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Abby Zhang",
+      "Lian Odonnell"
      ],
      "a": [
       "Jennifer Lynch",
@@ -7143,8 +7143,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Savannah Kwan",
+      "Christina Schulz"
      ],
      "a": [
       "Lisa Dinh",
@@ -7158,8 +7158,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Whitney Situ",
+      "Alexa Portaro"
      ],
      "a": [
       "Alexandra Pond",
@@ -7169,8 +7169,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Samantha Calcutta",
+      "Genifer Lefkowitz"
      ],
      "a": [
       "Thuy Le",
@@ -7941,7 +7941,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-29T19:41:48.569Z";
+  DATA.meta.asOf = "2026-12-29T22:41:45.298Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["09475e06"] = DATA;
