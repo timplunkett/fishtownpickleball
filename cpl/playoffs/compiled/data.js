@@ -51,7 +51,7 @@ window.CPL_PLAYOFFS = {
    "slug": "09475e06",
    "division": "3.5 Womens",
    "teams": 7,
-   "asOf": "2026-12-30T04:41:48.800Z",
+   "asOf": "2026-12-30T22:41:45.316Z",
    "stage": "regular",
    "regular": {"played":6,"total":30,"times":["2026-12-30T19:30:00","2027-01-06T19:00:00","2027-01-06T19:30:00","2027-01-13T19:00:00","2027-01-13T19:30:00","2027-01-20T19:00:00","2027-01-20T19:30:00","2027-01-27T19:30:00","2027-02-03T19:00:00","2027-02-03T19:30:00","2027-02-10T19:30:00","2027-02-17T19:00:00","2027-02-17T19:30:00"]},
    "leaders": [{"label":"North","teams":[{"name":"Montville","w":2,"l":0,"pw":2,"pl":0},{"name":"Premiere","w":1,"l":1,"pw":1,"pl":1},{"name":"Flemington","w":0,"l":2,"pw":0,"pl":1},{"name":"Pickleball Kingdom Tinton Falls","w":0,"l":2,"pw":0,"pl":1}]},{"label":"South","teams":[{"name":"Ballers Philly","w":1,"l":0,"pw":1,"pl":0},{"name":"Dill Dinkers Hatboro","w":1,"l":0,"pw":0,"pl":0},{"name":"Picklr Newtown","w":1,"l":1,"pw":0,"pl":1}]}]

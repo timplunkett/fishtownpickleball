@@ -2536,6 +2536,13 @@ window.DUPR_AUDIT = {
    "gender": "Female"
   },
   {
+   "name": "Jennifer Kasnadi",
+   "playerId": "43e3e482-aa27-49c2-a18f-59a7abdbc7ba",
+   "team": "Ballers Philly",
+   "slug": "09475e06",
+   "gender": "Female"
+  },
+  {
    "name": "Jennifer Kinkel",
    "playerId": "0dace2fb-e133-4556-9d90-288c0f41805a",
    "team": "Dill Dinkers Hatboro",

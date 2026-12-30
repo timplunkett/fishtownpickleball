@@ -53,7 +53,7 @@
    "diff": 38,
    "ppg": 21,
    "leagueRank": 3,
-   "rating": 2,
+   "rating": 2.1,
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": 0.5,
@@ -147,7 +147,7 @@
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": 1.3,
-   "strengthOfOpponents": -0.5,
+   "strengthOfOpponents": -0.4,
    "playerId": "d642dcb5-f300-4b91-98ac-c1b49e34bd85",
    "ratingStart": 0.3
   },
@@ -179,7 +179,7 @@
    "strengthOfPartners": 0,
    "strengthOfOpponents": -1.1,
    "playerId": "e9933537-c449-42e8-b742-0fd7e4ea8619",
-   "ratingStart": -0.1
+   "ratingStart": 0
   },
   {
    "name": "Eileen Zhang",
@@ -207,7 +207,7 @@
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": 0.1,
-   "strengthOfOpponents": -0.9,
+   "strengthOfOpponents": -0.8,
    "playerId": "a97005b1-7cac-40b0-b0c0-c4e1a359418a",
    "ratingStart": 0.5
   },
@@ -263,7 +263,7 @@
    "diff": 26,
    "ppg": 20.7,
    "leagueRank": 12,
-   "rating": 0.7,
+   "rating": 0.8,
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": 0.2,
@@ -593,7 +593,7 @@
    "diff": 6,
    "ppg": 20,
    "leagueRank": 22,
-   "rating": 1.2,
+   "rating": 1.3,
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": 0,
@@ -833,11 +833,11 @@
    "diff": 8,
    "ppg": 18.4,
    "leagueRank": 33,
-   "rating": -0.2,
+   "rating": -0.1,
    "ratingGames": 13,
    "confidence": 55,
    "strengthOfPartners": -0.7,
-   "strengthOfOpponents": -0.7,
+   "strengthOfOpponents": -0.6,
    "playerId": "80fbbb8f-8f4d-4a6f-bc08-925f29df32ea",
    "ratingStart": -0.4
   },
@@ -867,7 +867,7 @@
    "ratingGames": 5,
    "confidence": 33,
    "strengthOfPartners": 1.5,
-   "strengthOfOpponents": 0,
+   "strengthOfOpponents": 0.1,
    "playerId": "1a34ae87-9a09-4766-bdeb-dc8638846f24",
    "ratingStart": 1.8
   },
@@ -983,7 +983,7 @@
    "diff": 17,
    "ppg": 19.4,
    "leagueRank": 28,
-   "rating": 1.6,
+   "rating": 1.7,
    "ratingGames": 14,
    "confidence": 54,
    "strengthOfPartners": 0,
@@ -1016,10 +1016,10 @@
    "rating": 0.2,
    "ratingGames": 7,
    "confidence": 42,
-   "strengthOfPartners": 0.4,
+   "strengthOfPartners": 0.5,
    "strengthOfOpponents": -0.3,
    "playerId": "2d00c1a4-78ae-4fe3-9192-2622842e354d",
-   "ratingStart": -0.2
+   "ratingStart": -0.1
   },
   {
    "name": "Gabby Frieder",
@@ -1046,7 +1046,7 @@
    "rating": 0.8,
    "ratingGames": 7,
    "confidence": 40,
-   "strengthOfPartners": 0.2,
+   "strengthOfPartners": 0.3,
    "strengthOfOpponents": 0.3,
    "playerId": "b3e8de81-d69a-4912-b366-f6b66ea6dd8e",
    "ratingStart": 0.7
@@ -1109,7 +1109,7 @@
    "strengthOfPartners": -1.3,
    "strengthOfOpponents": -0.7,
    "playerId": "f1291bb6-abec-48c1-9730-68eaeead8426",
-   "ratingStart": -0.1
+   "ratingStart": 0
   },
   {
    "name": "Jess Cox",
@@ -1196,7 +1196,7 @@
    "rating": 0.8,
    "ratingGames": 15,
    "confidence": 59,
-   "strengthOfPartners": -0.2,
+   "strengthOfPartners": -0.1,
    "strengthOfOpponents": 0.8,
    "playerId": "864e4dd6-eb0d-46bf-9f15-5a9848251509",
    "ratingStart": 0.4
@@ -1287,7 +1287,7 @@
    "ratingGames": 6,
    "confidence": 34,
    "strengthOfPartners": 1.3,
-   "strengthOfOpponents": -0.5,
+   "strengthOfOpponents": -0.4,
    "playerId": "c1e41980-e98d-4208-aa10-dc04e407cf8f",
    "ratingStart": -0.4
   },
@@ -1343,7 +1343,7 @@
    "diff": -1,
    "ppg": 17.9,
    "leagueRank": 49,
-   "rating": -1.4,
+   "rating": -1.3,
    "ratingGames": 8,
    "confidence": 42,
    "strengthOfPartners": -1.2,
@@ -1466,7 +1466,7 @@
    "rating": -0.6,
    "ratingGames": 11,
    "confidence": 47,
-   "strengthOfPartners": -0.7,
+   "strengthOfPartners": -0.6,
    "strengthOfOpponents": -0.3,
    "playerId": "723a730c-06c9-4a53-9275-53e2f98cce6f",
    "ratingStart": -2
@@ -1523,7 +1523,7 @@
    "diff": -33,
    "ppg": 16.8,
    "leagueRank": 55,
-   "rating": -0.9,
+   "rating": -0.8,
    "ratingGames": 12,
    "confidence": 51,
    "strengthOfPartners": -0.2,
@@ -1703,7 +1703,7 @@
    "diff": -6,
    "ppg": 17,
    "leagueRank": 79,
-   "rating": -1,
+   "rating": -0.9,
    "ratingGames": 3,
    "confidence": 24,
    "strengthOfPartners": -0.2,
@@ -1796,7 +1796,7 @@
    "rating": 0.2,
    "ratingGames": 6,
    "confidence": 37,
-   "strengthOfPartners": -0.7,
+   "strengthOfPartners": -0.6,
    "strengthOfOpponents": 1.2,
    "playerId": "3ca41182-47cd-45bb-b242-b355681b0095",
    "ratingStart": 0.1
@@ -1826,7 +1826,7 @@
    "rating": -0.6,
    "ratingGames": 13,
    "confidence": 56,
-   "strengthOfPartners": 0.1,
+   "strengthOfPartners": 0.2,
    "strengthOfOpponents": 0,
    "playerId": "57f76666-8731-4408-9e83-fbab3d007fae",
    "ratingStart": 1
@@ -2093,7 +2093,7 @@
    "diff": -39,
    "ppg": 16.1,
    "leagueRank": 73,
-   "rating": -1.3,
+   "rating": -1.2,
    "ratingGames": 12,
    "confidence": 53,
    "strengthOfPartners": 0.6,
@@ -2153,7 +2153,7 @@
    "diff": -41,
    "ppg": 17.2,
    "leagueRank": 74,
-   "rating": -2.8,
+   "rating": -2.7,
    "ratingGames": 13,
    "confidence": 55,
    "strengthOfPartners": 0.2,
@@ -2186,7 +2186,7 @@
    "rating": -1.2,
    "ratingGames": 13,
    "confidence": 54,
-   "strengthOfPartners": -0.1,
+   "strengthOfPartners": 0,
    "strengthOfOpponents": 0.8,
    "playerId": "07767191-9167-4314-973d-3798ae6265a9",
    "ratingStart": -0.3
@@ -2279,7 +2279,7 @@
    "strengthOfPartners": -0.3,
    "strengthOfOpponents": 0.2,
    "playerId": "6997697d-b140-481f-a35f-d16f9712674f",
-   "ratingStart": -0.1
+   "ratingStart": 0
   },
   {
    "name": "Virginia Kenny",
@@ -2307,7 +2307,7 @@
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": -0.1,
-   "strengthOfOpponents": 0.6,
+   "strengthOfOpponents": 0.7,
    "playerId": "92deb15a-86c4-4f82-8e0e-d95f7bb6cb68",
    "ratingStart": -0.4
   },
@@ -2366,7 +2366,7 @@
    "rating": -1.1,
    "ratingGames": 7,
    "confidence": 39,
-   "strengthOfPartners": -1.2,
+   "strengthOfPartners": -1.1,
    "strengthOfOpponents": 0.6,
    "playerId": "fa858fcb-0eed-4ab9-94ea-efec4132e791",
    "ratingStart": 0.1
@@ -2421,13 +2421,42 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 107,
+   "leagueRank": 108,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
    "strengthOfPartners": null,
    "strengthOfOpponents": null,
    "playerId": "1c8ac03f-c618-46c4-bed2-c8391c4e1028"
+  },
+  {
+   "name": "Jennifer Kasnadi",
+   "gender": "Female",
+   "team": "Ballers Philly",
+   "matches": 0,
+   "outsideSub": false,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 93,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "43e3e482-aa27-49c2-a18f-59a7abdbc7ba"
   },
   {
    "name": "Marie Chen",
@@ -2508,7 +2537,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 101,
+   "leagueRank": 102,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2537,7 +2566,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 108,
+   "leagueRank": 109,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2566,7 +2595,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 93,
+   "leagueRank": 94,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2595,7 +2624,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 104,
+   "leagueRank": 105,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2624,7 +2653,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 103,
+   "leagueRank": 104,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2653,7 +2682,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 96,
+   "leagueRank": 97,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2682,7 +2711,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 100,
+   "leagueRank": 101,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2740,7 +2769,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 97,
+   "leagueRank": 98,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2769,7 +2798,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 106,
+   "leagueRank": 107,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2798,7 +2827,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 99,
+   "leagueRank": 100,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2856,7 +2885,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 102,
+   "leagueRank": 103,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2885,7 +2914,7 @@
    "winPct": 0,
    "diff": 0,
    "ppg": 0,
-   "leagueRank": 95,
+   "leagueRank": 96,
    "rating": null,
    "ratingGames": 0,
    "confidence": 0,
@@ -2918,10 +2947,10 @@
    "rating": -2.8,
    "ratingGames": 5,
    "confidence": 32,
-   "strengthOfPartners": -1.8,
+   "strengthOfPartners": -1.7,
    "strengthOfOpponents": -0.6,
    "playerId": "0d736ba1-d552-490a-a21c-8aa58bec268e",
-   "ratingStart": -1
+   "ratingStart": -0.9
   },
   {
    "name": "Alina Allakhveranova",
@@ -3289,6 +3318,19 @@
    "bId": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c"
   },
   {
+   "a": "Sarah Law",
+   "b": "Maritoni Agatep",
+   "team": "Montville",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 0.7,
+   "avgActual": 5.7,
+   "avgExpected": 4.1,
+   "aId": "b0666637-423b-42ed-b2a4-02a6d12164c2",
+   "bId": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c"
+  },
+  {
    "a": "Whitney Situ",
    "b": "Savannah Kwan",
    "team": "Premiere",
@@ -3302,42 +3344,29 @@
    "bId": "723a730c-06c9-4a53-9275-53e2f98cce6f"
   },
   {
-   "a": "Maureen Dazzo",
-   "b": "Tammy Dragon",
-   "team": "Flemington",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": 0.6,
-   "avgActual": -0.3,
-   "avgExpected": -1.7,
-   "aId": "4b63ffb6-e7b0-4c73-a2d7-529284e5ecf0",
-   "bId": "f4a55eec-b8bb-4826-ba80-aba2c6d91f1f"
-  },
-  {
-   "a": "Sarah Law",
-   "b": "Maritoni Agatep",
-   "team": "Montville",
-   "n": 3,
-   "w": 2,
-   "l": 1,
-   "synergy": 0.6,
-   "avgActual": 5.7,
-   "avgExpected": 4.2,
-   "aId": "b0666637-423b-42ed-b2a4-02a6d12164c2",
-   "bId": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c"
-  },
-  {
    "a": "Christine Ziegler",
    "b": "Tammy Dragon",
    "team": "Flemington",
    "n": 3,
    "w": 1,
    "l": 2,
-   "synergy": 0.5,
+   "synergy": 0.6,
    "avgActual": 0,
    "avgExpected": -1.3,
    "aId": "63946930-2dca-489e-8158-028722c045f5",
+   "bId": "f4a55eec-b8bb-4826-ba80-aba2c6d91f1f"
+  },
+  {
+   "a": "Maureen Dazzo",
+   "b": "Tammy Dragon",
+   "team": "Flemington",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": 0.5,
+   "avgActual": -0.3,
+   "avgExpected": -1.6,
+   "aId": "4b63ffb6-e7b0-4c73-a2d7-529284e5ecf0",
    "bId": "f4a55eec-b8bb-4826-ba80-aba2c6d91f1f"
   },
   {
@@ -3347,9 +3376,9 @@
    "n": 3,
    "w": 1,
    "l": 2,
-   "synergy": 0.2,
+   "synergy": 0.3,
    "avgActual": -3.7,
-   "avgExpected": -4.2,
+   "avgExpected": -4.3,
    "aId": "261fdcb3-6c64-4111-ab1b-92c21d2863bd",
    "bId": "947cf956-08c0-44d2-9bae-2458fd24c9d0"
   },
@@ -3362,7 +3391,7 @@
    "l": 1,
    "synergy": 0.2,
    "avgActual": 3.3,
-   "avgExpected": 2.8,
+   "avgExpected": 2.9,
    "aId": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
    "bId": "f4a55eec-b8bb-4826-ba80-aba2c6d91f1f"
   },
@@ -3388,22 +3417,9 @@
    "l": 1,
    "synergy": 0.2,
    "avgActual": 1.7,
-   "avgExpected": 1.2,
+   "avgExpected": 1.3,
    "aId": "b93c7239-a974-467a-991e-b49159902fcf",
    "bId": "e5286531-2721-41b9-b79b-c5476d7fb1cb"
-  },
-  {
-   "a": "Maureen Dazzo",
-   "b": "Mary Brashier",
-   "team": "Flemington",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": 0,
-   "avgActual": -1.7,
-   "avgExpected": -1.6,
-   "aId": "4b63ffb6-e7b0-4c73-a2d7-529284e5ecf0",
-   "bId": "8fb87112-3824-4d16-96d1-3f4abcb2ae45"
   },
   {
    "a": "Alyssa Krenek",
@@ -3412,11 +3428,24 @@
    "n": 4,
    "w": 1,
    "l": 3,
-   "synergy": 0,
+   "synergy": 0.1,
    "avgActual": -0.2,
-   "avgExpected": -0.3,
+   "avgExpected": -0.4,
    "aId": "7a8e232f-7cb0-409f-ab0a-75c274ad2727",
    "bId": "d644942e-27c4-4785-ae52-0d5714545ee8"
+  },
+  {
+   "a": "Maureen Dazzo",
+   "b": "Mary Brashier",
+   "team": "Flemington",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": -0.1,
+   "avgActual": -1.7,
+   "avgExpected": -1.4,
+   "aId": "4b63ffb6-e7b0-4c73-a2d7-529284e5ecf0",
+   "bId": "8fb87112-3824-4d16-96d1-3f4abcb2ae45"
   },
   {
    "a": "Susan M Fett",
@@ -3440,7 +3469,7 @@
    "l": 1,
    "synergy": -0.2,
    "avgActual": 1.3,
-   "avgExpected": 1.9,
+   "avgExpected": 1.8,
    "aId": "57f76666-8731-4408-9e83-fbab3d007fae",
    "bId": "643d57f1-e4de-431d-b486-01fcc266501f"
   },
@@ -3458,17 +3487,17 @@
    "bId": "d644942e-27c4-4785-ae52-0d5714545ee8"
   },
   {
-   "a": "Sarah Stangota",
-   "b": "Elizabeth Biehl",
-   "team": "Flemington",
+   "a": "Virginie Boutin",
+   "b": "Lori Wild",
+   "team": "Picklr Newtown",
    "n": 4,
-   "w": 2,
-   "l": 2,
+   "w": 1,
+   "l": 3,
    "synergy": -0.4,
-   "avgActual": -1.5,
-   "avgExpected": -0.6,
-   "aId": "80fbbb8f-8f4d-4a6f-bc08-925f29df32ea",
-   "bId": "a10029d9-c75f-4a33-98cd-6173faa99ddc"
+   "avgActual": -2,
+   "avgExpected": -1.2,
+   "aId": "a5bd8b40-0fdc-4a92-b452-d0fe555d2abf",
+   "bId": "b1066a81-7537-4512-939d-5acbf11ef9aa"
   },
   {
    "a": "Addy Aquino",
@@ -3484,17 +3513,30 @@
    "bId": "c7d6417a-1519-48bd-831a-58e1714d70a9"
   },
   {
-   "a": "Virginie Boutin",
-   "b": "Lori Wild",
-   "team": "Picklr Newtown",
+   "a": "Sarah Stangota",
+   "b": "Elizabeth Biehl",
+   "team": "Flemington",
    "n": 4,
-   "w": 1,
-   "l": 3,
+   "w": 2,
+   "l": 2,
    "synergy": -0.5,
-   "avgActual": -2,
-   "avgExpected": -1.1,
-   "aId": "a5bd8b40-0fdc-4a92-b452-d0fe555d2abf",
-   "bId": "b1066a81-7537-4512-939d-5acbf11ef9aa"
+   "avgActual": -1.5,
+   "avgExpected": -0.6,
+   "aId": "80fbbb8f-8f4d-4a6f-bc08-925f29df32ea",
+   "bId": "a10029d9-c75f-4a33-98cd-6173faa99ddc"
+  },
+  {
+   "a": "Karen Kelly",
+   "b": "Susan Belanger",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "n": 3,
+   "w": 1,
+   "l": 2,
+   "synergy": -0.8,
+   "avgActual": -3.7,
+   "avgExpected": -1.7,
+   "aId": "07767191-9167-4314-973d-3798ae6265a9",
+   "bId": "864e4dd6-eb0d-46bf-9f15-5a9848251509"
   },
   {
    "a": "Dina Perrella",
@@ -3510,19 +3552,6 @@
    "bId": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c"
   },
   {
-   "a": "Karen Kelly",
-   "b": "Susan Belanger",
-   "team": "Pickleball Kingdom Tinton Falls",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": -0.9,
-   "avgActual": -3.7,
-   "avgExpected": -1.7,
-   "aId": "07767191-9167-4314-973d-3798ae6265a9",
-   "bId": "864e4dd6-eb0d-46bf-9f15-5a9848251509"
-  },
-  {
    "a": "Sheila Ash",
    "b": "Missy Fox Decker",
    "team": "Picklr Newtown",
@@ -3531,7 +3560,7 @@
    "l": 4,
    "synergy": -1.2,
    "avgActual": -6.7,
-   "avgExpected": -4.2,
+   "avgExpected": -4.3,
    "aId": "6997697d-b140-481f-a35f-d16f9712674f",
    "bId": "dd2bf155-cdc2-480c-9978-f3dbe796d749"
   },
@@ -3570,7 +3599,7 @@
    "l": 3,
    "synergy": -2.3,
    "avgActual": -6.7,
-   "avgExpected": -1.3,
+   "avgExpected": -1.4,
    "aId": "63946930-2dca-489e-8158-028722c045f5",
    "bId": "643d57f1-e4de-431d-b486-01fcc266501f"
   }
@@ -6835,11 +6864,7 @@
      ],
      "a": [
       "Helen Goh",
-      ""
-     ],
-     "aSub": [
-      0,
-      1
+      "Jennifer Kasnadi"
      ]
     },
     {
@@ -6931,11 +6956,7 @@
      ],
      "a": [
       "Alexandra Pond",
-      ""
-     ],
-     "aSub": [
-      0,
-      1
+      "Jennifer Kasnadi"
      ]
     },
     {
@@ -6994,11 +7015,7 @@
      ],
      "a": [
       "Pamela Toy",
-      ""
-     ],
-     "aSub": [
-      0,
-      1
+      "Jennifer Kasnadi"
      ]
     },
     {
@@ -7024,11 +7041,7 @@
      ],
      "a": [
       "Lisa Dinh",
-      ""
-     ],
-     "aSub": [
-      0,
-      1
+      "Jennifer Kasnadi"
      ]
     },
     {
@@ -7072,11 +7085,7 @@
      ],
      "a": [
       "Jennifer Lynch",
-      ""
-     ],
-     "aSub": [
-      0,
-      1
+      "Jennifer Kasnadi"
      ]
     },
     {
@@ -7146,11 +7155,7 @@
      ],
      "a": [
       "Thuy Le",
-      ""
-     ],
-     "aSub": [
-      0,
-      1
+      "Jennifer Kasnadi"
      ]
     },
     {
@@ -7161,11 +7166,7 @@
      ],
      "a": [
       "Jennifer Lynch",
-      ""
-     ],
-     "aSub": [
-      0,
-      1
+      "Jennifer Kasnadi"
      ]
     },
     {
@@ -7962,7 +7963,7 @@
   "matchesPlayed": 6,
   "provisionalMatches": 0,
   "weeks": "1-2",
-  "totalPlayers": 100,
+  "totalPlayers": 101,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -8032,7 +8033,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-30T04:41:48.800Z";
+  DATA.meta.asOf = "2026-12-30T22:41:45.316Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["09475e06"] = DATA;
