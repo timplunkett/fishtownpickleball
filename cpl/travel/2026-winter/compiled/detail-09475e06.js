@@ -46,11 +46,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.9,
+    "rating": 1.8,
     "confidence": 36,
-    "rank": 11,
+    "rank": 12,
     "ratingGames": 6,
-    "strengthOfPartners": 0.4,
+    "strengthOfPartners": 0.3,
     "strengthOfOpponents": -0.9
    }
   ],
@@ -138,7 +138,7 @@
     "label": "1",
     "rating": 2.6,
     "confidence": 36,
-    "rank": 4,
+    "rank": 3,
     "ratingGames": 6,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": -0.3
@@ -192,9 +192,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.1,
+    "rating": -0.2,
     "confidence": 40,
-    "rank": 44,
+    "rank": 45,
     "ratingGames": 7,
     "strengthOfPartners": 1.5,
     "strengthOfOpponents": -1
@@ -295,7 +295,7 @@
     "label": "2",
     "rating": 0.3,
     "confidence": 39,
-    "rank": 37,
+    "rank": 36,
     "ratingGames": 7,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -1.1
@@ -383,9 +383,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.1,
+    "rating": -0.2,
     "confidence": 37,
-    "rank": 45,
+    "rank": 46,
     "ratingGames": 6,
     "strengthOfPartners": 0.3,
     "strengthOfOpponents": -1.3
@@ -523,7 +523,7 @@
     "rank": 10,
     "ratingGames": 6,
     "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.3
+    "strengthOfOpponents": 0.2
    },
    {
     "week": 2,
@@ -531,7 +531,7 @@
     "label": "2",
     "rating": 1.7,
     "confidence": 35,
-    "rank": 15,
+    "rank": 14,
     "ratingGames": 6,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": 0
@@ -605,7 +605,7 @@
     "confidence": 38,
     "rank": 7,
     "ratingGames": 7,
-    "strengthOfPartners": 1.2,
+    "strengthOfPartners": 1.1,
     "strengthOfOpponents": -0.5
    },
    {
@@ -625,7 +625,7 @@
     "pid": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
     "name": "Addy Aquino",
     "n": 3,
-    "synergy": 2.1
+    "synergy": 2
    },
    {
     "pid": "c7d6417a-1519-48bd-831a-58e1714d70a9",
@@ -637,7 +637,7 @@
     "pid": "b0666637-423b-42ed-b2a4-02a6d12164c2",
     "name": "Sarah Law",
     "n": 3,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
     "pid": "4c4297a1-6537-482c-aeee-beb3aa5c3eb1",
@@ -811,9 +811,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 2.6,
+    "rating": 2.5,
     "confidence": 40,
-    "rank": 3,
+    "rank": 4,
     "ratingGames": 7,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": -0.3
@@ -822,7 +822,7 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 2.5,
+    "rating": 2.4,
     "confidence": 56,
     "rank": 7,
     "ratingGames": 13,
@@ -835,7 +835,7 @@
     "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
     "name": "Maritoni Agatep",
     "n": 3,
-    "synergy": 0.6
+    "synergy": 0.7
    },
    {
     "pid": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
@@ -909,7 +909,7 @@
     "label": "1",
     "rating": 0.1,
     "confidence": 35,
-    "rank": 36,
+    "rank": 35,
     "ratingGames": 6,
     "strengthOfPartners": 1.3,
     "strengthOfOpponents": -0.3
@@ -923,7 +923,7 @@
     "rank": 30,
     "ratingGames": 12,
     "strengthOfPartners": 1.2,
-    "strengthOfOpponents": -0.3
+    "strengthOfOpponents": -0.4
    }
   ],
   "partners": [
@@ -1020,7 +1020,7 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.2,
+    "rating": 1.1,
     "confidence": 54,
     "rank": 24,
     "ratingGames": 12,
@@ -1173,7 +1173,7 @@
     "rank": 5,
     "ratingGames": 7,
     "strengthOfPartners": -0.1,
-    "strengthOfOpponents": 0
+    "strengthOfOpponents": -0.1
    },
    {
     "week": 2,
@@ -1269,9 +1269,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 1.2,
+    "rating": 1.1,
     "confidence": 39,
-    "rank": 16,
+    "rank": 19,
     "ratingGames": 7,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0
@@ -1284,7 +1284,7 @@
     "confidence": 40,
     "rank": 21,
     "ratingGames": 7,
-    "strengthOfPartners": 0.1,
+    "strengthOfPartners": 0,
     "strengthOfOpponents": 0.2
    }
   ],
@@ -1354,7 +1354,7 @@
     "label": "1",
     "rating": 1.2,
     "confidence": 27,
-    "rank": 19,
+    "rank": 18,
     "ratingGames": 4,
     "strengthOfPartners": 1.7,
     "strengthOfOpponents": 0.3
@@ -1365,7 +1365,7 @@
     "label": "2",
     "rating": 1.8,
     "confidence": 49,
-    "rank": 12,
+    "rank": 11,
     "ratingGames": 10,
     "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0
@@ -1463,7 +1463,7 @@
     "confidence": 58,
     "rank": 26,
     "ratingGames": 15,
-    "strengthOfPartners": 1.8,
+    "strengthOfPartners": 1.7,
     "strengthOfOpponents": 0.3
    }
   ],
@@ -1472,7 +1472,7 @@
     "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
     "name": "Maritoni Agatep",
     "n": 3,
-    "synergy": 2.1
+    "synergy": 2
    },
    {
     "pid": "c7d6417a-1519-48bd-831a-58e1714d70a9",
@@ -1568,12 +1568,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1.8,
+    "rating": -1.9,
     "confidence": 36,
     "rank": 72,
     "ratingGames": 6,
     "strengthOfPartners": 0,
-    "strengthOfOpponents": -1.4
+    "strengthOfOpponents": -1.5
    }
   ],
   "partners": []
@@ -1615,7 +1615,7 @@
     "label": "1",
     "rating": -1,
     "confidence": 36,
-    "rank": 46,
+    "rank": 45,
     "ratingGames": 6,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": -0.4
@@ -1711,7 +1711,7 @@
     "confidence": 57,
     "rank": 18,
     "ratingGames": 14,
-    "strengthOfPartners": 0.9,
+    "strengthOfPartners": 0.8,
     "strengthOfOpponents": 0.3
    }
   ],
@@ -1794,7 +1794,7 @@
     "label": "1",
     "rating": 1.2,
     "confidence": 38,
-    "rank": 17,
+    "rank": 16,
     "ratingGames": 7,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 1.3
@@ -1890,10 +1890,10 @@
     "label": "1",
     "rating": 0.3,
     "confidence": 35,
-    "rank": 30,
+    "rank": 29,
     "ratingGames": 7,
     "strengthOfPartners": -0.4,
-    "strengthOfOpponents": -0.8
+    "strengthOfOpponents": -0.9
    },
    {
     "week": 2,
@@ -1912,7 +1912,7 @@
     "pid": "a10029d9-c75f-4a33-98cd-6173faa99ddc",
     "name": "Elizabeth Biehl",
     "n": 4,
-    "synergy": -0.4
+    "synergy": -0.5
    }
   ]
  },
@@ -1955,14 +1955,14 @@
     "confidence": 32,
     "rank": 15,
     "ratingGames": 5,
-    "strengthOfPartners": 1.4,
+    "strengthOfPartners": 1.3,
     "strengthOfOpponents": 0.2
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.2,
+    "rating": 1.1,
     "confidence": 33,
     "rank": 25,
     "ratingGames": 5,
@@ -2034,9 +2034,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.3,
+    "rating": 0.2,
     "confidence": 32,
-    "rank": 31,
+    "rank": 33,
     "ratingGames": 5,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.2
@@ -2045,9 +2045,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.7,
+    "rating": -0.8,
     "confidence": 53,
-    "rank": 54,
+    "rank": 56,
     "ratingGames": 12,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 0
@@ -2058,7 +2058,7 @@
     "pid": "261fdcb3-6c64-4111-ab1b-92c21d2863bd",
     "name": "Ina Shuaipi",
     "n": 3,
-    "synergy": 0.2
+    "synergy": 0.3
    }
   ]
  },
@@ -2208,7 +2208,7 @@
     "confidence": 39,
     "rank": 3,
     "ratingGames": 7,
-    "strengthOfPartners": -0.4,
+    "strengthOfPartners": -0.5,
     "strengthOfOpponents": 0.6
    }
   ],
@@ -2347,9 +2347,9 @@
     "label": "1",
     "rating": 0.2,
     "confidence": 41,
-    "rank": 33,
+    "rank": 32,
     "ratingGames": 7,
-    "strengthOfPartners": 0.5,
+    "strengthOfPartners": 0.4,
     "strengthOfOpponents": -0.2
    },
    {
@@ -2361,7 +2361,7 @@
     "rank": 40,
     "ratingGames": 7,
     "strengthOfPartners": 0.5,
-    "strengthOfOpponents": -0.2
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": []
@@ -2457,9 +2457,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.7,
+    "rating": 1.6,
     "confidence": 39,
-    "rank": 14,
+    "rank": 15,
     "ratingGames": 7,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 1.1
@@ -2531,7 +2531,7 @@
     "label": "1",
     "rating": 0.3,
     "confidence": 31,
-    "rank": 32,
+    "rank": 30,
     "ratingGames": 5,
     "strengthOfPartners": -0.7,
     "strengthOfOpponents": -0.2
@@ -2540,9 +2540,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 0.3,
+    "rating": 0.2,
     "confidence": 50,
-    "rank": 36,
+    "rank": 39,
     "ratingGames": 11,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": -0.7
@@ -2612,22 +2612,22 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.4,
+    "rating": 0.3,
     "confidence": 25,
-    "rank": 28,
+    "rank": 31,
     "ratingGames": 4,
     "strengthOfPartners": 1.4,
-    "strengthOfOpponents": 0.2
+    "strengthOfOpponents": 0.1
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.5,
+    "rating": -0.6,
     "confidence": 49,
     "rank": 50,
     "ratingGames": 11,
-    "strengthOfPartners": 1.3,
+    "strengthOfPartners": 1.2,
     "strengthOfOpponents": 0.5
    }
   ],
@@ -2702,11 +2702,11 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.4,
+    "rating": 0.3,
     "confidence": 38,
     "rank": 27,
     "ratingGames": 7,
-    "strengthOfPartners": 0.3,
+    "strengthOfPartners": 0.2,
     "strengthOfOpponents": -0.2
    },
    {
@@ -2726,7 +2726,7 @@
     "pid": "80fbbb8f-8f4d-4a6f-bc08-925f29df32ea",
     "name": "Sarah Stangota",
     "n": 4,
-    "synergy": -0.4
+    "synergy": -0.5
    }
   ]
  },
@@ -2909,14 +2909,14 @@
   ],
   "partners": [
    {
-    "pid": "4b63ffb6-e7b0-4c73-a2d7-529284e5ecf0",
-    "name": "Maureen Dazzo",
-    "n": 3,
-    "synergy": 0.5
-   },
-   {
     "pid": "63946930-2dca-489e-8158-028722c045f5",
     "name": "Christine Ziegler",
+    "n": 3,
+    "synergy": 0.6
+   },
+   {
+    "pid": "4b63ffb6-e7b0-4c73-a2d7-529284e5ecf0",
+    "name": "Maureen Dazzo",
     "n": 3,
     "synergy": 0.5
    },
@@ -2968,7 +2968,7 @@
     "rank": 28,
     "ratingGames": 6,
     "strengthOfPartners": 0,
-    "strengthOfOpponents": 0.2
+    "strengthOfOpponents": 0.1
    }
   ],
   "partners": []
@@ -3010,10 +3010,10 @@
     "label": "1",
     "rating": -0.7,
     "confidence": 31,
-    "rank": 44,
+    "rank": 43,
     "ratingGames": 6,
     "strengthOfPartners": 1.3,
-    "strengthOfOpponents": -0.2
+    "strengthOfOpponents": -0.3
    },
    {
     "week": 2,
@@ -3068,7 +3068,7 @@
     "confidence": 34,
     "rank": 17,
     "ratingGames": 6,
-    "strengthOfPartners": 0.5,
+    "strengthOfPartners": 0.4,
     "strengthOfOpponents": 1.1
    }
   ],
@@ -3125,7 +3125,7 @@
     "rank": 65,
     "ratingGames": 8,
     "strengthOfPartners": -1.2,
-    "strengthOfOpponents": -1.4
+    "strengthOfOpponents": -1.5
    }
   ],
   "partners": []
@@ -3178,10 +3178,10 @@
     "label": "2",
     "rating": 0.3,
     "confidence": 35,
-    "rank": 38,
+    "rank": 37,
     "ratingGames": 6,
     "strengthOfPartners": 0.3,
-    "strengthOfOpponents": 0.4
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": []
@@ -3252,7 +3252,7 @@
     "confidence": 43,
     "rank": 22,
     "ratingGames": 8,
-    "strengthOfPartners": -0.3,
+    "strengthOfPartners": -0.4,
     "strengthOfOpponents": 0.8
    },
    {
@@ -3343,7 +3343,7 @@
     "rank": 38,
     "ratingGames": 7,
     "strengthOfPartners": 0.4,
-    "strengthOfOpponents": 1.2
+    "strengthOfOpponents": 1.1
    },
    {
     "week": 2,
@@ -3351,9 +3351,9 @@
     "label": "2",
     "rating": -0.2,
     "confidence": 55,
-    "rank": 46,
+    "rank": 44,
     "ratingGames": 13,
-    "strengthOfPartners": 0.8,
+    "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.7
    }
   ],
@@ -3441,10 +3441,10 @@
     "label": "2",
     "rating": -0.6,
     "confidence": 47,
-    "rank": 52,
+    "rank": 51,
     "ratingGames": 11,
     "strengthOfPartners": -0.6,
-    "strengthOfOpponents": -0.2
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": [
@@ -3537,10 +3537,10 @@
     "label": "2",
     "rating": 0.2,
     "confidence": 51,
-    "rank": 39,
+    "rank": 38,
     "ratingGames": 12,
     "strengthOfPartners": -1.1,
-    "strengthOfOpponents": 0.1
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -3614,12 +3614,12 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.2,
+    "rating": 0.1,
     "confidence": 35,
-    "rank": 35,
+    "rank": 36,
     "ratingGames": 6,
     "strengthOfPartners": 0.8,
-    "strengthOfOpponents": 0.5
+    "strengthOfOpponents": 0.4
    },
    {
     "week": 2,
@@ -3683,7 +3683,7 @@
     "label": "2",
     "rating": -1.6,
     "confidence": 32,
-    "rank": 71,
+    "rank": 70,
     "ratingGames": 5,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": -0.2
@@ -3809,7 +3809,7 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.2,
+    "rating": 0.1,
     "confidence": 38,
     "rank": 34,
     "ratingGames": 7,
@@ -3910,7 +3910,7 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -2.1,
+    "rating": -2.2,
     "confidence": 57,
     "rank": 73,
     "ratingGames": 14,
@@ -3923,7 +3923,7 @@
     "pid": "f4a55eec-b8bb-4826-ba80-aba2c6d91f1f",
     "name": "Tammy Dragon",
     "n": 3,
-    "synergy": 0.5
+    "synergy": 0.6
    },
    {
     "pid": "643d57f1-e4de-431d-b486-01fcc266501f",
@@ -3970,7 +3970,7 @@
     "label": "2",
     "rating": -3.4,
     "confidence": 36,
-    "rank": 81,
+    "rank": 80,
     "ratingGames": 6,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": -1.7
@@ -4085,9 +4085,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.6,
+    "rating": -0.7,
     "confidence": 30,
-    "rank": 43,
+    "rank": 44,
     "ratingGames": 5,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": 1.8
@@ -4096,11 +4096,11 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.6,
+    "rating": -0.7,
     "confidence": 44,
     "rank": 53,
     "ratingGames": 9,
-    "strengthOfPartners": -0.7,
+    "strengthOfPartners": -0.8,
     "strengthOfOpponents": -0.2
    }
   ],
@@ -4150,7 +4150,7 @@
     "label": "2",
     "rating": -0.7,
     "confidence": 34,
-    "rank": 55,
+    "rank": 54,
     "ratingGames": 6,
     "strengthOfPartners": -1.7,
     "strengthOfOpponents": -0.2
@@ -4198,7 +4198,7 @@
     "rank": 41,
     "ratingGames": 6,
     "strengthOfPartners": -0.6,
-    "strengthOfOpponents": 1.3
+    "strengthOfOpponents": 1.2
    }
   ],
   "partners": []
@@ -4267,7 +4267,7 @@
     "label": "1",
     "rating": 0.3,
     "confidence": 36,
-    "rank": 29,
+    "rank": 28,
     "ratingGames": 6,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": -0.2
@@ -4276,12 +4276,12 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.5,
+    "rating": -0.6,
     "confidence": 56,
     "rank": 48,
     "ratingGames": 13,
     "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 0.1
+    "strengthOfOpponents": 0
    }
   ],
   "partners": [
@@ -4368,10 +4368,10 @@
     "label": "2",
     "rating": -0.8,
     "confidence": 55,
-    "rank": 56,
+    "rank": 55,
     "ratingGames": 13,
     "strengthOfPartners": 0.8,
-    "strengthOfOpponents": 0.6
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -4416,7 +4416,7 @@
     "rank": 75,
     "ratingGames": 7,
     "strengthOfPartners": -1,
-    "strengthOfOpponents": -1.3
+    "strengthOfOpponents": -1.4
    }
   ],
   "partners": []
@@ -4487,19 +4487,19 @@
     "confidence": 42,
     "rank": 51,
     "ratingGames": 8,
-    "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 0.4
+    "strengthOfPartners": 0.1,
+    "strengthOfOpponents": 0.3
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1.5,
+    "rating": -1.6,
     "confidence": 57,
-    "rank": 66,
+    "rank": 68,
     "ratingGames": 14,
     "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 0.7
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": []
@@ -4566,9 +4566,9 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -0.9,
+    "rating": -1,
     "confidence": 33,
-    "rank": 45,
+    "rank": 46,
     "ratingGames": 6,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": 0.8
@@ -4763,9 +4763,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -3.4,
+    "rating": -3.5,
     "confidence": 49,
-    "rank": 80,
+    "rank": 82,
     "ratingGames": 11,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": -1.4
@@ -4859,7 +4859,7 @@
     "pid": "947cf956-08c0-44d2-9bae-2458fd24c9d0",
     "name": "Esha Gajjar",
     "n": 3,
-    "synergy": 0.2
+    "synergy": 0.3
    }
   ]
  },
@@ -4930,15 +4930,15 @@
     "rank": 42,
     "ratingGames": 6,
     "strengthOfPartners": 0.6,
-    "strengthOfOpponents": 0.8
+    "strengthOfOpponents": 0.7
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.6,
+    "rating": -0.7,
     "confidence": 53,
-    "rank": 51,
+    "rank": 52,
     "ratingGames": 12,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 1.1
@@ -5109,7 +5109,7 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.5,
+    "rating": -0.6,
     "confidence": 53,
     "rank": 49,
     "ratingGames": 12,
@@ -5289,7 +5289,7 @@
     "rank": 40,
     "ratingGames": 7,
     "strengthOfPartners": -0.4,
-    "strengthOfOpponents": 0.6
+    "strengthOfOpponents": 0.5
    },
    {
     "week": 2,
@@ -5347,9 +5347,9 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1.6,
+    "rating": -1.7,
     "confidence": 33,
-    "rank": 70,
+    "rank": 71,
     "ratingGames": 5,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": 0
@@ -5421,7 +5421,7 @@
     "label": "1",
     "rating": 1.2,
     "confidence": 31,
-    "rank": 18,
+    "rank": 17,
     "ratingGames": 5,
     "strengthOfPartners": -1.3,
     "strengthOfOpponents": 0.4
@@ -5434,7 +5434,7 @@
     "confidence": 48,
     "rank": 42,
     "ratingGames": 10,
-    "strengthOfPartners": -1.9,
+    "strengthOfPartners": -2,
     "strengthOfOpponents": 0.3
    }
   ],
@@ -5513,14 +5513,14 @@
     "confidence": 32,
     "rank": 59,
     "ratingGames": 5,
-    "strengthOfPartners": 0.1,
+    "strengthOfPartners": 0,
     "strengthOfOpponents": 0.7
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -2.1,
+    "rating": -2.2,
     "confidence": 49,
     "rank": 74,
     "ratingGames": 10,
@@ -5585,7 +5585,7 @@
     "label": "2",
     "rating": -1.5,
     "confidence": 37,
-    "rank": 68,
+    "rank": 67,
     "ratingGames": 6,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": 0.7
@@ -5630,7 +5630,7 @@
     "label": "2",
     "rating": -3.4,
     "confidence": 35,
-    "rank": 82,
+    "rank": 81,
     "ratingGames": 6,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": -0.2
@@ -5677,7 +5677,7 @@
     "confidence": 39,
     "rank": 48,
     "ratingGames": 7,
-    "strengthOfPartners": -1.3,
+    "strengthOfPartners": -1.4,
     "strengthOfOpponents": 0.6
    },
    {
@@ -5689,7 +5689,7 @@
     "rank": 62,
     "ratingGames": 7,
     "strengthOfPartners": -1.1,
-    "strengthOfOpponents": 0.7
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": []
@@ -5740,7 +5740,7 @@
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -2.7,
+    "rating": -2.8,
     "confidence": 32,
     "rank": 78,
     "ratingGames": 5,
@@ -5787,7 +5787,7 @@
     "label": "2",
     "rating": -1.5,
     "confidence": 37,
-    "rank": 67,
+    "rank": 66,
     "ratingGames": 6,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 1.5

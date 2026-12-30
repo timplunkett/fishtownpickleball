@@ -23,10 +23,10 @@
    "diff": 41,
    "ppg": 21,
    "leagueRank": 2,
-   "rating": 1.9,
+   "rating": 1.8,
    "ratingGames": 6,
    "confidence": 36,
-   "strengthOfPartners": 0.4,
+   "strengthOfPartners": 0.3,
    "strengthOfOpponents": -0.9,
    "playerId": "cc4dfaac-afe0-4769-874a-e5209bad2e8a",
    "ratingStart": -0.3
@@ -113,7 +113,7 @@
    "diff": 32,
    "ppg": 21,
    "leagueRank": 4,
-   "rating": -0.1,
+   "rating": -0.2,
    "ratingGames": 7,
    "confidence": 40,
    "strengthOfPartners": 1.5,
@@ -149,7 +149,7 @@
    "strengthOfPartners": 1.3,
    "strengthOfOpponents": -0.4,
    "playerId": "d642dcb5-f300-4b91-98ac-c1b49e34bd85",
-   "ratingStart": 0.4
+   "ratingStart": 0.3
   },
   {
    "name": "Minjel Shah",
@@ -209,7 +209,7 @@
    "strengthOfPartners": 0.1,
    "strengthOfOpponents": -0.8,
    "playerId": "a97005b1-7cac-40b0-b0c0-c4e1a359418a",
-   "ratingStart": 0.6
+   "ratingStart": 0.5
   },
   {
    "name": "Lisa Dinh",
@@ -233,7 +233,7 @@
    "diff": 35,
    "ppg": 19.3,
    "leagueRank": 10,
-   "rating": -0.1,
+   "rating": -0.2,
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": 0.3,
@@ -413,7 +413,7 @@
    "diff": 47,
    "ppg": 19.2,
    "leagueRank": 16,
-   "rating": 2.5,
+   "rating": 2.4,
    "ratingGames": 13,
    "confidence": 56,
    "strengthOfPartners": 1.2,
@@ -447,7 +447,7 @@
    "ratingGames": 12,
    "confidence": 53,
    "strengthOfPartners": 1.2,
-   "strengthOfOpponents": -0.3,
+   "strengthOfOpponents": -0.4,
    "playerId": "c7d6417a-1519-48bd-831a-58e1714d70a9",
    "ratingStart": 0.3
   },
@@ -473,7 +473,7 @@
    "diff": 31,
    "ppg": 20,
    "leagueRank": 17,
-   "rating": 1.2,
+   "rating": 1.1,
    "ratingGames": 12,
    "confidence": 54,
    "strengthOfPartners": 1.1,
@@ -569,7 +569,7 @@
    "strengthOfPartners": 0.1,
    "strengthOfOpponents": 0.9,
    "playerId": "a638c75c-2426-422e-bd89-87df0a1a92eb",
-   "ratingStart": 1.2
+   "ratingStart": 1.1
   },
   {
    "name": "Jennifer Minehan",
@@ -596,10 +596,10 @@
    "rating": 1.3,
    "ratingGames": 7,
    "confidence": 40,
-   "strengthOfPartners": 0.1,
+   "strengthOfPartners": 0,
    "strengthOfOpponents": 0.2,
    "playerId": "e379e47b-dcde-4adb-8cc6-76e5660c457e",
-   "ratingStart": 1.4
+   "ratingStart": 1.3
   },
   {
    "name": "Vilayvanh Sysounthone",
@@ -656,7 +656,7 @@
    "rating": 1,
    "ratingGames": 15,
    "confidence": 58,
-   "strengthOfPartners": 1.8,
+   "strengthOfPartners": 1.7,
    "strengthOfOpponents": 0.3,
    "playerId": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
    "ratingStart": 1.3
@@ -713,13 +713,13 @@
    "diff": 8,
    "ppg": 20.2,
    "leagueRank": 24,
-   "rating": -1.8,
+   "rating": -1.9,
    "ratingGames": 6,
    "confidence": 36,
    "strengthOfPartners": 0,
-   "strengthOfOpponents": -1.4,
+   "strengthOfOpponents": -1.5,
    "playerId": "53a2fafe-37e7-4673-ae8d-a6c36cf06003",
-   "ratingStart": -2
+   "ratingStart": -2.1
   },
   {
    "name": "Tatiana Gaban",
@@ -749,7 +749,7 @@
    "strengthOfPartners": 1.3,
    "strengthOfOpponents": -0.2,
    "playerId": "bfbefe4a-fa83-4446-9693-067b414321a5",
-   "ratingStart": -0.4
+   "ratingStart": -0.5
   },
   {
    "name": "Susan M Fett",
@@ -776,7 +776,7 @@
    "rating": 1.4,
    "ratingGames": 14,
    "confidence": 57,
-   "strengthOfPartners": 0.9,
+   "strengthOfPartners": 0.8,
    "strengthOfOpponents": 0.3,
    "playerId": "91857142-d537-4b98-bbc2-481129371949",
    "ratingStart": 1.9
@@ -863,7 +863,7 @@
    "diff": 7,
    "ppg": 18.8,
    "leagueRank": 31,
-   "rating": 1.2,
+   "rating": 1.1,
    "ratingGames": 5,
    "confidence": 33,
    "strengthOfPartners": 1.5,
@@ -893,7 +893,7 @@
    "diff": -14,
    "ppg": 17.8,
    "leagueRank": 40,
-   "rating": -0.7,
+   "rating": -0.8,
    "ratingGames": 12,
    "confidence": 53,
    "strengthOfPartners": -0.3,
@@ -929,7 +929,7 @@
    "strengthOfPartners": -1,
    "strengthOfOpponents": -0.7,
    "playerId": "643d57f1-e4de-431d-b486-01fcc266501f",
-   "ratingStart": -0.2
+   "ratingStart": -0.3
   },
   {
    "name": "Cj Pineda",
@@ -956,7 +956,7 @@
    "rating": 3,
    "ratingGames": 7,
    "confidence": 39,
-   "strengthOfPartners": -0.4,
+   "strengthOfPartners": -0.5,
    "strengthOfOpponents": 0.6,
    "playerId": "ac5e76e4-8200-438e-b915-ee397f9af45c",
    "ratingStart": 1.4
@@ -989,7 +989,7 @@
    "strengthOfPartners": 0,
    "strengthOfOpponents": 0.4,
    "playerId": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
-   "ratingStart": 1.2
+   "ratingStart": 1.1
   },
   {
    "name": "Vanessa Rhoades",
@@ -1017,7 +1017,7 @@
    "ratingGames": 7,
    "confidence": 42,
    "strengthOfPartners": 0.5,
-   "strengthOfOpponents": -0.2,
+   "strengthOfOpponents": -0.3,
    "playerId": "2d00c1a4-78ae-4fe3-9192-2622842e354d",
    "ratingStart": -0.1
   },
@@ -1073,7 +1073,7 @@
    "diff": -4,
    "ppg": 18.4,
    "leagueRank": 32,
-   "rating": 1.7,
+   "rating": 1.6,
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": -0.4,
@@ -1103,7 +1103,7 @@
    "diff": 6,
    "ppg": 19,
    "leagueRank": 29,
-   "rating": 0.3,
+   "rating": 0.2,
    "ratingGames": 11,
    "confidence": 50,
    "strengthOfPartners": -1.3,
@@ -1133,13 +1133,13 @@
    "diff": -3,
    "ppg": 18.8,
    "leagueRank": 43,
-   "rating": -0.5,
+   "rating": -0.6,
    "ratingGames": 11,
    "confidence": 49,
-   "strengthOfPartners": 1.3,
+   "strengthOfPartners": 1.2,
    "strengthOfOpponents": 0.5,
    "playerId": "e8a46252-99c1-405e-857c-d52d9550717a",
-   "ratingStart": -0.5
+   "ratingStart": -0.6
   },
   {
    "name": "Elizabeth Biehl",
@@ -1169,7 +1169,7 @@
    "strengthOfPartners": -0.3,
    "strengthOfOpponents": -0.2,
    "playerId": "a10029d9-c75f-4a33-98cd-6173faa99ddc",
-   "ratingStart": 0.4
+   "ratingStart": 0.3
   },
   {
    "name": "Susan Belanger",
@@ -1199,7 +1199,7 @@
    "strengthOfPartners": -0.1,
    "strengthOfOpponents": 0.8,
    "playerId": "864e4dd6-eb0d-46bf-9f15-5a9848251509",
-   "ratingStart": 0.5
+   "ratingStart": 0.4
   },
   {
    "name": "Tammy Dragon",
@@ -1257,7 +1257,7 @@
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": 0,
-   "strengthOfOpponents": 0.2,
+   "strengthOfOpponents": 0.1,
    "playerId": "85643f89-6cfc-4c76-8d09-0f0e4869a9dc",
    "ratingStart": 0.2
   },
@@ -1316,7 +1316,7 @@
    "rating": 1.5,
    "ratingGames": 6,
    "confidence": 34,
-   "strengthOfPartners": 0.5,
+   "strengthOfPartners": 0.4,
    "strengthOfOpponents": 1.1,
    "playerId": "4a8f48fe-ce0b-4fce-9cbe-08cc6fa96bfb",
    "ratingStart": 1.2
@@ -1347,9 +1347,9 @@
    "ratingGames": 8,
    "confidence": 42,
    "strengthOfPartners": -1.2,
-   "strengthOfOpponents": -1.4,
+   "strengthOfOpponents": -1.5,
    "playerId": "b3448785-cc93-4aed-9940-a4cc2e7a66d9",
-   "ratingStart": -0.8
+   "ratingStart": -0.9
   },
   {
    "name": "Marina Mounelasy",
@@ -1377,9 +1377,9 @@
    "ratingGames": 6,
    "confidence": 35,
    "strengthOfPartners": 0.3,
-   "strengthOfOpponents": 0.4,
+   "strengthOfOpponents": 0.3,
    "playerId": "8a8e0b35-1b88-44c9-914d-643787dc3ccd",
-   "ratingStart": 0.9
+   "ratingStart": 0.8
   },
   {
    "name": "Sally Webb",
@@ -1436,7 +1436,7 @@
    "rating": -0.2,
    "ratingGames": 13,
    "confidence": 55,
-   "strengthOfPartners": 0.8,
+   "strengthOfPartners": 0.7,
    "strengthOfOpponents": 0.7,
    "playerId": "f74b8c41-058d-42b1-9e6b-a67cd0b65e91",
    "ratingStart": -0.2
@@ -1467,7 +1467,7 @@
    "ratingGames": 11,
    "confidence": 47,
    "strengthOfPartners": -0.6,
-   "strengthOfOpponents": -0.2,
+   "strengthOfOpponents": -0.3,
    "playerId": "723a730c-06c9-4a53-9275-53e2f98cce6f",
    "ratingStart": -2
   },
@@ -1497,7 +1497,7 @@
    "ratingGames": 12,
    "confidence": 51,
    "strengthOfPartners": -1.1,
-   "strengthOfOpponents": 0.1,
+   "strengthOfOpponents": 0,
    "playerId": "a5bd8b40-0fdc-4a92-b452-d0fe555d2abf",
    "ratingStart": -0.3
   },
@@ -1643,7 +1643,7 @@
    "diff": -25,
    "ppg": 17.3,
    "leagueRank": 60,
-   "rating": -2.1,
+   "rating": -2.2,
    "ratingGames": 14,
    "confidence": 57,
    "strengthOfPartners": 0.5,
@@ -1733,10 +1733,10 @@
    "diff": -11,
    "ppg": 17.6,
    "leagueRank": 56,
-   "rating": -0.6,
+   "rating": -0.7,
    "ratingGames": 9,
    "confidence": 44,
-   "strengthOfPartners": -0.7,
+   "strengthOfPartners": -0.8,
    "strengthOfOpponents": -0.2,
    "playerId": "13c4d5cf-50d3-4156-95a0-aa4c45c19e20",
    "ratingStart": -0.5
@@ -1797,7 +1797,7 @@
    "ratingGames": 6,
    "confidence": 37,
    "strengthOfPartners": -0.6,
-   "strengthOfOpponents": 1.3,
+   "strengthOfOpponents": 1.2,
    "playerId": "3ca41182-47cd-45bb-b242-b355681b0095",
    "ratingStart": 0.1
   },
@@ -1823,11 +1823,11 @@
    "diff": -19,
    "ppg": 18,
    "leagueRank": 62,
-   "rating": -0.5,
+   "rating": -0.6,
    "ratingGames": 13,
    "confidence": 56,
    "strengthOfPartners": 0.2,
-   "strengthOfOpponents": 0.1,
+   "strengthOfOpponents": 0,
    "playerId": "57f76666-8731-4408-9e83-fbab3d007fae",
    "ratingStart": 1
   },
@@ -1857,9 +1857,9 @@
    "ratingGames": 13,
    "confidence": 55,
    "strengthOfPartners": 0.8,
-   "strengthOfOpponents": 0.6,
+   "strengthOfOpponents": 0.5,
    "playerId": "7fbaae89-bf6e-441a-b713-9b1db817dc5c",
-   "ratingStart": -0.1
+   "ratingStart": -0.2
   },
   {
    "name": "Vy Conghuyen",
@@ -1887,7 +1887,7 @@
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": -1,
-   "strengthOfOpponents": -1.3,
+   "strengthOfOpponents": -1.4,
    "playerId": "eada38ef-6a83-46be-bd30-0293173fe5ed",
    "ratingStart": -2
   },
@@ -1913,11 +1913,11 @@
    "diff": -41,
    "ppg": 17.1,
    "leagueRank": 64,
-   "rating": -1.5,
+   "rating": -1.6,
    "ratingGames": 14,
    "confidence": 57,
    "strengthOfPartners": 0.2,
-   "strengthOfOpponents": 0.7,
+   "strengthOfOpponents": 0.6,
    "playerId": "818811e5-0eb6-4611-8ac3-f65c10316305",
    "ratingStart": -1.1
   },
@@ -2003,7 +2003,7 @@
    "diff": -30,
    "ppg": 16.7,
    "leagueRank": 66,
-   "rating": -3.4,
+   "rating": -3.5,
    "ratingGames": 11,
    "confidence": 49,
    "strengthOfPartners": -0.8,
@@ -2063,13 +2063,13 @@
    "diff": -33,
    "ppg": 17,
    "leagueRank": 65,
-   "rating": -0.6,
+   "rating": -0.7,
    "ratingGames": 12,
    "confidence": 53,
    "strengthOfPartners": 0.4,
    "strengthOfOpponents": 1.1,
    "playerId": "148bddd6-0d6a-468a-903d-84ba2da82239",
-   "ratingStart": -0.1
+   "ratingStart": -0.2
   },
   {
    "name": "Genifer Lefkowitz",
@@ -2123,7 +2123,7 @@
    "diff": -45,
    "ppg": 16.3,
    "leagueRank": 72,
-   "rating": -0.5,
+   "rating": -0.6,
    "ratingGames": 12,
    "confidence": 53,
    "strengthOfPartners": -0.5,
@@ -2189,7 +2189,7 @@
    "strengthOfPartners": 0,
    "strengthOfOpponents": 0.8,
    "playerId": "07767191-9167-4314-973d-3798ae6265a9",
-   "ratingStart": -0.2
+   "ratingStart": -0.3
   },
   {
    "name": "Jacqueline Ho",
@@ -2213,13 +2213,13 @@
    "diff": -20,
    "ppg": 16.6,
    "leagueRank": 71,
-   "rating": -1.6,
+   "rating": -1.7,
    "ratingGames": 5,
    "confidence": 33,
    "strengthOfPartners": -1.3,
    "strengthOfOpponents": 0,
    "playerId": "7317ce16-29ce-4976-ae0f-e8af7440ec7b",
-   "ratingStart": -0.9
+   "ratingStart": -1
   },
   {
    "name": "Missy Fox Decker",
@@ -2246,7 +2246,7 @@
    "rating": 0.1,
    "ratingGames": 10,
    "confidence": 48,
-   "strengthOfPartners": -1.9,
+   "strengthOfPartners": -2,
    "strengthOfOpponents": 0.3,
    "playerId": "dd2bf155-cdc2-480c-9978-f3dbe796d749",
    "ratingStart": 1
@@ -2273,7 +2273,7 @@
    "diff": -46,
    "ppg": 16,
    "leagueRank": 75,
-   "rating": -2.1,
+   "rating": -2.2,
    "ratingGames": 10,
    "confidence": 49,
    "strengthOfPartners": -0.3,
@@ -2309,7 +2309,7 @@
    "strengthOfPartners": -0.1,
    "strengthOfOpponents": 0.7,
    "playerId": "92deb15a-86c4-4f82-8e0e-d95f7bb6cb68",
-   "ratingStart": -0.3
+   "ratingStart": -0.4
   },
   {
    "name": "Margo Langer",
@@ -2367,7 +2367,7 @@
    "ratingGames": 7,
    "confidence": 39,
    "strengthOfPartners": -1.1,
-   "strengthOfOpponents": 0.7,
+   "strengthOfOpponents": 0.6,
    "playerId": "fa858fcb-0eed-4ab9-94ea-efec4132e791",
    "ratingStart": 0.1
   },
@@ -2807,6 +2807,35 @@
    "playerId": "04e63587-956f-4c32-8ee3-4f255aad446c"
   },
   {
+   "name": "Kelsey Miller",
+   "gender": "Female",
+   "team": "Pickleball Kingdom Tinton Falls",
+   "matches": 0,
+   "outsideSub": true,
+   "isCaptain": false,
+   "gamesPlayed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pointsWon": 0,
+   "totalPointsAgainst": 0,
+   "mixedWins": 0,
+   "mixedLosses": 0,
+   "genderWins": 0,
+   "genderLosses": 0,
+   "clutchWins": 0,
+   "clutchLosses": 0,
+   "winPct": 0,
+   "diff": 0,
+   "ppg": 0,
+   "leagueRank": 100,
+   "rating": null,
+   "ratingGames": 0,
+   "confidence": 0,
+   "strengthOfPartners": null,
+   "strengthOfOpponents": null,
+   "playerId": "218e6e5d-e016-4509-9642-c40f2304d76b"
+  },
+  {
    "name": "Thuy Heng",
    "gender": "Female",
    "team": "Ballers Philly",
@@ -2915,7 +2944,7 @@
    "diff": -31,
    "ppg": 14.8,
    "leagueRank": 81,
-   "rating": -2.7,
+   "rating": -2.8,
    "ratingGames": 5,
    "confidence": 32,
    "strengthOfPartners": -1.7,
@@ -2995,7 +3024,7 @@
    "gl": 20,
    "diff": 149,
    "gameDiff": 24,
-   "power": 1.3,
+   "power": 1.2,
    "powerRank": 1,
    "pod": 1,
    "reportedPod": "North",
@@ -3206,22 +3235,9 @@
    "l": 0,
    "synergy": 2.6,
    "avgActual": 8,
-   "avgExpected": 2.7,
+   "avgExpected": 2.8,
    "aId": "494a4911-1fdd-4d1f-b8e4-3f60f0d9afc7",
    "bId": "e5286531-2721-41b9-b79b-c5476d7fb1cb"
-  },
-  {
-   "a": "Addy Aquino",
-   "b": "Maritoni Agatep",
-   "team": "Montville",
-   "n": 3,
-   "w": 3,
-   "l": 0,
-   "synergy": 2.1,
-   "avgActual": 8.7,
-   "avgExpected": 3.9,
-   "aId": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
-   "bId": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c"
   },
   {
    "a": "Sally Webb",
@@ -3235,6 +3251,19 @@
    "avgExpected": -0.9,
    "aId": "3f572d6d-ebf9-407f-a3e0-999a7b995802",
    "bId": "864e4dd6-eb0d-46bf-9f15-5a9848251509"
+  },
+  {
+   "a": "Addy Aquino",
+   "b": "Maritoni Agatep",
+   "team": "Montville",
+   "n": 3,
+   "w": 3,
+   "l": 0,
+   "synergy": 2,
+   "avgActual": 8.7,
+   "avgExpected": 3.9,
+   "aId": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
+   "bId": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c"
   },
   {
    "a": "Susan M Fett",
@@ -3258,7 +3287,7 @@
    "l": 2,
    "synergy": 1,
    "avgActual": 2.8,
-   "avgExpected": 0.8,
+   "avgExpected": 0.7,
    "aId": "13c4d5cf-50d3-4156-95a0-aa4c45c19e20",
    "bId": "723a730c-06c9-4a53-9275-53e2f98cce6f"
   },
@@ -3271,7 +3300,7 @@
    "l": 0,
    "synergy": 0.9,
    "avgActual": 4.3,
-   "avgExpected": 2.1,
+   "avgExpected": 2.2,
    "aId": "e5286531-2721-41b9-b79b-c5476d7fb1cb",
    "bId": "f74b8c41-058d-42b1-9e6b-a67cd0b65e91"
   },
@@ -3289,6 +3318,19 @@
    "bId": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c"
   },
   {
+   "a": "Sarah Law",
+   "b": "Maritoni Agatep",
+   "team": "Montville",
+   "n": 3,
+   "w": 2,
+   "l": 1,
+   "synergy": 0.7,
+   "avgActual": 5.7,
+   "avgExpected": 4.1,
+   "aId": "b0666637-423b-42ed-b2a4-02a6d12164c2",
+   "bId": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c"
+  },
+  {
    "a": "Whitney Situ",
    "b": "Savannah Kwan",
    "team": "Premiere",
@@ -3297,22 +3339,22 @@
    "l": 2,
    "synergy": 0.7,
    "avgActual": 0.3,
-   "avgExpected": -1.1,
+   "avgExpected": -1.2,
    "aId": "35d708f3-cc15-44a3-9195-60137e836e26",
    "bId": "723a730c-06c9-4a53-9275-53e2f98cce6f"
   },
   {
-   "a": "Sarah Law",
-   "b": "Maritoni Agatep",
-   "team": "Montville",
+   "a": "Christine Ziegler",
+   "b": "Tammy Dragon",
+   "team": "Flemington",
    "n": 3,
-   "w": 2,
-   "l": 1,
+   "w": 1,
+   "l": 2,
    "synergy": 0.6,
-   "avgActual": 5.7,
-   "avgExpected": 4.2,
-   "aId": "b0666637-423b-42ed-b2a4-02a6d12164c2",
-   "bId": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c"
+   "avgActual": 0,
+   "avgExpected": -1.3,
+   "aId": "63946930-2dca-489e-8158-028722c045f5",
+   "bId": "f4a55eec-b8bb-4826-ba80-aba2c6d91f1f"
   },
   {
    "a": "Maureen Dazzo",
@@ -3328,28 +3370,15 @@
    "bId": "f4a55eec-b8bb-4826-ba80-aba2c6d91f1f"
   },
   {
-   "a": "Christine Ziegler",
-   "b": "Tammy Dragon",
-   "team": "Flemington",
-   "n": 3,
-   "w": 1,
-   "l": 2,
-   "synergy": 0.5,
-   "avgActual": 0,
-   "avgExpected": -1.2,
-   "aId": "63946930-2dca-489e-8158-028722c045f5",
-   "bId": "f4a55eec-b8bb-4826-ba80-aba2c6d91f1f"
-  },
-  {
    "a": "Ina Shuaipi",
    "b": "Esha Gajjar",
    "team": "Picklr Newtown",
    "n": 3,
    "w": 1,
    "l": 2,
-   "synergy": 0.2,
+   "synergy": 0.3,
    "avgActual": -3.7,
-   "avgExpected": -4.2,
+   "avgExpected": -4.3,
    "aId": "261fdcb3-6c64-4111-ab1b-92c21d2863bd",
    "bId": "947cf956-08c0-44d2-9bae-2458fd24c9d0"
   },
@@ -3362,7 +3391,7 @@
    "l": 1,
    "synergy": 0.2,
    "avgActual": 3.3,
-   "avgExpected": 2.8,
+   "avgExpected": 2.9,
    "aId": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
    "bId": "f4a55eec-b8bb-4826-ba80-aba2c6d91f1f"
   },
@@ -3375,7 +3404,7 @@
    "l": 1,
    "synergy": 0.2,
    "avgActual": 3,
-   "avgExpected": 2.5,
+   "avgExpected": 2.4,
    "aId": "4c4297a1-6537-482c-aeee-beb3aa5c3eb1",
    "bId": "c7d6417a-1519-48bd-831a-58e1714d70a9"
   },
@@ -3401,7 +3430,7 @@
    "l": 3,
    "synergy": 0.1,
    "avgActual": -0.2,
-   "avgExpected": -0.5,
+   "avgExpected": -0.4,
    "aId": "7a8e232f-7cb0-409f-ab0a-75c274ad2727",
    "bId": "d644942e-27c4-4785-ae52-0d5714545ee8"
   },
@@ -3471,19 +3500,6 @@
    "bId": "b1066a81-7537-4512-939d-5acbf11ef9aa"
   },
   {
-   "a": "Sarah Stangota",
-   "b": "Elizabeth Biehl",
-   "team": "Flemington",
-   "n": 4,
-   "w": 2,
-   "l": 2,
-   "synergy": -0.4,
-   "avgActual": -1.5,
-   "avgExpected": -0.6,
-   "aId": "80fbbb8f-8f4d-4a6f-bc08-925f29df32ea",
-   "bId": "a10029d9-c75f-4a33-98cd-6173faa99ddc"
-  },
-  {
    "a": "Addy Aquino",
    "b": "Carmina Lasam",
    "team": "Montville",
@@ -3495,6 +3511,19 @@
    "avgExpected": 2.5,
    "aId": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
    "bId": "c7d6417a-1519-48bd-831a-58e1714d70a9"
+  },
+  {
+   "a": "Sarah Stangota",
+   "b": "Elizabeth Biehl",
+   "team": "Flemington",
+   "n": 4,
+   "w": 2,
+   "l": 2,
+   "synergy": -0.5,
+   "avgActual": -1.5,
+   "avgExpected": -0.6,
+   "aId": "80fbbb8f-8f4d-4a6f-bc08-925f29df32ea",
+   "bId": "a10029d9-c75f-4a33-98cd-6173faa99ddc"
   },
   {
    "a": "Karen Kelly",
@@ -3518,7 +3547,7 @@
    "l": 1,
    "synergy": -0.8,
    "avgActual": 1.3,
-   "avgExpected": 3.3,
+   "avgExpected": 3.2,
    "aId": "4c4297a1-6537-482c-aeee-beb3aa5c3eb1",
    "bId": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c"
   },
@@ -3531,7 +3560,7 @@
    "l": 4,
    "synergy": -1.2,
    "avgActual": -6.7,
-   "avgExpected": -4.2,
+   "avgExpected": -4.3,
    "aId": "6997697d-b140-481f-a35f-d16f9712674f",
    "bId": "dd2bf155-cdc2-480c-9978-f3dbe796d749"
   },
@@ -3570,7 +3599,7 @@
    "l": 3,
    "synergy": -2.3,
    "avgActual": -6.7,
-   "avgExpected": -1.3,
+   "avgExpected": -1.4,
    "aId": "63946930-2dca-489e-8158-028722c045f5",
    "bId": "643d57f1-e4de-431d-b486-01fcc266501f"
   }
@@ -6374,8 +6403,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marie Chen",
+      "Vilayvanh Sysounthone"
      ],
      "a": [
       "Gabby Frieder",
@@ -6389,8 +6418,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maritoni Agatep",
+      "Addy Aquino"
      ],
      "a": [
       "Jessica Leggett",
@@ -6404,8 +6433,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Carmina Lasam",
+      "Jess Cox"
      ],
      "a": [
       "Jennifer Minehan",
@@ -6415,8 +6444,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ronnie Kostak",
+      "Bing Leng"
      ],
      "a": [
       "Thania Padova",
@@ -6426,8 +6455,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maritoni Agatep",
+      "Ronnie Kostak"
      ],
      "a": [
       "Jennifer Minehan",
@@ -6437,8 +6466,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Addy Aquino",
+      "Susan M Fett"
      ],
      "a": [
       "Gabby Frieder",
@@ -6448,8 +6477,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Jess Cox",
+      "Stella Ott"
      ],
      "a": [
       "Thania Padova",
@@ -6463,8 +6492,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Bing Leng",
+      "Marie Chen"
      ],
      "a": [
       "Vanessa Rhoades",
@@ -6478,8 +6507,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Dina Perrella",
+      "Jess Cox"
      ],
      "a": [
       "Thania Padova",
@@ -6489,8 +6518,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Carmina Lasam",
+      "Maritoni Agatep"
      ],
      "a": [
       "Vanessa Rhoades",
@@ -6504,8 +6533,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Marie Chen",
+      "Ronnie Kostak"
      ],
      "a": [
       "Jennifer Minehan",
@@ -6519,8 +6548,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Vilayvanh Sysounthone",
+      "Addy Aquino"
      ],
      "a": [
       "Gabby Frieder",
@@ -6534,8 +6563,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susan M Fett",
+      "Bing Leng"
      ],
      "a": [
       "Jennifer Kinkel",
@@ -6549,8 +6578,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Dina Perrella",
+      "Ronnie Kostak"
      ],
      "a": [
       "Vanessa Rhoades",
@@ -6560,8 +6589,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maritoni Agatep",
+      "Marie Chen"
      ],
      "a": [
       "Jennifer Minehan",
@@ -6575,8 +6604,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Addy Aquino",
+      "Stella Ott"
      ],
      "a": [
       "Thania Padova",
@@ -6586,8 +6615,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Dina Perrella",
+      "Bing Leng"
      ],
      "a": [
       "Adele Hackney",
@@ -6601,8 +6630,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Vilayvanh Sysounthone",
+      "Jess Cox"
      ],
      "a": [
       "Jennifer Minehan",
@@ -6616,8 +6645,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ronnie Kostak",
+      "Marie Chen"
      ],
      "a": [
       "Gabby Frieder",
@@ -6631,8 +6660,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susan M Fett",
+      "Joanne Rim"
      ],
      "a": [
       "Thania Padova",
@@ -6642,8 +6671,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maritoni Agatep",
+      "Jess Cox"
      ],
      "a": [
       "Adele Hackney",
@@ -6657,8 +6686,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Addy Aquino",
+      "Susan M Fett"
      ],
      "a": [
       "Vanessa Rhoades",
@@ -6668,8 +6697,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Carmina Lasam",
+      "Dina Perrella"
      ],
      "a": [
       "Thania Padova",
@@ -6683,8 +6712,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Joanne Rim",
+      "Stella Ott"
      ],
      "a": [
       "Jennifer Minehan",
@@ -6694,8 +6723,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Addy Aquino",
+      "Carmina Lasam"
      ],
      "a": [
       "Gabby Frieder",
@@ -6709,8 +6738,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Joanne Rim",
+      "Vilayvanh Sysounthone"
      ],
      "a": [
       "Jessica Leggett",
@@ -6724,8 +6753,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Dina Perrella",
+      "Maritoni Agatep"
      ],
      "a": [
       "Jennifer Minehan",
@@ -6735,8 +6764,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susan M Fett",
+      "Stella Ott"
      ],
      "a": [
       "Thania Padova",
@@ -6746,8 +6775,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Maritoni Agatep",
+      "Carmina Lasam"
      ],
      "a": [
       "Jennifer Kinkel",
@@ -6761,8 +6790,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Dina Perrella",
+      "Bing Leng"
      ],
      "a": [
       "Vanessa Rhoades",
@@ -6772,8 +6801,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Vilayvanh Sysounthone",
+      "Marie Chen"
      ],
      "a": [
       "Thania Padova",
@@ -6787,8 +6816,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Ronnie Kostak",
+      "Joanne Rim"
      ],
      "a": [
       "Jennifer Minehan",
@@ -7190,8 +7219,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sally Webb",
+      "Kimberley Levins"
      ],
      "a": [
       "Tammy Dragon",
@@ -7201,30 +7230,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cj Pineda",
+      "Susan Belanger"
      ],
      "a": [
       "Mary Brashier",
       "Sherri Falsetti"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Vanessa Tortorice"
      ],
      "a": [
       "Jeannine Calhoun",
       "Margo Langer"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Karen Kelly",
+      "Zyanya Flores"
      ],
      "a": [
       "Sarah Stangota",
@@ -7234,8 +7271,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sally Webb",
+      "Sara Mizrahi"
      ],
      "a": [
       "Mary Brashier",
@@ -7245,19 +7282,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kelsey Miller",
+      "Vanessa Tortorice"
      ],
      "a": [
       "Tammy Dragon",
       "Jessica Wormeck"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Laura Casey",
+      "Karen Kelly"
      ],
      "a": [
       "Lisa Viola",
@@ -7267,41 +7308,53 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Heidi Lipton"
      ],
      "a": [
       "Sherri Falsetti",
       "Sarah Stangota"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cj Pineda",
+      "Susan Belanger"
      ],
      "a": [
       "Mary Brashier",
       "Lisa Viola"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Sally Webb"
      ],
      "a": [
       "Tammy Dragon",
       "Sherri Falsetti"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Heidi Lipton",
+      "Zyanya Flores"
      ],
      "a": [
       "Elizabeth Biehl",
@@ -7311,8 +7364,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kimberley Levins",
+      "Sara Mizrahi"
      ],
      "a": [
       "Jeannine Calhoun",
@@ -7322,19 +7375,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kelsey Miller",
+      "Susan Belanger"
      ],
      "a": [
       "Mary Brashier",
       "Lisa Viola"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sally Webb",
+      "Karen Kelly"
      ],
      "a": [
       "Tammy Dragon",
@@ -7344,19 +7401,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cj Pineda",
+      "Vanessa Tortorice"
      ],
      "a": [
       "Sherri Falsetti",
       "Jessica Wormeck"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Laura Casey",
+      "Sara Mizrahi"
      ],
      "a": [
       "Elizabeth Biehl",
@@ -7366,19 +7427,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kelsey Miller",
+      "Heidi Lipton"
      ],
      "a": [
       "Mary Brashier",
       "Jeannine Calhoun"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sally Webb",
+      "Kimberley Levins"
      ],
      "a": [
       "Tammy Dragon",
@@ -7388,19 +7453,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Karen Kelly"
      ],
      "a": [
       "Lisa Viola",
       "Elizabeth Biehl"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Laura Casey",
+      "Zyanya Flores"
      ],
      "a": [
       "Sherri Falsetti",
@@ -7410,8 +7479,8 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susan Belanger",
+      "Laura Casey"
      ],
      "a": [
       "Mary Brashier",
@@ -7421,30 +7490,38 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Vanessa Tortorice"
      ],
      "a": [
       "Tammy Dragon",
       "Margo Langer"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cj Pineda",
+      "Kimberley Levins"
      ],
      "a": [
       "Lisa Viola",
       "Jeannine Calhoun"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Sara Mizrahi",
+      "Zyanya Flores"
      ],
      "a": [
       "Elizabeth Biehl",
@@ -7454,19 +7531,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Cj Pineda",
+      "Sally Webb"
      ],
      "a": [
       "Mary Brashier",
       "Tammy Dragon"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Heidi Lipton",
+      "Zyanya Flores"
      ],
      "a": [
       "Lisa Viola",
@@ -7476,19 +7557,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kelsey Miller",
+      "Sara Mizrahi"
      ],
      "a": [
       "Sherri Falsetti",
       "Jeannine Calhoun"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susan Belanger",
+      "Vanessa Tortorice"
      ],
      "a": [
       "Sarah Stangota",
@@ -7498,19 +7583,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Shanasia Bagnol",
+      "Sally Webb"
      ],
      "a": [
       "Mary Brashier",
       "Tammy Dragon"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Susan Belanger",
+      "Kimberley Levins"
      ],
      "a": [
       "Lisa Viola",
@@ -7520,19 +7609,23 @@
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Kelsey Miller",
+      "Karen Kelly"
      ],
      "a": [
       "Sherri Falsetti",
       "Jeannine Calhoun"
+     ],
+     "hSub": [
+      1,
+      0
      ]
     },
     {
      "t": "female",
      "h": [
-      "",
-      ""
+      "Laura Casey",
+      "Heidi Lipton"
      ],
      "a": [
       "Elizabeth Biehl",
@@ -7712,7 +7805,6 @@
  ],
  "playoffs": [],
  "extraPlayerIds": {
-  "Kelsey Miller": "218e6e5d-e016-4509-9642-c40f2304d76b",
   "Ariane Abadi": "25df407c-f249-4c32-838c-09cd2b88e9e6",
   "Tina Cros": "56a497f1-828c-4bec-ad2f-1ed1add39788",
   "Hien Do": "5fe741a3-6764-46ca-a3c4-6130303ab075",
@@ -7871,7 +7963,7 @@
   "matchesPlayed": 6,
   "provisionalMatches": 0,
   "weeks": "1-2",
-  "totalPlayers": 100,
+  "totalPlayers": 101,
   "ratingHistoryWeeks": [
    {
     "week": 1,
@@ -7941,7 +8033,7 @@
   }
  }
 };
-  DATA.meta.asOf = "2026-12-29T22:41:45.298Z";
+  DATA.meta.asOf = "2026-12-30T01:41:50.940Z";
   window.DATA = DATA;
   window.CPL_DATASETS = window.CPL_DATASETS || {};
   window.CPL_DATASETS["09475e06"] = DATA;
