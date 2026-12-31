@@ -3,12 +3,32 @@ window.CPL_CATALOG = {
   {
    "key": "travel",
    "label": "Cross Club League",
-   "current": "2026-winter",
+   "current": "2027-spring",
    "seasons": [
+    {
+     "slug": "2027-spring",
+     "label": "Spring 2027",
+     "status": "current",
+     "order": 20271,
+     "landingSlug": "774b9665",
+     "divisions": [
+      {"slug":"774b9665","divisionName":"2.5 (50+)"},
+      {"slug":"3295900a","divisionName":"3.0"},
+      {"slug":"2703fc98","divisionName":"3.0 (50+)"},
+      {"slug":"216c9209","divisionName":"3.5"},
+      {"slug":"999bf8e6","divisionName":"3.5 (50+)"},
+      {"slug":"d7841d26","divisionName":"4.0"},
+      {"slug":"2884742c","divisionName":"4.0 (50+)"},
+      {"slug":"d7e1c890","divisionName":"4.5"},
+      {"slug":"44036aae","divisionName":"3.25 Womens"},
+      {"slug":"9c855d2e","divisionName":"3.75 Mens"},
+      {"slug":"d03fc762","divisionName":"4.5 Mens"}
+     ]
+    },
     {
      "slug": "2026-winter",
      "label": "Winter 2026",
-     "status": "current",
+     "status": "archived",
      "order": 20264,
      "landingSlug": "a0d5ca8d",
      "divisions": [

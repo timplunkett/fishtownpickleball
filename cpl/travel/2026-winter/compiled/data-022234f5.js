@@ -16080,7 +16080,7 @@
   "leagueType": "travel",
   "seasonSlug": "2026-winter",
   "seasonLabel": "Winter 2026",
-  "seasonStatus": "current",
+  "seasonStatus": "archived",
   "singleGender": "Male",
   "podCount": 3,
   "podNames": [

@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "d7e1c890",
+    "divisionId": "d7e1c890-ca2b-4720-9089-18abd672a482",
+    "divisionName": "4.5",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/v0/api"
+  },
+  {
+    "slug": "3295900a",
+    "divisionId": "3295900a-3b52-4493-936c-196ddd8c3375",
+    "divisionName": "3.0",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/v0/api"
+  },
+  {
+    "slug": "216c9209",
+    "divisionId": "216c9209-b381-4d31-8be8-4c75bdb52a5c",
+    "divisionName": "3.5",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/v0/api"
+  },
+  {
+    "slug": "2703fc98",
+    "divisionId": "2703fc98-a9ee-43ce-9859-4cf5d25662b1",
+    "divisionName": "3.0 (50+)",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/v0/api"
+  },
+  {
+    "slug": "774b9665",
+    "divisionId": "774b9665-7d6f-4de7-8ad7-657f5c53cdc9",
+    "divisionName": "2.5 (50+)",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/v0/api"
+  },
+  {
+    "slug": "d7841d26",
+    "divisionId": "d7841d26-7191-4646-b751-666bf3ee34ab",
+    "divisionName": "4.0",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/v0/api"
+  },
+  {
+    "slug": "2884742c",
+    "divisionId": "2884742c-b0a4-489f-b597-cf794feea06e",
+    "divisionName": "4.0 (50+)",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/v0/api"
+  },
+  {
+    "slug": "999bf8e6",
+    "divisionId": "999bf8e6-a77b-496e-a3b4-f710b246c7ed",
+    "divisionName": "3.5 (50+)",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/v0/api"
+  },
+  {
+    "slug": "d03fc762",
+    "divisionId": "d03fc762-cc51-4c29-8c55-4ba644ce4201",
+    "divisionName": "4.5 Mens",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/gender/v0/api"
+  },
+  {
+    "slug": "9c855d2e",
+    "divisionId": "9c855d2e-d4b7-42db-b460-baafda169e10",
+    "divisionName": "3.75 Mens",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/gender/v0/api"
+  },
+  {
+    "slug": "44036aae",
+    "divisionId": "44036aae-3cf9-4dc9-8767-f91623d27bcc",
+    "divisionName": "3.25 Womens",
+    "regionName": "",
+    "apiBase": "https://cplsecureapiproxy.azurewebsites.net/api/CPLSecureApiProxy/gender/v0/api"
+  }
+]
