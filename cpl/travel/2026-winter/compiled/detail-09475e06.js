@@ -59,9 +59,9 @@
     "label": "4",
     "rating": 1.8,
     "confidence": 37,
-    "rank": 13,
+    "rank": 15,
     "ratingGames": 6,
-    "strengthOfPartners": 0.4,
+    "strengthOfPartners": 0.2,
     "strengthOfOpponents": -1
    }
   ],
@@ -115,7 +115,7 @@
     "label": "4",
     "rating": 2,
     "confidence": 40,
-    "rank": 10,
+    "rank": 9,
     "ratingGames": 7,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": -0.9
@@ -182,7 +182,7 @@
     "label": "4",
     "rating": 2.5,
     "confidence": 38,
-    "rank": 7,
+    "rank": 6,
     "ratingGames": 6,
     "strengthOfPartners": -1.7,
     "strengthOfOpponents": -1
@@ -238,7 +238,7 @@
     "label": "4",
     "rating": -0.2,
     "confidence": 40,
-    "rank": 49,
+    "rank": 56,
     "ratingGames": 7,
     "strengthOfPartners": 1.4,
     "strengthOfOpponents": -1.1
@@ -281,11 +281,11 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 0.8,
+    "rating": 0.9,
     "confidence": 34,
-    "rank": 35,
+    "rank": 34,
     "ratingGames": 5,
-    "strengthOfPartners": 1.2,
+    "strengthOfPartners": 1.1,
     "strengthOfOpponents": -0.5
    }
   ],
@@ -328,9 +328,9 @@
     "label": "4",
     "rating": 1.6,
     "confidence": 34,
-    "rank": 16,
+    "rank": 18,
     "ratingGames": 5,
-    "strengthOfPartners": 1.7,
+    "strengthOfPartners": 1.6,
     "strengthOfOpponents": 0.1
    }
   ],
@@ -393,11 +393,11 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 1.4,
+    "rating": 1.5,
     "confidence": 40,
-    "rank": 22,
+    "rank": 21,
     "ratingGames": 7,
-    "strengthOfPartners": 1.4,
+    "strengthOfPartners": 1.1,
     "strengthOfOpponents": -0.4
    }
   ],
@@ -451,7 +451,7 @@
     "label": "4",
     "rating": 0.2,
     "confidence": 39,
-    "rank": 42,
+    "rank": 46,
     "ratingGames": 7,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -1.3
@@ -507,7 +507,7 @@
     "label": "4",
     "rating": 2.4,
     "confidence": 35,
-    "rank": 8,
+    "rank": 7,
     "ratingGames": 6,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -0.9
@@ -563,7 +563,7 @@
     "label": "4",
     "rating": -0.2,
     "confidence": 37,
-    "rank": 50,
+    "rank": 57,
     "ratingGames": 6,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": -1.4
@@ -619,7 +619,7 @@
     "label": "4",
     "rating": 0.7,
     "confidence": 34,
-    "rank": 36,
+    "rank": 38,
     "ratingGames": 6,
     "strengthOfPartners": 0.1,
     "strengthOfOpponents": -1
@@ -675,7 +675,7 @@
     "label": "4",
     "rating": 1.5,
     "confidence": 37,
-    "rank": 19,
+    "rank": 22,
     "ratingGames": 6,
     "strengthOfPartners": -2.3,
     "strengthOfOpponents": -1
@@ -742,7 +742,7 @@
     "label": "4",
     "rating": 1.8,
     "confidence": 36,
-    "rank": 14,
+    "rank": 16,
     "ratingGames": 6,
     "strengthOfPartners": -0.8,
     "strengthOfOpponents": 0
@@ -750,34 +750,34 @@
   ],
   "partners": []
  },
- "218e6e5d-e016-4509-9642-c40f2304d76b": {
+ "66df26d7-8f8c-44ee-8294-7501f7ce0760": {
   "log": [
    {
     "week": 4,
-    "opp": "Flemington",
+    "opp": "Dill Dinkers Hatboro",
     "homeAway": "H",
-    "w": 4,
+    "w": 5,
     "l": 1,
-    "gp": 5,
-    "pf": 93,
-    "pa": 85,
+    "gp": 6,
+    "pf": 122,
+    "pa": 108,
     "mx": [
      0,
      0
     ],
     "gn": [
-     4,
+     5,
      1
     ],
     "cl": [
-     1,
+     2,
      0
     ],
     "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 8,
-    "sub": 1,
-    "subFor": "Pickleball Kingdom Tinton Falls"
+    "teamGW": 22,
+    "teamGL": 10,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -785,12 +785,12 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 2.2,
-    "confidence": 34,
-    "rank": 9,
-    "ratingGames": 5,
-    "strengthOfPartners": -0.5,
-    "strengthOfOpponents": 0.3
+    "rating": 1.7,
+    "confidence": 37,
+    "rank": 17,
+    "ratingGames": 6,
+    "strengthOfPartners": 1.8,
+    "strengthOfOpponents": 1
    }
   ],
   "partners": []
@@ -850,6 +850,33 @@
     "teamGL": 12,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 143,
+    "pa": 114,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 22,
+    "teamGL": 10,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -879,40 +906,85 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 2.7,
-    "confidence": 57,
-    "rank": 5,
-    "ratingGames": 14,
-    "strengthOfPartners": 1.3,
-    "strengthOfOpponents": 0.1
+    "rating": 3,
+    "confidence": 65,
+    "rank": 4,
+    "ratingGames": 21,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
    {
-    "pid": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
-    "name": "Addy Aquino",
-    "n": 3,
-    "synergy": 2.1
-   },
-   {
     "pid": "c7d6417a-1519-48bd-831a-58e1714d70a9",
     "name": "Carmina Lasam",
-    "n": 3,
-    "synergy": 0.9
+    "n": 5,
+    "synergy": 1.4
+   },
+   {
+    "pid": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
+    "name": "Addy Aquino",
+    "n": 4,
+    "synergy": 1.2
    },
    {
     "pid": "b0666637-423b-42ed-b2a4-02a6d12164c2",
     "name": "Sarah Law",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.5
    },
    {
     "pid": "4c4297a1-6537-482c-aeee-beb3aa5c3eb1",
     "name": "Dina Perrella",
-    "n": 3,
-    "synergy": -0.7
+    "n": 4,
+    "synergy": 0
    }
   ]
+ },
+ "218e6e5d-e016-4509-9642-c40f2304d76b": {
+  "log": [
+   {
+    "week": 4,
+    "opp": "Flemington",
+    "homeAway": "H",
+    "w": 4,
+    "l": 1,
+    "gp": 5,
+    "pf": 93,
+    "pa": 85,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     1
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 1,
+    "subFor": "Pickleball Kingdom Tinton Falls"
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
+    "rating": 2.2,
+    "confidence": 34,
+    "rank": 8,
+    "ratingGames": 5,
+    "strengthOfPartners": -0.5,
+    "strengthOfOpponents": 0.3
+   }
+  ],
+  "partners": []
  },
  "e5286531-2721-41b9-b79b-c5476d7fb1cb": {
   "log": [
@@ -1112,8 +1184,8 @@
     "seq": 2,
     "label": "4",
     "rating": 2.5,
-    "confidence": 56,
-    "rank": 6,
+    "confidence": 57,
+    "rank": 5,
     "ratingGames": 13,
     "strengthOfPartners": 1.2,
     "strengthOfOpponents": 0.1
@@ -1124,13 +1196,13 @@
     "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
     "name": "Maritoni Agatep",
     "n": 3,
-    "synergy": 0.7
+    "synergy": 0.5
    },
    {
     "pid": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
     "name": "Addy Aquino",
     "n": 4,
-    "synergy": -1.4
+    "synergy": -1.3
    }
   ]
  },
@@ -1222,7 +1294,7 @@
     "confidence": 54,
     "rank": 1,
     "ratingGames": 12,
-    "strengthOfPartners": 0.1,
+    "strengthOfPartners": 0,
     "strengthOfOpponents": 0.6
    }
   ],
@@ -1235,141 +1307,73 @@
    }
   ]
  },
- "c7d6417a-1519-48bd-831a-58e1714d70a9": {
+ "a9c9b8dc-e4b6-49b3-9ec3-de99246526fa": {
   "log": [
    {
-    "week": 1,
-    "opp": "Premiere",
-    "homeAway": "A",
-    "w": 4,
-    "l": 2,
-    "gp": 6,
-    "pf": 120,
-    "pa": 110,
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 3,
+    "l": 1,
+    "gp": 4,
+    "pf": 82,
+    "pa": 72,
     "mx": [
      0,
      0
     ],
     "gn": [
-     4,
-     2
+     3,
+     1
     ],
     "cl": [
      2,
      1
     ],
     "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 8,
-    "sub": 0,
-    "subFor": null
-   },
-   {
-    "week": 2,
-    "opp": "Pickleball Kingdom Tinton Falls",
-    "homeAway": "A",
-    "w": 5,
-    "l": 1,
-    "gp": 6,
-    "pf": 116,
-    "pa": 90,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     5,
-     1
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
+    "teamGW": 22,
+    "teamGL": 10,
     "sub": 0,
     "subFor": null
    }
   ],
   "ratingHistory": [
    {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.1,
-    "confidence": 35,
-    "rank": 35,
-    "ratingGames": 6,
-    "strengthOfPartners": 1.3,
-    "strengthOfOpponents": -0.3
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 0.8,
-    "confidence": 53,
-    "rank": 30,
-    "ratingGames": 12,
-    "strengthOfPartners": 1.2,
-    "strengthOfOpponents": -0.4
-   },
-   {
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 0.8,
-    "confidence": 53,
-    "rank": 33,
-    "ratingGames": 12,
-    "strengthOfPartners": 1.2,
-    "strengthOfOpponents": -0.4
+    "rating": 1.2,
+    "confidence": 29,
+    "rank": 29,
+    "ratingGames": 4,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 0.5
    }
   ],
-  "partners": [
-   {
-    "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
-    "name": "Maritoni Agatep",
-    "n": 3,
-    "synergy": 0.9
-   },
-   {
-    "pid": "4c4297a1-6537-482c-aeee-beb3aa5c3eb1",
-    "name": "Dina Perrella",
-    "n": 3,
-    "synergy": 0.2
-   },
-   {
-    "pid": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
-    "name": "Addy Aquino",
-    "n": 3,
-    "synergy": -0.4
-   }
-  ]
+  "partners": []
  },
- "4c4297a1-6537-482c-aeee-beb3aa5c3eb1": {
+ "1a34ae87-9a09-4766-bdeb-dc8638846f24": {
   "log": [
    {
     "week": 1,
     "opp": "Premiere",
     "homeAway": "A",
-    "w": 4,
+    "w": 3,
     "l": 2,
-    "gp": 6,
-    "pf": 118,
-    "pa": 105,
+    "gp": 5,
+    "pf": 94,
+    "pa": 87,
     "mx": [
      0,
      0
     ],
     "gn": [
-     4,
+     3,
      2
     ],
     "cl": [
      0,
-     0
+     1
     ],
     "teamRes": "W",
     "teamGW": 24,
@@ -1378,14 +1382,14 @@
     "subFor": null
    },
    {
-    "week": 2,
-    "opp": "Pickleball Kingdom Tinton Falls",
-    "homeAway": "A",
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
     "w": 5,
     "l": 1,
     "gp": 6,
-    "pf": 122,
-    "pa": 104,
+    "pf": 124,
+    "pa": 102,
     "mx": [
      0,
      0
@@ -1396,11 +1400,11 @@
     ],
     "cl": [
      1,
-     0
+     1
     ],
     "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
+    "teamGW": 22,
+    "teamGL": 10,
     "sub": 0,
     "subFor": null
    }
@@ -1410,48 +1414,42 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.8,
-    "confidence": 37,
-    "rank": 21,
-    "ratingGames": 6,
-    "strengthOfPartners": 1.1,
-    "strengthOfOpponents": 0
+    "rating": 1.3,
+    "confidence": 32,
+    "rank": 15,
+    "ratingGames": 5,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": 0.2
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
     "rating": 1.1,
-    "confidence": 54,
-    "rank": 24,
-    "ratingGames": 12,
-    "strengthOfPartners": 1.1,
-    "strengthOfOpponents": 0
+    "confidence": 33,
+    "rank": 25,
+    "ratingGames": 5,
+    "strengthOfPartners": 1.5,
+    "strengthOfOpponents": 0.1
    },
    {
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 1.1,
-    "confidence": 54,
-    "rank": 27,
-    "ratingGames": 12,
-    "strengthOfPartners": 1.1,
-    "strengthOfOpponents": 0
+    "rating": 1.9,
+    "confidence": 52,
+    "rank": 11,
+    "ratingGames": 11,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": [
    {
-    "pid": "c7d6417a-1519-48bd-831a-58e1714d70a9",
-    "name": "Carmina Lasam",
+    "pid": "9334d28c-6aab-4669-9297-799876b8ca16",
+    "name": "Bing Leng",
     "n": 3,
-    "synergy": 0.2
-   },
-   {
-    "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
-    "name": "Maritoni Agatep",
-    "n": 3,
-    "synergy": -0.7
+    "synergy": -0.1
    }
   ]
  },
@@ -1541,9 +1539,9 @@
     "label": "4",
     "rating": 0.5,
     "confidence": 53,
-    "rank": 38,
+    "rank": 44,
     "ratingGames": 11,
-    "strengthOfPartners": 1.4,
+    "strengthOfPartners": 1.5,
     "strengthOfOpponents": -0.3
    }
   ],
@@ -1556,23 +1554,77 @@
    }
   ]
  },
- "b8205aff-6aa6-4abc-886c-beb676c45c04": {
+ "4c4297a1-6537-482c-aeee-beb3aa5c3eb1": {
   "log": [
    {
     "week": 1,
-    "opp": "Pickleball Kingdom Tinton Falls",
-    "homeAway": "H",
-    "w": 5,
+    "opp": "Premiere",
+    "homeAway": "A",
+    "w": 4,
     "l": 2,
-    "gp": 7,
-    "pf": 142,
-    "pa": 109,
+    "gp": 6,
+    "pf": 118,
+    "pa": 105,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     2
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "A",
+    "w": 5,
+    "l": 1,
+    "gp": 6,
+    "pf": 122,
+    "pa": 104,
     "mx": [
      0,
      0
     ],
     "gn": [
      5,
+     1
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 4,
+    "l": 2,
+    "gp": 6,
+    "pf": 118,
+    "pa": 108,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
      2
     ],
     "cl": [
@@ -1580,8 +1632,8 @@
      1
     ],
     "teamRes": "W",
-    "teamGW": 21,
-    "teamGL": 11,
+    "teamGW": 22,
+    "teamGL": 10,
     "sub": 0,
     "subFor": null
    }
@@ -1591,37 +1643,62 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 2.5,
+    "rating": 0.8,
     "confidence": 37,
-    "rank": 5,
-    "ratingGames": 7,
-    "strengthOfPartners": -0.1,
-    "strengthOfOpponents": -0.1
+    "rank": 21,
+    "ratingGames": 6,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 0
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 2.6,
-    "confidence": 39,
-    "rank": 6,
-    "ratingGames": 7,
-    "strengthOfPartners": 0,
-    "strengthOfOpponents": 0.1
+    "rating": 1.1,
+    "confidence": 54,
+    "rank": 24,
+    "ratingGames": 12,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 0
    },
    {
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 2.9,
-    "confidence": 40,
-    "rank": 4,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.4
+    "rating": 0.9,
+    "confidence": 64,
+    "rank": 33,
+    "ratingGames": 18,
+    "strengthOfPartners": 1.1,
+    "strengthOfOpponents": 0
    }
   ],
-  "partners": []
+  "partners": [
+   {
+    "pid": "e8a46252-99c1-405e-857c-d52d9550717a",
+    "name": "Jess Cox",
+    "n": 3,
+    "synergy": 1.3
+   },
+   {
+    "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
+    "name": "Maritoni Agatep",
+    "n": 4,
+    "synergy": 0
+   },
+   {
+    "pid": "c7d6417a-1519-48bd-831a-58e1714d70a9",
+    "name": "Carmina Lasam",
+    "n": 4,
+    "synergy": -0.1
+   },
+   {
+    "pid": "9334d28c-6aab-4669-9297-799876b8ca16",
+    "name": "Bing Leng",
+    "n": 3,
+    "synergy": -0.3
+   }
+  ]
  },
  "a638c75c-2426-422e-bd89-87df0a1a92eb": {
   "log": [
@@ -1670,41 +1747,95 @@
     "seq": 2,
     "label": "4",
     "rating": 3.1,
-    "confidence": 41,
+    "confidence": 42,
     "rank": 3,
     "ratingGames": 7,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.9
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.8
    }
   ],
   "partners": []
  },
- "e379e47b-dcde-4adb-8cc6-76e5660c457e": {
+ "c7d6417a-1519-48bd-831a-58e1714d70a9": {
   "log": [
    {
     "week": 1,
-    "opp": "Pickleball Kingdom Tinton Falls",
-    "homeAway": "H",
-    "w": 5,
+    "opp": "Premiere",
+    "homeAway": "A",
+    "w": 4,
     "l": 2,
-    "gp": 7,
-    "pf": 140,
-    "pa": 134,
+    "gp": 6,
+    "pf": 120,
+    "pa": 110,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     2
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "A",
+    "w": 5,
+    "l": 1,
+    "gp": 6,
+    "pf": 116,
+    "pa": 90,
     "mx": [
      0,
      0
     ],
     "gn": [
      5,
+     1
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 3,
+    "l": 2,
+    "gp": 5,
+    "pf": 98,
+    "pa": 85,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
      2
     ],
     "cl": [
-     3,
+     0,
      1
     ],
     "teamRes": "W",
-    "teamGW": 21,
-    "teamGL": 11,
+    "teamGW": 22,
+    "teamGL": 10,
     "sub": 0,
     "subFor": null
    }
@@ -1714,37 +1845,202 @@
     "week": 1,
     "seq": 0,
     "label": "1",
+    "rating": 0.1,
+    "confidence": 35,
+    "rank": 35,
+    "ratingGames": 6,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": -0.3
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 0.8,
+    "confidence": 53,
+    "rank": 30,
+    "ratingGames": 12,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": -0.4
+   },
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
     "rating": 1.1,
-    "confidence": 39,
-    "rank": 19,
+    "confidence": 62,
+    "rank": 30,
+    "ratingGames": 17,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": -0.1
+   }
+  ],
+  "partners": [
+   {
+    "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
+    "name": "Maritoni Agatep",
+    "n": 5,
+    "synergy": 1.4
+   },
+   {
+    "pid": "4c4297a1-6537-482c-aeee-beb3aa5c3eb1",
+    "name": "Dina Perrella",
+    "n": 4,
+    "synergy": -0.1
+   },
+   {
+    "pid": "e8a46252-99c1-405e-857c-d52d9550717a",
+    "name": "Jess Cox",
+    "n": 3,
+    "synergy": -0.1
+   },
+   {
+    "pid": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
+    "name": "Addy Aquino",
+    "n": 4,
+    "synergy": -1
+   }
+  ]
+ },
+ "91857142-d537-4b98-bbc2-481129371949": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Premiere",
+    "homeAway": "A",
+    "w": 6,
+    "l": 1,
+    "gp": 7,
+    "pf": 143,
+    "pa": 120,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     1
+    ],
+    "cl": [
+     3,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "A",
+    "w": 3,
+    "l": 4,
+    "gp": 7,
+    "pf": 127,
+    "pa": 131,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     4
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 4,
+    "l": 1,
+    "gp": 5,
+    "pf": 103,
+    "pa": 85,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     1
+    ],
+    "cl": [
+     1,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 22,
+    "teamGL": 10,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 2.1,
+    "confidence": 37,
+    "rank": 6,
     "ratingGames": 7,
-    "strengthOfPartners": 0,
+    "strengthOfPartners": 0.9,
     "strengthOfOpponents": 0
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": 1.3,
-    "confidence": 40,
-    "rank": 21,
-    "ratingGames": 7,
-    "strengthOfPartners": 0,
-    "strengthOfOpponents": 0.2
+    "rating": 1.4,
+    "confidence": 57,
+    "rank": 18,
+    "ratingGames": 14,
+    "strengthOfPartners": 0.8,
+    "strengthOfOpponents": 0.3
    },
    {
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 1.4,
-    "confidence": 41,
-    "rank": 21,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.4
+    "rating": 1.8,
+    "confidence": 65,
+    "rank": 14,
+    "ratingGames": 19,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.3
    }
   ],
-  "partners": []
+  "partners": [
+   {
+    "pid": "adcdbc67-29b2-4411-9d74-919d1c7abf0b",
+    "name": "Vilayvanh Sysounthone",
+    "n": 3,
+    "synergy": 1.3
+   },
+   {
+    "pid": "e8a46252-99c1-405e-857c-d52d9550717a",
+    "name": "Jess Cox",
+    "n": 3,
+    "synergy": -0.2
+   },
+   {
+    "pid": "1f688eb7-dd8a-4b49-a2a5-98cac5782835",
+    "name": "Addy Aquino",
+    "n": 4,
+    "synergy": -0.3
+   }
+  ]
  },
  "adcdbc67-29b2-4411-9d74-919d1c7abf0b": {
   "log": [
@@ -1801,6 +2097,33 @@
     "teamGL": 12,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 3,
+    "l": 2,
+    "gp": 5,
+    "pf": 95,
+    "pa": 90,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     2
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 22,
+    "teamGL": 10,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -1830,12 +2153,12 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 1.8,
-    "confidence": 50,
-    "rank": 12,
-    "ratingGames": 10,
+    "rating": 1.9,
+    "confidence": 59,
+    "rank": 10,
+    "ratingGames": 15,
     "strengthOfPartners": 0.8,
-    "strengthOfOpponents": 0
+    "strengthOfOpponents": 0.3
    }
   ],
   "partners": [
@@ -1843,126 +2166,13 @@
     "pid": "91857142-d537-4b98-bbc2-481129371949",
     "name": "Susan M Fett",
     "n": 3,
-    "synergy": 1.4
+    "synergy": 1.3
    },
    {
     "pid": "e9c2ebf6-88d5-485d-be0f-8c71488231ae",
     "name": "Janine Thompson",
     "n": 3,
     "synergy": -1.5
-   }
-  ]
- },
- "1f688eb7-dd8a-4b49-a2a5-98cac5782835": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Premiere",
-    "homeAway": "A",
-    "w": 6,
-    "l": 2,
-    "gp": 8,
-    "pf": 152,
-    "pa": 124,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     6,
-     2
-    ],
-    "cl": [
-     2,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 8,
-    "sub": 0,
-    "subFor": null
-   },
-   {
-    "week": 2,
-    "opp": "Pickleball Kingdom Tinton Falls",
-    "homeAway": "A",
-    "w": 4,
-    "l": 3,
-    "gp": 7,
-    "pf": 127,
-    "pa": 126,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     4,
-     3
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.3,
-    "confidence": 40,
-    "rank": 11,
-    "ratingGames": 8,
-    "strengthOfPartners": 1.6,
-    "strengthOfOpponents": -0.3
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 1,
-    "confidence": 58,
-    "rank": 26,
-    "ratingGames": 15,
-    "strengthOfPartners": 1.7,
-    "strengthOfOpponents": 0.3
-   },
-   {
-    "week": 4,
-    "seq": 2,
-    "label": "4",
-    "rating": 1,
-    "confidence": 58,
-    "rank": 29,
-    "ratingGames": 15,
-    "strengthOfPartners": 1.8,
-    "strengthOfOpponents": 0.4
-   }
-  ],
-  "partners": [
-   {
-    "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
-    "name": "Maritoni Agatep",
-    "n": 3,
-    "synergy": 2.1
-   },
-   {
-    "pid": "c7d6417a-1519-48bd-831a-58e1714d70a9",
-    "name": "Carmina Lasam",
-    "n": 3,
-    "synergy": -0.4
-   },
-   {
-    "pid": "b0666637-423b-42ed-b2a4-02a6d12164c2",
-    "name": "Sarah Law",
-    "n": 4,
-    "synergy": -1.4
    }
   ]
  },
@@ -2014,7 +2224,7 @@
     "label": "4",
     "rating": 0.8,
     "confidence": 39,
-    "rank": 34,
+    "rank": 37,
     "ratingGames": 6,
     "strengthOfPartners": 1,
     "strengthOfOpponents": 0
@@ -2070,7 +2280,7 @@
     "label": "4",
     "rating": -2,
     "confidence": 37,
-    "rank": 75,
+    "rank": 81,
     "ratingGames": 6,
     "strengthOfPartners": -0.1,
     "strengthOfOpponents": -1.7
@@ -2135,122 +2345,15 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -0.8,
+    "rating": -0.6,
     "confidence": 37,
-    "rank": 58,
+    "rank": 61,
     "ratingGames": 6,
-    "strengthOfPartners": 1.5,
-    "strengthOfOpponents": 0
+    "strengthOfPartners": 0.9,
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": []
- },
- "91857142-d537-4b98-bbc2-481129371949": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Premiere",
-    "homeAway": "A",
-    "w": 6,
-    "l": 1,
-    "gp": 7,
-    "pf": 143,
-    "pa": 120,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     6,
-     1
-    ],
-    "cl": [
-     3,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 8,
-    "sub": 0,
-    "subFor": null
-   },
-   {
-    "week": 2,
-    "opp": "Pickleball Kingdom Tinton Falls",
-    "homeAway": "A",
-    "w": 3,
-    "l": 4,
-    "gp": 7,
-    "pf": 127,
-    "pa": 131,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     4
-    ],
-    "cl": [
-     0,
-     0
-    ],
-    "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 2.1,
-    "confidence": 37,
-    "rank": 6,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.9,
-    "strengthOfOpponents": 0
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 1.4,
-    "confidence": 57,
-    "rank": 18,
-    "ratingGames": 14,
-    "strengthOfPartners": 0.8,
-    "strengthOfOpponents": 0.3
-   },
-   {
-    "week": 4,
-    "seq": 2,
-    "label": "4",
-    "rating": 1.5,
-    "confidence": 57,
-    "rank": 18,
-    "ratingGames": 14,
-    "strengthOfPartners": 0.8,
-    "strengthOfOpponents": 0.4
-   }
-  ],
-  "partners": [
-   {
-    "pid": "adcdbc67-29b2-4411-9d74-919d1c7abf0b",
-    "name": "Vilayvanh Sysounthone",
-    "n": 3,
-    "synergy": 1.4
-   },
-   {
-    "pid": "e8a46252-99c1-405e-857c-d52d9550717a",
-    "name": "Jess Cox",
-    "n": 3,
-    "synergy": -0.1
-   }
-  ]
  },
  "494a4911-1fdd-4d1f-b8e4-3f60f0d9afc7": {
   "log": [
@@ -2337,8 +2440,8 @@
     "seq": 2,
     "label": "4",
     "rating": 1,
-    "confidence": 56,
-    "rank": 30,
+    "confidence": 57,
+    "rank": 32,
     "ratingGames": 14,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.4
@@ -2356,6 +2459,292 @@
     "name": "Alexa Portaro",
     "n": 3,
     "synergy": -0.1
+   }
+  ]
+ },
+ "e8a46252-99c1-405e-857c-d52d9550717a": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Premiere",
+    "homeAway": "A",
+    "w": 4,
+    "l": 0,
+    "gp": 4,
+    "pf": 84,
+    "pa": 71,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     0
+    ],
+    "cl": [
+     1,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "A",
+    "w": 2,
+    "l": 5,
+    "gp": 7,
+    "pf": 123,
+    "pa": 139,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     5
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 4,
+    "l": 1,
+    "gp": 5,
+    "pf": 97,
+    "pa": 93,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     1
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 22,
+    "teamGL": 10,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.3,
+    "confidence": 25,
+    "rank": 31,
+    "ratingGames": 4,
+    "strengthOfPartners": 1.4,
+    "strengthOfOpponents": 0.1
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -0.6,
+    "confidence": 49,
+    "rank": 50,
+    "ratingGames": 11,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 0.5
+   },
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
+    "rating": -0.6,
+    "confidence": 60,
+    "rank": 60,
+    "ratingGames": 16,
+    "strengthOfPartners": 1.4,
+    "strengthOfOpponents": 0.4
+   }
+  ],
+  "partners": [
+   {
+    "pid": "4c4297a1-6537-482c-aeee-beb3aa5c3eb1",
+    "name": "Dina Perrella",
+    "n": 3,
+    "synergy": 1.3
+   },
+   {
+    "pid": "c7d6417a-1519-48bd-831a-58e1714d70a9",
+    "name": "Carmina Lasam",
+    "n": 3,
+    "synergy": -0.1
+   },
+   {
+    "pid": "91857142-d537-4b98-bbc2-481129371949",
+    "name": "Susan M Fett",
+    "n": 3,
+    "synergy": -0.2
+   }
+  ]
+ },
+ "1f688eb7-dd8a-4b49-a2a5-98cac5782835": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Premiere",
+    "homeAway": "A",
+    "w": 6,
+    "l": 2,
+    "gp": 8,
+    "pf": 152,
+    "pa": 124,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     6,
+     2
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 24,
+    "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 2,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "A",
+    "w": 4,
+    "l": 3,
+    "gp": 7,
+    "pf": 127,
+    "pa": 126,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     3
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "W",
+    "teamGW": 20,
+    "teamGL": 12,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 115,
+    "pa": 116,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     3
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 22,
+    "teamGL": 10,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 1.3,
+    "confidence": 40,
+    "rank": 11,
+    "ratingGames": 8,
+    "strengthOfPartners": 1.6,
+    "strengthOfOpponents": -0.3
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 1,
+    "confidence": 58,
+    "rank": 26,
+    "ratingGames": 15,
+    "strengthOfPartners": 1.7,
+    "strengthOfOpponents": 0.3
+   },
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
+    "rating": 0.6,
+    "confidence": 66,
+    "rank": 39,
+    "ratingGames": 21,
+    "strengthOfPartners": 1.9,
+    "strengthOfOpponents": 0.4
+   }
+  ],
+  "partners": [
+   {
+    "pid": "cb9b7db4-1854-4aba-93bd-2fc96f563e6c",
+    "name": "Maritoni Agatep",
+    "n": 4,
+    "synergy": 1.2
+   },
+   {
+    "pid": "91857142-d537-4b98-bbc2-481129371949",
+    "name": "Susan M Fett",
+    "n": 4,
+    "synergy": -0.3
+   },
+   {
+    "pid": "c7d6417a-1519-48bd-831a-58e1714d70a9",
+    "name": "Carmina Lasam",
+    "n": 4,
+    "synergy": -1
+   },
+   {
+    "pid": "b0666637-423b-42ed-b2a4-02a6d12164c2",
+    "name": "Sarah Law",
+    "n": 4,
+    "synergy": -1.3
    }
   ]
  },
@@ -2432,12 +2821,12 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 1.2,
+    "rating": 1.3,
     "confidence": 55,
-    "rank": 24,
+    "rank": 25,
     "ratingGames": 13,
-    "strengthOfPartners": -0.2,
-    "strengthOfOpponents": 0.5
+    "strengthOfPartners": -0.3,
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -2451,76 +2840,9 @@
     "pid": "3f572d6d-ebf9-407f-a3e0-999a7b995802",
     "name": "Sally Webb",
     "n": 4,
-    "synergy": -1.2
+    "synergy": -1.1
    }
   ]
- },
- "1a34ae87-9a09-4766-bdeb-dc8638846f24": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Premiere",
-    "homeAway": "A",
-    "w": 3,
-    "l": 2,
-    "gp": 5,
-    "pf": 94,
-    "pa": 87,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     3,
-     2
-    ],
-    "cl": [
-     0,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 8,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 1.3,
-    "confidence": 32,
-    "rank": 15,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.3,
-    "strengthOfOpponents": 0.2
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 1.1,
-    "confidence": 33,
-    "rank": 25,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.5,
-    "strengthOfOpponents": 0.1
-   },
-   {
-    "week": 4,
-    "seq": 2,
-    "label": "4",
-    "rating": 1.1,
-    "confidence": 33,
-    "rank": 28,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.5,
-    "strengthOfOpponents": 0.1
-   }
-  ],
-  "partners": []
  },
  "947cf956-08c0-44d2-9bae-2458fd24c9d0": {
   "log": [
@@ -2608,7 +2930,7 @@
     "label": "4",
     "rating": -0.8,
     "confidence": 53,
-    "rank": 57,
+    "rank": 64,
     "ratingGames": 12,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": -0.1
@@ -2622,140 +2944,6 @@
     "synergy": 0.1
    }
   ]
- },
- "2d00c1a4-78ae-4fe3-9192-2622842e354d": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Kingdom Tinton Falls",
-    "homeAway": "H",
-    "w": 4,
-    "l": 3,
-    "gp": 7,
-    "pf": 138,
-    "pa": 127,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     4,
-     3
-    ],
-    "cl": [
-     1,
-     2
-    ],
-    "teamRes": "W",
-    "teamGW": 21,
-    "teamGL": 11,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.2,
-    "confidence": 41,
-    "rank": 32,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": -0.2
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 0.2,
-    "confidence": 42,
-    "rank": 40,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": -0.3
-   },
-   {
-    "week": 4,
-    "seq": 2,
-    "label": "4",
-    "rating": 0.3,
-    "confidence": 42,
-    "rank": 41,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": -0.2
-   }
-  ],
-  "partners": []
- },
- "b3e8de81-d69a-4912-b366-f6b66ea6dd8e": {
-  "log": [
-   {
-    "week": 1,
-    "opp": "Pickleball Kingdom Tinton Falls",
-    "homeAway": "H",
-    "w": 4,
-    "l": 3,
-    "gp": 7,
-    "pf": 130,
-    "pa": 126,
-    "mx": [
-     0,
-     0
-    ],
-    "gn": [
-     4,
-     3
-    ],
-    "cl": [
-     2,
-     1
-    ],
-    "teamRes": "W",
-    "teamGW": 21,
-    "teamGL": 11,
-    "sub": 0,
-    "subFor": null
-   }
-  ],
-  "ratingHistory": [
-   {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": 0.6,
-    "confidence": 40,
-    "rank": 25,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.2,
-    "strengthOfOpponents": 0.1
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": 0.8,
-    "confidence": 40,
-    "rank": 31,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.3,
-    "strengthOfOpponents": 0.3
-   },
-   {
-    "week": 4,
-    "seq": 2,
-    "label": "4",
-    "rating": 1,
-    "confidence": 41,
-    "rank": 31,
-    "ratingGames": 7,
-    "strengthOfPartners": 0.4,
-    "strengthOfOpponents": 0.5
-   }
-  ],
-  "partners": []
  },
  "864e4dd6-eb0d-46bf-9f15-5a9848251509": {
   "log": [
@@ -2870,10 +3058,10 @@
     "label": "4",
     "rating": 0.8,
     "confidence": 67,
-    "rank": 32,
+    "rank": 35,
     "ratingGames": 21,
     "strengthOfPartners": 0.5,
-    "strengthOfOpponents": 0.7
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": [
@@ -2902,6 +3090,51 @@
     "synergy": -0.7
    }
   ]
+ },
+ "04e63587-956f-4c32-8ee3-4f255aad446c": {
+  "log": [
+   {
+    "week": 4,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 4,
+    "l": 3,
+    "gp": 7,
+    "pf": 131,
+    "pa": 135,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     3
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 10,
+    "teamGL": 22,
+    "sub": 1,
+    "subFor": "Dill Dinkers Hatboro"
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
+    "rating": 1.9,
+    "confidence": 41,
+    "rank": 12,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 1.4
+   }
+  ],
+  "partners": []
  },
  "80fbbb8f-8f4d-4a6f-bc08-925f29df32ea": {
   "log": [
@@ -3016,7 +3249,7 @@
     "label": "4",
     "rating": -0.1,
     "confidence": 66,
-    "rank": 48,
+    "rank": 52,
     "ratingGames": 20,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": -0.4
@@ -3129,7 +3362,7 @@
     "label": "4",
     "rating": 0.1,
     "confidence": 51,
-    "rank": 44,
+    "rank": 47,
     "ratingGames": 11,
     "strengthOfPartners": -1.4,
     "strengthOfOpponents": -0.9
@@ -3248,12 +3481,12 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 1.7,
+    "rating": 1.4,
     "confidence": 67,
-    "rank": 15,
+    "rank": 23,
     "ratingGames": 22,
     "strengthOfPartners": 0.7,
-    "strengthOfOpponents": 1.3
+    "strengthOfOpponents": 1.1
    }
   ],
   "partners": [
@@ -3273,63 +3506,63 @@
     "pid": "d183236f-85a1-41a3-a26a-2f9bc04c3b07",
     "name": "Shanasia Bagnol",
     "n": 4,
-    "synergy": -1.2
+    "synergy": -1.1
    }
   ]
  },
- "e8a46252-99c1-405e-857c-d52d9550717a": {
+ "e379e47b-dcde-4adb-8cc6-76e5660c457e": {
   "log": [
    {
     "week": 1,
-    "opp": "Premiere",
-    "homeAway": "A",
-    "w": 4,
-    "l": 0,
-    "gp": 4,
-    "pf": 84,
-    "pa": 71,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "H",
+    "w": 5,
+    "l": 2,
+    "gp": 7,
+    "pf": 140,
+    "pa": 134,
     "mx": [
      0,
      0
     ],
     "gn": [
-     4,
-     0
+     5,
+     2
     ],
     "cl": [
-     1,
-     0
+     3,
+     1
     ],
     "teamRes": "W",
-    "teamGW": 24,
-    "teamGL": 8,
+    "teamGW": 21,
+    "teamGL": 11,
     "sub": 0,
     "subFor": null
    },
    {
-    "week": 2,
-    "opp": "Pickleball Kingdom Tinton Falls",
+    "week": 4,
+    "opp": "Montville",
     "homeAway": "A",
-    "w": 2,
+    "w": 3,
     "l": 5,
-    "gp": 7,
-    "pf": 123,
-    "pa": 139,
+    "gp": 8,
+    "pf": 145,
+    "pa": 156,
     "mx": [
      0,
      0
     ],
     "gn": [
-     2,
+     3,
      5
     ],
     "cl": [
-     0,
-     1
+     2,
+     2
     ],
-    "teamRes": "W",
-    "teamGW": 20,
-    "teamGL": 12,
+    "teamRes": "L",
+    "teamGW": 10,
+    "teamGL": 22,
     "sub": 0,
     "subFor": null
    }
@@ -3339,42 +3572,48 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": 0.3,
-    "confidence": 25,
-    "rank": 31,
-    "ratingGames": 4,
-    "strengthOfPartners": 1.4,
-    "strengthOfOpponents": 0.1
+    "rating": 1.1,
+    "confidence": 39,
+    "rank": 19,
+    "ratingGames": 7,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -0.6,
-    "confidence": 49,
-    "rank": 50,
-    "ratingGames": 11,
-    "strengthOfPartners": 1.2,
-    "strengthOfOpponents": 0.5
+    "rating": 1.3,
+    "confidence": 40,
+    "rank": 21,
+    "ratingGames": 7,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.2
    },
    {
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -0.7,
-    "confidence": 50,
-    "rank": 55,
-    "ratingGames": 11,
-    "strengthOfPartners": 1.3,
-    "strengthOfOpponents": 0.4
+    "rating": 1.5,
+    "confidence": 59,
+    "rank": 20,
+    "ratingGames": 15,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
    {
-    "pid": "91857142-d537-4b98-bbc2-481129371949",
-    "name": "Susan M Fett",
+    "pid": "0dace2fb-e133-4556-9d90-288c0f41805a",
+    "name": "Jennifer Kinkel",
     "n": 3,
-    "synergy": -0.1
+    "synergy": 0.7
+   },
+   {
+    "pid": "2d00c1a4-78ae-4fe3-9192-2622842e354d",
+    "name": "Vanessa Rhoades",
+    "n": 3,
+    "synergy": -1.8
    }
   ]
  },
@@ -3491,7 +3730,7 @@
     "label": "4",
     "rating": 1.8,
     "confidence": 66,
-    "rank": 11,
+    "rank": 13,
     "ratingGames": 22,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.8
@@ -3530,17 +3769,17 @@
    }
   ]
  },
- "c1e41980-e98d-4208-aa10-dc04e407cf8f": {
+ "276b5c47-aaf3-43e4-b59e-009bc65f355b": {
   "log": [
    {
-    "week": 1,
-    "opp": "Pickleball Kingdom Tinton Falls",
-    "homeAway": "H",
+    "week": 4,
+    "opp": "Montville",
+    "homeAway": "A",
     "w": 3,
     "l": 3,
     "gp": 6,
-    "pf": 120,
-    "pa": 116,
+    "pf": 117,
+    "pa": 111,
     "mx": [
      0,
      0
@@ -3550,49 +3789,72 @@
      3
     ],
     "cl": [
+     1,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 10,
+    "teamGL": 22,
+    "sub": 1,
+    "subFor": "Dill Dinkers Hatboro"
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
+    "rating": 0.6,
+    "confidence": 37,
+    "rank": 42,
+    "ratingGames": 6,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 1.1
+   }
+  ],
+  "partners": []
+ },
+ "a6f156e3-7dfa-42ec-8c69-a73c25e55833": {
+  "log": [
+   {
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 2,
+    "l": 2,
+    "gp": 4,
+    "pf": 80,
+    "pa": 75,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
      2,
-     3
+     2
+    ],
+    "cl": [
+     0,
+     2
     ],
     "teamRes": "W",
-    "teamGW": 21,
-    "teamGL": 11,
+    "teamGW": 22,
+    "teamGL": 10,
     "sub": 0,
     "subFor": null
    }
   ],
   "ratingHistory": [
    {
-    "week": 1,
-    "seq": 0,
-    "label": "1",
-    "rating": -0.7,
-    "confidence": 31,
-    "rank": 43,
-    "ratingGames": 6,
-    "strengthOfPartners": 1.3,
-    "strengthOfOpponents": -0.3
-   },
-   {
-    "week": 2,
-    "seq": 1,
-    "label": "2",
-    "rating": -0.9,
-    "confidence": 34,
-    "rank": 59,
-    "ratingGames": 6,
-    "strengthOfPartners": 1.3,
-    "strengthOfOpponents": -0.4
-   },
-   {
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -1,
-    "confidence": 35,
-    "rank": 61,
-    "ratingGames": 6,
-    "strengthOfPartners": 1.4,
-    "strengthOfOpponents": -0.5
+    "rating": 0.6,
+    "confidence": 29,
+    "rank": 43,
+    "ratingGames": 4,
+    "strengthOfPartners": 1.7,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -3643,9 +3905,9 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 1.4,
+    "rating": 1.3,
     "confidence": 36,
-    "rank": 23,
+    "rank": 26,
     "ratingGames": 6,
     "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.9
@@ -3710,12 +3972,12 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 0.5,
-    "confidence": 36,
-    "rank": 40,
+    "rating": 0.6,
+    "confidence": 37,
+    "rank": 41,
     "ratingGames": 6,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": 0.7
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": []
@@ -3833,7 +4095,7 @@
     "label": "4",
     "rating": 1.4,
     "confidence": 67,
-    "rank": 20,
+    "rank": 24,
     "ratingGames": 21,
     "strengthOfPartners": -1.1,
     "strengthOfOpponents": -0.2
@@ -3856,13 +4118,13 @@
     "pid": "b3448785-cc93-4aed-9940-a4cc2e7a66d9",
     "name": "Jessica Wormeck",
     "n": 3,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "57f76666-8731-4408-9e83-fbab3d007fae",
     "name": "Sherri Falsetti",
     "n": 3,
-    "synergy": 0
+    "synergy": 0.1
    },
    {
     "pid": "63946930-2dca-489e-8158-028722c045f5",
@@ -3871,6 +4133,100 @@
     "synergy": -2.5
    }
   ]
+ },
+ "b3e8de81-d69a-4912-b366-f6b66ea6dd8e": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "H",
+    "w": 4,
+    "l": 3,
+    "gp": 7,
+    "pf": 130,
+    "pa": 126,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     3
+    ],
+    "cl": [
+     2,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 21,
+    "teamGL": 11,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 3,
+    "l": 5,
+    "gp": 8,
+    "pf": 149,
+    "pa": 159,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     5
+    ],
+    "cl": [
+     2,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 10,
+    "teamGL": 22,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.6,
+    "confidence": 40,
+    "rank": 25,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": 0.1
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 0.8,
+    "confidence": 40,
+    "rank": 31,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.3,
+    "strengthOfOpponents": 0.3
+   },
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
+    "rating": 0.8,
+    "confidence": 59,
+    "rank": 36,
+    "ratingGames": 15,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": 0.9
+   }
+  ],
+  "partners": []
  },
  "f74b8c41-058d-42b1-9e6b-a67cd0b65e91": {
   "log": [
@@ -3956,9 +4312,9 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -0.3,
-    "confidence": 55,
-    "rank": 51,
+    "rating": -0.2,
+    "confidence": 56,
+    "rank": 55,
     "ratingGames": 13,
     "strengthOfPartners": 0.7,
     "strengthOfOpponents": 0.6
@@ -4057,12 +4413,12 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -0.5,
+    "rating": -0.4,
     "confidence": 48,
-    "rank": 52,
+    "rank": 58,
     "ratingGames": 11,
     "strengthOfPartners": -0.6,
-    "strengthOfOpponents": -0.2
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": [
@@ -4070,7 +4426,7 @@
     "pid": "13c4d5cf-50d3-4156-95a0-aa4c45c19e20",
     "name": "Nicci Galioto",
     "n": 4,
-    "synergy": 1
+    "synergy": 1.1
    },
    {
     "pid": "35d708f3-cc15-44a3-9195-60137e836e26",
@@ -4153,9 +4509,9 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 0.5,
+    "rating": 0.6,
     "confidence": 53,
-    "rank": 39,
+    "rank": 40,
     "ratingGames": 11,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 0.3
@@ -4276,10 +4632,10 @@
     "label": "4",
     "rating": -0.1,
     "confidence": 66,
-    "rank": 47,
+    "rank": 51,
     "ratingGames": 20,
     "strengthOfPartners": -0.4,
-    "strengthOfOpponents": 0
+    "strengthOfOpponents": -0.1
    }
   ],
   "partners": [
@@ -4294,6 +4650,113 @@
     "name": "Sarah Stangota",
     "n": 6,
     "synergy": -0.8
+   }
+  ]
+ },
+ "2d00c1a4-78ae-4fe3-9192-2622842e354d": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "H",
+    "w": 4,
+    "l": 3,
+    "gp": 7,
+    "pf": 138,
+    "pa": 127,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     4,
+     3
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "W",
+    "teamGW": 21,
+    "teamGL": 11,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 2,
+    "l": 5,
+    "gp": 7,
+    "pf": 117,
+    "pa": 137,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     5
+    ],
+    "cl": [
+     0,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 10,
+    "teamGL": 22,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": 0.2,
+    "confidence": 41,
+    "rank": 32,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.4,
+    "strengthOfOpponents": -0.2
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": 0.2,
+    "confidence": 42,
+    "rank": 40,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": -0.3
+   },
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
+    "rating": -0.2,
+    "confidence": 59,
+    "rank": 54,
+    "ratingGames": 14,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": 0.5
+   }
+  ],
+  "partners": [
+   {
+    "pid": "c1e41980-e98d-4208-aa10-dc04e407cf8f",
+    "name": "Adele Hackney",
+    "n": 4,
+    "synergy": 1.4
+   },
+   {
+    "pid": "e379e47b-dcde-4adb-8cc6-76e5660c457e",
+    "name": "Jennifer Minehan",
+    "n": 3,
+    "synergy": -1.8
    }
   ]
  },
@@ -4409,8 +4872,8 @@
     "seq": 2,
     "label": "4",
     "rating": -1.2,
-    "confidence": 64,
-    "rank": 65,
+    "confidence": 65,
+    "rank": 71,
     "ratingGames": 19,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 0.2
@@ -4517,7 +4980,7 @@
     "label": "4",
     "rating": 0,
     "confidence": 52,
-    "rank": 45,
+    "rank": 48,
     "ratingGames": 12,
     "strengthOfPartners": -1.2,
     "strengthOfOpponents": -0.2
@@ -4618,7 +5081,7 @@
     "label": "4",
     "rating": -0.9,
     "confidence": 51,
-    "rank": 59,
+    "rank": 65,
     "ratingGames": 12,
     "strengthOfPartners": -0.3,
     "strengthOfOpponents": 0.4
@@ -4737,12 +5200,12 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 0.1,
-    "confidence": 61,
-    "rank": 43,
+    "rating": -0.2,
+    "confidence": 62,
+    "rank": 53,
     "ratingGames": 17,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.4
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.2
    }
   ],
   "partners": [
@@ -4756,7 +5219,7 @@
     "pid": "7fbaae89-bf6e-441a-b713-9b1db817dc5c",
     "name": "Heidi Lipton",
     "n": 3,
-    "synergy": 0.1
+    "synergy": 0.3
    }
   ]
  },
@@ -4873,7 +5336,7 @@
     "label": "4",
     "rating": 1.5,
     "confidence": 67,
-    "rank": 17,
+    "rank": 19,
     "ratingGames": 22,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 0.7
@@ -4900,24 +5363,24 @@
    }
   ]
  },
- "0dace2fb-e133-4556-9d90-288c0f41805a": {
+ "b8205aff-6aa6-4abc-886c-beb676c45c04": {
   "log": [
    {
     "week": 1,
     "opp": "Pickleball Kingdom Tinton Falls",
     "homeAway": "H",
-    "w": 2,
-    "l": 3,
-    "gp": 5,
-    "pf": 92,
-    "pa": 91,
+    "w": 5,
+    "l": 2,
+    "gp": 7,
+    "pf": 142,
+    "pa": 109,
     "mx": [
      0,
      0
     ],
     "gn": [
-     2,
-     3
+     5,
+     2
     ],
     "cl": [
      0,
@@ -4928,6 +5391,33 @@
     "teamGL": 11,
     "sub": 0,
     "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 1,
+    "l": 7,
+    "gp": 8,
+    "pf": 135,
+    "pa": 166,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     7
+    ],
+    "cl": [
+     1,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 10,
+    "teamGL": 22,
+    "sub": 0,
+    "subFor": null
    }
   ],
   "ratingHistory": [
@@ -4935,37 +5425,44 @@
     "week": 1,
     "seq": 0,
     "label": "1",
-    "rating": -1.7,
-    "confidence": 31,
-    "rank": 55,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.5,
-    "strengthOfOpponents": -0.4
+    "rating": 2.5,
+    "confidence": 37,
+    "rank": 5,
+    "ratingGames": 7,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": -0.1
    },
    {
     "week": 2,
     "seq": 1,
     "label": "2",
-    "rating": -1.6,
-    "confidence": 32,
-    "rank": 70,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.7,
-    "strengthOfOpponents": -0.2
+    "rating": 2.6,
+    "confidence": 39,
+    "rank": 6,
+    "ratingGames": 7,
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.1
    },
    {
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -1.6,
-    "confidence": 33,
-    "rank": 72,
-    "ratingGames": 5,
-    "strengthOfPartners": 0.9,
-    "strengthOfOpponents": 0
+    "rating": 1.2,
+    "confidence": 59,
+    "rank": 27,
+    "ratingGames": 15,
+    "strengthOfPartners": -0.1,
+    "strengthOfOpponents": 0.7
    }
   ],
-  "partners": []
+  "partners": [
+   {
+    "pid": "c1e41980-e98d-4208-aa10-dc04e407cf8f",
+    "name": "Adele Hackney",
+    "n": 3,
+    "synergy": -2.3
+   }
+  ]
  },
  "9334d28c-6aab-4669-9297-799876b8ca16": {
   "log": [
@@ -4993,6 +5490,33 @@
     "teamRes": "W",
     "teamGW": 24,
     "teamGL": 8,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Dill Dinkers Hatboro",
+    "homeAway": "H",
+    "w": 2,
+    "l": 3,
+    "gp": 5,
+    "pf": 93,
+    "pa": 92,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     3
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 22,
+    "teamGL": 10,
     "sub": 0,
     "subFor": null
    }
@@ -5024,15 +5548,28 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 0.6,
-    "confidence": 32,
-    "rank": 37,
-    "ratingGames": 5,
-    "strengthOfPartners": 1.7,
-    "strengthOfOpponents": 0.6
+    "rating": 0,
+    "confidence": 49,
+    "rank": 49,
+    "ratingGames": 10,
+    "strengthOfPartners": 1.8,
+    "strengthOfOpponents": 0.3
    }
   ],
-  "partners": []
+  "partners": [
+   {
+    "pid": "1a34ae87-9a09-4766-bdeb-dc8638846f24",
+    "name": "Ronnie Kostak",
+    "n": 3,
+    "synergy": -0.1
+   },
+   {
+    "pid": "4c4297a1-6537-482c-aeee-beb3aa5c3eb1",
+    "name": "Dina Perrella",
+    "n": 3,
+    "synergy": -0.3
+   }
+  ]
  },
  "7fbaae89-bf6e-441a-b713-9b1db817dc5c": {
   "log": [
@@ -5145,11 +5682,11 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -1.3,
+    "rating": -1.4,
     "confidence": 64,
-    "rank": 66,
+    "rank": 72,
     "ratingGames": 18,
-    "strengthOfPartners": 1,
+    "strengthOfPartners": 0.9,
     "strengthOfOpponents": 0.3
    }
   ],
@@ -5158,7 +5695,7 @@
     "pid": "148bddd6-0d6a-468a-903d-84ba2da82239",
     "name": "Zyanya Flores",
     "n": 3,
-    "synergy": 0.1
+    "synergy": 0.3
    }
   ]
  },
@@ -5237,7 +5774,7 @@
     "label": "4",
     "rating": 1.1,
     "confidence": 55,
-    "rank": 26,
+    "rank": 31,
     "ratingGames": 13,
     "strengthOfPartners": -0.4,
     "strengthOfOpponents": 0.5
@@ -5255,6 +5792,107 @@
     "name": "Margo Langer",
     "n": 4,
     "synergy": 0
+   }
+  ]
+ },
+ "0dace2fb-e133-4556-9d90-288c0f41805a": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "H",
+    "w": 2,
+    "l": 3,
+    "gp": 5,
+    "pf": 92,
+    "pa": 91,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     3
+    ],
+    "cl": [
+     0,
+     1
+    ],
+    "teamRes": "W",
+    "teamGW": 21,
+    "teamGL": 11,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 2,
+    "l": 4,
+    "gp": 6,
+    "pf": 106,
+    "pa": 122,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     2,
+     4
+    ],
+    "cl": [
+     2,
+     0
+    ],
+    "teamRes": "L",
+    "teamGW": 10,
+    "teamGL": 22,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -1.7,
+    "confidence": 31,
+    "rank": 55,
+    "ratingGames": 5,
+    "strengthOfPartners": 0.5,
+    "strengthOfOpponents": -0.4
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -1.6,
+    "confidence": 32,
+    "rank": 70,
+    "ratingGames": 5,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": -0.2
+   },
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
+    "rating": -1.6,
+    "confidence": 52,
+    "rank": 76,
+    "ratingGames": 11,
+    "strengthOfPartners": 1.2,
+    "strengthOfOpponents": 0.7
+   }
+  ],
+  "partners": [
+   {
+    "pid": "e379e47b-dcde-4adb-8cc6-76e5660c457e",
+    "name": "Jennifer Minehan",
+    "n": 3,
+    "synergy": 0.7
    }
   ]
  },
@@ -5342,12 +5980,12 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": 1.1,
+    "rating": 1.2,
     "confidence": 57,
-    "rank": 25,
+    "rank": 28,
     "ratingGames": 14,
     "strengthOfPartners": -0.3,
-    "strengthOfOpponents": 0.4
+    "strengthOfOpponents": 0.5
    }
   ],
   "partners": [
@@ -5355,7 +5993,7 @@
     "pid": "d644942e-27c4-4785-ae52-0d5714545ee8",
     "name": "Alexa Portaro",
     "n": 4,
-    "synergy": 0.1
+    "synergy": 0.2
    }
   ]
  },
@@ -5445,7 +6083,7 @@
     "label": "4",
     "rating": -2,
     "confidence": 57,
-    "rank": 74,
+    "rank": 80,
     "ratingGames": 14,
     "strengthOfPartners": 0,
     "strengthOfOpponents": -0.3
@@ -5514,7 +6152,7 @@
     "label": "4",
     "rating": -3.5,
     "confidence": 36,
-    "rank": 84,
+    "rank": 90,
     "ratingGames": 6,
     "strengthOfPartners": -0.6,
     "strengthOfOpponents": -1.8
@@ -5570,7 +6208,7 @@
     "label": "4",
     "rating": -1,
     "confidence": 24,
-    "rank": 62,
+    "rank": 66,
     "ratingGames": 3,
     "strengthOfPartners": -0.2,
     "strengthOfOpponents": -0.7
@@ -5662,11 +6300,11 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -0.6,
+    "rating": -0.7,
     "confidence": 45,
-    "rank": 54,
+    "rank": 62,
     "ratingGames": 9,
-    "strengthOfPartners": -0.7,
+    "strengthOfPartners": -0.6,
     "strengthOfOpponents": -0.1
    }
   ],
@@ -5675,7 +6313,7 @@
     "pid": "723a730c-06c9-4a53-9275-53e2f98cce6f",
     "name": "Savannah Kwan",
     "n": 4,
-    "synergy": 1
+    "synergy": 1.1
    }
   ]
  },
@@ -5727,13 +6365,120 @@
     "label": "4",
     "rating": -0.7,
     "confidence": 34,
-    "rank": 56,
+    "rank": 63,
     "ratingGames": 6,
     "strengthOfPartners": -1.8,
     "strengthOfOpponents": -0.3
    }
   ],
   "partners": []
+ },
+ "c1e41980-e98d-4208-aa10-dc04e407cf8f": {
+  "log": [
+   {
+    "week": 1,
+    "opp": "Pickleball Kingdom Tinton Falls",
+    "homeAway": "H",
+    "w": 3,
+    "l": 3,
+    "gp": 6,
+    "pf": 120,
+    "pa": 116,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     3,
+     3
+    ],
+    "cl": [
+     2,
+     3
+    ],
+    "teamRes": "W",
+    "teamGW": 21,
+    "teamGL": 11,
+    "sub": 0,
+    "subFor": null
+   },
+   {
+    "week": 4,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 1,
+    "l": 6,
+    "gp": 7,
+    "pf": 119,
+    "pa": 141,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     6
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 10,
+    "teamGL": 22,
+    "sub": 0,
+    "subFor": null
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 1,
+    "seq": 0,
+    "label": "1",
+    "rating": -0.7,
+    "confidence": 31,
+    "rank": 43,
+    "ratingGames": 6,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": -0.3
+   },
+   {
+    "week": 2,
+    "seq": 1,
+    "label": "2",
+    "rating": -0.9,
+    "confidence": 34,
+    "rank": 59,
+    "ratingGames": 6,
+    "strengthOfPartners": 1.3,
+    "strengthOfOpponents": -0.4
+   },
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
+    "rating": -1.1,
+    "confidence": 54,
+    "rank": 67,
+    "ratingGames": 13,
+    "strengthOfPartners": 0.7,
+    "strengthOfOpponents": 0.3
+   }
+  ],
+  "partners": [
+   {
+    "pid": "2d00c1a4-78ae-4fe3-9192-2622842e354d",
+    "name": "Vanessa Rhoades",
+    "n": 4,
+    "synergy": 1.4
+   },
+   {
+    "pid": "b8205aff-6aa6-4abc-886c-beb676c45c04",
+    "name": "Thania Padova",
+    "n": 3,
+    "synergy": -2.3
+   }
+  ]
  },
  "eada38ef-6a83-46be-bd30-0293173fe5ed": {
   "log": [
@@ -5783,7 +6528,7 @@
     "label": "4",
     "rating": -2.6,
     "confidence": 39,
-    "rank": 78,
+    "rank": 84,
     "ratingGames": 7,
     "strengthOfPartners": -1.1,
     "strengthOfOpponents": -1.5
@@ -5902,11 +6647,11 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -1.5,
-    "confidence": 63,
-    "rank": 67,
+    "rating": -1.6,
+    "confidence": 64,
+    "rank": 75,
     "ratingGames": 18,
-    "strengthOfPartners": 0.5,
+    "strengthOfPartners": 0.4,
     "strengthOfOpponents": 0.5
    }
   ],
@@ -6016,8 +6761,8 @@
     "seq": 2,
     "label": "4",
     "rating": -1.5,
-    "confidence": 51,
-    "rank": 68,
+    "confidence": 52,
+    "rank": 73,
     "ratingGames": 11,
     "strengthOfPartners": 0.5,
     "strengthOfOpponents": 0.1
@@ -6028,7 +6773,7 @@
     "pid": "7a8e232f-7cb0-409f-ab0a-75c274ad2727",
     "name": "Alyssa Krenek",
     "n": 4,
-    "synergy": 0.1
+    "synergy": 0.2
    },
    {
     "pid": "494a4911-1fdd-4d1f-b8e4-3f60f0d9afc7",
@@ -6124,7 +6869,7 @@
     "label": "4",
     "rating": -2.7,
     "confidence": 49,
-    "rank": 79,
+    "rank": 85,
     "ratingGames": 11,
     "strengthOfPartners": -1,
     "strengthOfOpponents": -1.2
@@ -6225,7 +6970,7 @@
     "label": "4",
     "rating": -3.8,
     "confidence": 49,
-    "rank": 85,
+    "rank": 91,
     "ratingGames": 11,
     "strengthOfPartners": -0.9,
     "strengthOfOpponents": -1.8
@@ -6319,7 +7064,7 @@
     "label": "4",
     "rating": -1.1,
     "confidence": 50,
-    "rank": 64,
+    "rank": 69,
     "ratingGames": 11,
     "strengthOfPartners": 0,
     "strengthOfOpponents": 0.6
@@ -6419,11 +7164,11 @@
     "seq": 2,
     "label": "4",
     "rating": -3.1,
-    "confidence": 58,
-    "rank": 81,
+    "confidence": 59,
+    "rank": 87,
     "ratingGames": 15,
     "strengthOfPartners": -0.6,
-    "strengthOfOpponents": -0.7
+    "strengthOfOpponents": -0.8
    }
   ],
   "partners": [
@@ -6431,7 +7176,7 @@
     "pid": "643d57f1-e4de-431d-b486-01fcc266501f",
     "name": "Lisa Viola",
     "n": 3,
-    "synergy": 0.3
+    "synergy": 0.2
    },
    {
     "pid": "80fbbb8f-8f4d-4a6f-bc08-925f29df32ea",
@@ -6443,7 +7188,7 @@
     "pid": "57f76666-8731-4408-9e83-fbab3d007fae",
     "name": "Sherri Falsetti",
     "n": 3,
-    "synergy": -0.6
+    "synergy": -0.7
    }
   ]
  },
@@ -6532,8 +7277,8 @@
     "seq": 2,
     "label": "4",
     "rating": -1.1,
-    "confidence": 53,
-    "rank": 63,
+    "confidence": 54,
+    "rank": 68,
     "ratingGames": 12,
     "strengthOfPartners": 0.6,
     "strengthOfOpponents": 1
@@ -6621,9 +7366,9 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -3.3,
-    "confidence": 52,
-    "rank": 83,
+    "rating": -3.2,
+    "confidence": 53,
+    "rank": 89,
     "ratingGames": 12,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": -0.1
@@ -6722,12 +7467,12 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -0.6,
-    "confidence": 53,
-    "rank": 53,
+    "rating": -0.5,
+    "confidence": 54,
+    "rank": 59,
     "ratingGames": 12,
-    "strengthOfPartners": -0.5,
-    "strengthOfOpponents": 0.8
+    "strengthOfPartners": -0.4,
+    "strengthOfOpponents": 0.9
    }
   ],
   "partners": [
@@ -6825,10 +7570,10 @@
     "label": "4",
     "rating": -2.6,
     "confidence": 55,
-    "rank": 77,
+    "rank": 83,
     "ratingGames": 13,
     "strengthOfPartners": -0.1,
-    "strengthOfOpponents": -0.4
+    "strengthOfOpponents": -0.3
    }
   ],
   "partners": [
@@ -6894,7 +7639,7 @@
     "label": "4",
     "rating": -1.6,
     "confidence": 33,
-    "rank": 71,
+    "rank": 78,
     "ratingGames": 5,
     "strengthOfPartners": -1.5,
     "strengthOfOpponents": -0.1
@@ -6988,7 +7733,7 @@
     "label": "4",
     "rating": 0,
     "confidence": 48,
-    "rank": 46,
+    "rank": 50,
     "ratingGames": 10,
     "strengthOfPartners": -2.2,
     "strengthOfOpponents": 0.1
@@ -7089,7 +7834,7 @@
     "label": "4",
     "rating": -2.4,
     "confidence": 49,
-    "rank": 76,
+    "rank": 82,
     "ratingGames": 10,
     "strengthOfPartners": -0.5,
     "strengthOfOpponents": 0
@@ -7217,9 +7962,9 @@
     "label": "4",
     "rating": -1.7,
     "confidence": 67,
-    "rank": 73,
+    "rank": 79,
     "ratingGames": 20,
-    "strengthOfPartners": 0.1,
+    "strengthOfPartners": 0,
     "strengthOfOpponents": 0.3
    }
   ],
@@ -7234,13 +7979,13 @@
     "pid": "643d57f1-e4de-431d-b486-01fcc266501f",
     "name": "Lisa Viola",
     "n": 3,
-    "synergy": 0
+    "synergy": 0.1
    },
    {
     "pid": "b3448785-cc93-4aed-9940-a4cc2e7a66d9",
     "name": "Jessica Wormeck",
     "n": 3,
-    "synergy": -0.6
+    "synergy": -0.7
    },
    {
     "pid": "8fb87112-3824-4d16-96d1-3f4abcb2ae45",
@@ -7307,12 +8052,57 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -1.5,
+    "rating": -1.6,
     "confidence": 37,
-    "rank": 69,
+    "rank": 77,
     "ratingGames": 6,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 0.7
+    "strengthOfPartners": 0,
+    "strengthOfOpponents": 0.6
+   }
+  ],
+  "partners": []
+ },
+ "bbfc0925-e607-497d-917e-aa193137f0d7": {
+  "log": [
+   {
+    "week": 4,
+    "opp": "Montville",
+    "homeAway": "A",
+    "w": 1,
+    "l": 6,
+    "gp": 7,
+    "pf": 121,
+    "pa": 143,
+    "mx": [
+     0,
+     0
+    ],
+    "gn": [
+     1,
+     6
+    ],
+    "cl": [
+     0,
+     2
+    ],
+    "teamRes": "L",
+    "teamGW": 10,
+    "teamGL": 22,
+    "sub": 1,
+    "subFor": "Dill Dinkers Hatboro"
+   }
+  ],
+  "ratingHistory": [
+   {
+    "week": 4,
+    "seq": 2,
+    "label": "4",
+    "rating": 0.4,
+    "confidence": 41,
+    "rank": 45,
+    "ratingGames": 7,
+    "strengthOfPartners": 0.6,
+    "strengthOfOpponents": 1.6
    }
   ],
   "partners": []
@@ -7374,12 +8164,12 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -1,
+    "rating": -1.1,
     "confidence": 40,
-    "rank": 60,
+    "rank": 70,
     "ratingGames": 7,
     "strengthOfPartners": -1.2,
-    "strengthOfOpponents": 0.7
+    "strengthOfOpponents": 0.6
    }
   ],
   "partners": []
@@ -7443,7 +8233,7 @@
     "label": "4",
     "rating": -3.1,
     "confidence": 34,
-    "rank": 82,
+    "rank": 88,
     "ratingGames": 5,
     "strengthOfPartners": -2,
     "strengthOfOpponents": -1.1
@@ -7497,9 +8287,9 @@
     "week": 4,
     "seq": 2,
     "label": "4",
-    "rating": -1.6,
+    "rating": -1.5,
     "confidence": 38,
-    "rank": 70,
+    "rank": 74,
     "ratingGames": 6,
     "strengthOfPartners": 0.2,
     "strengthOfOpponents": 1.5
@@ -7593,10 +8383,10 @@
     "label": "4",
     "rating": -2.8,
     "confidence": 49,
-    "rank": 80,
+    "rank": 86,
     "ratingGames": 9,
-    "strengthOfPartners": 0.1,
-    "strengthOfOpponents": 1
+    "strengthOfPartners": 0.2,
+    "strengthOfOpponents": 1.1
    }
   ],
   "partners": []

@@ -77,9 +77,9 @@
       "weekNumber": 4,
       "homeTeamId": "9b780b61-ef5c-4b9a-9981-66ad650f8320",
       "awayTeamId": "230fdd6b-e6bb-4a7b-b1d9-d25a40b3487c",
-      "homePoints": 0,
-      "awayPoints": 0,
-      "endResult": null,
+      "homePoints": 655,
+      "awayPoints": 590,
+      "endResult": "home",
       "scheduledTime": "2026-12-30T19:30:00",
       "homeName": "Montville",
       "awayName": "Dill Dinkers Hatboro"
